@@ -57,6 +57,11 @@ Sources:
 - `v = f λ`; `T = 1/f`.
 - **Transverse wave**: vibration is **perpendicular** to the direction of propagation. Examples: electromagnetic radiation, water waves, seismic S-waves.
 - **Longitudinal wave**: vibration is **parallel** to the direction of propagation. Examples: sound waves, seismic P-waves.
+
+![Transverse vs longitudinal waves](images/topic3_transverse_longitudinal.png)
+
+> Figure: in a transverse wave the vibration is perpendicular to the direction of propagation (crests and troughs); in a longitudinal wave the vibration is parallel to the direction of propagation (compressions and rarefactions). Both transfer energy without transferring matter.
+
 - **Waves can undergo**:
   - **reflection** at a plane surface (angle of incidence = angle of reflection);
   - **refraction** due to a change of speed;
@@ -71,6 +76,24 @@ Sources:
 
 > Figure: diffraction is obvious when the gap width is about one wavelength; with a wide gap the waves travel almost in straight lines.
 
+**Reflection vs refraction (do not mix)**
+
+| | reflection | refraction |
+|---|---|---|
+| What happens | wave **bounces off** a surface | wave **changes direction** on entering a different medium/depth |
+| Cause | reflection at a surface | **change of wave speed** |
+| Examples | mirror, echo, reflection on water | bent pencil in water, prism dispersion |
+| Angles | angle of incidence = angle of reflection | `n = sin i / sin r` |
+
+**Paper 4 ways to test the ripple tank**
+- **Measure wave speed**: set the dipper frequency f, measure the wavelength λ, use `v = fλ`.
+- **Refraction in shallow water**: f is unchanged, λ becomes shorter, v becomes smaller, wavefronts bend.
+- **Gap width/wavelength**: a narrower gap and a longer wavelength give more diffraction.
+- **Reflection**: measure the angles of incidence and reflection and show they are equal.
+- **Draw wavefronts**: point source → circular; narrow gap → circular centred on the gap; wide gap → nearly straight.
+- **Stroboscope**: freeze the wavefronts to measure λ more easily.
+- Paper 4 has asked candidates to draw the **circular wavefronts** after a narrow gap.
+
 **Supplement**
 - **Wavelength** and **gap size** affect diffraction through a gap: the narrower the gap and the longer the wavelength, the more the waves spread; diffraction is most obvious when gap width ≈ wavelength.
 - At an edge, a longer wavelength produces more diffraction.
@@ -80,6 +103,7 @@ Sources:
 - **Frequency is determined by the source**; when a wave enters a new medium, the frequency stays the same while speed and wavelength change.
 - Refraction is caused by a **change of speed**, not by light "choosing the shortest path".
 - Amplitude determines energy/loudness; frequency determines pitch – do not mix them.
+- Do not confuse the spelling: **reflection** (bouncing) ≠ **refraction** (bending); "refrection" is not a word.
 
 ---
 
@@ -254,6 +278,7 @@ Sources:
 
 - **Waves transfer energy, not matter**: like a "stadium wave" or waves across a wheat field – the people/wheat move only on the spot, but the wave travels forward.
 - **Transverse vs longitudinal**: shaking a rope up and down gives a transverse wave (vibration perpendicular to propagation); pushing and pulling a spring gives compressions and rarefactions – a longitudinal wave (vibration parallel to propagation).
+- **Water waves**: strictly, surface water waves are a mixture of transverse and longitudinal motion (water particles move in circles/ellipses); IGCSE usually treats them as transverse, so do not use "pure transverse" to explain complex water-wave behaviour.
 - **v = fλ**: like people walking through a door – the number passing per second (f) × the space each person takes (λ) = the speed of the queue (v).
 - **Refraction**: a cart wheel entering sand slows on one side first and turns; light slowing down on entering water bends towards the normal.
 - **Frequency stays the same**: during refraction the "colour"/frequency does not change; the speed and wavelength do.
@@ -287,6 +312,7 @@ Sources:
 | Mechanical waves travel in a vacuum | They need a medium |
 | All waves need a medium | EM waves do not |
 | Judge transverse/longitudinal by the graph shape | Judge by vibration direction relative to propagation |
+| Reflection and refraction are the same | Reflection = bouncing back; refraction = bending; spelling also differs |
 | Wavelength = "length of one wave" | Distance between consecutive points in phase |
 | Frequency changes during refraction | Frequency is constant; speed and wavelength change |
 | Air → water bends away from the normal | It slows down and bends towards the normal |
@@ -304,6 +330,7 @@ Sources:
 ## Part 5: Paper 4 Answer Templates
 
 - **Wave energy**: Waves transfer energy from one place to another without transferring matter; the particles of the medium vibrate about fixed positions.
+- **Ripple tank**: A ripple tank is used to demonstrate reflection, refraction and diffraction of water waves. For diffraction, circular wavefronts spread out from a narrow gap; the narrower the gap and the longer the wavelength, the more the waves spread. The wave speed can be found from `v = fλ` by measuring the wavelength for a known frequency.
 - **Transverse/longitudinal**: In a transverse wave the vibration is perpendicular to the direction of propagation; in a longitudinal wave it is parallel.
 - **Refraction**: Light changes speed when it crosses the boundary between two media, so it changes direction (unless it strikes the boundary normally).
 - **TIR**: Total internal reflection occurs when light travels from a denser medium to a less dense medium and the angle of incidence is greater than the critical angle.
@@ -360,7 +387,7 @@ Sources:
 1. Can you explain that waves transfer energy but not matter, and how particles move?
 2. Can you distinguish transverse and longitudinal waves, including seismic S/P waves?
 3. Do you know wavefront, wavelength, frequency, amplitude and wave speed, and can you use `v = fλ`?
-4. Can you use the ripple tank to explain reflection, refraction and diffraction (including gap/wavelength effects)?
+4. Can you use the ripple tank to explain reflection, refraction and diffraction, and can you measure wave speed and draw the wavefronts after a narrow gap?
 5. Can you state the law of reflection and the image characteristics of a plane mirror?
 6. Can you explain refraction direction, constant frequency, critical angle and the two TIR conditions?
 7. Can you use `n = sin i/sin r`, `n = 1/sin c` and `n = v₁/v₂`?

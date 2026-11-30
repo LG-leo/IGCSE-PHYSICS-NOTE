@@ -57,6 +57,11 @@
 - `v = f λ`；`T = 1/f`。
 - **横波（transverse）**：振动方向**垂直**于传播方向。例：电磁波、水波、地震 S 波。
 - **纵波（longitudinal）**：振动方向**平行**于传播方向。例：声波、地震 P 波。
+
+![横波与纵波对比](images/topic3_transverse_longitudinal.png)
+
+> 图：横波的振动方向垂直于传播方向（波峰/波谷）；纵波的振动方向平行于传播方向（密部/疏部）。两者都传递能量，但不迁移物质。
+
 - **波遇到边界/障碍物时**会发生：
   - **反射 reflection**：在平面表面反射，入射角 = 反射角；
   - **折射 refraction**：因**波速改变**而改变方向；
@@ -71,6 +76,24 @@
 
 > 图：窄缝（缝宽 ≈ 波长）衍射明显；宽缝（缝宽 远大于 波长）波基本沿直线传播。
 
+**反射 vs 折射（别混）**
+
+| | reflection 反射 | refraction 折射 |
+|---|---|---|
+| 现象 | 波在表面**弹回** | 波进入不同介质/深度后**偏折** |
+| 原因 | 表面反射 | **波速改变** |
+| 例子 | 镜子、回声、水面倒影 | 筷子在水里变弯、棱镜色散 |
+| 角度 | 入射角 = 反射角 | `n = sin i / sin r` |
+
+**Paper 4 常见考法（ripple tank）**
+- **测波速**：已知振子频率 f，测波长 λ，用 `v = fλ`；
+- **浅水区折射**：f 不变，λ 变短，v 变小，波前偏折；
+- **缝宽/波长**：缝越窄、波长越长，衍射越明显；
+- **反射**：测入射角与反射角，验证相等；
+- **画波前**：点源 → 圆形；窄缝 → 以缝为中心的圆形；宽缝 → 近似直线；
+- **频闪**：用频闪光源“定格”水波，便于测 λ。
+- Paper 4 曾要求画窄缝后的**圆形波前**。
+
 **Supplement**
 - **缝宽**与**波长**共同影响通过窄缝的衍射：缝越窄、波长越长，衍射越明显；缝宽 ≈ 波长时最明显。
 - 边缘衍射：波长越长，衍射越明显。
@@ -80,6 +103,7 @@
 - **频率由波源决定**；波进入不同介质时**频率不变**，波速与波长改变。
 - 折射的根本原因是**波速改变**，不是“光想走最短路径”。
 - 振幅决定能量/响度；频率决定音调；两者不要混。
+- 拼写别混：**reflection**（反射）≠ **refraction**（折射）；`refrection` 不是单词。
 
 ---
 
@@ -254,6 +278,7 @@
 
 - **波传能量不传物质**：像体育场“人浪”或麦田波浪——人/麦子只在原地动，波浪却向前传。
 - **横波 vs 纵波**：绳子上下抖是横波（振动垂直传播）；弹簧推拉出现疏密是纵波（振动平行传播）。
+- **水波**：严格说是横波 + 纵波的混合（水质点做圆周/椭圆运动）；IGCSE 通常按横波处理，不要用“纯横波”解释复杂水波。
 - **v = fλ**：像队伍过门——每秒过多少人（f）× 每人占多宽（λ）= 队伍前进速度（v）。
 - **折射**：车轮从马路进沙地，一边先减速 → 整体转弯；光从空气入水变慢 → 向法线偏。
 - **频率不变**：折射时“颜色/频率”不变，变的是波速和波长。
@@ -287,6 +312,7 @@
 | 机械波能在真空中传播 | 需要介质；真空中无粒子 |
 | 所有波都需要介质 | 电磁波不需要 |
 | 横波纵波看图形判断 | 看振动方向与传播方向：垂直/平行 |
+| reflection 和 refraction 是一回事 | 反射 = 弹回；折射 = 偏折；拼写也不同 |
 | 波长是“一个波的长度” | 相邻同相位点距离（峰到峰、密到密） |
 | 折射时频率改变 | 频率不变；波速、波长改变 |
 | 光从空气入水偏离法线 | 变慢，向法线偏折 |
@@ -304,6 +330,7 @@
 ## Part 5: Paper 4 答题模板
 
 - **波传递能量**：Waves transfer energy from one place to another without transferring matter; the particles of the medium vibrate about fixed positions.
+- **波纹槽（ripple tank）**：A ripple tank is used to demonstrate reflection, refraction and diffraction of water waves. For diffraction, circular wavefronts spread out from a narrow gap; the narrower the gap and the longer the wavelength, the more the waves spread. The wave speed can be found from `v = fλ`.
 - **横波/纵波**：In a transverse wave the vibration is perpendicular to the direction of propagation; in a longitudinal wave it is parallel.
 - **折射原因**：Light changes speed when it crosses the boundary between two media, so it changes direction (unless it strikes the boundary normally).
 - **全内反射**：Total internal reflection occurs when light travels from a denser medium to a less dense medium and the angle of incidence is greater than the critical angle.
@@ -360,7 +387,7 @@
 1. 能说出波传递能量不传物质，并解释介质粒子如何运动？
 2. 横波/纵波的定义与例子（含地震 S/P 波）能分清？
 3. 波前、波长、频率、振幅、波速的定义与 `v = fλ` 会用？
-4. 能用波纹槽说明反射、折射、衍射（含缝宽与波长的影响）？
+4. 能用波纹槽说明反射、折射、衍射，并会测波速、画窄缝后的波前？
 5. 反射定律、平面镜成像特点能背？
 6. 折射方向、频率不变、临界角、TIR 两个条件能说清？
 7. `n = sin i/sin r`、`n = 1/sin c`、`n = v₁/v₂` 会用？

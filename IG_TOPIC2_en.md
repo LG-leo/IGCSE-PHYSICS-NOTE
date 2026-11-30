@@ -68,6 +68,13 @@ Sources:
 - Gases are easy to compress because the particles are **far apart**, not because particles shrink.
 - Liquids have a fixed volume but no fixed shape; gases have neither.
 
+**Past-paper question (0625/33 May/June 2014 Q4(b)(ii))**
+- Question: In terms of its molecules, explain why the gas state is the easiest to compress. [2]
+- Mark scheme:
+  1. more room for molecules / molecules fit into gaps / there are **gaps between molecules**;
+  2. **no repulsive forces** between molecules / repulsive forces between molecules **smaller**, or pressure on walls smaller / only a small force or pressure required.
+- The answer "larger distance between molecules + repulsive force small" matches these two B1 points exactly.
+
 #### 2.1.2 Particle Model (Core + Supplement)
 
 **Core**
@@ -244,7 +251,6 @@ Sources:
 - An object at **constant temperature** transfers energy away at the **same rate** as it receives energy.
 - If the rate of receiving energy is **less** than the rate of transferring it away → temperature falls; if **greater** → temperature rises.
 - The Earth's temperature depends on the balance between **incoming solar radiation** and **radiation emitted from the Earth's surface**, affected by clouds, greenhouse gases, surface reflectivity (colour/albedo) and surface area.
-- Experiments: **Leslie's cube** or black/silver cans with thermometers to compare emission/absorption; an infrared lamp to compare heating of different surfaces.
 - The rate of emission also depends on the **surface temperature** (higher → faster) and the **surface area** (larger → faster).
 
 **Common traps**

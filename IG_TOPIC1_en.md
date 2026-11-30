@@ -280,6 +280,7 @@ Sources:
 
 **Supplement**
 - Radiation from the Sun is the main source of energy for all resources **except geothermal, nuclear and tidal**.
+  - Note: **waves** are driven by wind (ultimately the Sun); **tides** are driven by the gravitational pull of the Moon/Sun and the Earth's rotation – they are not the same.
 - Energy is released by **nuclear fusion in the Sun**.
 - Research is being carried out into large-scale electricity generation from fusion.
 - **Efficiency**:
