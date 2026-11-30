@@ -91,8 +91,20 @@
 - **缝宽/波长**：缝越窄、波长越长，衍射越明显；
 - **反射**：测入射角与反射角，验证相等；
 - **画波前**：点源 → 圆形；窄缝 → 以缝为中心的圆形；宽缝 → 近似直线；
-- **频闪**：用频闪光源“定格”水波，便于测 λ。
+- **频闪**：实验技巧，用频闪光源“定格”水波便于测 λ；**不是 mark scheme 的直接得分点**。
 - Paper 4 曾要求画窄缝后的**圆形波前**。
+
+**mark scheme 原句（官方）**
+- **画波前（窄缝）**
+  - 0625/42 Oct/Nov 2022 Q6(b)：`at least two correct arcs (after the gap in the barrier)`；`three circular arcs (after the gap on the barrier) centred on gap`；`wavelength same as wavelength of incident wavefronts`。
+  - 0625 Feb/March 2025 Q7(a)(iii)：`at least two curved wavefronts`；`three semi-circular wavefronts centred on (centre of) gap`；`wavelength is unchanged`。
+- **画波前（宽缝）**
+  - 0625/42 Feb/March 2024 Q5(b)：`three crests parallel to the barrier`；`central part of crest ... is straight`；`crests have curved ends`。
+- **测波速**
+  - 0625/42 Oct/Nov 2022 Q6(c)：`v = fλ` / `4.0 × 1.6`；答案 `6.4 cm/s` 或 `0.064 m/s`。
+- **缝宽/波长**
+  - 0625/43 May/June 2026 Q5(c)(ii)：`decrease size of gap`；`increase wavelength`（guide：`gap size similar to wavelength`；`decrease frequency`）。
+- **注意**：浅水区折射、反射属于 3.1 Core 8，可考；但近十年 P4 原句主要集中在画波前/测波速。频闪不是直接给分点。
 
 **Supplement**
 - **缝宽**与**波长**共同影响通过窄缝的衍射：缝越窄、波长越长，衍射越明显；缝宽 ≈ 波长时最明显。

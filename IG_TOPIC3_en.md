@@ -91,8 +91,20 @@ Sources:
 - **Gap width/wavelength**: a narrower gap and a longer wavelength give more diffraction.
 - **Reflection**: measure the angles of incidence and reflection and show they are equal.
 - **Draw wavefronts**: point source → circular; narrow gap → circular centred on the gap; wide gap → nearly straight.
-- **Stroboscope**: freeze the wavefronts to measure λ more easily.
+- **Stroboscope**: an experimental technique to "freeze" the wavefronts and measure λ; **it is not a direct mark-scheme point**.
 - Paper 4 has asked candidates to draw the **circular wavefronts** after a narrow gap.
+
+**Mark scheme wording (official)**
+- **Drawing wavefronts (narrow gap)**
+  - 0625/42 Oct/Nov 2022 Q6(b): `at least two correct arcs (after the gap in the barrier)`; `three circular arcs (after the gap on the barrier) centred on gap`; `wavelength same as wavelength of incident wavefronts`.
+  - 0625 Feb/March 2025 Q7(a)(iii): `at least two curved wavefronts`; `three semi-circular wavefronts centred on (centre of) gap`; `wavelength is unchanged`.
+- **Drawing wavefronts (wide gap)**
+  - 0625/42 Feb/March 2024 Q5(b): `three crests parallel to the barrier`; `central part of crest ... is straight`; `crests have curved ends`.
+- **Measuring wave speed**
+  - 0625/42 Oct/Nov 2022 Q6(c): `v = fλ` / `4.0 × 1.6`; answer `6.4 cm/s` or `0.064 m/s`.
+- **Gap width / wavelength**
+  - 0625/43 May/June 2026 Q5(c)(ii): `decrease size of gap`; `increase wavelength` (guide: `gap size similar to wavelength`; `decrease frequency`).
+- **Note**: shallow-water refraction and reflection are required by 3.1 Core 8 and can be examined, but recent Paper 4 mark schemes focus mainly on drawing wavefronts and measuring speed. The stroboscope is not a direct mark-scheme point.
 
 **Supplement**
 - **Wavelength** and **gap size** affect diffraction through a gap: the narrower the gap and the longer the wavelength, the more the waves spread; diffraction is most obvious when gap width ≈ wavelength.
