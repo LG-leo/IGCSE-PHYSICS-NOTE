@@ -13,20 +13,20 @@
 
 | No. | Content | Chinese | Tier |
 |-----|---------|---------|------|
-| 1.1 | Physical quantities and measurement techniques | 物理量与测量技术 | Core |
-| 1.2 | Motion | 运动 | Core |
-| 1.3 | Mass and weight | 质量与重量 | Core |
-| 1.4 | Density | 密度 | Core |
-| 1.5 | Forces | 力的作用 | Core |
-| 1.5.1 | Effects of forces | 力的效果 | Core |
-| 1.5.2 | Turning effect of forces | 力矩 | Core |
+| 1.1 | Physical quantities and measurement techniques | 物理量与测量技术 | Core + Supplement |
+| 1.2 | Motion | 运动 | Core + Supplement |
+| 1.3 | Mass and weight | 质量与重量 | Core + Supplement |
+| 1.4 | Density | 密度 | Core + Supplement |
+| 1.5 | Forces | 力的作用 | Core + Supplement |
+| 1.5.1 | Effects of forces | 力的效果 | Core + Supplement |
+| 1.5.2 | Turning effect of forces | 力矩 | Core + Supplement |
 | 1.5.3 | Centre of gravity | 重心 | Core |
-| 1.7 | Energy, work and power | 能量、做功与功率 | Core |
-| 1.7.1 | Energy | 能量 | Core |
+| 1.7 | Energy, work and power | 能量、做功与功率 | Core + Supplement |
+| 1.7.1 | Energy | 能量 | Core + Supplement |
 | 1.7.2 | Work | 功 | Core |
-| 1.7.3 | Energy resources | 能源资源 | Core |
+| 1.7.3 | Energy resources | 能源资源 | Core + Supplement |
 | 1.7.4 | Power | 功率 | Core |
-| 1.8 | Pressure | 压力 | Core |
+| 1.8 | Pressure | 压力 | Core + Supplement |
 
 ---
 

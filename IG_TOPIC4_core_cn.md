@@ -13,24 +13,24 @@
 
 | No. | Content | Chinese | Tier |
 |-----|---------|---------|------|
-| 4.1 | Simple phenomena of magnetism | 简单磁现象 | Core |
+| 4.1 | Simple phenomena of magnetism | 简单磁现象 | Core + Supplement |
 | 4.2 | Electrical quantities | 电学量 | — |
-| 4.2.1 | Electric charge | 电荷 | Core |
-| 4.2.2 | Electric current | 电流 | Core |
-| 4.2.3 | Electromotive force and potential difference | 电动势与电势差 | Core |
-| 4.2.4 | Resistance | 电阻 | Core |
+| 4.2.1 | Electric charge | 电荷 | Core + Supplement |
+| 4.2.2 | Electric current | 电流 | Core + Supplement |
+| 4.2.3 | Electromotive force and potential difference | 电动势与电势差 | Core + Supplement |
+| 4.2.4 | Resistance | 电阻 | Core + Supplement |
 | 4.2.5 | Electrical energy and electrical power | 电能与电功率 | Core |
 | 4.3 | Electric circuits | 电路 | — |
-| 4.3.1 | Circuit diagrams and circuit components | 电路图与元件 | Core |
-| 4.3.2 | Series and parallel circuits | 串联与并联 | Core |
-| 4.3.3 | Action and use of circuit components | 元件的作用 | Core |
+| 4.3.1 | Circuit diagrams and circuit components | 电路图与元件 | Core + Supplement |
+| 4.3.2 | Series and parallel circuits | 串联与并联 | Core + Supplement |
+| 4.3.3 | Action and use of circuit components | 元件的作用 | Core + Supplement |
 | 4.4 | Electrical safety | 用电安全 | Core |
 | 4.5 | Electromagnetic effects | 电磁效应 | — |
-| 4.5.1 | Electromagnetic induction | 电磁感应 | Core |
-| 4.5.3 | Magnetic effect of a current | 电流的磁效应 | Core |
-| 4.5.4 | Force on a current-carrying conductor | 磁场对通电导体的力 | Core |
-| 4.5.5 | The d.c. motor | 直流电动机 | Core |
-| 4.5.6 | The transformer | 变压器 | Core |
+| 4.5.1 | Electromagnetic induction | 电磁感应 | Core + Supplement |
+| 4.5.3 | Magnetic effect of a current | 电流的磁效应 | Core + Supplement |
+| 4.5.4 | Force on a current-carrying conductor | 磁场对通电导体的力 | Core + Supplement |
+| 4.5.5 | The d.c. motor | 直流电动机 | Core + Supplement |
+| 4.5.6 | The transformer | 变压器 | Core + Supplement |
 
 > Memory hook: **magnetism (4.1) → electrical quantities (4.2) → circuits (4.3) → safety (4.4) → electromagnetic effects (4.5)**.
 > 记忆框架：**磁（4.1）→ 电学量（4.2）→ 电路（4.3）→ 安全（4.4）→ 电磁效应（4.5）**。
@@ -346,6 +346,8 @@
 
 | 换算 | 关系 |
 |---|---|
+| 时间 | `1 min = 60 s`；`1 h = 3600 s` |
+| 功率 | `1 kW = 1000 W` |
 | 电能 | `1 kWh = 3.6 × 10⁶ J` |
 | 电流 | `1 mA = 1 × 10⁻³ A` |
 | 电荷 | `1 μC = 1 × 10⁻⁶ C` |

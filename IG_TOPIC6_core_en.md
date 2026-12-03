@@ -14,12 +14,12 @@
 | No. | Content | Chinese | Tier |
 |-----|---------|---------|------|
 | 6.1 | The Earth and the Solar System | 地球与太阳系 | — |
-| 6.1.1 | The Earth | 地球 | Core |
-| 6.1.2 | The Solar System | 太阳系 | Core |
+| 6.1.1 | The Earth | 地球 | Core + Supplement |
+| 6.1.2 | The Solar System | 太阳系 | Core + Supplement |
 | 6.2 | Stars and the Universe | 恒星与宇宙 | — |
-| 6.2.1 | The Sun as a star | 太阳（作为恒星） | Core |
-| 6.2.2 | Stars | 恒星 | Core |
-| 6.2.3 | The Universe | 宇宙 | Core |
+| 6.2.1 | The Sun as a star | 太阳（作为恒星） | Core + Supplement |
+| 6.2.2 | Stars | 恒星 | Core + Supplement |
+| 6.2.3 | The Universe | 宇宙 | Core + Supplement |
 
 > Memory hook: **Earth's motion (6.1.1) → the Solar System (6.1.2) → the Sun (6.2.1) → the life of stars (6.2.2) → cosmology (6.2.3)**.
 
@@ -131,4 +131,3 @@
 7. How do you calculate the time for light to travel a given distance?
 8. What is the Sun made of, what radiation does it emit most, and what powers it?
 9. Can you define redshift and explain why it is evidence that the Universe is expanding?
-9. 红移的定义？为什么红移是宇宙膨胀的证据？

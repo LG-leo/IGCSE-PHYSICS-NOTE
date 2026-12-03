@@ -14,12 +14,12 @@
 | No. | Content | Chinese | Tier |
 |-----|---------|---------|------|
 | 6.1 | The Earth and the Solar System | 地球与太阳系 | — |
-| 6.1.1 | The Earth | 地球 | Core |
-| 6.1.2 | The Solar System | 太阳系 | Core |
+| 6.1.1 | The Earth | 地球 | Core + Supplement |
+| 6.1.2 | The Solar System | 太阳系 | Core + Supplement |
 | 6.2 | Stars and the Universe | 恒星与宇宙 | — |
-| 6.2.1 | The Sun as a star | 太阳（作为恒星） | Core |
-| 6.2.2 | Stars | 恒星 | Core |
-| 6.2.3 | The Universe | 宇宙 | Core |
+| 6.2.1 | The Sun as a star | 太阳（作为恒星） | Core + Supplement |
+| 6.2.2 | Stars | 恒星 | Core + Supplement |
+| 6.2.3 | The Universe | 宇宙 | Core + Supplement |
 
 > Memory hook: **Earth's motion (6.1.1) → the Solar System (6.1.2) → the Sun (6.2.1) → the life of stars (6.2.2) → cosmology (6.2.3)**.
 > 记忆框架：**地球运动（6.1.1）→ 太阳系（6.1.2）→ 太阳（6.2.1）→ 恒星一生（6.2.2）→ 宇宙学（6.2.3）**。

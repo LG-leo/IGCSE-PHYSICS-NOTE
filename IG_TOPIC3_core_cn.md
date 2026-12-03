@@ -13,14 +13,14 @@
 
 | No. | Content | Chinese | Tier |
 |-----|---------|---------|------|
-| 3.1 | General properties of waves | 波的基本性质 | Core |
+| 3.1 | General properties of waves | 波的基本性质 | Core + Supplement |
 | 3.2 | Light | 光 | — |
-| 3.2.1 | Reflection of light | 光的反射 | Core |
-| 3.2.2 | Refraction of light | 光的折射 | Core |
-| 3.2.3 | Thin lenses | 薄透镜 | Core |
-| 3.2.4 | Dispersion of light | 光的色散 | Core |
-| 3.3 | Electromagnetic spectrum | 电磁波谱 | Core |
-| 3.4 | Sound | 声 | Core |
+| 3.2.1 | Reflection of light | 光的反射 | Core + Supplement |
+| 3.2.2 | Refraction of light | 光的折射 | Core + Supplement |
+| 3.2.3 | Thin lenses | 薄透镜 | Core + Supplement |
+| 3.2.4 | Dispersion of light | 光的色散 | Core + Supplement |
+| 3.3 | Electromagnetic spectrum | 电磁波谱 | Core + Supplement |
+| 3.4 | Sound | 声 | Core + Supplement |
 
 > Memory hook: **how waves move (3.1) → how light travels (3.2) → the EM spectrum (3.3) → sound (3.4)**.
 > 记忆框架：**波怎么动（3.1）→ 光怎么走（3.2）→ 电磁波谱（3.3）→ 声音（3.4）**。

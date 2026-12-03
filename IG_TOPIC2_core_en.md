@@ -15,17 +15,17 @@
 |-----|---------|---------|------|
 | 2.1 | Kinetic particle model of matter | 物质的粒子模型 | — |
 | 2.1.1 | States of matter | 三态 | Core |
-| 2.1.2 | Particle model | 粒子模型 | Core |
-| 2.1.3 | Gases and the absolute scale of temperature | 气体与绝对温标 | Core |
+| 2.1.2 | Particle model | 粒子模型 | Core + Supplement |
+| 2.1.3 | Gases and the absolute scale of temperature | 气体与绝对温标 | Core + Supplement |
 | 2.2 | Thermal properties and temperature | 热性质与温度 | — |
-| 2.2.1 | Thermal expansion of solids, liquids and gases | 热膨胀 | Core |
-| 2.2.2 | Specific heat capacity | 比热容 | Core |
-| 2.2.3 | Melting, boiling and evaporation | 熔化、沸腾与蒸发 | Core |
+| 2.2.1 | Thermal expansion of solids, liquids and gases | 热膨胀 | Core + Supplement |
+| 2.2.2 | Specific heat capacity | 比热容 | Core + Supplement |
+| 2.2.3 | Melting, boiling and evaporation | 熔化、沸腾与蒸发 | Core + Supplement |
 | 2.3 | Transfer of thermal energy | 热传递 | — |
-| 2.3.1 | Conduction | 传导 | Core |
+| 2.3.1 | Conduction | 传导 | Core + Supplement |
 | 2.3.2 | Convection | 对流 | Core |
-| 2.3.3 | Radiation | 辐射 | Core |
-| 2.3.4 | Consequences of thermal energy transfer | 热传递的后果 | Core |
+| 2.3.3 | Radiation | 辐射 | Core + Supplement |
+| 2.3.4 | Consequences of thermal energy transfer | 热传递的后果 | Core + Supplement |
 
 > Memory hook: **particles in three states (2.1) → expand, absorb energy, change state (2.2) → conduction, convection, radiation and their consequences (2.3)**.
 
@@ -121,8 +121,6 @@
 | Quantity | Equation | Unit | Tier | Condition |
 |----------|----------|------|------|-----------|
 | Celsius–kelvin conversion | `T(K) = θ(°C) + 273` | K, °C | Core | 1 K interval = 1 °C interval |
-| Specific heat capacity | `c = E/(mΔθ)` (i.e. `E = mcΔθ`) | J/(kg·°C) | Supplement | no change of state |
-| Boyle's law | `pV = constant` (`p₁V₁ = p₂V₂`) | Pa·m³ etc. | Supplement | fixed mass, constant temperature |
 
 Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atmospheric pressure).
 

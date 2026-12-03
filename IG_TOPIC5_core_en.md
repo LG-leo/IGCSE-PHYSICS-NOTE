@@ -14,14 +14,14 @@
 | No. | Content | Chinese | Tier |
 |-----|---------|---------|------|
 | 5.1 | The nuclear model of the atom | 原子的核模型 | — |
-| 5.1.1 | The atom | 原子 | Core |
-| 5.1.2 | The nucleus | 原子核 | Core |
+| 5.1.1 | The atom | 原子 | Core + Supplement |
+| 5.1.2 | The nucleus | 原子核 | Core + Supplement |
 | 5.2 | Radioactivity | 放射性 | — |
-| 5.2.1 | Detection of radioactivity | 放射性的探测 | Core |
-| 5.2.2 | The three types of nuclear emission | 三种核辐射 | Core |
-| 5.2.3 | Radioactive decay | 放射性衰变 | Core |
-| 5.2.4 | Half-life | 半衰期 | Core |
-| 5.2.5 | Safety precautions | 安全防护 | Core |
+| 5.2.1 | Detection of radioactivity | 放射性的探测 | Core + Supplement |
+| 5.2.2 | The three types of nuclear emission | 三种核辐射 | Core + Supplement |
+| 5.2.3 | Radioactive decay | 放射性衰变 | Core + Supplement |
+| 5.2.4 | Half-life | 半衰期 | Core + Supplement |
+| 5.2.5 | Safety precautions | 安全防护 | Core + Supplement |
 
 > Memory hook: **atomic structure (5.1) → radioactivity and decay (5.2) → half-life and applications (5.2.4) → safety (5.2.5)**.
 
@@ -153,4 +153,3 @@
 5. Can you compare α, β and γ in nature, charge, ionising power and penetrating power?
 6. Can you define half-life, use `(1/2)^n`, and find half-life from a curve?
 7. Can you explain the effects of radiation on living things?
-7. 辐射对生物的影响？
