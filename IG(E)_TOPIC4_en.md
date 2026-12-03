@@ -116,6 +116,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 
 - 0625 does **not** require Coulomb’s law calculations, `E = V/d`, internal-resistance calculations, drift-velocity calculations or r.m.s. calculations.
 - Lenz’s law, electromagnetic induction and transformer principles are required **qualitatively** (plus the stated equations); you do not need university-level derivations.
+- The **underlying principles** in Appendix A are for understanding only. In the exam, use the syllabus statements in each section.
 - If a question looks like A Level, ask: **does the 0625 syllabus actually require this formula?** Most of the time it only asks you to explain a phenomenon.
 
 ### 0.6 How to use this note (three passes)
@@ -223,7 +224,8 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - **The mechanism**: only **negative charge (electrons)** is transferred; protons do not move.
   - Losing electrons → positive charge; gaining electrons → negative charge.
   - The two objects receive **equal and opposite** charges.
-- **Conductors vs insulators experiment**: test whether charge can move through different materials.
+- **Conductor/insulator test**: connect a cell, a lamp and two leads with a gap; place the material across the gap. The lamp lights if the material is a conductor; it does not light if it is an insulator.
+- **Electroscope**: bring a charged object near or touch it to the cap. Charge spreads to the stem and leaf; like charges repel, so the leaf diverges. More charge → larger angle. Charging by contact gives the same sign; charging by induction gives the opposite sign.
 - **Electron model**:
   - Conductors (copper, aluminium, graphite) have **free electrons** that can move;
   - Insulators (plastic, glass, dry wood) have electrons that are not free to move.
@@ -251,28 +253,25 @@ cause (because…) → mechanism (so…) → result (therefore…)
 > 🔗 **Knowledge links:** current comes from moving charge (4.2.1); a larger current gives a stronger magnetic field (4.5.3); fuses are chosen from the current (4.4).
 
 - Electric current is related to the **flow of charge**.
-- **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges.
+- **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges. Choose a range larger than the expected current, as close to it as possible; read an analogue meter to half a division.
 - **Conduction in metals**: due to the movement of **free electrons**.
 - **Direct current (d.c.)**: current flows in one direction; **alternating current (a.c.)**: current repeatedly reverses direction.
-- Current is a **scalar**: it has a direction along the wire, but at a junction the values simply add.
 
 ![a.c.: the current reverses every half cycle](images/topic4_ac_current.png)
 
 > Figure: the current reverses direction every half cycle; red and blue show the two opposite directions.
+> **Image labels (Chinese → English):** 前半周期 = first half-cycle; 后半周期 = second half-cycle; 电流表 = ammeter; 灯 = lamp; a.c. 电源 = a.c. supply; 方向反转 = direction reverses; 又反向 = reverses again.
+
 - `I = Q / t`, unit ampere (A), 1 A = 1 C/s.
 - **Conventional current**: from the **positive** terminal of the supply, through the external circuit, to the **negative** terminal.
 - **Free electrons** actually flow in the **opposite** direction (from negative to positive).
+- At a junction, the current entering equals the current leaving (conservation of charge).
 
 > 🚀 **Skip this on the first pass.** IGCSE only needs the syllabus points above; for the deeper picture see **Appendix A.3**.
 
-**Extension (beyond the syllabus – for understanding only)**
-- **Electrons drift very slowly**: in a copper wire carrying about 1 A, the drift velocity is only of the order of **mm/s or even smaller**; the random thermal speed of electrons is about **10⁶ m/s**, but this does not produce a current.
-- **In a.c. the electrons just oscillate**: at 50 Hz the displacement amplitude is only about a **micrometre**, and the net displacement over a cycle is almost zero; the current reverses, but electrons do not travel from the power station to your home.
-- **Why a lamp lights instantly**: the electric field/electromagnetic field is established at nearly the speed of light and carries the energy, not the moving electrons themselves.
-- ⚠️ 0625 does not require the numerical values of drift velocity or amplitude; these are for understanding only – do not write them in exam answers.
-
 **Common traps**
 - Conventional current and electron flow are in opposite directions.
+- Electrons do not travel at the speed of light; the **field/energy** does.
 - An ammeter must be in series; connecting it in parallel can short-circuit the supply.
 - Current is the **rate of flow of charge**, not the amount of charge.
 
@@ -281,10 +280,12 @@ cause (because…) → mechanism (so…) → result (therefore…)
 > 🧠 **One-line idea:** voltage is **energy transferred per coulomb**; the source gives energy (**e.m.f.**) and a component transfers it away (**p.d.**); a voltmeter is connected **in parallel**.
 > 🏠 **Everyday analogy:** a battery is a pump; a lamp is a turbine that takes energy from the flow.
 > 🔗 **Knowledge links:** `V = IR` (4.2.4), `P = IV` (4.2.5), p.d. sharing in series (4.3.2) and the transformer voltage ratio (4.5.6) all use voltage.
+>
+> 📌 **Terminology:** p.d. is often called “voltage”; in this chapter they mean the same quantity.
 
 - **e.m.f.**: the electrical work done by a source in moving **unit charge** around a **complete circuit**; measured in **volts (V)**.
 - **p.d.**: the work done by **unit charge** as it passes through a **component**; measured in **volts (V)**.
-- **Voltmeter**: connected **in parallel** across the component or supply; analogue and digital voltmeters have different ranges.
+- **Voltmeter**: connected **in parallel** across the component or supply; analogue and digital voltmeters have different ranges. Choose a range larger than the expected p.d.; read an analogue meter to half a division.
 - `E = W / Q` (e.m.f.)
 - `V = W / Q` (p.d.)
 - In a resistor: `V = I R` (link to 4.2.4).
@@ -295,7 +296,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 **Common traps**
 - Both are "work per unit charge" in volts, but e.m.f. refers to the **source/complete circuit** and p.d. refers to a **component**.
 - e.m.f. is **not** a force; it is energy per unit charge.
-- Terminal p.d. is **less than** e.m.f. when current flows (internal resistance); they are equal only at open circuit.
+- Terminal p.d. is **less than** e.m.f. when current flows (internal resistance; extension — no calculation required); they are equal only at open circuit.
 - e.m.f. is measured when **no current** flows (open circuit, high-resistance voltmeter).
 - A voltmeter is connected in parallel, never in series.
 
@@ -313,7 +314,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - **Qualitative relationship for a metallic wire**:
   - the longer the wire, the greater the resistance;
   - the greater the cross-sectional area, the smaller the resistance.
-- **Ohm's law**: for a metallic conductor at **constant temperature**, the current is **proportional** to the p.d. (`V = I R`).
+- **Ohm's law**: for a metallic conductor at **constant temperature**, the current is **proportional** to the p.d. (so `R` is constant).
 - **I–V graphs**:
   - **fixed resistor**: a straight line through the origin (constant resistance);
   - **filament lamp**: a curve; as current and temperature increase, resistance increases and the curve flattens;
@@ -323,13 +324,15 @@ cause (because…) → mechanism (so…) → result (therefore…)
 > 🚀 **Skip this on the first pass.** IGCSE only needs the syllabus points above; for the deeper picture see **Appendix A.5**.
 
 **Common traps**
-- Resistance is not the same as **resistivity**: R depends on the object's dimensions, ρ is a property of the material.
+- Resistance is not the same as **resistivity** (extension): R depends on the object's dimensions, ρ is a material property.
 - `R = V/I` is the **definition** of resistance, but filament lamps and diodes are **non-ohmic**; their I–V graphs are not straight lines.
-- Ohm's law (`V = IR`) applies only at **constant temperature** and only to **ohmic** conductors.
-- A diode is **not** an insulator in reverse: a very small current still flows.
+- `V = IR` is **not** a statement of Ohm's law: it is the definition of resistance rearranged, and it applies to any component at any instant.
+- Ohm's law is: for a metallic conductor at **constant temperature**, the current is **proportional** to the p.d. (`I ∝ V`, so `R` is constant).
+- **Why the old wording is wrong:** a filament lamp still satisfies `V = IR` at any instant (with its instantaneous `R`); what fails is Ohm's law, because `R` is not constant.
+- In reverse, a diode has **negligible (almost zero) current**; do not call it a perfect insulator.
 - For a metal, resistance **increases** with temperature.
 - Do not swap the ammeter and voltmeter connections.
-- Axis convention: IGCSE uses the **I–V graph** (I on the vertical axis). On an I–V graph the filament curve **flattens**; on a V–I graph it **steepens**. `R = V/I` is the ratio of the coordinates at one point, not the slope of either graph.
+- Axis convention: exam questions may plot either **I against V** or **V against I**. If I is on the vertical axis (I–V graph), the filament curve **flattens**; on a V–I graph it **steepens**. `R = V/I` is the ratio of the coordinates at one point, not the slope of either graph.
 
 #### 4.2.5 Electrical Energy and Electrical Power
 
@@ -387,11 +390,17 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - **Diode**: allows current in one direction only.
 - **LED**: a diode that emits light when conducting.
 
+![Standard circuit symbols](images/topic4_circuit_symbols_en.svg)
+
+> Figure: standard circuit symbols; the long line of a cell is the positive terminal.
+
 **For understanding only — not examined: why an LDR's resistance falls in light**
 - An LDR is a semiconductor device (e.g. cadmium sulfide). In darkness there are few free charge carriers, so the resistance is high. When light falls on it, photons give energy to bound electrons, exciting them into the conduction band; this increases the number of charge carriers, so the resistance decreases.
 - Typical orders of magnitude: several MΩ in the dark, a few hundred Ω in bright light (orders of magnitude only — do not memorise values).
 - Common use: an LDR in a potential divider converts a change in light intensity into a change in voltage (street lights, light-operated switches, burglar alarms). If the output is taken across the LDR: dim light → high LDR resistance → larger share of the p.d.; bright light → smaller share.
 - The syllabus only requires: **resistance decreases as light intensity increases**; the mechanism and values above are not examined.
+
+> ⚠️ The **mechanism** above is not examined, but the **potential-divider application** (LDR/thermistor) is examinable in 4.3.3.
 
 **Common traps**
 - Thermistor is **NTC**: temperature ↑ → resistance ↓; LDR: light ↑ → resistance ↓.
@@ -430,6 +439,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - For a constant current, the p.d. across a conductor increases as its resistance increases (`V = IR`).
 - **Variable potential divider**: a variable resistor connected as a three-terminal device. The **sliding contact** divides the resistance track into two parts, R₁ (input end to slider) and R₂ (slider to the other end); the output is taken across one part. Moving the slider changes the ratio `R₁/R₂`, so the output p.d. `V_out = V_supply × R₂/(R₁ + R₂)` changes **continuously**.
 - **Potential divider equation**: `R₁ / R₂ = V₁ / V₂`.
+- **Sensor divider**: if the thermistor is `R₂`, temperature ↑ → `R₂` ↓ → `V_out` ↓. If the LDR is `R₂`, light ↑ → `R₂` ↓ → `V_out` ↓. Swapping the positions reverses the response.
 
 **Common traps**
 - The voltage ratio follows the **resistance ratio**, not simply the length ratio (unless the resistance wire is uniform).
@@ -456,10 +466,11 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - A **switch must be connected to the live wire** so that the appliance is isolated when switched off.
 - **Fuse**: melts when the current is too large; its rating should be **slightly greater** than the normal operating current.
 - **Trip switch**: switches off the circuit when there is excess current or a fault; it can be reset.
+- The trip-switch setting should be slightly above the normal operating current but below the rating of the cable it protects.
 - **Casing safety**:
   - a metal casing must be **earthed**;
   - or the appliance is **double-insulated**, with an insulating casing, so no earth connection is needed.
-- A fuse without an earth wire still protects the circuit and cabling of a double-insulated appliance.
+- For a double-insulated appliance with no earth wire, the fuse still protects the circuit and cabling.
 
 **Common traps**
 - Both the switch and the fuse are connected to the **live** wire, not the neutral.
@@ -478,10 +489,10 @@ cause (because…) → mechanism (so…) → result (therefore…)
 > 🔗 **Knowledge links:** 4.1 magnetic fields + 4.5.3 current creates a field; induction is the basis of the 4.5.2 generator and the 4.5.6 transformer.
 
 - An e.m.f. is induced in a conductor when it **moves across a magnetic field** (cuts field lines) or when the **magnetic field linking it changes**.
-- Experiment: moving a magnet into or out of a coil causes a galvanometer to deflect.
-- **Factors affecting the magnitude of the induced e.m.f.**: speed of movement, strength of the magnetic field, number of turns on the coil.
+- Experiment: moving a magnet into or out of a coil causes a galvanometer to deflect; alternatively, move a wire between the poles of a magnet.
+- **Factors affecting the magnitude of the induced e.m.f.**: speed of movement, strength of the magnetic field, number of turns on the coil, area of the coil.
 - **Lenz's law**: the direction of the induced e.m.f./current **opposes the change** that causes it.
-- **Fleming's right-hand rule** (generator): thumb = motion/force, first finger = field, second finger = induced current.
+- **Fleming's right-hand rule** (generator): thumb = motion, first finger = field, second finger = induced current.
 
 **Common traps**
 - No induced e.m.f. if the field is not changing and the conductor is not cutting field lines.
@@ -490,19 +501,25 @@ cause (because…) → mechanism (so…) → result (therefore…)
 
 #### 4.5.2 The a.c. Generator
 
-> 🧠 **One-line idea:** a coil rotating in a magnetic field has an induced e.m.f. that changes size and direction periodically; **slip rings** give an alternating output.
+> 🧠 **One-line idea:** a coil rotating in a magnetic field has an induced e.m.f. that changes size and direction periodically; in the rotating-coil type, **slip rings** give an alternating output.
 > 🏠 **Everyday examples:** bicycle dynamo, hand generator, power-station generator.
 > 🔗 **Knowledge links:** 4.5.1 electromagnetic induction; the e.m.f.–time graph is a wave, linking to Topic 3 (waves).
 
 
-- A simple a.c. generator: a **rotating coil** (or rotating magnet) with **slip rings** and **brushes**.
+- **Rotating-coil generator**: a coil rotates between the poles of a magnet; **slip rings** and **brushes** connect the rotating coil to the external circuit.
+- **Rotating-magnet generator**: a magnet rotates near a stationary coil; the changing field induces an e.m.f. **without slip rings**.
 - The coil rotates at constant speed → the induced e.m.f. changes in magnitude and direction periodically → **alternating current**.
 - **e.m.f.–time graph** is approximately sinusoidal (the ideal case: coil rotating at constant speed in a uniform field):
   - when the **plane of the coil is parallel** to the field, the sides cut field lines at the greatest rate → e.m.f. is **maximum**;
   - when the **plane of the coil is perpendicular** to the field, the flux is maximum but its rate of change is zero → e.m.f. is **zero**.
+- **Frequency and period**: if the coil rotates `f` times per second, the output frequency is `f` Hz and the period is `T = 1/f`.
+- **Increasing the speed of rotation** increases both the **peak e.m.f.** and the **frequency** (the graph is compressed horizontally).
+- **Increasing the number of turns** or **using a stronger magnet** increases the **peak e.m.f.** but does not change the frequency.
+- **Energy transfer**: kinetic energy → electrical energy.
+- The output alternates because each side of the coil moves through the field in opposite directions every half-turn.
 
 **Common traps**
-- Generators use **slip rings**; d.c. motors use a **split-ring commutator**.
+- **a.c. generators** use **slip rings**; d.c. motors use a **split-ring commutator**.
 - When the e.m.f. is zero, the flux is maximum, not zero.
 
 #### 4.5.3 Magnetic Effect of a Current
@@ -517,12 +534,13 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - **Uses**: **relays** and **loudspeakers**.
   - Relay: an electromagnet attracts an armature to make or break another circuit.
   - Loudspeaker: the current-carrying coil experiences a force in the permanent magnet's field, making the cone vibrate.
-- The field is stronger closer to the wire; it is increased by a larger current, more turns and a soft-iron core.
+- For a **straight wire**, the field is stronger closer to the wire and is increased by a larger current.
+- For a **solenoid**, the field is increased by a larger current, more turns and a soft-iron core.
 - Reversing the current reverses the field direction.
 
 **Common traps**
 - The field around a straight wire is circular, not a set of lines from N to S.
-- Inside a solenoid the field direction is opposite to the external field (closed loops).
+- Inside a solenoid the field direction is opposite to the field outside at the sides (the field lines form closed loops).
 - A loudspeaker uses the **force on a current-carrying conductor** (motor effect).
 
 #### 4.5.4 Force on a Current-Carrying Conductor
@@ -533,8 +551,11 @@ cause (because…) → mechanism (so…) → result (therefore…)
 
 - A current-carrying conductor in a magnetic field experiences a **force** (motor effect).
 - Experiment: a wire between magnet poles moves when current flows; reversing either the current or the field reverses the force.
+- The force is maximum when the conductor is **perpendicular** to the field and zero when it is **parallel** to the field.
 - **Fleming's left-hand rule**: first finger = field, second finger = current, thumb = force.
-- For a beam of **charged particles** in a magnetic field, use the left-hand rule with the conventional current direction; a negative charge experiences a force in the opposite direction.
+- For a beam of **charged particles**, use the left-hand rule with the direction of **conventional current**. For a negative charge, conventional current is opposite to its velocity; apply the rule once with that direction. (Equivalently, find the force on a positive charge moving the same way, then reverse it.)
+
+> **Quick check:** A wire carries conventional current to the right in a field pointing into the page. By Fleming's left-hand rule, the force is **upwards**. Reverse the current → force downwards; reverse the field → force downwards; reverse both → force upwards.
 
 **Common traps**
 - Left-hand rule → motor/force; right-hand rule → generator/induced current.
@@ -547,6 +568,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 > 🔗 **Knowledge links:** 4.5.3 current creates a field + 4.5.4 force on a current; the three ways to increase the turning effect match the ways to strengthen an electromagnet.
 
 - A current-carrying coil in a magnetic field may experience a **turning effect**.
+- The two sides of the coil carry current in opposite directions, so the forces on them are in opposite directions; this pair of forces makes the coil turn.
 - The turning effect is increased by: **more turns on the coil, a larger current, a stronger magnetic field**.
 - Construction: coil + magnets + **split-ring commutator** + brushes.
 - The commutator reverses the current in the coil every half-turn, so the coil continues to rotate in the same direction.
@@ -595,6 +617,8 @@ cause (because…) → mechanism (so…) → result (therefore…)
 ![Left-hand and right-hand rules](images/topic4_hand_rules.png)
 
 > Figure: Fleming's left-hand rule is used for the force on a motor; the right-hand rule is used for the induced current in a generator.
+> **Image labels (Chinese → English):** 左手 = left hand; 右手 = right hand; 电动机 = motor; 发电机 = generator; 受力 = force; 感应电流 = induced current; 运动 = motion; 磁场 = magnetic field; 电流 = current.
+> **Note:** the arrows are schematic. B, I and F (or v) are mutually perpendicular; the diagonal arrow represents the direction perpendicular to the page.
 
 ---
 
@@ -627,7 +651,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 | 4.5.1 Electromagnetic induction | Example 11 |
 | 4.5.2 a.c. generator | Example 12 |
 | 4.5.3 Magnetic field of a current | Example 13 |
-| 4.5.4 + 4.5.5 Motor effect and d.c. motor | Example 14 |
+| 4.5.5 The d.c. motor | Example 14 |
 | 4.5.6 Transformer and high-voltage transmission | Example 15 |
 
 ### Example 1 | 4.1 Magnetic materials [3 marks]
@@ -772,19 +796,19 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 ---
 
-### Example 7 | 4.2.5 Power, energy and cost [7 marks]
+### Example 7 | 4.2.5 Power, energy and cost [8 marks]
 
 **Question:** An electric kettle has a power rating of 2.0 kW at 230 V. It is used for 3.0 minutes.
 (a) Calculate the current in the kettle. [2]
-(b) A fuse is chosen from 3 A, 5 A and 13 A. Which fuse is most suitable? Give a reason. [1]
+(b) A fuse is chosen from 3 A, 5 A and 13 A. Which fuse is most suitable? Give a reason. [2]
 (c) Calculate the energy used in joules. [2]
-(d) Calculate the energy used in kWh and the cost at $0.30 per kWh. [2]
+(d) Calculate the energy used in kWh and the cost at ¥0.30 per kWh. [2]
 
 **Model answer:**
 (a) `I = P/V = 2000/230 = 8.7 A`
 (b) **13 A**, because it is the smallest standard fuse rating **greater than** the normal current of 8.7 A.
 (c) `E = P t = 2000 × (3.0 × 60) = 3.6 × 10^5 J`
-(d) `E = 3.6 × 10^5 / 3.6 × 10^6 = 0.10 kWh`; cost `= 0.10 × 0.30 = $0.030`.
+(d) `E = 3.6 × 10^5 / 3.6 × 10^6 = 0.10 kWh`; cost `= 0.10 × 0.30 = ¥0.030`.
 
 **Mark scheme:**
 
@@ -792,11 +816,12 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 |---|---|
 | M1 | uses `I = P/V` |
 | A1 | `8.7 A` (accept 8.70 A) |
-| B1 | 13 A, with reason “slightly larger than normal current” |
+| B1 | 13 A (the smallest standard rating above 8.7 A) |
+| B1 | because it is the smallest standard rating above 8.7 A, so it will not melt in normal use |
 | M1 | uses `E = P t` and converts minutes to seconds |
 | A1 | `3.6 × 10^5 J` |
 | B1 | `0.10 kWh` |
-| A1 | `$0.030` (currency required) |
+| A1 | `¥0.030` (currency required) |
 
 **IGCSE trap:** For kWh, use power in **kW** and time in **hours**. For joules, use power in **W** and time in **seconds**. Never mix them.
 
@@ -885,7 +910,7 @@ The **fuse is in the live wire**. A fault causes a **large current**, so the fus
 **Question:** A magnet is pushed into a coil connected to a galvanometer. The galvanometer deflects. Explain why a current is induced, and state two ways to increase the deflection.
 
 **Model answer:**
-As the magnet moves, the **magnetic field through the coil changes** (the coil cuts field lines). This induces an **e.m.f.** in the coil. Because the circuit is closed, an **induced current** flows. To increase the deflection: move the magnet **faster**; use a **stronger magnet**; use **more turns** in the coil. (Also: use a coil with a larger area.)
+As the magnet moves, the **magnetic field through the coil changes** (the coil cuts field lines). This induces an **e.m.f.** in the coil. Because the circuit is closed, an **induced current** flows. To increase the deflection: move the magnet **faster**; use a **stronger magnet**; use **more turns** in the coil.
 
 **Mark scheme:**
 
@@ -941,11 +966,11 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | B1 | solenoid inside: strong, uniform, along axis; outside: like a bar magnet |
 | B1 | polarity/field direction by right-hand grip rule (fingers current, thumb N) |
 
-**IGCSE trap:** The field around a straight wire is a set of **circles**, not lines from N to S. Inside a solenoid the field direction is opposite to the external field because the field lines form closed loops.
+**IGCSE trap:** The field around a straight wire is a set of **circles**, not lines from N to S. Inside a solenoid the field direction is opposite to the field outside at the sides because the field lines form closed loops.
 
 ---
 
-### Example 14 | 4.5.4 + 4.5.5 Motor effect and d.c. motor [4 marks]
+### Example 14 | 4.5.5 The d.c. motor [4 marks]
 
 **Question:** A simple d.c. motor has a coil in a magnetic field.
 (a) State two ways to increase the turning effect on the coil. [2]
@@ -1025,7 +1050,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 |---|---|---|
 | 4.2.5 power / energy | **Topic 2 Thermal physics** | current through resistance → electrical energy to internal energy → temperature rise (Joule heating) |
 | 4.2.4 resistance and temperature | **Topic 2 Thermal physics** | metal resistance increases with temperature; an NTC thermistor is the opposite |
-| 4.5 electromagnetic waves | **Topic 3 Waves** | changing electric and magnetic fields regenerate each other and form electromagnetic waves; light is an electromagnetic wave |
+| 3.3 Electromagnetic spectrum | **Topic 3 Waves** | changing electric and magnetic fields regenerate each other and form electromagnetic waves; light is an electromagnetic wave |
 | 4.3 circuits | **Paper 4 practical skills** | draw circuit diagrams, choose meter ranges, read meters and process data |
 | 4.4 electrical safety | **Topic 4 + everyday life** | fuses, earth wires and double insulation combine electrical quantities, materials and safe design |
 
@@ -1061,7 +1086,8 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | Electric current | `I = Q / t` | A, C, s |
 | e.m.f. | `E = W / Q` | V, J, C |
 | p.d. | `V = W / Q` | V, J, C |
-| Resistance definition (rearranged as `V = IR`, valid for a metallic conductor at constant temperature) | `R = V / I` | Ω, V, A |
+| Resistance definition (always valid) | `R = V / I` | Ω, V, A |
+| Ohm's law (metallic conductor at constant temperature) | `I ∝ V` (so `V = I R` with `R` constant) | A, V, Ω |
 | Electrical power | `P = I V` | W, A, V |
 | Electrical energy | `E = I V t` | J, A, V, s |
 | Energy from power | `E = P t` | J, W, s |
@@ -1127,7 +1153,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | The earth wire carries current normally | It is a safety wire; it carries current only in a fault |
 | Transformers work with d.c. | They work only with a.c. |
 | Step-up increases both voltage and current | Voltage ↑, current ↓ (ideal) |
-| Generators use a commutator | Generators use **slip rings**; motors use a commutator |
+| Generators use a commutator | **a.c. generators** use **slip rings**; motors use a commutator |
 | Left-hand rule gives induced current | Left-hand rule is for force; induced current uses the **right-hand rule** |
 | A steady magnetic field induces an e.m.f. | The conductor must cut field lines or the flux must change |
 
@@ -1214,7 +1240,6 @@ E = P t
 | “the electricity is used up” | “electrical energy is transferred to other forms” |
 | “voltage flows through the wire” | “current flows through the wire; p.d. is across the component” |
 | “e.m.f. is a force” | “e.m.f. is work done per unit charge” |
-| “current is a vector” | “current is a scalar” |
 | “friction creates charge” | “electrons are transferred; charge is conserved” |
 | “a transformer changes d.c. voltage” | “a transformer works only with alternating current” |
 | “step-up increases current too” | “step-up increases voltage and decreases current” |
@@ -1279,10 +1304,13 @@ E = P t
 6. Can you define e.m.f. and p.d. and use `E = W/Q` and `V = W/Q`?
 7. Can you use `R = V/I`, describe the resistance experiment, and sketch I–V graphs for a resistor, filament lamp and diode?
 8. Do you know the series/parallel rules and how to calculate a parallel resistance?
-9. Can you use the potential divider equation `R₁/R₂ = V₁/V₂`?
+9. Can you describe the action of a variable potential divider and use the potential divider equation `R₁/R₂ = V₁/V₂`?
 10. Can you explain live/neutral/earth, switch/fuse positions, double insulation and earthing?
 11. Can you explain electromagnetic induction, Lenz's law and when to use each hand rule?
 12. Do you know the a.c. generator vs d.c. motor structures, transformer equations and high-voltage transmission?
+13. Can you calculate electrical power, energy in kWh and cost?
+14. Can you describe the field around a straight wire and a solenoid, and use the right-hand grip rule?
+15. Can you use Fleming's left-hand rule to find the force on a current-carrying conductor?
 
 ---
 
@@ -1404,7 +1432,7 @@ E = P t
 
 - The magnetic field is "attached" to the magnet; moving the magnet moves its field. A conductor sitting in that moving field experiences a **changing** B → induced E → current (if the circuit is closed).
 - What matters is **relative motion**: "magnet moving towards coil" and "coil moving towards magnet" give the same induced current.
-- This is electromagnetic induction (4.5.1), the basis of the a.c. generator and d.c. motor (4.5.2, 4.5.5).
+- This is electromagnetic induction (4.5.1), the basis of the a.c. generator (4.5.2) and the transformer (4.5.6). The d.c. motor is based on the **motor effect** (4.5.4–4.5.5), not on induction.
 
 **⑦ Deeper view: E and B are slices of one electromagnetic field**
 
@@ -1582,7 +1610,7 @@ E = P t
 - `E = P t`; if P is in **kW** and t in **hours**, E is in **kWh**.
 - `1 kWh = 1 kW × 1 h = 1000 W × 3600 s = 3.6 × 10⁶ J`.
 - A kWh meter measures the **energy used**, not the power; cost = number of kWh × price per kWh.
-- Example: a 2 kW heater used for 3 h uses 6 kWh; at $0.50 per kWh the cost is $3.00.
+- Example: a 2 kW heater used for 3 h uses 6 kWh; at ¥0.50 per kWh the cost is ¥3.00.
 
 **⑤ Power vs energy, ratings and fuses**
 

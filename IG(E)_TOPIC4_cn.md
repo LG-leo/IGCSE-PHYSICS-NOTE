@@ -52,7 +52,6 @@ Sources:
 4. **安全（4.4）**：保险丝、地线、开关为什么能保护人。
 5. **电磁效应（4.5）**：电生磁、磁生电、电动机、发电机、变压器。
 
-> 🇬🇧 **In one sentence:** Electricity and magnetism are one family. Moving charge forms current; current creates a magnetic field; a changing magnetic field can produce electricity. Topic 4 examines this chain in five parts: magnetism → electrical quantities → circuits → safety → electromagnetic effects.
 
 ### 0.2 全章知识地图（考试时这样串）
 
@@ -79,7 +78,6 @@ Sources:
 | **电的“路”** | 串联 / 并联 / 分压器 | 求电流、电压、电阻；解释灯泡亮度 |
 | **电与磁的“互变”** | 电流 → 磁场；磁场变化 → 感应电流 | 右手/左手定则、发电机、电动机、变压器 |
 
-> 🇬🇧 **Three threads in English:** (1) electrical quantities Q → I → V → R → P → E; (2) circuits — series, parallel and potential dividers; (3) electricity ↔ magnetism — current → field, changing field → induced current.
 
 ### 0.3 三个生活类比（只帮助理解，不背）
 
@@ -137,7 +135,6 @@ Sources:
 - 附录 A 的“底层原理”是**理解用**。考试时请回到每节的 **考纲**表述。
 - 如果一道题看起来像 A Level，先问自己：**0625 的考纲是否真的要求这个公式？** 大多数时候，只要解释现象。
 
-> 🇬🇧 **IGCSE boundary:** 0625 does **not** require Coulomb’s-law calculations, `E = V/d`, internal-resistance calculations, drift-velocity calculations or r.m.s. calculations. Keep your answers at the level of the syllabus statements.
 
 ### 0.6 这份笔记怎么用（三遍法）
 
@@ -208,8 +205,7 @@ Sources:
 - 磁铁能吸引**磁性材料**（magnetic materials）：铁、钢、镍、钴；不能吸引**非磁性材料**：铜、铝、塑料、玻璃、木材。
 - **Induced magnetism**: a magnetic material placed near a magnet becomes magnetised; the end nearest the magnet acquires the **opposite polarity**.
 - **诱导磁性（induced magnetism）**：磁性材料靠近磁铁后被磁化；靠近磁极的一端出现**相反磁极**，远离的一端出现同名磁极。
-- **Temporary vs permanent magnets**:
-- **暂时磁铁 vs 永久磁铁**：
+- **Temporary vs permanent magnets / 暂时磁铁 vs 永久磁铁**:
   - **Soft iron**: easily magnetised and easily demagnetised → used for **electromagnet cores**.
   - **软铁（soft iron）**：易磁化、易退磁 → 用作**电磁铁芯**（暂时磁铁）。
   - **Steel**: harder to magnetise but retains magnetism → used for **permanent magnets**.
@@ -222,8 +218,7 @@ Sources:
 - **条形磁铁的磁感线**：外部从 **N 极到 S 极**，内部从 S 极到 N 极；磁感线**不相交**。
 - **Plotting**: iron filings show the pattern; a **plotting compass** shows the direction.
 - 用**铁屑**显示磁感线形状，用**小磁针（plotting compass）** 确定方向。
-- **Uses**:
-- **用途**：
+- **Uses / 用途**:
   - Permanent magnets: compasses, permanent magnets in loudspeakers, door catches, fridge magnets.
   - 永久磁铁：指南针、扬声器中的永磁体、门吸、冰箱贴；
   - Electromagnets: cranes, relays, motors, generators, loudspeaker coils.
@@ -274,10 +269,11 @@ Sources:
   - 失去电子 → 带正电；得到电子 → 带负电。
   - The two objects receive **equal and opposite** charges.
   - 两个物体带**等量异种**电荷。
-- **Conductors vs insulators experiment**: test whether charge can move through different materials.
-- **导体与绝缘体实验**：用不同材料连接/接触验电器，观察电荷能否转移。
-- **Electron model**:
-- **电子模型**：
+- **Conductor/insulator test**: connect a cell, a lamp and two leads with a gap; place the material across the gap. The lamp lights if the material is a conductor; it does not light if it is an insulator.
+- **导体/绝缘体实验**：把电池、灯泡和两根带缺口的导线连成电路；把材料接在缺口两端。灯亮 → 导体；灯不亮 → 绝缘体。
+- **Electroscope**: bring a charged object near or touch it to the cap. Charge spreads to the stem and leaf; like charges repel, so the leaf diverges. More charge → larger angle. Charging by contact gives the same sign; charging by induction gives the opposite sign.
+- **验电器**：带电体靠近或接触金属盘，电荷传到金属杆和金箔；同种电荷相斥，金箔张开。电荷越多，张角越大。接触起电带同种电荷；感应起电带异种电荷。
+- **Electron model / 电子模型**:
   - Conductors (copper, aluminium, graphite) have **free electrons** that can move;
   - 导体（铜、铝、石墨）：有**自由电子**，电荷容易移动；
   - Insulators (plastic, glass, dry wood) have electrons that are not free to move.
@@ -288,8 +284,7 @@ Sources:
 - **电场（electric field）**：电荷受到力的区域。
 - **Direction of an electric field**: the direction of the force on a **positive charge**.
 - **电场方向**：**正电荷**在该点受力方向。
-- **Field patterns**:
-- **电场图样**：
+- **Field patterns / 电场图样**:
   - around a point charge: radial;
   - 点电荷周围：放射状；
   - around a charged conducting sphere: radial outside, like a point charge;
@@ -298,6 +293,8 @@ Sources:
   - 两块带异种电荷的平行金属板之间：**匀强电场**，方向从正极板指向负极板。
 - The syllabus states that **edge effects are not examined**.
 - 考纲说明：**边缘效应（edge effects）不考**。
+- Field lines are **imaginary** and **never cross**.
+- 电场线是**假想线**，**永不相交**。
 
 > 🚀 **第一遍请跳过这里。** IGCSE 只需要记住上面列出的考纲内容。想深入理解，见文末 **附录 A.1**。
 
@@ -306,8 +303,6 @@ Sources:
 - 摩擦转移的是**电子**，不是质子；电荷被分开，不是被创造。
 - Electric field direction is defined by the force on a **positive** charge (an electron feels the opposite force).
 - 电场方向是**正电荷**受力方向（电子受力相反）。
-- Field lines are **imaginary** and **never cross**.
-- 电场线是**假想线**，**永不相交**。
 - An uncharged light object is attracted by a charged object because of **polarisation**; attraction alone does not prove it has the opposite charge.
 - 不带电轻小物体因**极化**被吸引；仅凭吸引不能判断它带异种电荷。
 
@@ -319,8 +314,8 @@ Sources:
 
 - Electric current is the **rate of flow of charge**.
 - 电流是**电荷的流动率**。
-- **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges.
-- **电流表（ammeter）**：**串联**接入电路；模拟/数字电流表有不同量程。
+- **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges. Choose a range larger than the expected current, as close to it as possible; read an analogue meter to half a division.
+- **电流表（ammeter）**：**串联**接入电路；模拟/数字电流表有不同量程。量程要大于待测电流并尽量接近；模拟表读数估读到半格。
 - **Conduction in metals**: due to the movement of **free electrons**.
 - **金属导电**：靠**自由电子的定向移动**。
 - **Direct current (d.c.)**: current flows in one direction; **alternating current (a.c.)**: current repeatedly reverses direction.
@@ -330,41 +325,42 @@ Sources:
 
 > Figure: the current reverses direction every half cycle; red and blue show the two opposite directions.
 > 图：a.c. 的电流方向每半个周期反转一次；红色/蓝色分别表示两个相反的电流方向。
+
 - `I = Q / t`, unit ampere (A), 1 A = 1 C/s.
 - `I = Q / t`，单位安培（A），1 A = 1 C/s。
 - **Conventional current**: from the **positive** terminal of the supply, through the external circuit, to the **negative** terminal.
 - **规定电流方向（conventional current）**：从电源**正极**经外电路到**负极**。
 - **Free electrons** actually flow in the **opposite** direction (from negative to positive).
 - **自由电子实际流向**：与规定电流方向**相反**（从负极到正极）。
-- Current is a **scalar**: it has a direction along the wire, but at a junction currents add as ordinary numbers.
-- 电流是**标量**：沿导线有方向，但在节点处按普通数值相加。
+- At a junction, the current entering equals the current leaving (conservation of charge).
+- 节点处：流入的电流等于流出的电流（电荷守恒）。
 
 > 🚀 **第一遍请跳过这里。** IGCSE 只需要记住上面列出的考纲内容。想深入理解，见文末 **附录 A.3**。
 
 **Common traps / 易错点**
-- Conventional current is + → −; electrons drift − → +.
-- 规定电流 + → −；电子漂移 − → +。
+- Conventional current and electron flow are in opposite directions.
+- 规定电流与电子流动方向相反（+ → −；− → +）。
 - Electrons do **not** travel at the speed of light; the **field/energy** does.
 - 电子**不**以光速运动；以近光速传播的是**电场/能量**。
-- An ammeter must be in series; never in parallel.
-- 电流表必须串联，绝不能并联。
+- An ammeter must be in series; connecting it in parallel can short-circuit the supply.
+- 电流表必须串联；并联可能造成短路。
 - Current is the rate of charge flow, not the amount of charge; it is not "used up".
 - 电流是电荷流动率，不是电荷量；电流不会被"用完"。
-- Current is a scalar, not a vector.
-- 电流是标量，不是矢量。
 
 #### 4.2.3 电动势与电势差（Electromotive Force and Potential Difference）
 
 > 🧠 **一句话理解：** 电压 = **每库仑电荷转移多少能量**；电源“给”的叫 **e.m.f.**，元件“用掉”的叫 **p.d.**；电压表必须**并联**。
 > 🏠 **生活例子：** 电池像水泵，给电荷能量；灯泡像水轮机，把能量转成光和热。
 > 🔗 **知识连接：** 4.2.4 的 `V = IR`、4.2.5 的 `P = IV`、4.3.2 的串联分压、4.5.6 的变压器电压比都要用到电压。
+>
+> 📌 **术语：** p.d. 中文常称“电压”；在 IGCSE 中两者指同一个量。
 
 - **e.m.f.**: the electrical work done by a source in moving **unit charge** around a **complete circuit**; measured in **volts (V)**.
 - **电动势（e.m.f.）**：电源把**单位电荷**沿**完整回路**移动所做的电功；单位**伏特（V）**。
 - **p.d.**: the work done by **unit charge** as it passes through a **component**; measured in **volts (V)**.
 - **电势差（p.d.）**：**单位电荷通过某个元件**时所做的功；单位**伏特（V）**。
-- **Voltmeter**: connected **in parallel** across the component or supply; analogue and digital voltmeters have different ranges.
-- **电压表（voltmeter）**：**并联**接在被测元件/电源两端；模拟/数字电压表有不同量程。
+- **Voltmeter**: connected **in parallel** across the component or supply; analogue and digital voltmeters have different ranges. Choose a range larger than the expected p.d.; read an analogue meter to half a division.
+- **电压表（voltmeter）**：**并联**接在被测元件/电源两端；模拟/数字电压表有不同量程。量程要大于待测电压；模拟表读数估读到半格。
 - `E = W / Q` (e.m.f.)
 - `E = W / Q`（e.m.f.）
 - `V = W / Q` (p.d.)
@@ -381,8 +377,8 @@ Sources:
 - e.m.f. 与 p.d. 都是"每单位电荷的功"，但 e.m.f. 对应**电源/整个回路**，p.d. 对应**某个元件**；单位都是 V。
 - e.m.f. is **not** a force; it is energy per unit charge.
 - e.m.f. **不是**力，而是每单位电荷的能量。
-- Terminal p.d. is **less than** e.m.f. when current flows (internal resistance); they are equal only at open circuit.
-- 有电流时端电压**小于** e.m.f.（内阻）；只有开路时两者相等。
+- Terminal p.d. is **less than** e.m.f. when current flows (internal resistance; extension — no calculation required); they are equal only at open circuit.
+- 有电流时端电压**小于** e.m.f.（内阻；拓展，不要求计算）；只有开路时两者相等。
 - A voltmeter is connected in parallel, never in series.
 - 电压表并联，不能串联。
 - e.m.f. is measured when **no current** flows (open circuit, high-resistance voltmeter).
@@ -396,24 +392,21 @@ Sources:
 
 - `R = V / I`, unit **ohm (Ω)**.
 - 电阻定义式：`R = V / I`，单位**欧姆（Ω）**。
-- **Experiment to determine resistance**:
-- **测电阻实验**：
+- **Experiment to determine resistance / 测电阻实验**:
   - ammeter in series with the resistor; voltmeter in parallel across it;
   - 电流表**串联**、电压表**并联**在待测电阻两端；
   - use a variable resistor to obtain several pairs of V and I;
   - 用可变电阻改变电流，记录多组 V、I；
   - calculate `R = V / I` for each pair.
   - 计算 `R = V / I`。
-- **Qualitative relationship for a metallic wire**:
-- **金属导线电阻的定性关系**：
+- **Qualitative relationship for a metallic wire / 金属导线电阻的定性关系**:
   - the longer the wire, the greater the resistance;
   - 导线**越长**，电阻越大；
   - the greater the cross-sectional area, the smaller the resistance.
   - **横截面积越大**，电阻越小。
-- **Ohm's law**: for a metallic conductor at **constant temperature**, the current is **proportional** to the p.d.; `V = I R`.
-- **欧姆定律**：**温度不变**时，金属导体中的电流与电压**成正比**；`V = I R`。
-- **I–V graphs**:
-- **I–V 图像**：
+- **Ohm's law**: for a metallic conductor at **constant temperature**, the current is **proportional** to the p.d. (so `R` is constant).
+- **欧姆定律**：**温度不变**时，金属导体中的电流与电压**成正比**（所以 `R` 恒定）。
+- **I–V graphs / I–V 图像**:
   - **fixed resistor**: a straight line through the origin (constant resistance);
   - **固定电阻**：过原点的直线（电阻恒定）；
   - **filament lamp**: a curve; as current and temperature increase, resistance increases and the curve flattens;
@@ -428,18 +421,22 @@ Sources:
 **Common traps / 易错点**
 - `R = V/I` is the **definition** of resistance, but filament lamps and diodes are **non-ohmic**; their I–V graphs are not straight lines.
 - `R = V/I` 是电阻的**定义式**；灯丝和二极管不满足"I 与 V 成正比"，它们的 I–V 图不是直线。
-- Ohm's law (`V = IR`) applies only at **constant temperature** and only to **ohmic** conductors.
-- 欧姆定律（`V = IR`）只在**温度不变**且导体**欧姆**时成立。
+- `V = IR` is **not** a statement of Ohm's law: it is the definition of resistance rearranged, and it applies to any component at any instant.
+- `V = IR` **不是**欧姆定律的陈述：它只是电阻定义式的移项，对任何元件、任何时刻都成立。
+- Ohm's law is: for a metallic conductor at **constant temperature**, the current is **proportional** to the p.d. (`I ∝ V`, so `R` is constant).
+- 欧姆定律是：**恒温**金属导体中，电流与电压**成正比**（`I ∝ V`，即 `R` 恒定）。
+- **Why the old wording is wrong:** a filament lamp still satisfies `V = IR` at any instant (with its instantaneous `R`); what fails is Ohm's law, because `R` is not constant.
+- **为什么旧写法错：** 灯丝在任一时刻仍满足 `V = IR`（R 取该时刻的值）；失效的是“R 恒定”的欧姆定律，不是 `V = IR` 本身。
 - For a metal, resistance **increases** with temperature; for an NTC thermistor it **decreases**.
 - 金属电阻随温度**增大**；NTC 热敏电阻随温度**减小**。
-- Resistance is not the same as **resistivity**: R depends on the object's dimensions, ρ is a property of the material.
-- 电阻不等于**电阻率**：R 与物体尺寸有关，ρ 是材料属性。
-- Axis convention: IGCSE uses the **I–V graph** (I on the vertical axis). On an I–V graph the filament curve **flattens**; on a V–I graph it **steepens**. `R = V/I` is the ratio of the coordinates at one point, not the slope of either graph.
-- 坐标约定：IGCSE 用 **I–V 图**（I 在纵轴）；I–V 图上灯丝曲线**变平**，V–I 图上则**变陡**。`R = V/I` 是某点两坐标之比，不是图的斜率。
+- Resistance is not the same as **resistivity** (extension): R depends on the object's dimensions, ρ is a material property.
+- 电阻不等于**电阻率**（拓展）：R 与物体尺寸有关，ρ 是材料属性。
+- Axis convention: exam questions may plot either **I against V** or **V against I**. If I is on the vertical axis (I–V graph), the filament curve **flattens**; on a V–I graph it **steepens**. `R = V/I` is the ratio of the coordinates at one point, not the slope of either graph.
+- 坐标约定：题目可能画 **I–V** 或 **V–I** 图；若 I 在纵轴（I–V 图），灯丝曲线**变平**，V–I 图上则**变陡**。`R = V/I` 是某点两坐标之比，不是图的斜率。
 - Do not swap the ammeter and voltmeter connections.
 - 测电阻时电压表并联、电流表串联，接反会出错。
-- A diode is **not** an insulator in reverse: a very small current still flows.
-- 二极管反向**不是**完全绝缘：仍有极小电流。
+- In reverse, a diode has **negligible (almost zero) current**; do not call it a perfect insulator.
+- 二极管反向电流**几乎为零（可忽略）**；不要说成“完全绝缘”。
 
 #### 4.2.5 电能与电功率（Electrical Energy and Electrical Power）
 
@@ -529,6 +526,10 @@ Sources:
 - **LED**: a diode that emits light when conducting.
 - **发光二极管（LED）**：导通时发光。
 
+![标准电路符号](images/topic4_circuit_symbols_cn.svg)
+
+> 图：标准电路符号；电池长线为正极。
+
 **For understanding only — not examined: why an LDR's resistance falls in light / 理解参考（不考）：LDR 为什么见光电阻变小**
 - An LDR is a semiconductor device (e.g. cadmium sulfide). In darkness there are few free charge carriers, so the resistance is high. When light falls on it, photons give energy to bound electrons, exciting them into the conduction band; this increases the number of charge carriers, so the resistance decreases.
 - LDR 是半导体元件（如硫化镉）。黑暗中可自由移动的载流子很少 → 电阻很大；受光照时，光子把能量交给束缚电子，使其进入导带 → 载流子增多 → 导电性增强、电阻减小。
@@ -538,6 +539,8 @@ Sources:
 - 常见用法：与固定电阻组成分压器，把光强变化转成电压变化（路灯、光控开关、防盗报警）。以取 LDR 两端电压为例：光弱 → LDR 电阻大 → 分得电压大；光强 → 分得电压小。
 - The syllabus only requires: **resistance decreases as light intensity increases**; the mechanism and values above are not examined.
 - 考纲只要求：**光照增强 → LDR 电阻减小**；上述机制与数值不考。
+
+> ⚠️ 上面的**机制**不考，但**分压器应用**（热敏电阻/LDR）是 4.3.3 的考点。
 
 **Common traps / 易错点**
 - Thermistor is **NTC**: temperature ↑ → resistance ↓; LDR: light ↑ → resistance ↓.
@@ -566,7 +569,7 @@ Sources:
 - The combined resistance of two resistors in parallel is **less than the resistance of either resistor**.
 - 两个电阻并联：**总电阻小于任一支路电阻**。
 - **Advantages of connecting lamps in parallel**: each lamp receives the full supply p.d.; if one lamp fails, the others continue to work; lamps can be switched independently.
-- **灯泡并联的优点**：每个灯泡都有完整电压；一个坏了其他仍工作；可独立开关。
+- **灯泡并联的优点**：每个灯泡都得到电源的全部电压；一个坏了其他仍工作；可独立开关。
 - At a junction, the **sum of currents entering = sum of currents leaving**.
 - 节点电流：**流入节点的电流之和 = 流出节点的电流之和**。
 - In series, the **total p.d. = sum of the individual p.d.s**.
@@ -596,6 +599,8 @@ Sources:
 - **可变分压器**：滑动变阻器接成三端。**滑动触点**把电阻轨道分成两段：R₁（输入端到触点）和 R₂（触点到另一端），输出取自其中一段。移动触点就改变 `R₁/R₂` 的比值，所以 `V_out = V_supply × R₂/(R₁ + R₂)` **连续变化**。
 - **Potential divider equation**: `R₁ / R₂ = V₁ / V₂`.
 - **分压公式**：`R₁ / R₂ = V₁ / V₂`。
+- **Sensor divider**: if the thermistor is `R₂`, temperature ↑ → `R₂` ↓ → `V_out` ↓. If the LDR is `R₂`, light ↑ → `R₂` ↓ → `V_out` ↓. Swapping the positions reverses the response.
+- **传感器分压**：热敏电阻作 `R₂` 时，温度 ↑ → `R₂` ↓ → `V_out` ↓；LDR 作 `R₂` 时，光强 ↑ → `R₂` ↓ → `V_out` ↓。两者位置对调，响应反转。
 
 **Common traps / 易错点**
 - The voltage ratio follows the **resistance ratio**, not simply the length ratio (unless the resistance wire is uniform).
@@ -607,13 +612,12 @@ Sources:
 
 ### 4.4 用电安全（Electrical Safety）
 
-> 🧠 **一句话理解：** 用电安全抓三件事：**防过流（fuse）**、**防漏电（earth / double insulation）**、**断电后不带电（switch 接在 live wire）**。
+> 🧠 **一句话理解：** 用电安全抓三件事：**防过流（fuse）**、**防触电（earth / double insulation）**、**断电后不带电（switch 接在 live wire）**。
 > 🏠 **生活例子：** 三脚插头、保险丝、漏电保护器、金属外壳接地。
 > 🔗 **知识连接：** 4.2.5 用 `I = P/V` 选保险丝；4.2.4 解释为什么电流过大、导线会发热；4.5.6 解释高压输电和变压器。
 
 
-- **Hazards**:
-- **危险来源**：
+- **Hazards / 危险来源**:
   - damaged insulation;
   - 绝缘损坏（damaged insulation）；
   - overheating cables;
@@ -622,8 +626,7 @@ Sources:
   - 潮湿环境（damp conditions）；
   - excess current from overloading plugs, extension leads, single and multiple sockets on a mains supply.
   - 插头、延长线、单/多插座**过载**导致过大电流。
-- **Mains circuit**:
-- **市电三线**：
+- **Mains circuit / 市电三线**:
   - **live (line)** wire: at a high potential;
   - **live 火线（line）**：高电势；
   - **neutral** wire: near earth potential;
@@ -635,9 +638,10 @@ Sources:
 - **Fuse**: melts when the current is too large; its rating should be **slightly greater** than the normal operating current.
 - **保险丝（fuse）**：电流过大时熔断；额定电流应**略大于**正常工作电流。
 - **Trip switch**: switches off the circuit when there is excess current or a fault; it can be reset.
-- **跳闸开关（trip switch）**：过流/漏电时切断电路，可复位。
-- **Casing safety**:
-- **外壳安全**：
+- **跳闸开关（trip switch）**：过流或故障（如漏电）时切断电路，可复位。
+- The trip-switch setting should be slightly above the normal operating current but below the rating of the cable it protects.
+- 跳闸开关的设定值应略高于正常工作电流，但低于它所保护电缆的额定电流。
+- **Casing safety / 外壳安全**:
   - a metal casing must be **earthed**;
   - 金属外壳必须**接地（earthed）**；
   - or the appliance is **double-insulated**, with an insulating casing, so no earth connection is needed.
@@ -651,7 +655,7 @@ Sources:
 - The earth wire carries current only in a fault; it is not a normal current path.
 - 地线是保护线，正常时不承载工作电流。
 - Never replace a fuse with copper wire or foil.
-- 不能用铜丝/铁丝代替保险丝。
+- 不能用铜丝或金属箔代替保险丝。
 - Damp conditions lower the resistance of the human body, increasing the danger.
 - 潮湿使人体电阻降低，触电危险增大。
 
@@ -668,13 +672,13 @@ Sources:
 - An e.m.f. is induced in a conductor when it **moves across a magnetic field** (cuts field lines) or when the **magnetic field linking it changes**.
 - **导体切割磁感线**，或**穿过导体的磁场发生变化**时，导体中会产生**感应 e.m.f.**。
 - Experiment: moving a magnet into or out of a coil causes a galvanometer to deflect.
-- 实验：磁铁插入/拔出线圈，电流计偏转；导体在磁场中运动。
-- **Factors affecting the magnitude of the induced e.m.f.**: speed of movement, strength of the magnetic field, number of turns on the coil.
-- **影响感应 e.m.f. 大小的因素**：运动速度、磁场强弱、线圈匝数（切割方式/角度也有影响）。
+- 实验：磁铁插入/拔出线圈，检流计偏转；导体在磁场中运动。
+- **Factors affecting the magnitude of the induced e.m.f.**: speed of movement, strength of the magnetic field, number of turns on the coil, area of the coil.
+- **影响感应 e.m.f. 大小的因素**：运动速度、磁场强弱、线圈匝数、线圈面积（切割方式/角度也有影响）。
 - **Lenz's law**: the direction of the induced e.m.f./current **opposes the change** that causes it.
 - **楞次定律（Lenz's law）**：感应 e.m.f./电流的方向**阻碍**引起它的变化。
-- **Fleming's right-hand rule** (generator): thumb = motion/force, first finger = field, second finger = induced current.
-- **发电机右手定则**（相对方向）：拇指 = 运动/力，食指 = 磁场，中指 = 感应电流。
+- **Fleming's right-hand rule** (generator): thumb = motion, first finger = field, second finger = induced current.
+- **发电机右手定则**（相对方向）：拇指 = 运动，食指 = 磁场，中指 = 感应电流。
 
 **Common traps / 易错点**
 - No induced e.m.f. if the field is not changing and the conductor is not cutting field lines.
@@ -686,13 +690,15 @@ Sources:
 
 #### 4.5.2 交流发电机（The a.c. Generator）
 
-> 🧠 **一句话理解：** 线圈在磁场中转动 → 感应 e.m.f. 的大小和方向周期性变化 → 用**滑环**输出交流电。
+> 🧠 **一句话理解：** 线圈在磁场中转动 → 感应 e.m.f. 的大小和方向周期性变化 → 旋转线圈式用**滑环**输出交流电。
 > 🏠 **生活例子：** 自行车发电机、手摇发电机、发电厂交流发电机。
 > 🔗 **知识连接：** 4.5.1 电磁感应；e.m.f.–时间图像与 Topic 3 的波形、频率知识相连。
 
 
-- A simple a.c. generator: a **rotating coil** (or rotating magnet) with **slip rings** and **brushes**.
-- 简单交流发电机：**转动线圈**（或转动磁铁）+ **滑环（slip rings）** + **电刷（brushes）**。
+- **Rotating-coil generator**: a coil rotates between the poles of a magnet; **slip rings** and **brushes** connect the rotating coil to the external circuit.
+- **旋转线圈式**：线圈在磁极间转动；**滑环（slip rings）** 和 **电刷（brushes）** 把旋转线圈接到外电路。
+- **Rotating-magnet generator**: a magnet rotates near a stationary coil; the changing field induces an e.m.f. **without slip rings**.
+- **旋转磁铁式**：磁铁在固定线圈旁转动；磁场变化在线圈中感应 e.m.f.，**不需要滑环**。
 - The coil rotates at constant speed → the induced e.m.f. changes in magnitude and direction periodically → **alternating current**.
 - 线圈匀速转动 → 感应 e.m.f. 的大小和方向周期性变化 → **交流电**。
 - **e.m.f.–time graph** is **approximately** sinusoidal (ideal case: constant speed, uniform field):
@@ -701,10 +707,20 @@ Sources:
   - 线圈平面**平行**磁场时，边切割磁感线最快 → e.m.f. **最大**；
   - when the **plane of the coil is perpendicular** to the field, the flux is maximum but its rate of change is zero → e.m.f. is **zero**.
   - 线圈平面**垂直**磁场时，磁通量最大但瞬时变化率为零 → e.m.f. **为零**。
+- **Frequency and period**: if the coil rotates `f` times per second, the output frequency is `f` Hz and the period is `T = 1/f`.
+- **频率与周期**：线圈每秒转 `f` 圈，输出频率就是 `f` Hz，周期 `T = 1/f`。
+- **Increasing the speed of rotation** increases both the **peak e.m.f.** and the **frequency** (the graph is compressed horizontally).
+- **转速加快**：峰值 e.m.f. 和频率**都增大**（图像横向压缩）。
+- **Increasing the number of turns** or **using a stronger magnet** increases the **peak e.m.f.** but does not change the frequency.
+- **增加匝数**或**增强磁场**：峰值 e.m.f. 增大，但频率不变。
+- **Energy transfer**: kinetic energy → electrical energy.
+- **能量转化**：动能 → 电能。
+- The output alternates because each side of the coil moves through the field in opposite directions every half-turn.
+- 输出方向每半圈反转，因为线圈每条边穿过磁场的方向每半圈反转。
 
 **Common traps / 易错点**
-- Generators use **slip rings**; d.c. motors use a **split-ring commutator**.
-- 发电机用**滑环**，直流电动机用**换向器**。
+- **a.c. generators** use **slip rings**; d.c. motors use a **split-ring commutator**.
+- **交流发电机**用**滑环**，直流电动机用**换向器**。
 - When the e.m.f. is zero, the flux is maximum, not zero.
 - e.m.f. 为零时磁通量最大，不是“没有磁场”。
 
@@ -720,22 +736,23 @@ Sources:
 - **螺线管（solenoid）**：外部像条形磁铁；内部磁场较强且较均匀；极性用右手握法（四指沿电流，拇指指 N 极）。
 - Experiments: iron filings and plotting compasses to show the pattern and direction.
 - 实验：用铁屑/小磁针显示直导线和螺线管的磁场图样与方向。
-- **Uses**: **relays** and **loudspeakers**.
-- 应用：**继电器（relay）** 和 **扬声器（loudspeaker）**。
+- **Uses / 应用**: **relays** and **loudspeakers**.
   - Relay: an electromagnet attracts an armature to make or break another circuit.
   - 继电器：电磁铁吸引衔铁，接通/断开另一电路；
   - Loudspeaker: the current-carrying coil experiences a force in the permanent magnet's field, making the cone vibrate.
   - 扬声器：通电线圈在永磁体磁场中受力，带动纸盆振动发声。
-- The field is stronger closer to the wire; it is increased by a larger current, more turns and a soft-iron core.
-- 磁场强弱：离导线越近越强；增大电流、增加匝数、插入软铁芯会增强磁场。
+- For a **straight wire**, the field is stronger closer to the wire and is increased by a larger current.
+- **直导线**：离导线越近磁场越强；增大电流会增强磁场。
+- For a **solenoid**, the field is increased by a larger current, more turns and a soft-iron core.
+- **螺线管**：增大电流、增加匝数、插入软铁芯会增强磁场。
 - Reversing the current reverses the field direction.
 - 改变电流方向 → 磁场方向反向。
 
 **Common traps / 易错点**
 - The field around a straight wire is circular, not a set of lines from N to S.
 - 直导线磁场是围绕导线的**圆**，不是从 N 到 S 的直线。
-- Inside a solenoid the field direction is opposite to the external field (closed loops).
-- 螺线管内部磁场方向与外部相反（磁感线闭合）。
+- Inside a solenoid the field direction is opposite to the field outside at the sides (the field lines form closed loops).
+- 螺线管内部磁场方向与外侧外部磁场相反（磁感线闭合）。
 - A loudspeaker uses the **force on a current-carrying conductor** (motor effect).
 - 扬声器利用的是**磁场对电流的力**（电动机效应），本质与电流磁效应相关。
 
@@ -749,10 +766,16 @@ Sources:
 - 通电导体在磁场中会受到**力**（motor effect）。
 - Experiment: a wire between magnet poles moves when current flows; reversing either the current or the field reverses the force.
 - 实验：导体夹在两磁极之间，通电后运动；**改变电流方向**或**改变磁场方向**，受力方向反向。
+- The force is maximum when the conductor is **perpendicular** to the field and zero when it is **parallel** to the field.
+- 导体与磁场垂直时受力最大；与磁场平行时不受力。
 - **Fleming's left-hand rule**: first finger = field, second finger = current, thumb = force.
 - **电动机左手定则**：食指 = 磁场，中指 = 电流，拇指 = 力。
-- For a beam of **charged particles** in a magnetic field, use the left-hand rule with the conventional current direction; a negative charge experiences a force in the opposite direction.
-- **带电粒子束**在磁场中受力方向：按正电荷的“电流方向”用左手定则；负电荷受力方向相反。
+- For a beam of **charged particles**, use the left-hand rule with the direction of **conventional current**. For a negative charge, conventional current is opposite to its velocity; apply the rule once with that direction. (Equivalently, find the force on a positive charge moving the same way, then reverse it.)
+- **带电粒子束**：用**规定电流方向**套左手定则。负电荷的规定电流方向与其速度相反；按这个方向套一次即可。（等价做法：先按同方向运动的正电荷求力，再反向。）
+
+> **Quick check:** A wire carries conventional current to the right in a field pointing into the page. By Fleming's left-hand rule, the force is **upwards**. Reverse the current → force downwards; reverse the field → force downwards; reverse both → force upwards.
+>
+> **快速检查：** 导线中规定电流向右，磁场垂直纸面向里。用左手定则，受力方向为**向上**。只反电流 → 向下；只反磁场 → 向下；两者都反 → 向上。
 
 **Common traps / 易错点**
 - Left-hand rule → motor/force; right-hand rule → generator/induced current.
@@ -768,6 +791,8 @@ Sources:
 
 - A current-carrying coil in a magnetic field may experience a **turning effect**.
 - 通电线圈在磁场中可能受到**转动力矩**。
+- The two sides of the coil carry current in opposite directions, so the forces on them are in opposite directions; this pair of forces makes the coil turn.
+- 线圈两条边中的电流方向相反，所以受力方向相反；这对力使线圈转动。
 - The turning effect is increased by: **more turns on the coil, a larger current, a stronger magnetic field**.
 - 增强转动效果：**增加线圈匝数、增大电流、增强磁场**。
 - Construction: coil + magnets + **split-ring commutator** + brushes.
@@ -835,7 +860,7 @@ Sources:
 - **Safety**: a fuse is a "safety valve" that melts first when the current is too large; the earth wire is an "escape route" for fault current; switches and fuses go on the live wire.
 - **安全**：保险丝是“安全阀”，电流过大先熔断；地线是“漏电逃生通道”；开关/保险丝接火线。
 - **Electromagnetic induction**: moving a magnet in or out of a coil makes the galvanometer deflect; you need cutting of field lines or a changing flux.
-- **电磁感应**：磁铁进出线圈 → 电流计偏转；必须“切割磁感线/磁通变化”才有感应。
+- **电磁感应**：磁铁进出线圈 → 检流计偏转；必须“切割磁感线/磁通变化”才有感应。
 - **Left/right-hand rules**: left hand = motor (force); right hand = generator (induced current).
 - **左右手定则**：左手 = 电动机（受力）；右手 = 发电机（感应电流）。
 - **Transformers**: each turn has the same voltage, so the turns ratio equals the voltage ratio; step-up increases voltage and decreases current; high-voltage transmission reduces `I²R` losses.
@@ -845,6 +870,7 @@ Sources:
 
 > Figure: Fleming's left-hand rule is used for the force on a motor; the right-hand rule is used for the induced current in a generator.
 > 图：左手定则用于电动机受力；右手定则用于发电机感应电流。
+> 注：图为示意。B、I、F（或 v）两两垂直；斜箭头表示垂直于纸面的方向。
 
 ---
 
@@ -877,7 +903,7 @@ Sources:
 | 4.5.1 电磁感应 | 例题 11 |
 | 4.5.2 交流发电机 | 例题 12 |
 | 4.5.3 电流的磁场 | 例题 13 |
-| 4.5.4 + 4.5.5 电动机 | 例题 14 |
+| 4.5.5 直流电动机 | 例题 14 |
 | 4.5.6 变压器与高压输电 | 例题 15 |
 
 ### 例题 1｜4.1 磁性材料 [3 marks]
@@ -901,7 +927,6 @@ Soft iron is **easily magnetised**, so it becomes a strong electromagnet when cu
 
 **IGCSE 易错提醒 / Trap：** 不要写“soft iron is a permanent magnet”。软铁是**暂时磁铁**；钢才是永久磁铁材料。
 
-> 🇬🇧 **Trap:** Do not write “soft iron is a permanent magnet”. Soft iron is a **temporary magnet**; steel is the permanent-magnet material.
 
 
 ---
@@ -928,7 +953,6 @@ When the rod and cloth are rubbed, **electrons are transferred** from the cloth 
 
 **IGCSE 易错提醒 / Trap：** 摩擦起电转移的是**电子**，不是质子；也不是“产生了电荷”。
 
-> 🇬🇧 **Trap:** Friction transfers **electrons**, not protons; charge is **separated**, not created.
 
 
 ---
@@ -953,7 +977,6 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 **IGCSE 易错提醒 / Trap：** 电场方向是**正电荷受力方向**，所以从正极板指向负极板。
 
-> 🇬🇧 **Trap:** Electric field direction is the direction of the force on a **positive charge**, so it points from the positive plate to the negative plate.
 
 
 ---
@@ -983,7 +1006,6 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 **IGCSE 易错提醒 / Trap：** 金属中电子实际从负极流向正极，但**规定电流方向**从正极到负极；两个方向相反。
 
-> 🇬🇧 **Trap:** Electrons drift from negative to positive in a metal, but **conventional current** is from positive to negative. The two directions are opposite.
 
 
 ---
@@ -1015,7 +1037,6 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 **IGCSE 易错提醒 / Trap：** 两者单位都是 V，但 e.m.f. 对应**电源/整个回路**，p.d. 对应**某个元件**。
 
-> 🇬🇧 **Trap:** Both have unit V, but e.m.f. refers to the **source/complete circuit** and p.d. refers to a **component**.
 
 
 ---
@@ -1059,28 +1080,27 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 **IGCSE 易错提醒 / Trap：** 欧姆定律只适用于**温度不变**的金属导体。灯丝发热后电阻变大，是**非欧姆**元件。
 
-> 🇬🇧 **Trap:** Ohm’s law applies only to a metallic conductor at **constant temperature**. A hot filament is **non-ohmic**.
 
 
 ---
 
-### 例题 7｜4.2.5 电功率、电能与电费 [7 marks]
+### 例题 7｜4.2.5 电功率、电能与电费 [8 marks]
 
 **题目 / Question：** An electric kettle has a power rating of 2.0 kW at 230 V. It is used for 3.0 minutes.
 (a) Calculate the current in the kettle. [2]
-(b) A fuse is chosen from 3 A, 5 A and 13 A. Which fuse is most suitable? Give a reason. [1]
+(b) A fuse is chosen from 3 A, 5 A and 13 A. Which fuse is most suitable? Give a reason. [2]
 (c) Calculate the energy used in joules. [2]
-(d) Calculate the energy used in kWh and the cost at $0.30 per kWh. [2]
+(d) Calculate the energy used in kWh and the cost at ¥0.30 per kWh. [2]
 
 **中文对照 / Chinese：**
 - 题意：2.0 kW、230 V 电水壶工作 3.0 min，求电流、合适保险丝、电能和电费。
-- 答案要点：I = P/V = 8.7 A；选 13 A 保险丝；E = Pt = 3.6 × 10^5 J；即 0.10 kWh，费用 $0.030。
+- 答案要点：I = P/V = 8.7 A；选 13 A 保险丝；E = Pt = 3.6 × 10^5 J；即 0.10 kWh，费用 ¥0.030。
 
 **参考答案 / Model answer：**
 (a) `I = P/V = 2000/230 = 8.7 A`
 (b) **13 A**, because it is the smallest standard fuse rating **greater than** the normal current of 8.7 A.
 (c) `E = P t = 2000 × (3.0 × 60) = 3.6 × 10^5 J`
-(d) `E = 3.6 × 10^5 / 3.6 × 10^6 = 0.10 kWh`; cost `= 0.10 × 0.30 = $0.030`.
+(d) `E = 3.6 × 10^5 / 3.6 × 10^6 = 0.10 kWh`; cost `= 0.10 × 0.30 = ¥0.030`.
 
 **Mark scheme / 评分标准：**
 
@@ -1088,15 +1108,15 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 |---|---|
 | M1 | uses `I = P/V` |
 | A1 | `8.7 A` (accept 8.70 A) |
-| B1 | 13 A, with reason “slightly larger than normal current” |
+| B1 | 13 A (the smallest standard rating above 8.7 A) |
+| B1 | because it is the smallest standard rating above 8.7 A, so it will not melt in normal use |
 | M1 | uses `E = P t` and converts minutes to seconds |
 | A1 | `3.6 × 10^5 J` |
 | B1 | `0.10 kWh` |
-| A1 | `$0.030`（必须带币种）|
+| A1 | `¥0.030`（必须带币种）|
 
 **IGCSE 易错提醒 / Trap：** kWh 计算中功率用 **kW**、时间用 **h**；焦耳计算中功率用 **W**、时间用 **s**。不要混用。
 
-> 🇬🇧 **Trap:** For kWh, use power in **kW** and time in **hours**. For joules, use power in **W** and time in **seconds**. Never mix them.
 
 
 ---
@@ -1136,7 +1156,6 @@ branch currents: `I₁ = 6.0/4.0 = 1.5 A`, `I₂ = 6.0/6.0 = 1.0 A`.
 
 **IGCSE 易错提醒 / Trap：** 串联**电流相同、电压分配**；并联**电压相同、电流分配**。并联总电阻必须**小于任一支路电阻**。
 
-> 🇬🇧 **Trap:** Series: **same current, p.d.s add**. Parallel: **same p.d., currents add**. Parallel resistance must be **smaller than either branch**.
 
 
 ---
@@ -1167,7 +1186,6 @@ branch currents: `I₁ = 6.0/4.0 = 1.5 A`, `I₂ = 6.0/6.0 = 1.0 A`.
 
 **IGCSE 易错提醒 / Trap：** 分压比跟**电阻比**走，不是“谁离电源近谁电压大”。接上负载后输出还会变化（考纲只要求基本分压计算）。
 
-> 🇬🇧 **Trap:** The voltage ratio follows the **resistance ratio**, not simply “the resistor nearest the supply gets more voltage”. Connecting a load also changes the output.
 
 
 ---
@@ -1195,7 +1213,6 @@ The **fuse is in the live wire**. A fault causes a **large current**, so the fus
 
 **IGCSE 易错提醒 / Trap：** 开关和保险丝都要接在 **live wire**；地线正常工作时**不承载电流**，只在故障时保护。
 
-> 🇬🇧 **Trap:** The switch and fuse must be in the **live wire**. The earth wire carries current only during a fault, not normally.
 
 
 ---
@@ -1209,7 +1226,7 @@ The **fuse is in the live wire**. A fault causes a **large current**, so the fus
 - 答案要点：穿过线圈的磁通量变化，产生感应 e.m.f.；闭合回路产生感应电流；更快移动、更强磁铁、更多匝数或更大面积可增大偏转。
 
 **参考答案 / Model answer：**
-As the magnet moves, the **magnetic field through the coil changes** (the coil cuts field lines). This induces an **e.m.f.** in the coil. Because the circuit is closed, an **induced current** flows. To increase the deflection: move the magnet **faster**; use a **stronger magnet**; use **more turns** in the coil. (Also: use a coil with a larger area.)
+As the magnet moves, the **magnetic field through the coil changes** (the coil cuts field lines). This induces an **e.m.f.** in the coil. Because the circuit is closed, an **induced current** flows. To increase the deflection: move the magnet **faster**; use a **stronger magnet**; use **more turns** in the coil.
 
 **Mark scheme / 评分标准：**
 
@@ -1223,7 +1240,6 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 **IGCSE 易错提醒 / Trap：** 磁铁**停在**线圈里不动时，磁场不变化，**没有**感应电流。必须是“变化/切割”。
 
-> 🇬🇧 **Trap:** If the magnet is **stationary inside** the coil, the flux is not changing and there is **no induced current**. There must be cutting or a change in flux.
 
 
 ---
@@ -1253,7 +1269,6 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 **IGCSE 易错提醒 / Trap：** **滑环 → a.c.**；**换向器 → d.c.**。线圈平面**垂直**磁场时，磁通量最大，但瞬时变化率为零，所以 e.m.f. 为零。
 
-> 🇬🇧 **Trap:** **Slip rings → a.c.**; **split-ring commutator → d.c.**. When the coil plane is perpendicular to the field, the flux is maximum but the instantaneous rate of change is zero, so the e.m.f. is zero.
 
 
 ---
@@ -1279,14 +1294,13 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | B1 | solenoid inside: strong, uniform, along axis; outside: like a bar magnet |
 | B1 | polarity/field direction by right-hand grip rule (fingers current, thumb N) |
 
-**IGCSE 易错提醒 / Trap：** 直导线的磁场是**一圈一圈的同心圆**，不是从 N 到 S 的直线；螺线管内部磁场方向和外部相反（磁感线闭合）。
+**IGCSE 易错提醒 / Trap：** 直导线的磁场是**一圈一圈的同心圆**，不是从 N 到 S 的直线；螺线管内部磁场方向和外侧外部磁场相反（磁感线闭合）。
 
-> 🇬🇧 **Trap:** The field around a straight wire is a set of **circles**, not lines from N to S. Inside a solenoid the field direction is opposite to the external field because the field lines form closed loops.
 
 
 ---
 
-### 例题 14｜4.5.4 + 4.5.5 电动机 [4 marks]
+### 例题 14｜4.5.5 直流电动机 [4 marks]
 
 **题目 / Question：** A simple d.c. motor has a coil in a magnetic field.
 (a) State two ways to increase the turning effect on the coil. [2]
@@ -1311,7 +1325,6 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 **IGCSE 易错提醒 / Trap：** 换向器改变的是**线圈中的电流方向**，不是磁场方向；没有换向器，线圈会在平衡位置附近来回摆动。
 
-> 🇬🇧 **Trap:** The commutator reverses the **current in the coil**, not the magnetic field. Without it, the coil would oscillate about its equilibrium position.
 
 
 ---
@@ -1377,7 +1390,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 |---|---|---|---|
 | 4.2.5 电功率 / 电能 | **Topic 2 热学** | 电流通过电阻 → 电能转内能 → 温度升高（焦耳热） | current through resistance → electrical to internal energy → temperature rise |
 | 4.2.4 电阻与温度 | **Topic 2 热学** | 金属电阻随温度升高而增大；NTC 热敏电阻相反 | metal resistance increases with temperature; an NTC thermistor is the opposite |
-| 4.5 电磁波 | **Topic 3 波** | 变化的电场和磁场互相激发，形成电磁波；光也是电磁波 | changing E and B fields regenerate each other to form EM waves; light is an EM wave |
+| 3.3 电磁波谱 | **Topic 3 波** | 变化的电场和磁场互相激发，形成电磁波；光也是电磁波 | changing E and B fields regenerate each other to form EM waves; light is an EM wave |
 | 4.3 电路 | **Topic 4 / Paper 4 实验** | 电学实验要求画电路图、选量程、读表、处理数据 | draw circuit diagrams, choose ranges, read meters and process data |
 | 4.4 用电安全 | **Topic 4 + 生活** | 保险丝、地线、双重绝缘都是“电学量 + 材料 + 安全设计”的综合应用 | fuses, earth wires and double insulation combine electrical quantities, materials and safe design |
 
@@ -1392,7 +1405,6 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 5. 如果电流过大，**保险丝**（接在 live wire）熔断；金属外壳接 **earth**，防止漏电触电。
 6. 发电厂端用**变压器**升压输电，因为 `P = I²R` 告诉我们：电流越小，线路损耗越少。
 
-> 🇬🇧 **The kettle story in English:** source provides e.m.f. → current flows (`I = P/V`) → resistance converts electrical energy to heat (`P = IV = I²R`) → energy over time (`E = Pt`) and cost in kWh → fuse in the live wire and earth wire protect the user → high-voltage transmission reduces `I²R` cable loss.
 
 ### 2.7.4 IGCSE 最爱考的“对比”
 
@@ -1417,7 +1429,8 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | Electric current | `I = Q / t` | A, C, s |
 | e.m.f. | `E = W / Q` | V, J, C |
 | p.d. | `V = W / Q` | V, J, C |
-| Resistance definition (rearranged as `V = IR`, valid for a metallic conductor at constant temperature) | `R = V / I` | Ω, V, A |
+| Resistance definition (always valid) | `R = V / I` | Ω, V, A |
+| Ohm's law (metallic conductor at constant temperature) | `I ∝ V` (so `V = I R` with `R` constant) | A, V, Ω |
 | Electrical power | `P = I V` | W, A, V |
 | Electrical energy | `E = I V t` | J, A, V, s |
 | Energy from power | `E = P t` | J, W, s |
@@ -1431,12 +1444,13 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | Ideal transformer | `I_p V_p = I_s V_s` | A, V |
 | Cable power loss | `P = I² R` | W, A, Ω |
 
-| 名称 (层级/说明) | 公式 | 单位 |
+| 名称（说明） | 公式 | 单位 |
 |---|---|---|
 | 电流 | `I = Q / t` | A、C、s |
 | e.m.f. | `E = W / Q` | V、J、C |
 | p.d. | `V = W / Q` | V、J、C |
-| 电阻定义 (移项即 `V = IR`（仅对**恒温**金属导体成立）) | `R = V / I` | Ω、V、A |
+| 电阻定义（始终成立） | `R = V / I` | Ω、V、A |
+| 欧姆定律（恒温金属导体） | `I ∝ V`（即 `V = I R`，R 恒定） | A、V、Ω |
 | 电功率 | `P = I V` | W、A、V |
 | 电能 | `E = I V t` | J、A、V、s |
 | 由功率算电能 | `E = P t` | J、W、s |
@@ -1469,7 +1483,6 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | 变压器 | `Vp/Vs = Np/Ns` | 只适用于交流 |
 | 理想变压器 | `IpVp = IsVs` | 输入功率 = 输出功率 |
 
-> 🇬🇧 **Quick formula chooser:** given `I` and `t` → `Q = It`; given `V` and `Q` → `W = QV`; given `V` and `I` → `R = V/I`; given `P` and `t` → `E = Pt`; cable heating → `P = I²R`; series → same `I`, add `V` and `R`; parallel → same `V`, add `I` and use `1/R`; transformer → `Vp/Vs = Np/Ns`.
 
 ### 3.2 单位换算速查
 
@@ -1482,7 +1495,6 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | 电荷 | `1 μC = 1 × 10⁻⁶ C` |
 | 电压 | `1 mV = 1 × 10⁻³ V` |
 
-> 🇬🇧 **Unit conversions:** `1 min = 60 s`, `1 h = 3600 s`, `1 kW = 1000 W`, `1 kWh = 3.6 × 10⁶ J`, `1 mA = 10⁻³ A`, `1 μC = 10⁻⁶ C`.
 
 > ⚠️ IGCSE 计算题最常见的丢分原因不是不会公式，而是：**min 没换成 s、kW 没换成 W、答案没写单位**。
 
@@ -1506,7 +1518,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | The earth wire carries current normally | It is a safety wire; it carries current only in a fault |
 | Transformers work with d.c. | They work only with a.c. |
 | Step-up increases both voltage and current | Voltage ↑, current ↓ (ideal) |
-| Generators use a commutator | Generators use **slip rings**; motors use a commutator |
+| Generators use a commutator | **a.c. generators** use **slip rings**; motors use a commutator |
 | Left-hand rule gives induced current | Left-hand rule is for force; induced current uses the **right-hand rule** |
 | A steady magnetic field induces an e.m.f. | The conductor must cut field lines or the flux must change |
 
@@ -1526,7 +1538,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | 地线平时有工作电流 | 地线是保护线，正常无电流 |
 | 变压器可接直流 | 只能用于交流 |
 | 升压时电流也升 | 理想情况下电压升、电流降 |
-| 发电机用换向器 | 发电机用**滑环**；电动机用换向器 |
+| 发电机用换向器 | **交流发电机**用**滑环**；电动机用换向器 |
 | 左手定则判断感应电流 | 左手定则用于受力；感应电流用**右手定则** |
 | 磁场不变也能感应 | 必须切割磁感线或磁通量变化 |
 
@@ -1612,7 +1624,6 @@ E = P t
 | “电被用完了” | “electrical energy is transferred to other forms” |
 | “电压流过导线” | “current flows through the wire; p.d. is across the component” |
 | “e.m.f. 是一种力” | “e.m.f. is work done per unit charge” |
-| “电流是矢量” | “current is a scalar” |
 | “摩擦产生了电荷” | “electrons are transferred; charge is conserved” |
 | “变压器能改变直流电压” | “a transformer works only with alternating current” |
 | “升压时电流也变大” | “step-up increases voltage and decreases current” |
@@ -1718,6 +1729,9 @@ E = P t
 | 10 | explain live/neutral/earth, switch/fuse positions, double insulation and earthing? | 市电三线、开关/保险丝位置、双重绝缘与接地？ |
 | 11 | explain electromagnetic induction, Lenz's law and when to use each hand rule? | 电磁感应条件、楞次定律、左右手定则分别用于什么？ |
 | 12 | compare the a.c. generator with the d.c. motor, and use the transformer equations? | 交流发电机与直流电动机的结构区别、变压器公式与高压输电原理？ |
+| 13 | calculate electrical power, energy in kWh and cost? | 电功率、kWh 电能与电费计算？ |
+| 14 | describe the field around a straight wire and a solenoid, and use the right-hand grip rule? | 直导线/螺线管磁场与右手螺旋定则？ |
+| 15 | use Fleming's left-hand rule to find the force on a current-carrying conductor? | 用左手定则判断通电导体受力方向？ |
 
 ---
 
@@ -1782,8 +1796,7 @@ E = P t
 - 电场传递力：电荷改变周围空间，另一个电荷在其中无需接触就受力。
 - **Field strength** `E = F/Q` (N/C): force per unit positive charge; it is a **vector**, along the force on a **positive** charge.
 - **电场强度** `E = F/Q`（N/C）：单位正电荷所受的力；是**矢量**，方向为正电荷受力方向。
-- **Field-line rules**:
-- **电场线规则**：
+- **Field-line rules / 电场线规则**:
   - tangent = field direction; spacing = strength (closer = stronger);
   - 切线 = 场方向；疏密 = 强弱（越密越强）；
   - they start on **positive** charge and end on **negative** charge (or infinity);
@@ -1885,8 +1898,8 @@ E = P t
 - 磁场"附着"在磁铁上；移动磁铁就移动它的场。处于该场中的导体经历**变化的** B → 感应 E → 产生电流（闭合回路时）。
 - What matters is **relative motion**: "magnet moving towards coil" and "coil moving towards magnet" give the same induced current.
 - 关键是**相对运动**："磁铁靠近线圈"与"线圈靠近磁铁"产生同样的感应电流。
-- This is electromagnetic induction (4.5.1), the basis of the a.c. generator and d.c. motor (4.5.2, 4.5.5).
-- 这就是电磁感应（4.5.1），是交流发电机和直流电动机的基础（4.5.2、4.5.5）。
+- This is electromagnetic induction (4.5.1), the basis of the a.c. generator (4.5.2) and the transformer (4.5.6). The d.c. motor is based on the **motor effect** (4.5.4–4.5.5), not on induction.
+- 这就是电磁感应（4.5.1），是交流发电机（4.5.2）和变压器（4.5.6）的基础；直流电动机的原理是**磁场对通电导体的力**（4.5.4–4.5.5），不是电磁感应。
 
 **⑦ 更深的视角：E 和 B 是同一张"电磁场"的不同切面 / Deeper view: E and B are slices of one electromagnetic field**
 - Special relativity shows that E and B **transform into each other** when the observer changes frame: a pure E field in one frame appears as E + B in another.
@@ -2145,8 +2158,8 @@ E = P t
 - `1 kWh = 1 kW × 1 h = 1000 W × 3600 s = 3.6 × 10⁶ J`。
 - A kWh meter measures the **energy used**, not the power; cost = number of kWh × price per kWh.
 - 电表（kWh meter）测的是**电能**，不是功率；电费 = kWh 数 × 每 kWh 单价。
-- Example: a 2 kW heater used for 3 h uses `2 × 3 = 6 kWh`; at $0.50 per kWh the cost is $3.00.
-- 例：2 kW 加热器用 3 h，消耗 `2 × 3 = 6 kWh`；若 $0.50/kWh，费用为 $3.00。
+- Example: a 2 kW heater used for 3 h uses `2 × 3 = 6 kWh`; at ¥0.50 per kWh the cost is ¥3.00.
+- 例：2 kW 加热器用 3 h，消耗 `2 × 3 = 6 kWh`；若 ¥0.50/kWh，费用为 ¥3.00。
 
 **⑤ 功率与能量、额定值与保险丝 / Power vs energy, ratings and fuses**
 - **Power** is a rate (W); **energy** is a total (J or kWh). They are not interchangeable.
