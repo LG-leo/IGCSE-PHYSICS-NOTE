@@ -200,8 +200,9 @@ Sources:
 
 **Core**
 - **Dispersion**: white light is split into the seven colours when refracted by a glass prism.
-- Order of the seven colours (increasing frequency / decreasing wavelength): **red, orange, yellow, green, blue, indigo, violet**.
-- In a prism, **violet bends the most** and red the least.
+- Order of the seven colours (**left to right: frequency increases, wavelength decreases**): **red, orange, yellow, green, blue, indigo, violet**.
+  - That is: **red** has the lowest frequency and longest wavelength; **violet** has the highest frequency and shortest wavelength.
+- In a prism, **violet bends the most** and **red bends the least**.
 
 **Supplement**
 - Light of a single frequency is described as **monochromatic**.

@@ -1,7 +1,15 @@
 # IGCSE Physics 0625 – Topic 4: Electricity and Magnetism
+> 🌐 **Bilingual companion:** this English edition matches `IG_TOPIC4_cn.md`; both editions are updated together. The Chinese edition includes Chinese/English comparisons for the key ideas, examples and answer templates.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
+
+> 🎯 **This is an IGCSE 0625-focused revision note.** Everything is organised around one question: **what does CAIE IGCSE Physics 0625 actually test, and how do you earn marks?**
+>
+> - ✅ **Core**: required for all candidates.
+> - ➕ **Supplement**: required for Extended candidates only.
+> - 🚫 **Content marked “extension / not examined”** is for understanding only and is **not required in the exam**. Skip it on your first pass.
+> - 🧪 The “IGCSE examples” below are **original questions written in 0625 style**. The mark schemes use the usual **M1 / A1 / B1** style; they are not official past-paper mark schemes.
 
 ## Important Notes
 
@@ -20,6 +28,122 @@ Sources:
 - [xtremepape.rs](https://papers.xtremepape.rs/) – past paper index
 - [Save My Exams](https://www.savemyexams.com/igcse/physics/cie/23/) – topic-wise questions and answers
 - [IITian Academy](https://www.iitianacademy.com/igcse-physics/) – topic-wise questions
+
+
+---
+
+## Part 0: Read This First (IGCSE Study Route)
+
+### 0.1 Topic 4 in one sentence
+
+**Electricity and magnetism belong to the same family.** Charges exert forces on each other; moving charges form a current; a current creates a magnetic field; a changing magnetic field can produce electricity. Topic 4 splits this chain into five examinable parts:
+
+1. **Magnetism (4.1)** – magnets, magnetic fields, induced magnetism.
+2. **Electrical quantities (4.2)** – charge Q → current I → voltage V → resistance R → power P / energy E.
+3. **Circuits (4.3)** – connecting components; series, parallel and potential dividers.
+4. **Safety (4.4)** – fuses, earth wires and switches.
+5. **Electromagnetic effects (4.5)** – electromagnets, induction, motors, generators and transformers.
+
+### 0.2 Knowledge map: how the chapter fits together
+
+```text
+                        ┌─ 4.1 Magnets / magnetic fields
+                        │
+charge Q ──moving──> current I ──> 4.5.3 current creates a magnetic field
+  │                       │                 │
+  │                       │                 └─> 4.5.4 force on a conductor ─> 4.5.5 d.c. motor
+  │                       │
+  │                       └─> 4.2.4 resistance R ─> 4.3 series / parallel / potential divider
+  │
+  ├─ voltage V = energy per coulomb ─> 4.2.5 power P = IV ─> 4.4 fuse choice
+  │
+  └─ changing magnetic field ─> 4.5.1 electromagnetic induction ─> 4.5.2 a.c. generator
+                                                                    └─> 4.5.6 transformer ─> high-voltage transmission
+```
+
+**Three main threads:**
+
+| Thread | From → to | Typical IGCSE question |
+|---|---|---|
+| **Electrical quantities** | Q → I → V → R → P → E | Calculations, units, graphs, experiments |
+| **Electrical circuits** | series / parallel / potential divider | Find current, p.d. and resistance; explain brightness |
+| **Electricity ↔ magnetism** | current → magnetic field; changing field → induced current | Hand rules, generator, motor, transformer |
+
+### 0.3 Three everyday analogies (understanding only)
+
+| Analogy | Physics quantity | One-line meaning |
+|---|---|---|
+| Water flow | current I | water per second = charge per second |
+| Water pressure / pump | voltage V / e.m.f. | the pump gives energy per coulomb; components take energy away |
+| Pipe width and length | resistance R | a narrower, longer pipe is harder to push water through |
+
+> ⚠️ Analogies are only for intuition. In the exam, write the physics: “current is the rate of flow of charge”, not “current is like water”.
+
+### 0.4 IGCSE command words and mark schemes
+
+| Command word | What the examiner wants | Length |
+|---|---|---|
+| **State / Give** | a fact, directly | a word or one sentence |
+| **Define** | a complete definition with the key physics | one sentence |
+| **Describe** | say what happens | in order, no reason needed |
+| **Explain** | say why it happens | use physics: because → so → therefore |
+| **Calculate** | produce a numerical answer | formula → substitution → answer → unit |
+| **Determine** | obtain a value from a graph/table/experiment | show the reading or calculation |
+| **Suggest** | apply physics to a new situation | a sensible, physically correct answer |
+
+**Mark-scheme symbols:**
+
+| Symbol | Meaning | What to do |
+|---|---|---|
+| **M1** | method mark | correct formula, substitution or method |
+| **A1** | accuracy mark | correct value, unit or direction |
+| **B1** | independent mark | one correct physics statement |
+| **any two from** | choose any two valid points | extra correct points usually do not hurt |
+| **ecf** | error carried forward | a later correct method can still earn marks |
+| **unit penalty** | marks lost for a missing/wrong unit | always write the unit |
+
+**Calculation routine:**
+
+```text
+① formula → ② substitute → ③ calculate → ④ unit
+```
+
+**Explanation routine:**
+
+```text
+cause (because…) → mechanism (so…) → result (therefore…)
+```
+
+> 📌 IGCSE marking is point-based, not length-based. **A clear key phrase earns more than a long vague paragraph.**
+
+### 0.5 IGCSE boundary: do not waste time on these
+
+- 0625 does **not** require Coulomb’s law calculations, `E = V/d`, internal-resistance calculations, drift-velocity calculations or r.m.s. calculations.
+- Lenz’s law, electromagnetic induction and transformer principles are required **qualitatively** (plus the stated equations); you do not need university-level derivations.
+- If a question looks like A Level, ask: **does the 0625 syllabus actually require this formula?** Most of the time it only asks you to explain a phenomenon.
+
+### 0.6 How to use this note (three passes)
+
+| Pass | Focus on | Goal |
+|---|---|---|
+| **Pass 1: Understand** | **🧠 One-line idea** + **🏠 Everyday example** + **Core** | know what each section is about |
+| **Pass 2: Practise** | **Part 2.6 examples + mark schemes** + **Part 5 answer templates** | turn knowledge into marks |
+| **Pass 3: Connect** | **Part 2.7 knowledge connections** + **Part 4 traps** + **Part 7 self-check** | find gaps and build the whole picture |
+
+**Quick finder:**
+
+| I want to… | Go to |
+|---|---|
+| understand a concept | the “one-line idea” at the start of each section |
+| see worked examples and marking | **Part 2.6** |
+| connect ideas across the chapter | **Part 2.7** |
+| revise equations | Part 3 |
+| avoid common mistakes | Part 4 |
+| practise Paper 4 wording | Part 5 |
+| test myself before the exam | Part 7 |
+
+> ✅ **IGCSE revision rule:** secure all Core content first, then add Supplement. Explain definitions and phenomena clearly before chasing hard calculations.
+
 
 ---
 
@@ -55,6 +179,11 @@ Sources:
 
 ### 4.1 Simple Phenomena of Magnetism
 
+> 🧠 **One-line idea:** Magnets have N and S poles; like poles repel and unlike poles attract; field direction is the direction of the force on a **N pole**; **soft iron is for electromagnet cores and steel is for permanent magnets**.
+> 🏠 **Everyday examples:** fridge magnets, compasses, door catches, electromagnetic cranes.
+> 🔗 **Knowledge links:** 4.1 fields → 4.5.3 current creates a field → 4.5.4 force on a current → 4.5.5 motor; soft iron is also used in the 4.5.6 transformer core.
+
+
 **Core**
 - Magnetic poles: **north (N)** and **south (S)**; **like poles repel, unlike poles attract**.
 - Magnets attract **magnetic materials** (iron, steel, nickel, cobalt); they do not attract non-magnetic materials such as copper, aluminium, plastic, glass and wood.
@@ -86,6 +215,11 @@ Sources:
 
 #### 4.2.1 Electric Charge and Electric Fields (Core + Supplement)
 
+> 🧠 **One-line idea:** friction transfers **electrons**, not protons; like charges repel and unlike charges attract; electric field direction = force on a **positive charge**.
+> 🏠 **Everyday examples:** a spark when taking off a jumper, a rubbed balloon sticking to a wall, an electroscope.
+> 🔗 **Knowledge links:** moving charge is the 4.2.2 current; current creates a magnetic field (4.5.3); a changing magnetic field induces an electric field (4.5.1).
+
+
 **Core**
 - Two types of charge: **positive** and **negative**.
 - **Like charges repel, unlike charges attract**.
@@ -113,6 +247,11 @@ Sources:
 - An uncharged light object can be attracted by a charged object because of induced polarisation; attraction alone does not prove it has the opposite charge.
 
 #### 4.2.2 Electric Current (Core + Supplement)
+
+> 🧠 **One-line idea:** current is **charge flowing per second** (`I = Q/t`); conventional current is + → −, while electrons drift − → + in a metal; an ammeter is connected **in series**.
+> 🏠 **Everyday example:** water flowing through a pipe; 1 A means 1 C of charge passes each second.
+> 🔗 **Knowledge links:** current comes from moving charge (4.2.1); a larger current gives a stronger magnetic field (4.5.3); fuses are chosen from the current (4.4).
+
 
 **Core**
 - Electric current is related to the **flow of charge**.
@@ -142,6 +281,11 @@ Sources:
 
 #### 4.2.3 Electromotive Force and Potential Difference (Core + Supplement)
 
+> 🧠 **One-line idea:** voltage is **energy transferred per coulomb**; the source gives energy (**e.m.f.**) and a component transfers it away (**p.d.**); a voltmeter is connected **in parallel**.
+> 🏠 **Everyday analogy:** a battery is a pump; a lamp is a turbine that takes energy from the flow.
+> 🔗 **Knowledge links:** `V = IR` (4.2.4), `P = IV` (4.2.5), p.d. sharing in series (4.3.2) and the transformer voltage ratio (4.5.6) all use voltage.
+
+
 **Core**
 - **e.m.f.**: the electrical work done by a source in moving **unit charge** around a **complete circuit**; measured in **volts (V)**.
 - **p.d.**: the work done by **unit charge** as it passes through a **component**; measured in **volts (V)**.
@@ -156,6 +300,11 @@ Sources:
 - A voltmeter is connected in parallel, never in series.
 
 #### 4.2.4 Resistance (Core + Supplement)
+
+> 🧠 **One-line idea:** resistance is **how difficult it is for current to flow** (`R = V/I`); a longer wire has more resistance and a thicker wire has less; a hot filament has more resistance.
+> 🏠 **Everyday examples:** a narrow pipe is harder to push water through; the heating element of a kettle has significant resistance and gets hot.
+> 🔗 **Knowledge links:** series/parallel resistance (4.3.2); thermistors, LDRs and potential dividers (4.3.3); `P = I²R` (4.2.5); cable losses (4.5.6).
+
 
 **Core**
 - `R = V / I`, unit **ohm (Ω)**.
@@ -181,6 +330,11 @@ Sources:
 
 #### 4.2.5 Electrical Energy and Electrical Power (Core)
 
+> 🧠 **One-line idea:** power is **energy transferred per second** (`P = IV`); energy is **power × time** (`E = IVt`); electricity bills use **kWh**.
+> 🏠 **Everyday example:** a 2 kW kettle used for 1 hour transfers 2 kWh of energy; the “unit” on a bill is 1 kWh.
+> 🔗 **Knowledge links:** use `I = P/V` to choose a fuse (4.4); use `P = I²R` to explain why high-voltage transmission reduces cable heating (4.5.6).
+
+
 - Circuits transfer energy from a source (cell or mains supply) to components and then to the surroundings.
 - Power: `P = I V`, unit **watt (W)**.
 - Energy: `E = I V t`, unit **joule (J)**.
@@ -197,6 +351,11 @@ Sources:
 ### 4.3 Electric Circuits
 
 #### 4.3.1 Circuit Diagrams and Circuit Components (Core + Supplement)
+
+> 🧠 **One-line idea:** learn the symbols and what each component does; ammeter in series, voltmeter in parallel; thermistor and LDR resistances **decrease** as temperature/light intensity increases.
+> 🏠 **Everyday examples:** dimmer switches, automatic street lights, thermostat-controlled appliances.
+> 🔗 **Knowledge links:** thermistors/LDRs in a potential divider (4.3.3); relays are electromagnetic switches (4.5.3); motors transfer electrical energy to kinetic energy (4.5.5).
+
 
 **Core: recognise the symbols and know how the components behave**
 | Component | Behaviour |
@@ -236,6 +395,11 @@ Sources:
 
 #### 4.3.2 Series and Parallel Circuits (Core + Supplement)
 
+> 🧠 **One-line idea:** **series = one path**: current is the same, p.d.s add and resistances add. **Parallel = many paths**: p.d. is the same, currents add and total resistance is less than any branch.
+> 🏠 **Everyday examples:** household lamps are in parallel; a string of series fairy lights goes out if one lamp fails.
+> 🔗 **Knowledge links:** the rules follow from `R = V/I` (4.2.4) and conservation of charge/energy; a potential divider is an application of series p.d. sharing (4.3.3).
+
+
 **Core**
 - In a series circuit the **current is the same at every point**.
 - Construct and use series and parallel circuits.
@@ -258,6 +422,11 @@ Sources:
 
 #### 4.3.3 Action and Use of Circuit Components (Core + Supplement)
 
+> 🧠 **One-line idea:** a potential divider divides the supply p.d. in the ratio of the resistances: `V₁/V₂ = R₁/R₂`; a thermistor or LDR in a divider converts a change in temperature or light into a change in voltage.
+> 🏠 **Everyday examples:** volume controls, automatic street lights, temperature alarms.
+> 🔗 **Knowledge links:** potential divider = series p.d. sharing (4.3.2) + sensors (4.3.1); safety circuits also use current limiting and voltage division.
+
+
 **Core**
 - For a constant current, the p.d. across a conductor increases as its resistance increases (`V = IR`).
 
@@ -272,6 +441,11 @@ Sources:
 ---
 
 ### 4.4 Electrical Safety (Core)
+
+> 🧠 **One-line idea:** safety has three jobs: **prevent excess current (fuse)**, **prevent electric shock from a fault (earth / double insulation)** and **prevent the appliance staying live when switched off (switch and fuse in the live wire)**.
+> 🏠 **Everyday examples:** three-pin plugs, fuses, residual-current devices, earthed metal cases.
+> 🔗 **Knowledge links:** `I = P/V` for fuse choice (4.2.5); `P = I²R` explains cable heating (4.2.5); transformers and high-voltage transmission (4.5.6).
+
 
 - **Hazards**:
   - damaged insulation;
@@ -302,6 +476,11 @@ Sources:
 
 #### 4.5.1 Electromagnetic Induction (Core + Supplement)
 
+> 🧠 **One-line idea:** an e.m.f. is induced only when a conductor **cuts magnetic field lines** or when the **magnetic flux through a coil changes**; the induced current **opposes the change** (Lenz’s law).
+> 🏠 **Everyday examples:** hand generators, bicycle dynamos, wireless charging (extension).
+> 🔗 **Knowledge links:** 4.1 magnetic fields + 4.5.3 current creates a field; induction is the basis of the 4.5.2 generator and the 4.5.6 transformer.
+
+
 **Core**
 - An e.m.f. is induced in a conductor when it **moves across a magnetic field** (cuts field lines) or when the **magnetic field linking it changes**.
 - Experiment: moving a magnet into or out of a coil causes a galvanometer to deflect.
@@ -318,6 +497,11 @@ Sources:
 
 #### 4.5.2 The a.c. Generator (Supplement)
 
+> 🧠 **One-line idea:** a coil rotating in a magnetic field has an induced e.m.f. that changes size and direction periodically; **slip rings** give an alternating output.
+> 🏠 **Everyday examples:** bicycle dynamo, hand generator, power-station generator.
+> 🔗 **Knowledge links:** 4.5.1 electromagnetic induction; the e.m.f.–time graph is a wave, linking to Topic 3 (waves).
+
+
 - A simple a.c. generator: a **rotating coil** (or rotating magnet) with **slip rings** and **brushes**.
 - The coil rotates at constant speed → the induced e.m.f. changes in magnitude and direction periodically → **alternating current**.
 - **e.m.f.–time graph** is sinusoidal:
@@ -329,6 +513,11 @@ Sources:
 - When the e.m.f. is zero, the flux is maximum, not zero.
 
 #### 4.5.3 Magnetic Effect of a Current (Core + Supplement)
+
+> 🧠 **One-line idea:** a current always has a magnetic field; around a straight wire the field is a set of concentric circles, and a solenoid behaves like a bar magnet; use the **right-hand grip rule** for direction.
+> 🏠 **Everyday examples:** electromagnetic cranes, relays, loudspeakers, electromagnetic door locks.
+> 🔗 **Knowledge links:** 4.1 magnetism → 4.5.3 current creates magnetism → 4.5.4 force on a current → 4.5.5 motor.
+
 
 **Core**
 - **Straight wire**: the field lines are **concentric circles**; direction given by the **right-hand grip rule** (thumb = current, fingers = field).
@@ -349,6 +538,11 @@ Sources:
 
 #### 4.5.4 Force on a Current-Carrying Conductor (Core + Supplement)
 
+> 🧠 **One-line idea:** a current-carrying conductor in a magnetic field experiences a force (the motor effect); the direction is given by **Fleming’s left-hand rule**.
+> 🏠 **Everyday examples:** electric motors, the cone of a loudspeaker.
+> 🔗 **Knowledge links:** 4.5.3 creates the field → 4.5.4 gives the force → 4.5.5 uses it in a motor; a loudspeaker uses both steps.
+
+
 **Core**
 - A current-carrying conductor in a magnetic field experiences a **force** (motor effect).
 - Experiment: a wire between magnet poles moves when current flows; reversing either the current or the field reverses the force.
@@ -363,6 +557,11 @@ Sources:
 
 #### 4.5.5 The d.c. Motor (Core + Supplement)
 
+> 🧠 **One-line idea:** a current-carrying coil in a magnetic field experiences a turning effect; a **split-ring commutator** reverses the current every half-turn so the coil keeps rotating in the same direction.
+> 🏠 **Everyday examples:** toy motors, electric fans, electric car windows.
+> 🔗 **Knowledge links:** 4.5.3 current creates a field + 4.5.4 force on a current; the three ways to increase the turning effect match the ways to strengthen an electromagnet.
+
+
 **Core**
 - A current-carrying coil in a magnetic field may experience a **turning effect**.
 - The turning effect is increased by: **more turns on the coil, a larger current, a stronger magnetic field**.
@@ -376,6 +575,11 @@ Sources:
 - Without a commutator, the coil would oscillate about its equilibrium position.
 
 #### 4.5.6 The Transformer (Core + Supplement)
+
+> 🧠 **One-line idea:** a transformer works only with **alternating current**; `Vp/Vs = Np/Ns`; step-up increases voltage and decreases current, so high-voltage transmission reduces `I²R` cable loss.
+> 🏠 **Everyday examples:** phone chargers, grid step-up/step-down transformers, substations.
+> 🔗 **Knowledge links:** 4.5.1 induction + 4.2.4 resistance heating + 4.2.5 power; the core is soft iron, linking back to 4.1 magnetic materials.
+
 
 **Core**
 - Construction: **soft-iron core** + primary coil + secondary coil.
@@ -415,6 +619,459 @@ Sources:
 
 > Figure: Fleming's left-hand rule is used for the force on a motor; the right-hand rule is used for the induced current in a generator.
 
+---
+
+## Part 2.6: IGCSE Worked Examples + Mark Schemes (try first, then check)
+
+> 🧪 These are **original questions written in IGCSE 0625 style**, designed to show how knowledge becomes mark-scheme points. They are not official past-paper questions.
+>
+> **How to use:** cover the answer, write your own response, then mark it against the scheme and read the IGCSE trap.
+>
+> **Marking rules used here:**
+> - 1 valid point = 1 mark.
+> - Calculations: formula/method **M1**, substitution/calculation **M1**, final answer with unit **A1**.
+> - A correct final answer may still earn the accuracy mark even without a formula, but show your working.
+> - Wrong units, reversed directions, and confusing e.m.f. with p.d. are common mark losers.
+> - `ecf` = error carried forward: a later correct method can still earn marks after an earlier arithmetic slip.
+
+**Example index:**
+
+| Topic | Example |
+|---|---|
+| 4.1 Magnetic materials | Example 1 |
+| 4.2.1 Charge and electric fields | Examples 2, 3 |
+| 4.2.2 Current | Example 4 |
+| 4.2.3 e.m.f. and p.d. | Example 5 |
+| 4.2.4 Resistance and I–V graphs | Example 6 |
+| 4.2.5 Power and energy | Example 7 |
+| 4.3.2 Series and parallel | Example 8 |
+| 4.3.3 Potential divider and sensors | Example 9 |
+| 4.4 Electrical safety | Example 10 |
+| 4.5.1 Electromagnetic induction | Example 11 |
+| 4.5.2 a.c. generator | Example 12 |
+| 4.5.3 Magnetic field of a current | Example 13 |
+| 4.5.4 + 4.5.5 Motor effect and d.c. motor | Example 14 |
+| 4.5.6 Transformer and high-voltage transmission | Example 15 |
+
+### Example 1 | 4.1 Magnetic materials (Core) [3 marks]
+
+**Question:** A student has soft iron and steel. Explain why soft iron is used for the core of an electromagnet, but steel is used to make a permanent magnet.
+
+**Model answer:**
+Soft iron is **easily magnetised**, so it becomes a strong electromagnet when current flows. It is also **easily demagnetised**, so it loses its magnetism when the current is switched off. Steel is **hard to demagnetise**, so it **retains its magnetism** and makes a permanent magnet.
+
+**Mark scheme:**
+
+| Mark | Mark-scheme point |
+|---|---|
+| B1 | soft iron is easily magnetised / becomes magnetised when current flows |
+| B1 | soft iron is easily demagnetised / loses magnetism when current stops |
+| B1 | steel retains its magnetism / is hard to demagnetise / is suitable for a permanent magnet |
+
+**IGCSE trap:** Do not write “soft iron is a permanent magnet”. Soft iron is a **temporary magnet**; steel is the permanent-magnet material.
+
+---
+
+### Example 2 | 4.2.1 Charging by friction (Core) [4 marks]
+
+**Question:** A plastic rod is rubbed with a dry cloth. The rod becomes negatively charged. Explain what happens, using the idea of electrons.
+
+**Model answer:**
+When the rod and cloth are rubbed, **electrons are transferred** from the cloth to the rod. The rod **gains electrons**, so it becomes **negatively charged**. The cloth **loses electrons**, so it becomes **positively charged**. The two charges are **equal and opposite** because charge is conserved.
+
+**Mark scheme:**
+
+| Mark | Mark-scheme point |
+|---|---|
+| B1 | friction transfers electrons from one object to the other |
+| B1 | rod gains electrons → negatively charged |
+| B1 | cloth loses electrons → positively charged |
+| B1 | charges are equal and opposite / total charge is conserved / protons do not move |
+
+**IGCSE trap:** Friction transfers **electrons**, not protons; charge is **separated**, not created.
+
+---
+
+### Example 3 | 4.2.1 Electric field lines (Supplement) [2 marks]
+
+**Question:** Two parallel metal plates are connected to a d.c. supply. Describe the electric field between the plates, including its direction.
+
+**Model answer:**
+The field is **uniform**: the field lines are **straight, parallel and equally spaced**. The field direction is from the **positive plate to the negative plate**.
+
+**Mark scheme:**
+
+| Mark | Mark-scheme point |
+|---|---|
+| B1 | uniform field / straight parallel equally spaced field lines |
+| B1 | direction from positive plate to negative plate |
+
+**IGCSE trap:** Electric field direction is the direction of the force on a **positive charge**, so it points from the positive plate to the negative plate.
+
+---
+
+### Example 4 | 4.2.2 Current and charge (Supplement) [4 marks]
+
+**Question:** A current of 0.50 A flows through a wire for 2.0 minutes.
+(a) Calculate the charge that passes a point in the wire.
+(b) State the direction of conventional current in the external circuit.
+
+**Model answer:**
+(a) `Q = I t = 0.50 × (2.0 × 60) = 0.50 × 120 = 60 C`
+(b) From the **positive terminal** of the supply, through the external circuit, to the **negative terminal**.
+
+**Mark scheme:**
+
+| Mark | Mark-scheme point |
+|---|---|
+| M1 | uses `Q = I t` |
+| M1 | converts 2.0 min to 120 s |
+| A1 | `Q = 60 C` (unit required) |
+| B1 | conventional current: positive terminal → external circuit → negative terminal |
+
+**IGCSE trap:** Electrons drift from negative to positive in a metal, but **conventional current** is from positive to negative. The two directions are opposite.
+
+---
+
+### Example 5 | 4.2.3 e.m.f. and p.d. (Core + Supplement) [4 marks]
+
+**Question:**
+(a) Define electromotive force (e.m.f.).
+(b) Define potential difference (p.d.).
+(c) A 12 V battery transfers 3.0 C of charge around a circuit. Calculate the energy supplied by the battery.
+
+**Model answer:**
+(a) The **work done by the source per unit charge** in moving charge around a **complete circuit**.
+(b) The **work done per unit charge** as charge passes through a **component**.
+(c) `W = Q V = 3.0 × 12 = 36 J`
+
+**Mark scheme:**
+
+| Mark | Mark-scheme point |
+|---|---|
+| B1 | e.m.f. = work done (by source) per unit charge around a complete circuit |
+| B1 | p.d. = work done per unit charge through a component |
+| M1 | uses `W = Q V` (or `V = W/Q`) |
+| A1 | `36 J` (unit required) |
+
+**IGCSE trap:** Both have unit V, but e.m.f. refers to the **source/complete circuit** and p.d. refers to a **component**.
+
+---
+
+### Example 6 | 4.2.4 Resistance and V–I graph (Core + Supplement) [6 marks]
+
+**Question:** A student obtains these readings for a fixed resistor.
+
+| V / V | 1.0 | 2.0 | 3.0 | 4.0 |
+|---|---|---|---|---|
+| I / A | 0.20 | 0.40 | 0.60 | 0.80 |
+
+(a) Calculate the resistance of the resistor. [2]
+(b) Describe the shape of the V–I graph for this resistor. [2]
+(c) The resistor is replaced by a filament lamp. Explain why the V–I graph for the lamp is curved. [2]
+
+**Model answer:**
+(a) `R = V/I = 1.0/0.20 = 5.0 Ω` (using any pair gives 5.0 Ω).
+(b) A **straight line through the origin**; the resistance is constant, so the resistor is **ohmic**.
+(c) As the current increases, the filament’s **temperature increases**, so its **resistance increases**. Therefore `V/I` is not constant and the graph curves.
+
+**Mark scheme:**
+
+| Mark | Mark-scheme point |
+|---|---|
+| M1 | uses `R = V/I` with a pair of readings |
+| A1 | `5.0 Ω` (unit required) |
+| B1 | straight line through the origin |
+| B1 | constant resistance / ohmic conductor |
+| B1 | current increases → filament temperature increases |
+| B1 | resistance increases → graph is not straight / V/I not constant |
+
+**IGCSE trap:** Ohm’s law applies only to a metallic conductor at **constant temperature**. A hot filament is **non-ohmic**.
+
+---
+
+### Example 7 | 4.2.5 Power, energy and cost (Core) [7 marks]
+
+**Question:** An electric kettle has a power rating of 2.0 kW at 230 V. It is used for 3.0 minutes.
+(a) Calculate the current in the kettle. [2]
+(b) A fuse is chosen from 3 A, 5 A and 13 A. Which fuse is most suitable? Give a reason. [1]
+(c) Calculate the energy used in joules. [2]
+(d) Calculate the energy used in kWh and the cost at 0.30 per kWh. [2]
+
+**Model answer:**
+(a) `I = P/V = 2000/230 = 8.7 A`
+(b) **13 A**, because it is the smallest standard fuse rating **greater than** the normal current of 8.7 A.
+(c) `E = P t = 2000 × (3.0 × 60) = 3.6 × 10^5 J`
+(d) `E = 3.6 × 10^5 / 3.6 × 10^6 = 0.10 kWh`; cost `= 0.10 × 0.30 = 0.030`.
+
+**Mark scheme:**
+
+| Mark | Mark-scheme point |
+|---|---|
+| M1 | uses `I = P/V` |
+| A1 | `8.7 A` (accept 8.70 A) |
+| B1 | 13 A, with reason “slightly larger than normal current” |
+| M1 | uses `E = P t` and converts minutes to seconds |
+| A1 | `3.6 × 10^5 J` |
+| B1 | `0.10 kWh` |
+| A1 | `0.030` (with consistent unit/currency) |
+
+**IGCSE trap:** For kWh, use power in **kW** and time in **hours**. For joules, use power in **W** and time in **seconds**. Never mix them.
+
+---
+
+### Example 8 | 4.3.2 Series and parallel circuits (Core + Supplement) [9 marks]
+
+**Question:** A 6.0 V battery is connected to a 4.0 Ω resistor `R₁` and a 6.0 Ω resistor `R₂`.
+(a) The resistors are connected in series. Calculate the total resistance, the current, and the p.d. across each resistor.
+(b) The resistors are connected in parallel. Calculate the total resistance, the total current, and the current in each branch.
+
+**Model answer:**
+(a) Series:
+`R_total = 4.0 + 6.0 = 10 Ω`; `I = V/R = 6.0/10 = 0.60 A`;
+`V₁ = I R₁ = 0.60 × 4.0 = 2.4 V`; `V₂ = 0.60 × 6.0 = 3.6 V`.
+(b) Parallel:
+`1/R_total = 1/4.0 + 1/6.0 = 5/12`, so `R_total = 2.4 Ω`;
+`I_total = 6.0/2.4 = 2.5 A`;
+branch currents: `I₁ = 6.0/4.0 = 1.5 A`, `I₂ = 6.0/6.0 = 1.0 A`.
+
+**Mark scheme:**
+
+| Mark | Mark-scheme point |
+|---|---|
+| B1 | series `R_total = 10 Ω` |
+| M1 | series `I = V/R_total` |
+| A1 | series current `0.60 A` |
+| A1 | `V₁ = 2.4 V` and `V₂ = 3.6 V` (both needed) |
+| M1 | parallel `1/R = 1/R₁ + 1/R₂` |
+| A1 | parallel `R_total = 2.4 Ω` |
+| M1 | parallel `I_total = V/R_total` |
+| A1 | `I_total = 2.5 A` |
+| B1 | branch currents `1.5 A` and `1.0 A` (or equal p.d. 6.0 V across each branch) |
+
+**IGCSE trap:** Series: **same current, p.d.s add**. Parallel: **same p.d., currents add**. Parallel resistance must be **smaller than either branch**.
+
+---
+
+### Example 9 | 4.3.3 Potential divider and sensors (Supplement) [5 marks]
+
+**Question:** A 12 V supply is connected across a fixed 200 Ω resistor `R₁` in series with a 100 Ω resistor `R₂`. The output voltage `V_out` is taken across `R₂`.
+(a) Calculate `V_out`. [3]
+(b) `R₂` is replaced by an NTC thermistor. The temperature increases. State and explain what happens to `V_out`. [2]
+
+**Model answer:**
+(a) `V_out = 12 × 100/(200 + 100) = 12 × 100/300 = 4.0 V`.
+(b) The thermistor’s resistance **decreases** when temperature increases, so it takes a **smaller share** of the supply p.d.; therefore `V_out` **decreases**.
+
+**Mark scheme:**
+
+| Mark | Mark-scheme point |
+|---|---|
+| M1 | uses potential-divider ratio `V₂ = V_supply × R₂/(R₁ + R₂)` |
+| M1 | substitutes `12 × 100/(200 + 100)` |
+| A1 | `4.0 V` |
+| B1 | NTC resistance decreases as temperature increases |
+| B1 | smaller resistance → smaller share of p.d. → `V_out` decreases |
+
+**IGCSE trap:** The voltage ratio follows the **resistance ratio**, not simply “the resistor nearest the supply gets more voltage”. Connecting a load also changes the output.
+
+---
+
+### Example 10 | 4.4 Electrical safety (Core) [5 marks]
+
+**Question:** A metal-cased electric kettle is connected to the mains. Explain how the fuse and the earth wire protect the user if the live wire touches the metal case.
+
+**Model answer:**
+The **fuse is in the live wire**. A fault causes a **large current**, so the fuse **melts and breaks the circuit**, disconnecting the live wire. The **earth wire is connected to the metal case** and provides a **low-resistance path to earth**, so a large current flows and the fuse melts. The case is kept at earth potential, so the user does not receive a shock.
+
+**Mark scheme:**
+
+| Mark | Mark-scheme point |
+|---|---|
+| B1 | fuse connected in the live wire |
+| B1 | fault causes a large current |
+| B1 | fuse melts / breaks circuit / disconnects live wire |
+| B1 | earth wire connected to metal case and provides low-resistance path to earth |
+| B1 | large fault current blows fuse / case stays at earth potential / user protected from shock |
+
+**IGCSE trap:** The switch and fuse must be in the **live wire**. The earth wire carries current only during a fault, not normally.
+
+---
+
+### Example 11 | 4.5.1 Electromagnetic induction (Core + Supplement) [5 marks]
+
+**Question:** A magnet is pushed into a coil connected to a galvanometer. The galvanometer deflects. Explain why a current is induced, and state two ways to increase the deflection.
+
+**Model answer:**
+As the magnet moves, the **magnetic field through the coil changes** (the coil cuts field lines). This induces an **e.m.f.** in the coil. Because the circuit is closed, an **induced current** flows. To increase the deflection: move the magnet **faster**; use a **stronger magnet**; use **more turns** in the coil. (Also: use a coil with a larger area.)
+
+**Mark scheme:**
+
+| Mark | Mark-scheme point |
+|---|---|
+| B1 | magnetic field through the coil changes / coil cuts magnetic field lines |
+| B1 | an e.m.f. is induced |
+| B1 | closed circuit → induced current flows |
+| B1 | faster movement / stronger magnet |
+| B1 | more turns on the coil / larger area of coil |
+
+**IGCSE trap:** If the magnet is **stationary inside** the coil, the flux is not changing and there is **no induced current**. There must be cutting or a change in flux.
+
+---
+
+### Example 12 | 4.5.2 a.c. generator (Supplement) [4 marks]
+
+**Question:** A coil rotates between the poles of a magnet.
+(a) State the position of the coil when the induced e.m.f. is maximum, and explain why. [2]
+(b) The slip rings are replaced by a split-ring commutator. State what kind of output is produced. [2]
+
+**Model answer:**
+(a) The e.m.f. is maximum when the **plane of the coil is parallel to the magnetic field**, because the sides of the coil are **cutting the field lines at the greatest rate** (the rate of change of magnetic flux is greatest).
+(b) A **direct current (d.c.)** is produced: the commutator reverses the connections every half-turn, so the current in the external circuit stays in **one direction** (though it is not steady).
+
+**Mark scheme:**
+
+| Mark | Mark-scheme point |
+|---|---|
+| B1 | maximum when coil plane is parallel to the field |
+| B1 | because the sides cut field lines at the greatest rate / flux changes fastest |
+| B1 | split-ring commutator produces d.c. |
+| B1 | current in external circuit stays in one direction / reverses every half-turn internally |
+
+**IGCSE trap:** **Slip rings → a.c.**; **split-ring commutator → d.c.**. When the coil plane is perpendicular to the field, the flux is maximum but the instantaneous rate of change is zero, so the e.m.f. is zero.
+
+---
+
+### Example 13 | 4.5.3 Magnetic field of a current (Core) [4 marks]
+
+**Question:** Describe the magnetic field produced by (a) a long straight current-carrying wire and (b) a solenoid. State the rule used to find the direction.
+
+**Model answer:**
+(a) Around a straight wire, the field lines are **concentric circles** centred on the wire. The direction is given by the **right-hand grip rule**: thumb = current, fingers = field.
+(b) Inside a solenoid the field is **strong and fairly uniform**, along the axis; outside it is like the field of a **bar magnet**. The **N pole** is found with the right-hand grip rule: fingers = current, thumb = N pole.
+
+**Mark scheme:**
+
+| Mark | Mark-scheme point |
+|---|---|
+| B1 | straight wire: concentric circles around the wire |
+| B1 | right-hand grip rule / thumb current, fingers field |
+| B1 | solenoid inside: strong, uniform, along axis; outside: like a bar magnet |
+| B1 | polarity/field direction by right-hand grip rule (fingers current, thumb N) |
+
+**IGCSE trap:** The field around a straight wire is a set of **circles**, not lines from N to S. Inside a solenoid the field direction is opposite to the external field because the field lines form closed loops.
+
+---
+
+### Example 14 | 4.5.4 + 4.5.5 Motor effect and d.c. motor (Core + Supplement) [4 marks]
+
+**Question:** A simple d.c. motor has a coil in a magnetic field.
+(a) State two ways to increase the turning effect on the coil. [2]
+(b) Explain the function of the split-ring commutator. [2]
+
+**Model answer:**
+(a) Use **more turns** on the coil; increase the **current**; use a **stronger magnetic field**. (Any two.)
+(b) The commutator **reverses the current in the coil every half-turn**. This reverses the direction of the force on each side of the coil, so the coil continues to rotate in the **same direction** instead of oscillating.
+
+**Mark scheme:**
+
+| Mark | Mark-scheme point |
+|---|---|
+| B1 | more turns / larger current / stronger magnetic field (any one) |
+| B1 | a second correct factor from the same list |
+| B1 | commutator reverses current in the coil every half-turn |
+| B1 | force reverses → coil keeps rotating in same direction |
+
+**IGCSE trap:** The commutator reverses the **current in the coil**, not the magnetic field. Without it, the coil would oscillate about its equilibrium position.
+
+---
+
+### Example 15 | 4.5.6 Transformer and high-voltage transmission (Core + Supplement) [8 marks]
+
+**Question:** A transformer has 1000 turns on the primary coil and 50 turns on the secondary coil. The primary is connected to a 240 V a.c. supply.
+(a) Calculate the secondary voltage. [2]
+(b) The current in the secondary coil is 2.0 A. Calculate the current in the primary coil, assuming an ideal transformer. [2]
+(c) Explain why the transformer does not work with a d.c. supply. [2]
+(d) Explain why electricity is transmitted at high voltage. [2]
+
+**Model answer:**
+(a) `V_s = V_p × N_s/N_p = 240 × 50/1000 = 12 V`.
+(b) Ideal: `I_p V_p = I_s V_s`, so `I_p = (2.0 × 12)/240 = 0.10 A`.
+(c) With d.c. the current is constant, so the **magnetic flux in the core is constant**. There is **no changing flux**, so no e.m.f. is induced in the secondary.
+(d) For the same transmitted power, a higher voltage means a **smaller current** (`P = IV`). Cable heating loss is `P = I²R`, so a smaller current gives **less energy wasted as heat**.
+
+**Mark scheme:**
+
+| Mark | Mark-scheme point |
+|---|---|
+| M1 | uses `V_p/V_s = N_p/N_s` |
+| A1 | `12 V` |
+| M1 | uses `I_p V_p = I_s V_s` (or power equality) |
+| A1 | `0.10 A` |
+| B1 | d.c. gives constant current / constant magnetic flux |
+| B1 | no changing flux → no induced e.m.f. in secondary |
+| B1 | higher voltage → smaller current for same power |
+| B1 | smaller current → less `I²R` heating loss in cables |
+
+**IGCSE trap:** A transformer changes an **alternating voltage**, not the frequency. Step-up increases voltage and decreases current; ideal power is constant. The core is **soft iron**, not steel.
+
+---
+
+## Part 2.7 Knowledge Connections: One Connected Map of Topic 4
+
+> 🎯 IGCSE questions rarely test one isolated fact. These links are exactly where Paper 2 multiple-choice questions and Paper 4 explanations join ideas together.
+
+### 2.7.1 Cause-and-effect chains inside Topic 4
+
+| From | Through | To | Connection |
+|---|---|---|---|
+| 4.1 magnets / fields | current creates a field | 4.5.3 electromagnet | electromagnet = 4.1 field + 4.2.2 current |
+| 4.2.1 charge | directed movement of charge | 4.2.2 current | current is the rate of flow of charge |
+| 4.2.2 current | `I = Q/t` | 4.2.5 energy | charge × voltage = energy; energy / time = power |
+| 4.2.3 voltage | `V = IR` | 4.2.4 resistance | voltage drives current; resistance opposes it |
+| 4.2.4 resistance | series/parallel combination | 4.3.2 circuits | resistance rules determine current and p.d. sharing |
+| 4.2.4 resistance | temperature/light changes resistance | 4.3.3 potential divider | thermistor/LDR converts an environmental change into a voltage change |
+| 4.2.5 power | `P = IV` | 4.4 fuse | calculate current from power and voltage, then choose a fuse |
+| 4.2.5 power | `P = I²R` | 4.5.6 high-voltage transmission | smaller current → less cable heating |
+| 4.5.3 current creates a field | force on a current | 4.5.4 + 4.5.5 motor | motor = current + field + commutator |
+| 4.5.1 changing field induces e.m.f. | rotating coil | 4.5.2 generator | generator = induction + slip rings |
+| 4.5.1 changing field induces e.m.f. | changing flux through a core | 4.5.6 transformer | transformer = mutual induction + turns ratio |
+
+### 2.7.2 Links across topics
+
+| This topic | Connects to | How |
+|---|---|---|
+| 4.2.5 power / energy | **Topic 2 Thermal physics** | current through resistance → electrical energy to internal energy → temperature rise (Joule heating) |
+| 4.2.4 resistance and temperature | **Topic 2 Thermal physics** | metal resistance increases with temperature; an NTC thermistor is the opposite |
+| 4.5 electromagnetic waves | **Topic 3 Waves** | changing electric and magnetic fields regenerate each other and form electromagnetic waves; light is an electromagnetic wave |
+| 4.3 circuits | **Paper 4 practical skills** | draw circuit diagrams, choose meter ranges, read meters and process data |
+| 4.4 electrical safety | **Topic 4 + everyday life** | fuses, earth wires and double insulation combine electrical quantities, materials and safe design |
+
+### 2.7.3 One kettle tells the whole chapter
+
+1. The source separates charge and provides an **e.m.f.**
+2. When the circuit is closed, a **current** flows through the heating element: `I = P/V`.
+3. The element has **resistance** `R`, so electrical energy becomes internal energy: `P = IV = I²R`.
+4. Over time `t`, the energy transferred is `E = Pt`; electricity cost is based on **kWh**.
+5. If the current is too large, a **fuse** in the live wire melts; the metal case is connected to **earth** to prevent a shock if a fault occurs.
+6. Power stations use a **step-up transformer** for transmission because `P = I²R`: a smaller current means less cable heating.
+
+### 2.7.4 Most commonly confused IGCSE pairs
+
+| Confusion | Correct distinction |
+|---|---|
+| **e.m.f. vs p.d.** | both are energy per unit charge; e.m.f. is supplied by the source, p.d. is transferred in a component |
+| **motor effect vs generator effect** | current-carrying conductor in a field **feels a force** = motor; conductor **cuts field lines/changing flux** = generator |
+| **left-hand vs right-hand rule** | left hand = motor/force; right hand = generator/induced current |
+| **slip rings vs commutator** | slip rings = a.c. generator; split-ring commutator = d.c. motor |
+| **series vs parallel** | series: same I, p.d.s add; parallel: same V, currents add |
+| **fuse vs earth wire** | fuse protects against **excess current**; earth wire protects against **electric shock from a fault** |
+| **thermistor vs LDR** | temperature ↑ → NTC resistance ↓; light intensity ↑ → LDR resistance ↓ |
+| **step-up vs step-down** | step-up: `N_s > N_p`, V ↑, I ↓; step-down is the reverse |
+
+
+---
+
 ## Part 3: Equations and Constants
 
 | Quantity | Equation | Unit | Tier/notes |
@@ -422,9 +1079,13 @@ Sources:
 | Electric current | `I = Q / t` | A, C, s | Supplement |
 | e.m.f. | `E = W / Q` | V, J, C | Supplement |
 | p.d. | `V = W / Q` | V, J, C | Supplement |
-| Resistance | `R = V / I` | Ω, V, A | Core |
+| Resistance definition | `R = V / I` | Ω, V, A | Core |
+| Ohm's law | `V = I R` | V, A, Ω | Supplement (constant temperature) |
 | Electrical power | `P = I V` | W, A, V | Core |
 | Electrical energy | `E = I V t` | J, A, V, s | Core |
+| Energy from power | `E = P t` | J, W, s | Core |
+| Power in a resistor | `P = I² R` | W, A, Ω | Derived from `P = IV` and `V = IR` |
+| Power in a resistor (p.d. form) | `P = V² / R` | W, V, Ω | Derived from `P = IV` and `I = V/R` |
 | Kilowatt-hour | `1 kWh = 3.6 × 10⁶ J` | kWh, J | Core |
 | Resistors in series | `R = R₁ + R₂ + …` | Ω | Core |
 | Two resistors in parallel | `1/R = 1/R₁ + 1/R₂` | Ω | Supplement |
@@ -432,6 +1093,36 @@ Sources:
 | Transformer voltage ratio | `V_p / V_s = N_p / N_s` | V, turns | Core |
 | Ideal transformer | `I_p V_p = I_s V_s` | A, V | Supplement |
 | Cable power loss | `P = I² R` | W, A, Ω | Supplement |
+
+### 3.1 Choosing the right equation
+
+| The question gives you… | Think of… | Watch out |
+|---|---|---|
+| current I and time t | `Q = I t` | convert time to seconds |
+| voltage V and charge Q | `W = Q V` | this is energy in joules |
+| voltage V and current I | `R = V/I` | use the p.d. across that component |
+| V, I and t | `E = I V t` | or find `P = IV` first and multiply by t |
+| power P and time t | `E = P t` | use kW and h for kWh; W and s for J |
+| current I and resistance R | `P = I²R` | common in cable-heating questions |
+| voltage V and resistance R | `P = V²/R` | V must be the p.d. across that resistor |
+| a series circuit | same I; V adds; R adds | finding total resistance first is often easiest |
+| a parallel circuit | same V; I adds; `1/R` adds | total R is less than any branch |
+| a potential divider | `V₁/V₂ = R₁/R₂` | voltage ratio = resistance ratio |
+| a transformer | `Vp/Vs = Np/Ns` | a.c. only |
+| an ideal transformer | `IpVp = IsVs` | input power = output power |
+
+### 3.2 Unit conversions
+
+| Conversion | Relationship |
+|---|---|
+| time | `1 min = 60 s`; `1 h = 3600 s` |
+| power | `1 kW = 1000 W` |
+| energy | `1 kWh = 3.6 × 10⁶ J` |
+| current | `1 mA = 1 × 10⁻³ A` |
+| charge | `1 μC = 1 × 10⁻⁶ C` |
+| voltage | `1 mV = 1 × 10⁻³ V` |
+
+> ⚠️ The most common IGCSE calculation errors are not wrong formulas: they are **forgetting to convert minutes to seconds**, **forgetting to convert kW to W**, and **leaving off the unit**.
 
 ---
 
@@ -461,19 +1152,99 @@ Sources:
 
 ## Part 5: Paper 4 Answer Templates
 
-- **Magnetisation**: Soft iron is easily magnetised and demagnetised, so it is used for electromagnet cores; steel retains its magnetism, so it is used for permanent magnets.
-- **Charging by friction**: When two insulators are rubbed together, electrons are transferred from one to the other. The material that loses electrons becomes positively charged; the one that gains electrons becomes negatively charged.
-- **Electric field direction**: The direction of an electric field at a point is the direction of the force on a positive charge placed at that point.
-- **e.m.f. and p.d.**: The e.m.f. is the work done by the source per unit charge in moving charge around a complete circuit. The p.d. is the work done per unit charge as charge passes through a component.
-- **Resistance experiment**: Connect the ammeter in series and the voltmeter in parallel across the resistor. Vary the current with a variable resistor, record pairs of V and I, then calculate R = V/I.
-- **Filament I–V graph**: As the current increases, the filament temperature rises, so its resistance increases; therefore the I–V graph curves and is not a straight line.
-- **Series and parallel**: In a series circuit the current is the same at every point and the total p.d. is the sum of the individual p.d.s. In a parallel circuit the p.d. across each branch is the same and the total current is the sum of the branch currents.
-- **Parallel resistance**: The combined resistance of two resistors in parallel is less than the resistance of either resistor because there are more paths for the current.
-- **Potential divider**: The p.d. across each resistor is proportional to its resistance, so `R₁/R₂ = V₁/V₂`.
-- **Fuse and switch**: The fuse and the switch must be connected to the live wire so that the appliance is isolated from the high potential when switched off or when the fuse melts.
-- **Electromagnetic induction**: An e.m.f. is induced when a conductor cuts magnetic field lines or when the magnetic field linked with a conductor changes; the induced e.m.f. opposes the change causing it.
-- **Transformer**: An alternating current in the primary coil produces a changing magnetic flux in the soft-iron core, which induces an e.m.f. in the secondary coil. `V_p/V_s = N_p/N_s`; for an ideal transformer, `I_pV_p = I_sV_s`.
-- **High-voltage transmission**: For the same power, a higher transmission voltage means a smaller current, so the heating loss in the cables (`P = I²R`) is smaller.
+> 🎯 Paper 4 is marked by **points, not paragraphs**. These templates show the key words that a mark scheme expects.
+>
+> **Explanation structure:** `because … → so … → therefore …`
+>
+> **Calculation structure:** `formula → substitution → answer → unit`
+
+### 5.1 Definition and explanation templates
+
+| Question type | Model wording | Must-have key words |
+|---|---|---|
+| **Define e.m.f.** | The e.m.f. is the **work done by the source per unit charge** in moving charge around a **complete circuit**. | work done / per unit charge / complete circuit |
+| **Define p.d.** | The p.d. is the **work done per unit charge** as charge passes through a **component**. | work done / per unit charge / component |
+| **Charging by friction** | When two insulators are rubbed, **electrons are transferred** from one to the other. The object that **loses electrons** becomes **positive**; the one that **gains electrons** becomes **negative**. | electrons transferred / lose → positive / gain → negative |
+| **Electric field direction** | The direction of the electric field is the direction of the **force on a positive charge** placed at that point. | force / positive charge |
+| **Soft iron vs steel** | **Soft iron** is easily magnetised and demagnetised, so it is used for **electromagnet cores**. **Steel** retains its magnetism, so it is used for **permanent magnets**. | easily magnetised/demagnetised / retains magnetism |
+| **Ohm’s law** | For a metallic conductor at **constant temperature**, the **current is proportional to the p.d.** | constant temperature / proportional |
+| **Filament lamp curve** | As current increases, the filament’s **temperature increases**, so its **resistance increases**; therefore the I–V graph is **not a straight line**. | temperature / resistance / not straight |
+| **Series circuit** | In series, the **current is the same at every point** and the **p.d.s add** to give the supply p.d. | same current / p.d. sum |
+| **Parallel circuit** | In parallel, the **p.d. across each branch is the same** and the **branch currents add** to give the total current. | same p.d. / currents add |
+| **Parallel resistance** | The combined resistance is **less than either resistor** because there are **more paths** for the current. | less than either / more paths |
+| **Potential divider** | The p.d. across each resistor is **proportional to its resistance**, so `R₁/R₂ = V₁/V₂`. | proportional to resistance |
+| **Fuse and switch** | The fuse and switch are connected to the **live wire**, so the appliance is **isolated from the high potential** when switched off or when the fuse melts. | live wire / isolated |
+| **Earth wire** | The earth wire is connected to the **metal case** and provides a **low-resistance path to earth**, so a fault current is large and the fuse melts / the case stays at earth potential. | metal case / low-resistance path / earth |
+| **Electromagnetic induction** | An e.m.f. is induced when a conductor **cuts magnetic field lines** or when the **magnetic flux through it changes**. | cuts field lines / flux changes |
+| **Lenz’s law** | The induced current **opposes the change** that causes it. | opposes the change |
+| **Motor effect** | A **current-carrying conductor in a magnetic field** experiences a **force**. | current-carrying / magnetic field / force |
+| **Commutator** | The split-ring commutator **reverses the current in the coil every half-turn**, so the coil continues to rotate in the same direction. | reverses current / every half-turn / same direction |
+| **Transformer** | An **alternating current** in the primary produces a **changing magnetic flux** in the soft-iron core, which **induces an e.m.f.** in the secondary. | alternating / changing flux / induced e.m.f. |
+| **High-voltage transmission** | For the same power, a higher voltage means a **smaller current**, so the heating loss `P = I²R` in the cables is **smaller**. | same power / smaller current / I²R |
+
+### 5.2 Required practical template: resistance of a resistor
+
+**Question:** Describe an experiment to determine the resistance of a resistor.
+
+**Model answer:**
+
+1. Connect the **ammeter in series** with the resistor.
+2. Connect the **voltmeter in parallel** across the resistor.
+3. Use a **variable resistor** to change the current.
+4. Record several pairs of **V and I**.
+5. Calculate `R = V/I` for each pair and take an average, **or** plot a graph of V against I; the **gradient** is R.
+6. Keep the current small / switch off between readings to **avoid heating**, because resistance changes with temperature.
+
+**Mark-scheme key points:**
+
+| Mark | Point |
+|---|---|
+| B1 | ammeter in series |
+| B1 | voltmeter in parallel across resistor |
+| B1 | variable resistor to obtain several readings |
+| B1 | calculate `R = V/I` or use gradient of V–I graph |
+| B1 | keep current small / avoid heating |
+
+### 5.3 Calculation layout
+
+**Example:** Calculate the energy used by a 2.0 kW heater in 3.0 minutes.
+
+```text
+E = P t
+  = 2000 W × (3.0 × 60) s
+  = 3.6 × 10^5 J
+```
+
+**Marks awarded:**
+
+- formula `E = Pt` → **M1**
+- unit conversion 3.0 min = 180 s → **M1**
+- answer with unit `3.6 × 10^5 J` → **A1**
+
+> ⚠️ A bare answer may lose the method marks; a missing unit may lose the accuracy mark.
+
+### 5.4 Do not write this in IGCSE
+
+| ❌ Avoid | ✅ Write instead |
+|---|---|
+| “the electricity is used up” | “electrical energy is transferred to other forms” |
+| “voltage flows through the wire” | “current flows through the wire; p.d. is across the component” |
+| “e.m.f. is a force” | “e.m.f. is work done per unit charge” |
+| “current is a vector” | “current is a scalar” |
+| “friction creates charge” | “electrons are transferred; charge is conserved” |
+| “a transformer changes d.c. voltage” | “a transformer works only with alternating current” |
+| “step-up increases current too” | “step-up increases voltage and decreases current” |
+
+### 5.5 Paper 4 self-check
+
+- [ ] Did I answer the **command word** (state / describe / explain / calculate)?
+- [ ] Does my explanation give a **physical reason**, not just a result?
+- [ ] Does my calculation show **formula, substitution, answer and unit**?
+- [ ] Did I convert units (min → s, kW → W, cm → m)?
+- [ ] For direction questions, did I write “from … to …”?
+- [ ] Did I confuse **e.m.f./p.d.**, **motor/generator**, or **left hand/right hand**?
+- [ ] Can my answer be matched directly to mark-scheme points?
+
 
 ---
 
