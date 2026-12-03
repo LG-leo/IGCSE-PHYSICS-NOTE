@@ -190,12 +190,12 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - **Magnetic field**: a region in which a magnetic pole experiences a force.
 - **Direction of a magnetic field** at a point: the direction of the force on the **N pole** placed at that point.
 - **Field lines around a bar magnet**: outside the magnet they go from **N to S**; inside they go from S to N; field lines **never cross**.
+- The **spacing** of field lines represents the relative strength of the field: closer lines = stronger field.
 - **Plotting**: iron filings show the pattern; a **plotting compass** shows the direction.
 - **Uses**:
   - Permanent magnets: compasses, permanent magnets in loudspeakers, door catches, fridge magnets.
   - Electromagnets: cranes, relays, motors, generators, loudspeaker coils.
 - Magnetic forces are due to **interactions between magnetic fields**.
-- The **spacing** of field lines represents the relative strength of the field: closer lines = stronger field.
 
 **Common traps**
 - Field lines are **imaginary** and never cross.
@@ -253,8 +253,11 @@ cause (because…) → mechanism (so…) → result (therefore…)
 > 🔗 **Knowledge links:** current comes from moving charge (4.2.1); a larger current gives a stronger magnetic field (4.5.3); fuses are chosen from the current (4.4).
 
 - Electric current is related to the **flow of charge**.
+- `I = Q / t`, unit ampere (A), 1 A = 1 C/s.
 - **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges. Choose a range larger than the expected current, as close to it as possible; read an analogue meter to half a division.
 - **Conduction in metals**: due to the movement of **free electrons**.
+- **Conventional current**: from the **positive** terminal of the supply, through the external circuit, to the **negative** terminal.
+- **Free electrons** actually flow in the **opposite** direction (from negative to positive).
 - **Direct current (d.c.)**: current flows in one direction; **alternating current (a.c.)**: current repeatedly reverses direction.
 
 ![a.c.: the current reverses every half cycle](images/topic4_ac_current.png)
@@ -262,9 +265,6 @@ cause (because…) → mechanism (so…) → result (therefore…)
 > Figure: the current reverses direction every half cycle; red and blue show the two opposite directions.
 > **Image labels (Chinese → English):** 前半周期 = first half-cycle; 后半周期 = second half-cycle; 电流表 = ammeter; 灯 = lamp; a.c. 电源 = a.c. supply; 方向反转 = direction reverses; 又反向 = reverses again.
 
-- `I = Q / t`, unit ampere (A), 1 A = 1 C/s.
-- **Conventional current**: from the **positive** terminal of the supply, through the external circuit, to the **negative** terminal.
-- **Free electrons** actually flow in the **opposite** direction (from negative to positive).
 - At a junction, the current entering equals the current leaving (conservation of charge).
 
 > 🚀 **Skip this on the first pass.** IGCSE only needs the syllabus points above; for the deeper picture see **Appendix A.3**.
@@ -314,12 +314,12 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - **Qualitative relationship for a metallic wire**:
   - the longer the wire, the greater the resistance;
   - the greater the cross-sectional area, the smaller the resistance.
+- **Quantitative relationships (syllabus item 5)**: for a uniform metallic conductor, `R ∝ L` and `R ∝ 1/A` — you must be able to **calculate**: double the length → double the resistance; double the cross-sectional area → half the resistance.
 - **Ohm's law**: for a metallic conductor at **constant temperature**, the current is **proportional** to the p.d. (so `R` is constant).
 - **I–V graphs**:
   - **fixed resistor**: a straight line through the origin (constant resistance);
   - **filament lamp**: a curve; as current and temperature increase, resistance increases and the curve flattens;
   - **diode**: negligible current in reverse; in forward direction it conducts only after a certain voltage.
-- **Quantitative relationships (syllabus item 5)**: for a uniform metallic conductor, `R ∝ L` and `R ∝ 1/A` — you must be able to **calculate**: double the length → double the resistance; double the cross-sectional area → half the resistance.
 
 > 🚀 **Skip this on the first pass.** IGCSE only needs the syllabus points above; for the deeper picture see **Appendix A.5**.
 
@@ -414,16 +414,16 @@ cause (because…) → mechanism (so…) → result (therefore…)
 > 🔗 **Knowledge links:** the rules follow from `R = V/I` (4.2.4) and conservation of charge/energy; a potential divider is an application of series p.d. sharing (4.3.3).
 
 - In a series circuit the **current is the same at every point**.
-- Construct and use series and parallel circuits.
 - Sources in series: the combined e.m.f. is the sum of the individual e.m.f.s **when they are connected in the same direction**; a reversed cell subtracts from the total.
 - Resistors in series: `R = R₁ + R₂ + …`
-- In a parallel circuit, the **current from the source is larger than the current in each branch**.
-- The combined resistance of two resistors in parallel is **less than the resistance of either resistor**.
-- **Advantages of connecting lamps in parallel**: each lamp receives the full supply p.d.; if one lamp fails, the others continue to work; lamps can be switched independently.
-- At a junction, the **sum of currents entering = sum of currents leaving**.
 - In series, the **total p.d. = sum of the individual p.d.s**.
 - In parallel, the **p.d. across each branch is the same**.
+- In a parallel circuit, the **current from the source is larger than the current in each branch**.
+- The combined resistance of two resistors in parallel is **less than the resistance of either resistor**.
 - For two resistors in parallel: `1/R = 1/R₁ + 1/R₂`.
+- **Advantages of connecting lamps in parallel**: each lamp receives the full supply p.d.; if one lamp fails, the others continue to work; lamps can be switched independently.
+- At a junction, the **sum of currents entering = sum of currents leaving**.
+- Construct and use series and parallel circuits.
 
 **Common traps**
 - Series: current is the same, p.d. is shared. Parallel: p.d. is the same, current is shared.
@@ -584,13 +584,13 @@ cause (because…) → mechanism (so…) → result (therefore…)
 > 🔗 **Knowledge links:** 4.5.1 induction + 4.2.4 resistance heating + 4.2.5 power; the core is soft iron, linking back to 4.1 magnetic materials.
 
 - Construction: **soft-iron core** + primary coil + secondary coil.
+- Principle: an alternating current in the primary produces a changing magnetic flux in the core, which induces an e.m.f. in the secondary.
 - Terms: **step-up** (`N_s > N_p`) and **step-down** (`N_s < N_p`).
 - `V_p / V_s = N_p / N_s`.
-- Used in **high-voltage transmission** of electricity.
-- **Advantage of high-voltage transmission**: for the same power, a higher voltage means a smaller current, so less energy is wasted as heat in the cables.
-- Principle: an alternating current in the primary produces a changing magnetic flux in the core, which induces an e.m.f. in the secondary.
 - Ideal transformer (100% efficiency): `I_p V_p = I_s V_s`.
 - Power loss: `P = I²R`, so a higher transmission voltage (smaller current) gives smaller cable losses.
+- Used in **high-voltage transmission** of electricity.
+- **Advantage of high-voltage transmission**: for the same power, a higher voltage means a smaller current, so less energy is wasted as heat in the cables.
 
 **Common traps**
 - A transformer **does not work with d.c.** (no changing flux).

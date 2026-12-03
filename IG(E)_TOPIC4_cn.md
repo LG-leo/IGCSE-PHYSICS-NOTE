@@ -216,6 +216,8 @@ Sources:
 - **磁场方向**：放在该点的小磁针 **N 极受力方向**。
 - **Field lines around a bar magnet**: outside the magnet they go from **N to S**; inside they go from S to N; field lines **never cross**.
 - **条形磁铁的磁感线**：外部从 **N 极到 S 极**，内部从 S 极到 N 极；磁感线**不相交**。
+- The **spacing** of field lines represents the relative strength of the field: closer lines = stronger field.
+- 磁感线的**疏密**表示磁场的相对强弱：越密越强。
 - **Plotting**: iron filings show the pattern; a **plotting compass** shows the direction.
 - 用**铁屑**显示磁感线形状，用**小磁针（plotting compass）** 确定方向。
 - **Uses / 用途**:
@@ -225,8 +227,6 @@ Sources:
   - 电磁铁：起重机、继电器、电动机、发电机、扬声器线圈。
 - Magnetic forces are due to **interactions between magnetic fields**.
 - 磁力来源于**磁场之间的相互作用**。
-- The **spacing** of field lines represents the relative strength of the field: closer lines = stronger field.
-- 磁感线的**疏密**表示磁场的相对强弱：越密越强。
 
 **Common traps / 易错点**
 - Field lines are **imaginary** and never cross.
@@ -314,10 +314,16 @@ Sources:
 
 - Electric current is the **rate of flow of charge**.
 - 电流是**电荷的流动率**。
+- `I = Q / t`, unit ampere (A), 1 A = 1 C/s.
+- `I = Q / t`，单位安培（A），1 A = 1 C/s。
 - **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges. Choose a range larger than the expected current, as close to it as possible; read an analogue meter to half a division.
 - **电流表（ammeter）**：**串联**接入电路；模拟/数字电流表有不同量程。量程要大于待测电流并尽量接近；模拟表读数估读到半格。
 - **Conduction in metals**: due to the movement of **free electrons**.
 - **金属导电**：靠**自由电子的定向移动**。
+- **Conventional current**: from the **positive** terminal of the supply, through the external circuit, to the **negative** terminal.
+- **规定电流方向（conventional current）**：从电源**正极**经外电路到**负极**。
+- **Free electrons** actually flow in the **opposite** direction (from negative to positive).
+- **自由电子实际流向**：与规定电流方向**相反**（从负极到正极）。
 - **Direct current (d.c.)**: current flows in one direction; **alternating current (a.c.)**: current repeatedly reverses direction.
 - **直流（d.c.）**：电流方向不变；**交流（a.c.）**：电流方向周期性改变。
 
@@ -326,12 +332,6 @@ Sources:
 > Figure: the current reverses direction every half cycle; red and blue show the two opposite directions.
 > 图：a.c. 的电流方向每半个周期反转一次；红色/蓝色分别表示两个相反的电流方向。
 
-- `I = Q / t`, unit ampere (A), 1 A = 1 C/s.
-- `I = Q / t`，单位安培（A），1 A = 1 C/s。
-- **Conventional current**: from the **positive** terminal of the supply, through the external circuit, to the **negative** terminal.
-- **规定电流方向（conventional current）**：从电源**正极**经外电路到**负极**。
-- **Free electrons** actually flow in the **opposite** direction (from negative to positive).
-- **自由电子实际流向**：与规定电流方向**相反**（从负极到正极）。
 - At a junction, the current entering equals the current leaving (conservation of charge).
 - 节点处：流入的电流等于流出的电流（电荷守恒）。
 
@@ -404,6 +404,8 @@ Sources:
   - 导线**越长**，电阻越大；
   - the greater the cross-sectional area, the smaller the resistance.
   - **横截面积越大**，电阻越小。
+- **Quantitative relationships (syllabus item 5)**: for a uniform metallic conductor, `R ∝ L` and `R ∝ 1/A` — you must be able to **calculate**: double the length → double the resistance; double the cross-sectional area → half the resistance.
+- **定量关系（考纲第 5 条）**：均匀金属导体 `R ∝ L`、`R ∝ 1/A` —— 要能**计算**：长度加倍 → 电阻加倍；横截面积加倍 → 电阻减半。
 - **Ohm's law**: for a metallic conductor at **constant temperature**, the current is **proportional** to the p.d. (so `R` is constant).
 - **欧姆定律**：**温度不变**时，金属导体中的电流与电压**成正比**（所以 `R` 恒定）。
 - **I–V graphs / I–V 图像**:
@@ -413,8 +415,6 @@ Sources:
   - **灯丝（filament lamp）**：曲线；电流增大、温度升高 → 电阻增大 → 曲线变平；
   - **diode**: negligible current in reverse; in forward direction it conducts only after a certain voltage.
   - **二极管（diode）**：正向电压超过一定值才明显导通；反向几乎不导电。
-- **Quantitative relationships (syllabus item 5)**: for a uniform metallic conductor, `R ∝ L` and `R ∝ 1/A` — you must be able to **calculate**: double the length → double the resistance; double the cross-sectional area → half the resistance.
-- **定量关系（考纲第 5 条）**：均匀金属导体 `R ∝ L`、`R ∝ 1/A` —— 要能**计算**：长度加倍 → 电阻加倍；横截面积加倍 → 电阻减半。
 
 > 🚀 **第一遍请跳过这里。** IGCSE 只需要记住上面列出的考纲内容。想深入理解，见文末 **附录 A.5**。
 
@@ -558,26 +558,26 @@ Sources:
 
 - In a series circuit the **current is the same at every point**.
 - 串联电路：**电流处处相同**。
-- Construct and use series and parallel circuits.
-- 会连接并使用串联、并联电路。
 - Sources in series: the combined e.m.f. is the sum of the individual e.m.f.s **when they are connected in the same direction**; a reversed cell subtracts from the total.
 - 多个电源**串联**：**同向**连接时，总 e.m.f. = 各电源 e.m.f. 之和；接反的电源要**减去**。
 - Resistors in series: `R = R₁ + R₂ + …`
 - 串联电阻：`R = R₁ + R₂ + …`
-- In a parallel circuit, the **current from the source is larger than the current in each branch**.
-- 并联电路：**电源电流大于任一支路电流**。
-- The combined resistance of two resistors in parallel is **less than the resistance of either resistor**.
-- 两个电阻并联：**总电阻小于任一支路电阻**。
-- **Advantages of connecting lamps in parallel**: each lamp receives the full supply p.d.; if one lamp fails, the others continue to work; lamps can be switched independently.
-- **灯泡并联的优点**：每个灯泡都得到电源的全部电压；一个坏了其他仍工作；可独立开关。
-- At a junction, the **sum of currents entering = sum of currents leaving**.
-- 节点电流：**流入节点的电流之和 = 流出节点的电流之和**。
 - In series, the **total p.d. = sum of the individual p.d.s**.
 - 串联：**总 p.d. = 各元件 p.d. 之和**。
 - In parallel, the **p.d. across each branch is the same**.
 - 并联：**各支路 p.d. 相同**。
+- In a parallel circuit, the **current from the source is larger than the current in each branch**.
+- 并联电路：**电源电流大于任一支路电流**。
+- The combined resistance of two resistors in parallel is **less than the resistance of either resistor**.
+- 两个电阻并联：**总电阻小于任一支路电阻**。
 - For two resistors in parallel: `1/R = 1/R₁ + 1/R₂`.
 - 两个电阻并联：`1/R = 1/R₁ + 1/R₂`。
+- **Advantages of connecting lamps in parallel**: each lamp receives the full supply p.d.; if one lamp fails, the others continue to work; lamps can be switched independently.
+- **灯泡并联的优点**：每个灯泡都得到电源的全部电压；一个坏了其他仍工作；可独立开关。
+- At a junction, the **sum of currents entering = sum of currents leaving**.
+- 节点电流：**流入节点的电流之和 = 流出节点的电流之和**。
+- Construct and use series and parallel circuits.
+- 会连接并使用串联、并联电路。
 
 **Common traps / 易错点**
 - Series: current is the same, p.d. is shared. Parallel: p.d. is the same, current is shared.
@@ -814,20 +814,20 @@ Sources:
 
 - Construction: **soft-iron core** + primary coil + secondary coil.
 - 构造：**软铁芯（soft-iron core）** + 原线圈（primary）+ 副线圈（secondary）。
+- Principle: an alternating current in the primary produces a changing magnetic flux in the core, which induces an e.m.f. in the secondary.
+- 原理：原线圈通**交流** → 铁芯中产生交变磁通 → 副线圈感应 e.m.f.。
 - Terms: **step-up** (`N_s > N_p`) and **step-down** (`N_s < N_p`).
 - 术语：**升压 step-up**（`N_s > N_p`）、**降压 step-down**（`N_s < N_p`）。
 - `V_p / V_s = N_p / N_s`.
 - 电压比：`V_p / V_s = N_p / N_s`。
-- Used in **high-voltage transmission** of electricity.
-- 用途：**高压输电**。
-- **Advantage of high-voltage transmission**: for the same power, a higher voltage means a smaller current, so less energy is wasted as heat in the cables.
-- **高压输电的优点**：在输送功率一定时，电压越高电流越小，电缆发热损耗越小。
-- Principle: an alternating current in the primary produces a changing magnetic flux in the core, which induces an e.m.f. in the secondary.
-- 原理：原线圈通**交流** → 铁芯中产生交变磁通 → 副线圈感应 e.m.f.。
 - Ideal transformer (100% efficiency): `I_p V_p = I_s V_s`.
 - 理想变压器（100% 效率）：`I_p V_p = I_s V_s`。
 - Power loss: `P = I²R`, so a higher transmission voltage (smaller current) gives smaller cable losses.
 - 损耗：`P = I² R`，所以电压越高、电流越小，线路损耗越小。
+- Used in **high-voltage transmission** of electricity.
+- 用途：**高压输电**。
+- **Advantage of high-voltage transmission**: for the same power, a higher voltage means a smaller current, so less energy is wasted as heat in the cables.
+- **高压输电的优点**：在输送功率一定时，电压越高电流越小，电缆发热损耗越小。
 
 **Common traps / 易错点**
 - A transformer **does not work with d.c.** (no changing flux).
