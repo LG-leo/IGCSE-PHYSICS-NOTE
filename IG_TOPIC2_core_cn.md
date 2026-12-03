@@ -41,17 +41,17 @@
 
 #### 2.1.1 三态（Core）（States of Matter）
 
-| State | Arrangement | Separation | Motion | Intermolecular forces | Shape / volume |
-|-------|-------------|------------|--------|-----------------------|----------------|
-| Solid | regular | very small | **vibrate** about fixed positions | very strong | fixed shape, fixed volume |
-| Liquid | irregular | small | can slide; random motion within a limited range | weaker | fixed volume, no fixed shape |
-| Gas | random | very large | high-speed random motion, fills container | very weak (almost none) | no fixed shape or volume |
+| State | Arrangement | Separation | Motion | Shape / volume |
+|-------|-------------|------------|--------|----------------|
+| Solid | regular | very small | **vibrate** about fixed positions | fixed shape, fixed volume |
+| Liquid | irregular | small | can slide; random motion within a limited range | fixed volume, no fixed shape |
+| Gas | random | very large | high-speed random motion, fills container | no fixed shape or volume |
 
-| 状态 | 粒子排列 | 粒子间距 | 粒子运动 | 分子间作用力 | 形状 / 体积 |
-|------|----------|----------|----------|--------------|-------------|
-| 固体 | 规则排列 | 很小 | 在固定位置**振动** | 很强 | 固定形状、固定体积 |
-| 液体 | 不规则 | 较小 | 可滑动，在有限范围内随机运动 | 较弱 | 固定体积、无固定形状 |
-| 气体 | 无规则 | 很大 | 高速随机运动，充满容器 | 极弱（近似为零） | 无固定形状和体积 |
+| 状态 | 粒子排列 | 粒子间距 | 粒子运动 | 形状 / 体积 |
+|------|----------|----------|----------|-------------|
+| 固体 | 规则排列 | 很小 | 在固定位置**振动** | 固定形状、固定体积 |
+| 液体 | 不规则 | 较小 | 可滑动，在有限范围内随机运动 | 固定体积、无固定形状 |
+| 气体 | 无规则 | 很大 | 高速随机运动，充满容器 | 无固定形状和体积 |
 
 - **Names of changes of state**: melting, freezing/solidification, boiling, evaporation, condensation.
 - **状态变化的名称**：熔化 melting、凝固/固化 freezing/solidification、沸腾 boiling、蒸发 evaporation、凝结/液化 condensation。
@@ -70,9 +70,7 @@
   - **考试用词（有官方依据）**：`particles have the least kinetic energy`（2023/42 mark scheme，B1）；同一题还要求写出 `lowest possible temperature`（另一 B1）。
   - The 2023 examiner report notes that correct candidates often wrote `particles not moving / do not move`, and this **did not cost marks**; the safest wording is still the mark-scheme phrase.
   - 2023 examiner report 指出：答对的考生常写 `particles not moving / do not move`，**这不影响得分**；最稳妥仍用 mark scheme 原话。
-  - **Strict physics (beyond the 0625 syllabus – do not write this in answers)**: at 0 K particles are not "completely stopped"; there is **zero-point energy / zero-point vibration** (the quantum minimum energy, which cannot be removed). So "least kinetic energy" is correct, but do not write "particles have no energy at all" (zero-point energy and potential energy remain).
-  - **科学上的严格说法（超出 0625 考纲，不必写进答案）**：0 K 时粒子并非“完全静止”，还存在**零点能 / 零点振动**（量子力学的最低能量，无法被取走）。所以可以写“动能最小”，但不要写“粒子完全没有能量”（还有零点能和分子间势能）。
-- **Gas pressure** explained with particles: gas particles move randomly and **collide with the container walls**; each collision exerts a small force. Many collisions produce a total force, and pressure = force / area.
+  - **Gas pressure** explained with particles: gas particles move randomly and **collide with the container walls**; each collision exerts a small force. Many collisions produce a total force, and pressure = force / area.
 - **气体压强**的微观解释：气体粒子不断随机运动，**碰撞容器壁**，每次碰撞施加一个很小的力；大量碰撞产生总力，`p = F/A`。
   - Temperature increases at constant volume → particles move faster → collisions are **more frequent and more forceful** → pressure increases.
   - 温度升高（体积不变）→ 粒子更快 → 碰撞**更频繁、更有力** → 压强增大。
@@ -104,10 +102,6 @@
 
 - **Core**: describe qualitatively the thermal expansion of solids, liquids and gases **at constant pressure**; describe everyday applications and consequences.
 - **Core**：定性描述固体、液体、气体在**压强不变**时的热膨胀；举例说明日常应用与后果。
-- Mechanism: heating → particles vibrate with greater amplitude → average separation increases → volume increases.
-- 现象：加热 → 粒子振动幅度增大 → 平均间距增大 → 体积膨胀。
-- Order: **gases expand most, liquids next, solids least** (Supplement requires a particle explanation).
-- 顺序：**气体膨胀最大，液体次之，固体最小**（Supplement 要求用粒子运动与排列解释）。
 - Applications: **bimetallic strip** (two metals expand by different amounts → bends) used in thermostats; thermometers.
 - 应用：**双金属片**（两种金属膨胀程度不同 → 受热弯曲）用于恒温器/温控开关；温度计。
 - Consequences: **expansion gaps** in bridges, gaps in railway tracks, sagging power lines in summer.
@@ -135,15 +129,15 @@
 
 ### 2.3 热传递（Transfer of Thermal Energy）
 
-#### 2.3.1 传导（Conduction，Core + Supplement）
+#### 2.3.1 传导（Conduction，Core）
 
 - Describe experiments comparing good and bad thermal conductors/insulators: e.g. wax melting along metal and plastic rods, or comparing cooling rates of hot water wrapped in different materials.
 - 通过实验比较良导体与不良导体（热绝缘体）：如金属棒与塑料/木棒上蜡的熔化快慢、不同材料包裹热水降温快慢。
 
 #### 2.3.2 对流（Convection，Core）
 
-- Convection is an important method of thermal energy transfer in **liquids and gases**; at normal temperature and pressure it **cannot occur in solids** (under extreme temperature/pressure, solids can creep slowly – see the extension note in 2.3.1).
-- 对流是**液体和气体**中重要的传热方式；**常温常压下固体不能对流**（极高温高压下固体可通过蠕变缓慢流动，见 2.3.1 的延伸说明）。
+- Convection is an important method of thermal energy transfer in **liquids and gases**; at normal temperature and pressure it **cannot occur in solids**.
+- 对流是**液体和气体**中重要的传热方式；**常温常压下固体不能对流**。
 - Mechanism:
 - 机制：
   1. The fluid is heated → particles gain kinetic energy → the fluid expands → **density decreases**.
@@ -159,7 +153,7 @@
 - Applications: radiators heating a room, hot water circulation, sea/land breezes.
 - 应用：暖气片加热房间、热水循环、海陆风。
 
-#### 2.3.3 辐射（Radiation，Core + Supplement）
+#### 2.3.3 辐射（Radiation，Core）
 
 - Thermal radiation is **infrared radiation**; **all objects** emit it.
 - 热辐射本质是**红外辐射（infrared radiation）**；**所有物体**都发射红外辐射。
@@ -171,6 +165,10 @@
   - **黑色、粗糙（dull）**：良吸收体、良发射体。
   - **White/light, shiny** surfaces: poor absorbers and poor emitters, good reflectors.
   - **白色/浅色、光滑/光亮（shiny）**：不良吸收体、不良发射体，良反射体。
+- Experiments: compare good and bad emitters/absorbers of infrared radiation using black dull and white shiny surfaces.
+- 实验：用黑色粗糙表面与白色光亮表面比较红外辐射的发射/吸收能力。
+- The rate of emission depends on the object's **surface temperature** and **surface area**.
+- 发射速率取决于物体的**表面温度**和**表面积**。
 
 #### 2.3.4 热传递的后果（Core）（Consequences of Thermal Energy Transfer）
 
@@ -180,14 +178,6 @@
   - **厨房锅具**：锅底用金属（良导体，快速把热传给食物）；手柄用塑料/木头（热绝缘体，防止烫手）。
   - **Heating a room with a radiator**: air is heated, rises, and cooler air sinks, forming a **convection current**.
   - **暖气片加热房间**：空气受热上升、冷空气下沉，形成**对流**。
-- **Vacuum flask** as a combined application:
-- **真空瓶（vacuum flask）** 综合应用：
-  - **Vacuum** between the double walls: prevents conduction and convection.
-  - 双层壁之间的**真空**：阻止传导和对流。
-  - **Silvered surfaces**: reflect infrared radiation, reducing radiation.
-  - **镀银表面**：反射红外辐射，减少辐射。
-  - **Stopper/lid**: reduces convection and evaporation.
-  - **瓶塞/盖子**：减少对流与蒸发。
 
 ---
 
@@ -218,13 +208,10 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 | At 0 K particles stop | Kinetic energy is **least**, not zero |
 | Brownian motion is molecular motion | It is the random motion of **microscopic particles**, providing **evidence** for molecular motion |
 | Compressing a gas makes particles faster | At constant temperature, only the **collision frequency** increases; speed is unchanged |
-| Thermal expansion means particles get bigger | The **average separation** increases |
-| Gases expand least | Gases expand **most**; solids least |
 | Temperature rises during a change of state | Temperature is **constant**; energy changes potential energy |
 | Evaporation only happens at the boiling point | It happens at **any temperature**, only at the **surface** |
 | Evaporative cooling = heat escapes | The **average kinetic energy** of the remaining particles decreases |
 | Metal feels cold because it is colder | Same temperature; metal **conducts** heat away from the hand quickly |
-| The vacuum in a flask blocks radiation | The vacuum blocks **conduction and convection**; silvered surfaces reduce radiation |
 | Convection can occur in solids | Only in **fluids**, driven by density differences |
 | Black surfaces only absorb | Black dull surfaces are good **absorbers and emitters** |
 
@@ -234,13 +221,10 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 | 0 K 时粒子静止 | 动能**最小**，不是零 |
 | 布朗运动就是分子运动 | 是**微粒**的无规则运动，是分子运动的**证据** |
 | 压缩气体使粒子变快 | 等温压缩只增加**碰撞频率**，速率不变 |
-| 热膨胀 = 粒子变大 | 是**粒子间距**变大 |
-| 气体膨胀最小 | 气体膨胀**最大**，固体最小 |
 | 状态变化时温度升高 | 温度**不变**，能量改变势能 |
 | 蒸发只在沸点发生 | 任何温度、只在**表面**发生 |
 | 蒸发致冷 = 热量跑掉 | **平均动能下降**，温度降低 |
 | 金属手感冷 = 温度低 | 同温；金属**导热快**，迅速带走手上的热 |
-| 真空瓶的真空挡辐射 | 真空挡**传导和对流**；辐射靠镀银层反射 |
 | 对流可在固体中发生 | 只在**流体**中，靠密度差 |
 | 黑色只吸热不散热 | 黑色是良**吸收体**也是良**发射体** |
 
@@ -254,11 +238,11 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 | **Brownian motion** | random motion of microscopic particles caused by random collisions with surrounding molecules; evidence for the particle model |
 | **Absolute zero** | −273 °C (0 K); the lowest possible temperature, where particles have the least kinetic energy |
 | **Internal energy** | total kinetic + potential energy of all particles in an object |
-| **Thermal expansion** | increase in volume when heated, due to increased average separation of particles |
+| **Thermal expansion** | increase in volume when heated |
 | **Melting / boiling point** | at standard atmospheric pressure, 0 °C and 100 °C for water |
 | **Condensation / solidification** | gas → liquid / liquid → solid; particles lose energy and their arrangement changes |
 | **Evaporation** | escape of more energetic particles from the surface of a liquid at any temperature |
-| **Conduction** | transfer of thermal energy by particle vibrations; in metals also by free electrons |
+| **Conduction** | transfer of thermal energy through a material without the material itself moving |
 | **Convection** | transfer of thermal energy in fluids by bulk movement due to density differences |
 | **Radiation** | transfer of thermal energy by infrared radiation; does not need a medium |
 | **Infrared radiation** | the form of thermal radiation; emitted by all objects |
@@ -266,8 +250,6 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 | **Insulator** | material that conducts thermal energy very slowly, e.g. plastic, wood, air |
 | **Convection current** | circulation set up by hot fluid rising and cold fluid sinking |
 | **Bimetallic strip** | two different metals bonded together; bends when heated because they expand differently |
-| **Vacuum flask** | container that reduces conduction, convection and radiation using a vacuum, silvered surfaces and a stopper |
-| **Thermal equilibrium** | object absorbs and emits energy at equal rates, so its temperature is constant |
 
 | 关键词 | 定义 |
 |--------|------|
@@ -275,11 +257,11 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 | **Brownian motion**（布朗运动） | 悬浮微粒受周围分子随机碰撞而产生的无规则运动，是粒子模型的证据 |
 | **Absolute zero**（绝对零度） | −273 °C（0 K）；可能的最低温度，粒子具有最小动能 |
 | **Internal energy**（内能） | 物体内所有粒子的动能与势能之和 |
-| **Thermal expansion**（热膨胀） | 加热时粒子间距增大导致的体积增大 |
+| **Thermal expansion**（热膨胀） | 物体受热时体积增大 |
 | **Melting / boiling point**（熔点/沸点） | 标准大气压下，水分别为 0 °C 和 100 °C |
 | **Condensation / solidification**（凝结/凝固） | 气体→液体 / 液体→固体，粒子失去能量、排列改变 |
 | **Evaporation**（蒸发） | 液体表面动能较大的粒子逸出成为气体，任何温度下可发生 |
-| **Conduction**（传导） | 通过粒子振动（金属中还有自由电子）传递热能 |
+| **Conduction**（传导） | 热能通过物质传递，物质本身不整体移动 |
 | **Convection**（对流） | 流体因密度差产生整体流动而传热 |
 | **Radiation**（辐射） | 以红外辐射传热，不需要介质 |
 | **Infrared radiation**（红外辐射） | 热辐射的实质；所有物体都发射 |
@@ -287,8 +269,6 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 | **Insulator**（热绝缘体） | 导热很慢的材料，如塑料、木头、空气 |
 | **Convection current**（对流循环） | 热流体上升、冷流体下沉形成的循环 |
 | **Bimetallic strip**（双金属片） | 两种金属粘合，受热因膨胀不同而弯曲 |
-| **Vacuum flask**（真空瓶） | 用真空、镀银层和瓶塞分别减少传导、对流和辐射 |
-| **Thermal equilibrium**（热平衡） | 物体吸收与辐射能量的速率相等，温度恒定 |
 
 ---
 
@@ -304,13 +284,11 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 4. 绝对零度是多少 °C / K？粒子处于什么状态？
 5. Can you use `T(K) = θ + 273` and explain the interval relationship?
 5. `T(K) = θ + 273` 会不会用？间隔关系清不清楚？
-6. Can you explain thermal expansion with particles and give three applications?
-6. 热膨胀的微观解释与三个应用？
+6. Can you describe thermal expansion and give three applications?
+6. 热膨胀的定性描述与三个应用？
 7. Why is temperature constant during melting/boiling? Why does evaporation cause cooling?
 7. 熔化/沸腾为什么温度不变？蒸发为什么致冷？
-8. What are the mechanisms, conditions and factors for conduction, convection and radiation?
-8. 传导/对流/辐射的机制、条件、影响因素各是什么？
-9. Can you explain what each part of a vacuum flask blocks?
-9. 真空瓶每个部件分别阻断哪种传热方式？
-10. Can you analyse multiple transfer methods in a kitchen pan, a radiator, burning fuel and a car radiator?
-10. 能否对"厨房锅具、暖气、燃烧、汽车散热器"做多方式分析？
+8. Can you describe conduction, convection and radiation, and state the factors that affect them?
+8. 传导、对流、辐射分别是什么？各自受哪些因素影响？
+9. Can you analyse conduction, convection and radiation in a kitchen pan and in a radiator heating a room?
+9. 能否分析厨房锅具、暖气片加热房间中的传导、对流和辐射？

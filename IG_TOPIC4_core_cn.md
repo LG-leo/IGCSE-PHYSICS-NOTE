@@ -73,8 +73,8 @@
 
 ### 4.2 电学量（Electrical Quantities）
 
-- 4.2 answers five questions about charge: **how much** (Q), **how fast it flows** (I), **how much energy each coulomb carries or gives up** (e.m.f. and p.d.), **how hard the flow is** (R), and **how fast energy is transferred** (P).
-- 4.2 围绕电荷回答五个问题：**有多少电荷**（Q）、**流得多快**（I）、**每库仑携带或交出多少能量**（e.m.f. 与 p.d.）、**流动有多难**（R）、**能量转移多快**（P）。
+- 4.2 answers five questions about charge: **how much** (Q), **how fast it flows** (I), **how much energy each unit charge carries or gives up** (e.m.f. and p.d.), **how hard the flow is** (R), and **how fast energy is transferred** (P).
+- 4.2 围绕电荷回答五个问题：**有多少电荷**（Q）、**流得多快**（I）、**每单位电荷携带或交出多少能量**（e.m.f. 与 p.d.）、**流动有多难**（R）、**能量转移多快**（P）。
 
 #### 4.2.1 电荷（Core）（Electric Charge）
 
@@ -174,7 +174,7 @@
 | heater | electrical energy → internal energy |
 | thermistor (NTC only) | resistance **decreases** as temperature increases |
 | LDR (light-dependent resistor) | resistance **decreases** as light intensity increases |
-| lamp | electrical energy → light/heat; filament is non-ohmic |
+| lamp | electrical energy → light/heat |
 | motor | electrical energy → kinetic energy |
 | bell | electrical energy → sound |
 | ammeter | measures current; connected **in series** |
@@ -183,6 +183,8 @@
 | transformer | changes an alternating voltage |
 | fuse | melts when current is too large |
 | relay | electromagnetic switch |
+
+- **Draw and interpret circuit diagrams** containing the components listed above.
 
 | 元件 | 作用/行为 |
 |---|---|
@@ -194,7 +196,7 @@
 | heater | 电能 → 内能 |
 | thermistor（NTC only） | 温度升高 → 电阻**减小** |
 | LDR（light-dependent resistor） | 光照增强 → 电阻**减小** |
-| lamp | 电能 → 光/热；灯丝非欧姆 |
+| lamp | 电能 → 光/热 |
 | motor | 电能 → 动能 |
 | bell | 电能 → 声 |
 | ammeter | 测电流，**串联** |
@@ -203,6 +205,8 @@
 | transformer | 改变交流电压 |
 | fuse | 电流过大时熔断 |
 | relay | 电磁开关 |
+
+- **要会画、会读电路图**：包含上表列出的元件。
 
 #### 4.3.2 串联与并联（Core）（Series and Parallel Circuits）
 
@@ -344,7 +348,7 @@
 | 串联电阻 | `R = R₁ + R₂ + …` | Ω | Core |
 | 变压器电压比 | `V_p / V_s = N_p / N_s` | V、匝 | Core |
 
-> ⚠️ **符号提醒：** `E` = e.m.f.（`E = W/Q`）、电能（`E = IVt`）或电场强度（`E = F/Q`，不考）。
+> ⚠️ **符号提醒：** `E` 可能表示 e.m.f. 或电能；答题时在符号旁写清物理量名称。
 
 ### 3.1 公式怎么选（先看题目给了什么）
 
@@ -383,7 +387,7 @@
 |---|---|
 | Protons are transferred during friction | Only **electrons** are transferred |
 | Ammeter in parallel, voltmeter in series | Ammeter in series, voltmeter in parallel |
-| e.m.f. and p.d. are identical | Both are W/Q, but e.m.f. is for the source/circuit and p.d. for a component |
+| e.m.f. and p.d. are identical | Both are defined in terms of work per unit charge, but e.m.f. is for the source/circuit and p.d. for a component |
 | Voltage is the same across series components | Current is the same; p.d. is shared |
 | Parallel resistance is larger than each branch | It is **smaller** than either resistor |
 | Thermistor resistance increases with temperature | NTC: temperature ↑ → resistance ↓ |
@@ -397,7 +401,7 @@
 |---|---|
 | 摩擦起电是质子转移 | 只有**电子**转移 |
 | 电流表并联、电压表串联 | 电流表串联，电压表并联 |
-| e.m.f. 和 p.d. 完全一样 | 都是 W/Q，但 e.m.f. 对应电源/整个回路，p.d. 对应元件 |
+| e.m.f. 和 p.d. 完全一样 | 都用“每单位电荷做功”定义，但 e.m.f. 对应电源/整个回路，p.d. 对应元件 |
 | 串联电压处处相等 | 串联电流相等，电压按电阻分配 |
 | 并联总电阻大于支路 | 并联总电阻**小于任一支路** |
 | 热敏电阻温度升电阻升 | NTC：温度升 → 电阻降 |
@@ -419,7 +423,7 @@
 | **Permanent magnet** | steel; retains its magnetism |
 | **Magnetic field** | region in which a magnetic pole experiences a force |
 | **Magnetic field line** | imaginary line showing the direction and strength of a magnetic field |
-| **Electric charge** | positive or negative charge; measured in coulombs (C) |
+| **Electric charge** | positive or negative charge |
 | **Electric current** | rate of flow of charge |
 | **e.m.f.** | work done by a source per unit charge around a complete circuit |
 | **p.d.** | work done per unit charge through a component |
@@ -443,7 +447,7 @@
 | **Permanent magnet**（永久磁铁） | 钢制成，能长期保持磁性 |
 | **Magnetic field**（磁场） | 磁极受到磁力的区域 |
 | **Magnetic field line**（磁感线） | 表示磁场方向与强弱的假想线 |
-| **Electric charge**（电荷） | 正电荷或负电荷；单位库仑（C） |
+| **Electric charge**（电荷） | 正电荷或负电荷 |
 | **Electric current**（电流） | 电荷的流动率 |
 | **e.m.f.**（电动势） | 电源对单位电荷沿完整回路所做的功 |
 | **p.d.**（电势差） | 单位电荷通过元件时所做的功 |
@@ -466,7 +470,7 @@
 | # | Can you…（英文自测句） | 中文 |
 |---|---|---|
 | 1 | explain pole forces, induced magnetism, and the difference between soft iron and steel? | 磁极间作用、诱导磁性、软铁/钢的区别能说清？ |
-| 2 | state the direction of field lines, what their spacing means, and how to plot them? | 磁感线方向、疏密含义、如何用小磁针/铁屑描绘？ |
+| 2 | state the direction of field lines and how to plot them? | 磁感线方向、如何用小磁针/铁屑描绘？ |
 | 3 | explain charging by friction (electron transfer) and the electron model of conductors/insulators? | 摩擦起电的电子转移、导体/绝缘体的电子模型？ |
 | 4 | Do you know the correct meter connections (ammeter in series, voltmeter in parallel)? | 电流表串联、电压表并联的接法？ |
 | 5 | Can you define e.m.f. and p.d.? | e.m.f. 与 p.d. 的定义？ |

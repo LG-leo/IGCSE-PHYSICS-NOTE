@@ -138,8 +138,6 @@
   - **基因突变**；
   - **cancer**.
   - **癌症**。
-  - Fetuses and rapidly dividing cells are more sensitive.
-  - 胎儿和快速分裂的细胞更敏感。
 - Safe handling:
 - 安全操作：
   - store and transport in **shielded containers** (e.g. lead);

@@ -60,8 +60,8 @@
 - 会画、会解释**距离–时间图（d–t）**和**速度–时间图（v–t）**：
   - distance–time: horizontal line → at rest; straight line → constant speed; curve → accelerating/decelerating;
   - d–t 图：水平线 → 静止；直线 → 匀速；曲线 → 加速/减速；
-  - speed–time: horizontal line → constant speed; straight line → constant acceleration/deceleration; curve → changing acceleration.
-  - v–t 图：水平线 → 匀速；直线 → 匀加速/匀减速；曲线 → 变加速。
+  - speed–time: horizontal line → constant speed; straight line → speed changing steadily; curve → speed changing at a changing rate.
+  - v–t 图：水平线 → 匀速；直线 → 速率均匀变化；曲线 → 速率变化快慢在改变。
 - Calculate speed from the **gradient** of a straight section of a distance–time graph.
 - 从 d–t 图**直线的斜率**求速率。
 - Calculate distance from the **area under** a speed–time graph (for constant speed or constant acceleration).
@@ -128,6 +128,8 @@
 - **力矩原理**：支点两侧各有一个力时，顺时针力矩 = 逆时针力矩（可处理横梁平衡）。
 - **Equilibrium**: no resultant force and no resultant moment.
 - **平衡（equilibrium）**：没有合力，也没有合力矩。
+- **Everyday examples**: a spanner on a nut, a door handle, a see-saw.
+- **日常例子**：扳手拧螺母、门把手、跷跷板。
 
 #### 1.5.3 重心（Core）（Centre of Gravity）
 
@@ -248,7 +250,6 @@
 | Horizontal line on a distance–time graph = constant speed | Horizontal line = **at rest** |
 | Mass is smaller on the Moon | Mass is unchanged; **weight** is smaller |
 | 1 g/cm³ = 100 kg/m³ | 1 g/cm³ = **1000 kg/m³** |
-| Spring length is proportional to force | **Extension** is proportional to force |
 | Moment = force × distance from pivot to force | Force × **perpendicular** distance to the line of action |
 | Moments are Extended | Moments are **1.5.2 Core**; multi-force cases are Supplement |
 | Efficiency can reach 100% | Always less than 100% |
@@ -262,7 +263,6 @@
 | 距离-时间图水平线 = 匀速 | 水平线 = **静止** |
 | 月球上质量变小 | 质量不变，**重量**变小 |
 | 1 g/cm³ = 100 kg/m³ | = **1000 kg/m³** |
-| 弹簧长度与力成正比 | **伸长量**与力成正比 |
 | 力矩 = 力 × 支点到力的距离 | 力 × 到力作用线的**垂直距离** |
 | 力矩是 Extended | 力矩是 **1.5.2 Core**；多力平衡才是 Supplement |
 | 效率可以到 100% | 永远小于 100% |
@@ -278,11 +278,11 @@
 | **Speed** | distance travelled per unit time |
 | **Velocity** | speed in a given direction |
 | **Average speed** | total distance ÷ total time |
-| **Mass** | quantity of matter, kg, scalar |
-| **Weight** | gravitational force, N, vector |
+| **Mass** | quantity of matter, kg |
+| **Weight** | gravitational force, N |
 | **Gravitational field strength** | `g = W/m`, N/kg; equals free-fall acceleration |
 | **Density** | `ρ = m/V` |
-| **Resultant force** | vector sum of all forces |
+| **Resultant force** | single force that has the same effect as the original forces |
 | **Friction / drag** | force opposing relative motion |
 | **Moment** | `F × perpendicular distance`, N·m |
 | **Centre of gravity** | point through which weight acts |
@@ -295,11 +295,11 @@
 | **Speed**（速率） | 单位时间的距离 |
 | **Velocity**（速度） | 速率 + 方向 |
 | **Average speed**（平均速率） | 总距离 ÷ 总时间 |
-| **Mass**（质量） | 物质的多少，kg，标量 |
-| **Weight**（重量） | 重力，N，矢量 |
+| **Mass**（质量） | 物质的多少，kg |
+| **Weight**（重量） | 重力，N |
 | **Gravitational field strength**（重力场强度） | `g = W/m`，N/kg，等于自由落体加速度 |
 | **Density**（密度） | `ρ = m/V` |
-| **Resultant force**（合力） | 所有力的矢量和 |
+| **Resultant force**（合力） | 与原来几个力效果相同的单个力 |
 | **Friction / drag**（摩擦/阻力） | 阻碍相对运动的力 |
 | **Moment**（力矩） | `F × 垂直距离`，N·m |
 | **Centre of gravity**（重心） | 重力作用的点 |

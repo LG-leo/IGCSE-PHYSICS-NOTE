@@ -50,7 +50,7 @@
 - **Average speed**: `average speed = total distance travelled / total time taken`.
 - Sketch, plot and interpret **distance–time** and **speed–time** graphs:
   - distance–time: horizontal line → at rest; straight line → constant speed; curve → accelerating/decelerating;
-  - speed–time: horizontal line → constant speed; straight line → constant acceleration/deceleration; curve → changing acceleration.
+  - speed–time: horizontal line → constant speed; straight line → speed changing steadily; curve → speed changing at a changing rate.
 - Calculate speed from the **gradient** of a straight section of a distance–time graph.
 - Calculate distance from the **area under** a speed–time graph (for constant speed or constant acceleration).
 - The acceleration of free fall `g` near the Earth's surface is approximately constant, about **9.8 m/s²**.
@@ -91,6 +91,7 @@
 - The **moment** of a force is a measure of its turning effect; `moment = force × perpendicular distance from the pivot`.
 - **Principle of moments**: with one force on each side of the pivot, the sum of clockwise moments equals the sum of anticlockwise moments (e.g. a balanced beam).
 - **Equilibrium**: no resultant force and no resultant moment.
+- **Everyday examples**: a spanner on a nut, a door handle, a see-saw.
 
 #### 1.5.3 Centre of Gravity (Core)
 
@@ -170,7 +171,6 @@
 | Horizontal line on a distance–time graph = constant speed | Horizontal line = **at rest** |
 | Mass is smaller on the Moon | Mass is unchanged; **weight** is smaller |
 | 1 g/cm³ = 100 kg/m³ | 1 g/cm³ = **1000 kg/m³** |
-| Spring length is proportional to force | **Extension** is proportional to force |
 | Moment = force × distance from pivot to force | Force × **perpendicular** distance to the line of action |
 | Moments are Extended | Moments are **1.5.2 Core**; multi-force cases are Supplement |
 | Efficiency can reach 100% | Always less than 100% |
@@ -186,11 +186,11 @@
 | **Speed** | distance travelled per unit time |
 | **Velocity** | speed in a given direction |
 | **Average speed** | total distance ÷ total time |
-| **Mass** | quantity of matter, kg, scalar |
-| **Weight** | gravitational force, N, vector |
+| **Mass** | quantity of matter, kg |
+| **Weight** | gravitational force, N |
 | **Gravitational field strength** | `g = W/m`, N/kg; equals free-fall acceleration |
 | **Density** | `ρ = m/V` |
-| **Resultant force** | vector sum of all forces |
+| **Resultant force** | single force that has the same effect as the original forces |
 | **Friction / drag** | force opposing relative motion |
 | **Moment** | `F × perpendicular distance`, N·m |
 | **Centre of gravity** | point through which weight acts |

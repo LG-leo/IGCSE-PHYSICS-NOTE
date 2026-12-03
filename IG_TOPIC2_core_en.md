@@ -40,11 +40,11 @@
 
 #### 2.1.1 States of Matter (Core)
 
-| State | Arrangement | Separation | Motion | Intermolecular forces | Shape / volume |
-|-------|-------------|------------|--------|-----------------------|----------------|
-| Solid | regular | very small | **vibrate** about fixed positions | very strong | fixed shape, fixed volume |
-| Liquid | irregular | small | can slide; random motion within a limited range | weaker | fixed volume, no fixed shape |
-| Gas | random | very large | high-speed random motion, fills container | very weak (almost none) | no fixed shape or volume |
+| State | Arrangement | Separation | Motion | Shape / volume |
+|-------|-------------|------------|--------|----------------|
+| Solid | regular | very small | **vibrate** about fixed positions | fixed shape, fixed volume |
+| Liquid | irregular | small | can slide; random motion within a limited range | fixed volume, no fixed shape |
+| Gas | random | very large | high-speed random motion, fills container | no fixed shape or volume |
 
 - **Names of changes of state**: melting, freezing/solidification, boiling, evaporation, condensation.
 - The syllabus explicitly **does not require** direct solid ↔ gas changes (sublimation / deposition).
@@ -56,7 +56,6 @@
 - **Absolute zero**: −273 °C (0 K), the lowest possible temperature; particles have the **least kinetic energy**.
   - **Exam wording (official)**: `particles have the least kinetic energy` (2023/42 mark scheme, B1); the same question also awards a separate B1 for `lowest possible temperature`.
   - The 2023 examiner report notes that correct candidates often wrote `particles not moving / do not move`, and this **did not cost marks**; the safest wording is still the mark-scheme phrase.
-  - **Strict physics (beyond the 0625 syllabus – do not write this in answers)**: at 0 K particles are not "completely stopped"; there is **zero-point energy / zero-point vibration** (the quantum minimum energy, which cannot be removed). So "least kinetic energy" is correct, but do not write "particles have no energy at all" (zero-point energy and potential energy remain).
 - **Gas pressure** explained with particles: gas particles move randomly and **collide with the container walls**; each collision exerts a small force. Many collisions produce a total force, and pressure = force / area.
   - Temperature increases at constant volume → particles move faster → collisions are **more frequent and more forceful** → pressure increases.
   - Volume decreases at constant temperature → collisions are **more frequent** (speed unchanged) → pressure increases.
@@ -77,8 +76,6 @@
 #### 2.2.1 Thermal Expansion (Core)
 
 - **Core**: describe qualitatively the thermal expansion of solids, liquids and gases **at constant pressure**; describe everyday applications and consequences.
-- Mechanism: heating → particles vibrate with greater amplitude → average separation increases → volume increases.
-- Order: **gases expand most, liquids next, solids least** (Supplement requires a particle explanation).
 - Applications: **bimetallic strip** (two metals expand by different amounts → bends) used in thermostats; thermometers.
 - Consequences: **expansion gaps** in bridges, gaps in railway tracks, sagging power lines in summer.
 
@@ -103,7 +100,7 @@
 
 #### 2.3.2 Convection (Core)
 
-- Convection is an important method of thermal energy transfer in **liquids and gases**; at normal temperature and pressure it **cannot occur in solids** (under extreme temperature/pressure, solids can creep slowly – see the extension note in 2.3.1).
+- Convection is an important method of thermal energy transfer in **liquids and gases**; at normal temperature and pressure it **cannot occur in solids**.
 - Mechanism:
   1. The fluid is heated → particles gain kinetic energy → the fluid expands → **density decreases**.
   2. The less dense hot fluid **rises**.
@@ -119,16 +116,14 @@
 - Effect of surface colour and texture:
   - **Black, dull** surfaces: good absorbers and good emitters.
   - **White/light, shiny** surfaces: poor absorbers and poor emitters, good reflectors.
+- Experiments: compare good and bad emitters/absorbers of infrared radiation using black dull and white shiny surfaces.
+- The rate of emission depends on the object's **surface temperature** and **surface area**.
 
 #### 2.3.4 Consequences of Thermal Energy Transfer (Core)
 
 - Explain everyday applications and consequences, e.g.:
   - **Kitchen pans**: the base is metal (good conductor, transfers energy quickly to the food); the handle is plastic/wood (insulator, prevents burning).
   - **Heating a room with a radiator**: air is heated, rises, and cooler air sinks, forming a **convection current**.
-- **Vacuum flask** as a combined application:
-  - **Vacuum** between the double walls: prevents conduction and convection.
-  - **Silvered surfaces**: reflect infrared radiation, reducing radiation.
-  - **Stopper/lid**: reduces convection and evaporation.
 
 ---
 
@@ -152,13 +147,10 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 | At 0 K particles stop | Kinetic energy is **least**, not zero |
 | Brownian motion is molecular motion | It is the random motion of **microscopic particles**, providing **evidence** for molecular motion |
 | Compressing a gas makes particles faster | At constant temperature, only the **collision frequency** increases; speed is unchanged |
-| Thermal expansion means particles get bigger | The **average separation** increases |
-| Gases expand least | Gases expand **most**; solids least |
 | Temperature rises during a change of state | Temperature is **constant**; energy changes potential energy |
 | Evaporation only happens at the boiling point | It happens at **any temperature**, only at the **surface** |
 | Evaporative cooling = heat escapes | The **average kinetic energy** of the remaining particles decreases |
 | Metal feels cold because it is colder | Same temperature; metal **conducts** heat away from the hand quickly |
-| The vacuum in a flask blocks radiation | The vacuum blocks **conduction and convection**; silvered surfaces reduce radiation |
 | Convection can occur in solids | Only in **fluids**, driven by density differences |
 | Black surfaces only absorb | Black dull surfaces are good **absorbers and emitters** |
 
@@ -172,11 +164,11 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 | **Brownian motion** | random motion of microscopic particles caused by random collisions with surrounding molecules; evidence for the particle model |
 | **Absolute zero** | −273 °C (0 K); the lowest possible temperature, where particles have the least kinetic energy |
 | **Internal energy** | total kinetic + potential energy of all particles in an object |
-| **Thermal expansion** | increase in volume when heated, due to increased average separation of particles |
+| **Thermal expansion** | increase in volume when heated |
 | **Melting / boiling point** | at standard atmospheric pressure, 0 °C and 100 °C for water |
 | **Condensation / solidification** | gas → liquid / liquid → solid; particles lose energy and their arrangement changes |
 | **Evaporation** | escape of more energetic particles from the surface of a liquid at any temperature |
-| **Conduction** | transfer of thermal energy by particle vibrations; in metals also by free electrons |
+| **Conduction** | transfer of thermal energy through a material without the material itself moving |
 | **Convection** | transfer of thermal energy in fluids by bulk movement due to density differences |
 | **Radiation** | transfer of thermal energy by infrared radiation; does not need a medium |
 | **Infrared radiation** | the form of thermal radiation; emitted by all objects |
@@ -184,8 +176,6 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 | **Insulator** | material that conducts thermal energy very slowly, e.g. plastic, wood, air |
 | **Convection current** | circulation set up by hot fluid rising and cold fluid sinking |
 | **Bimetallic strip** | two different metals bonded together; bends when heated because they expand differently |
-| **Vacuum flask** | container that reduces conduction, convection and radiation using a vacuum, silvered surfaces and a stopper |
-| **Thermal equilibrium** | object absorbs and emits energy at equal rates, so its temperature is constant |
 
 ---
 
@@ -196,8 +186,7 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 3. Can you give the full explanation of Brownian motion (what moves, why, what it proves)?
 4. What is absolute zero in °C and K? What happens to the particles?
 5. Can you use `T(K) = θ + 273` and explain the interval relationship?
-6. Can you explain thermal expansion with particles and give three applications?
+6. Can you describe thermal expansion and give three applications?
 7. Why is temperature constant during melting/boiling? Why does evaporation cause cooling?
-8. What are the mechanisms, conditions and factors for conduction, convection and radiation?
-9. Can you explain what each part of a vacuum flask blocks?
-10. Can you analyse multiple transfer methods in a kitchen pan, a radiator, burning fuel and a car radiator?
+8. Can you describe conduction, convection and radiation, and state the factors that affect them?
+9. Can you analyse conduction, convection and radiation in a kitchen pan and in a radiator heating a room?

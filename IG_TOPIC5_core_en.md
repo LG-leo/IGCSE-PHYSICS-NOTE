@@ -97,7 +97,6 @@
   - **cell death**;
   - **mutations**;
   - **cancer**.
-  - Fetuses and rapidly dividing cells are more sensitive.
 - Safe handling:
   - store and transport in **shielded containers** (e.g. lead);
   - use **remote handling tools** (long tongs, manipulators);

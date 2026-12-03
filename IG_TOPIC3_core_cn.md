@@ -42,7 +42,7 @@
 - **波的特征**：
   - **wavefront**: a line joining points in phase;
   - **wavefront 波前**：振动相位相同的点连成的面/线；
-  - **wavelength λ**: distance between consecutive points in phase (crest to crest, compression to compression);
+  - **wavelength λ**: distance between consecutive points in phase (crest to crest);
   - **wavelength λ 波长**：相邻同相位点的距离（峰到峰、密到密）；
   - **frequency f**: number of complete waves passing a point per second (Hz);
   - **frequency f 频率**：每秒通过的完整波数，单位 Hz；
@@ -61,8 +61,8 @@
 
 ![横波与纵波对比](images/topic3_transverse_longitudinal.png)
 
-> Figure: in a transverse wave the vibration is perpendicular to the direction of propagation (crests and troughs); in a longitudinal wave the vibration is parallel to the direction of propagation (compressions and rarefactions). Both transfer energy without transferring matter.
-> 图：横波的振动方向垂直于传播方向（波峰/波谷）；纵波的振动方向平行于传播方向（密部/疏部）。两者都传递能量，但不迁移物质。
+> Figure: in a transverse wave the vibration is perpendicular to the direction of propagation (crests and troughs); in a longitudinal wave the vibration is parallel to the direction of propagation. Both transfer energy without transferring matter.
+> 图：横波的振动方向垂直于传播方向（波峰/波谷）；纵波的振动方向平行于传播方向。两者都传递能量，但不迁移物质。
 
 - **Waves can undergo**:
 - **波遇到边界/障碍物时**会发生：
@@ -85,8 +85,8 @@
 
 ![衍射示意图：窄缝与宽缝对比](images/topic3_diffraction.png)
 
-> Figure: diffraction is obvious when the gap width is about one wavelength; with a wide gap the waves travel almost in straight lines.
-> 图：窄缝（缝宽 ≈ 波长）衍射明显；宽缝（缝宽 远大于 波长）波基本沿直线传播。
+> Figure: diffraction at a gap; the wavefronts spread after passing through the gap.
+> 图：波通过窄缝后发生衍射，波前向两侧扩展。
 
 **Reflection vs refraction (do not mix) / 反射 vs 折射（别混）**
 
@@ -147,7 +147,7 @@
 - **全内反射（total internal reflection, TIR）**：
   - both conditions required: (1) light travels from a **denser** to a **less dense** medium; (2) the angle of incidence is **greater than the critical angle**.
   - 条件（缺一不可）：① 从**光密**介质射向**光疏**介质；② 入射角 **大于临界角**。
-  - Examples: optical fibres, prism periscopes, diamond sparkle.
+  - Examples: prism periscopes, diamond sparkle.
   - 例子：光纤、棱镜潜望镜、钻石闪耀。
 
 #### 3.2.3 薄透镜（Core）（Thin Lenses）
@@ -237,8 +237,8 @@
 
 - Sound is produced by **vibrating sources**.
 - 声音由**振动源**产生。
-- Sound waves are **longitudinal**: regions of **compression** and **rarefaction** travel through the medium.
-- 声波是**纵波**：介质中出现**压缩区与稀疏区**交替。
+- Sound waves are **longitudinal**: the particles vibrate parallel to the direction of travel.
+- 声波是**纵波**：介质粒子沿传播方向前后振动。
 - A **medium is needed**; sound cannot travel through a vacuum.
 - **需要介质**：固体、液体、气体都能传声，**真空不能传声**。
 - The speed of sound in air is approximately **330–350 m/s** (often taken as 340 m/s).
@@ -344,7 +344,6 @@
 | **Electromagnetic spectrum** | the full range from radio waves to gamma rays |
 | **Ultrasound** | sound with frequency above 20 kHz |
 | **Echo** | reflection of sound |
-| **Compression / rarefaction** | regions of high/low particle density in a longitudinal wave |
 
 | 关键词 | 定义 |
 |---|---|
@@ -372,7 +371,6 @@
 | **Electromagnetic spectrum**（电磁波谱） | 无线电波到 γ 射线的完整波段 |
 | **Ultrasound**（超声波） | 频率高于 20 kHz 的声波 |
 | **Echo**（回声） | 声波的反射 |
-| **Compression / rarefaction**（压缩区/稀疏区） | 纵波中粒子密集/稀疏的区域 |
 
 ---
 

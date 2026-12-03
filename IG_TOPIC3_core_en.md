@@ -37,7 +37,7 @@
 - **Wave motion** can be illustrated by vibrations in ropes and springs and by experiments using water waves.
 - **Features of a wave**:
   - **wavefront**: a line joining points in phase;
-  - **wavelength λ**: distance between consecutive points in phase (crest to crest, compression to compression);
+  - **wavelength λ**: distance between consecutive points in phase (crest to crest);
   - **frequency f**: number of complete waves passing a point per second (Hz);
   - **crest / trough**;
   - **amplitude A**: maximum displacement from equilibrium;
@@ -48,7 +48,7 @@
 
 ![Transverse vs longitudinal waves](images/topic3_transverse_longitudinal.png)
 
-> Figure: in a transverse wave the vibration is perpendicular to the direction of propagation (crests and troughs); in a longitudinal wave the vibration is parallel to the direction of propagation (compressions and rarefactions). Both transfer energy without transferring matter.
+> Figure: in a transverse wave the vibration is perpendicular to the direction of propagation (crests and troughs); in a longitudinal wave the vibration is parallel to the direction of propagation. Both transfer energy without transferring matter.
 
 - **Waves can undergo**:
   - **reflection** at a plane surface (angle of incidence = angle of reflection);
@@ -62,7 +62,7 @@
 
 ![Diffraction diagram: narrow gap vs wide gap](images/topic3_diffraction.png)
 
-> Figure: diffraction is obvious when the gap width is about one wavelength; with a wide gap the waves travel almost in straight lines.
+> Figure: diffraction at a gap; the wavefronts spread after passing through the gap.
 
 **Reflection vs refraction (do not mix)**
 
@@ -98,7 +98,7 @@
 - **Critical angle**: the angle of incidence in the denser medium for which the angle of refraction is 90°.
 - **Total internal reflection (TIR)**:
   - both conditions required: (1) light travels from a **denser** to a **less dense** medium; (2) the angle of incidence is **greater than the critical angle**.
-  - Examples: optical fibres, prism periscopes, diamond sparkle.
+  - Examples: prism periscopes, diamond sparkle.
 
 #### 3.2.3 Thin Lenses (Core)
 
@@ -149,7 +149,7 @@
 ### 3.4 Sound
 
 - Sound is produced by **vibrating sources**.
-- Sound waves are **longitudinal**: regions of **compression** and **rarefaction** travel through the medium.
+- Sound waves are **longitudinal**: the particles vibrate parallel to the direction of travel.
 - A **medium is needed**; sound cannot travel through a vacuum.
 - The speed of sound in air is approximately **330–350 m/s** (often taken as 340 m/s).
 - **Measuring the speed of sound in air**: measure a known distance s and the time t taken, then `v = s / t` (e.g. two observers far apart: one fires a starting pistol, the other starts a stopwatch on seeing the flash and stops on hearing the sound; or use an echo method).
@@ -222,7 +222,6 @@
 | **Electromagnetic spectrum** | the full range from radio waves to gamma rays |
 | **Ultrasound** | sound with frequency above 20 kHz |
 | **Echo** | reflection of sound |
-| **Compression / rarefaction** | regions of high/low particle density in a longitudinal wave |
 
 ---
 

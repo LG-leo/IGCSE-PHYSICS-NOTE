@@ -59,7 +59,7 @@
 
 ### 4.2 Electrical Quantities
 
-- 4.2 answers five questions about charge: **how much** (Q), **how fast it flows** (I), **how much energy each coulomb carries or gives up** (e.m.f. and p.d.), **how hard the flow is** (R), and **how fast energy is transferred** (P).
+- 4.2 answers five questions about charge: **how much** (Q), **how fast it flows** (I), **how much energy each unit charge carries or gives up** (e.m.f. and p.d.), **how hard the flow is** (R), and **how fast energy is transferred** (P).
 
 #### 4.2.1 Electric Charge (Core)
 
@@ -80,7 +80,6 @@
 - **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges.
 - **Conduction in metals**: due to the movement of **free electrons**.
 - **Direct current (d.c.)**: current flows in one direction; **alternating current (a.c.)**: current repeatedly reverses direction.
-- Current is a **scalar**: it has a direction along the wire, but at a junction the values simply add.
 
 ![a.c.: the current reverses every half cycle](images/topic4_ac_current.png)
 
@@ -127,7 +126,7 @@
 | heater | electrical energy → internal energy |
 | thermistor (NTC only) | resistance **decreases** as temperature increases |
 | LDR (light-dependent resistor) | resistance **decreases** as light intensity increases |
-| lamp | electrical energy → light/heat; filament is non-ohmic |
+| lamp | electrical energy → light/heat |
 | motor | electrical energy → kinetic energy |
 | bell | electrical energy → sound |
 | ammeter | measures current; connected **in series** |
@@ -136,6 +135,8 @@
 | transformer | changes an alternating voltage |
 | fuse | melts when current is too large |
 | relay | electromagnetic switch |
+
+- **Draw and interpret circuit diagrams** containing the components listed above.
 
 #### 4.3.2 Series and Parallel Circuits (Core)
 
@@ -223,7 +224,7 @@
 | Resistors in series | `R = R₁ + R₂ + …` | Ω | Core |
 | Transformer voltage ratio | `V_p / V_s = N_p / N_s` | V, turns | Core |
 
-> ⚠️ **Symbol alert:** `E` = e.m.f. (`E = W/Q`), electrical energy (`E = IVt`) or electric field strength (`E = F/Q`, not examined).
+> ⚠️ **Symbol alert:** `E` can mean e.m.f. or electrical energy; write the quantity name next to the symbol.
 
 ### 3.1 Choosing the right equation
 
@@ -258,7 +259,7 @@
 |---|---|
 | Protons are transferred during friction | Only **electrons** are transferred |
 | Ammeter in parallel, voltmeter in series | Ammeter in series, voltmeter in parallel |
-| e.m.f. and p.d. are identical | Both are W/Q, but e.m.f. is for the source/circuit and p.d. for a component |
+| e.m.f. and p.d. are identical | Both are defined in terms of work per unit charge, but e.m.f. is for the source/circuit and p.d. for a component |
 | Voltage is the same across series components | Current is the same; p.d. is shared |
 | Parallel resistance is larger than each branch | It is **smaller** than either resistor |
 | Thermistor resistance increases with temperature | NTC: temperature ↑ → resistance ↓ |
@@ -280,7 +281,7 @@
 | **Permanent magnet** | steel; retains its magnetism |
 | **Magnetic field** | region in which a magnetic pole experiences a force |
 | **Magnetic field line** | imaginary line showing the direction and strength of a magnetic field |
-| **Electric charge** | positive or negative charge; measured in coulombs (C) |
+| **Electric charge** | positive or negative charge |
 | **Electric current** | rate of flow of charge |
 | **e.m.f.** | work done by a source per unit charge around a complete circuit |
 | **p.d.** | work done per unit charge through a component |
@@ -301,7 +302,7 @@
 ## Part 6: Final Self-check
 
 1. Can you explain pole forces, induced magnetism, and the difference between soft iron and steel?
-2. Do you know the direction of field lines, what their spacing means, and how to plot them?
+2. Do you know the direction of field lines and how to plot them?
 3. Can you explain charging by friction (electron transfer) and the electron model of conductors/insulators?
 4. Do you know the correct meter connections (ammeter in series, voltmeter in parallel)?
 5. Can you define e.m.f. and p.d.?
