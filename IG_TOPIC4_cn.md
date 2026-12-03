@@ -466,8 +466,8 @@ Sources:
   - **灯丝（filament lamp）**：曲线；电流增大、温度升高 → 电阻增大 → 曲线变平；
   - **diode**: negligible current in reverse; in forward direction it conducts only after a certain voltage.
   - **二极管（diode）**：正向电压超过一定值才明显导通；反向几乎不导电。
-- For understanding only (not examined numerically): for a uniform wire, doubling the length doubles the resistance and doubling the cross-sectional area halves it (`R ∝ L`, `R ∝ 1/A`, `R = ρL/A`). 0625 asks only for the qualitative direction above.
-- 仅供理解（不考数值）：均匀导线长度加倍 → 电阻加倍；横截面积加倍 → 电阻减半（`R ∝ L`、`R ∝ 1/A`、`R = ρL/A`）。0625 只要求上面的定性关系。
+- **Quantitative relationships (Supplement item 5)**: for a uniform metallic conductor, `R ∝ L` and `R ∝ 1/A` — you must be able to **calculate**: double the length → double the resistance; double the cross-sectional area → half the resistance.
+- **定量关系（考纲 Supplement 第 5 条）**：均匀金属导体 `R ∝ L`、`R ∝ 1/A` —— 要能**计算**：长度加倍 → 电阻加倍；横截面积加倍 → 电阻减半。
 
 > 🚀 **第一遍请跳过这里。** IGCSE 只需要记住上面列出的考纲内容。想深入理解，见文末 **附录 A.5**。
 

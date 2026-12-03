@@ -337,7 +337,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
   - **fixed resistor**: a straight line through the origin (constant resistance);
   - **filament lamp**: a curve; as current and temperature increase, resistance increases and the curve flattens;
   - **diode**: negligible current in reverse; in forward direction it conducts only after a certain voltage.
-- For understanding only (not examined numerically): for a uniform wire, doubling the length doubles the resistance and doubling the cross-sectional area halves it (`R ∝ L`, `R ∝ 1/A`, and `R = ρL/A`). 0625 asks only for the qualitative direction given above.
+- **Quantitative relationships (Supplement item 5)**: for a uniform metallic conductor, `R ∝ L` and `R ∝ 1/A` — you must be able to **calculate**: double the length → double the resistance; double the cross-sectional area → half the resistance.
 
 > 🚀 **Skip this on the first pass.** IGCSE only needs the syllabus points above; for the deeper picture see **Appendix A.5**.
 
