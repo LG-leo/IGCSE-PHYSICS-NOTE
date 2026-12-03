@@ -781,7 +781,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 ---
 
-### Example 6 | 4.2.4 Resistance and I–V graph (Core + Supplement) [6 marks]
+### Example 6 | 4.2.4 Resistance and I–V graph (Core + Supplement) [9 marks]
 
 **Question:** A student obtains these readings for a fixed resistor.
 
@@ -792,11 +792,13 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 (a) Calculate the resistance of the resistor. [2]
 (b) Describe the shape of the I–V graph for this resistor. [2]
 (c) The resistor is replaced by a filament lamp. Explain why the I–V graph for the lamp is curved. [2]
+(d) A uniform wire of resistance 8.0 Ω is folded in half, and the two halves are connected in parallel. Calculate the resistance of the folded wire. [3, Supplement]
 
 **Model answer:**
 (a) `R = V/I = 1.0/0.20 = 5.0 Ω` (using any pair gives 5.0 Ω).
 (b) A **straight line through the origin**; the resistance is constant, so the resistor is **ohmic**.
 (c) As the current increases, the filament’s **temperature increases**, so its **resistance increases**. Therefore `V/I` is not constant and the graph curves.
+(d) Folding halves the length, so each half has `R = 8.0/2 = 4.0 Ω` (`R ∝ L`). The two halves in parallel: `1/R = 1/4.0 + 1/4.0 = 1/2`, so `R = 2.0 Ω`. (Equivalent route: folding doubles the cross-sectional area, so `R ∝ 1/A` gives the same answer.)
 
 **Mark scheme:**
 
@@ -808,6 +810,9 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 | B1 | constant resistance / ohmic conductor |
 | B1 | current increases → filament temperature increases |
 | B1 | resistance increases → graph is not straight / V/I not constant |
+| M1 | uses `R ∝ L` to get `4.0 Ω` for each half |
+| M1 | combines the two halves in parallel, or uses `R ∝ 1/A` |
+| A1 | `2.0 Ω` (unit required) |
 
 **IGCSE trap:** Ohm’s law applies only to a metallic conductor at **constant temperature**. A hot filament is **non-ohmic**.
 
@@ -1102,8 +1107,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | Electric current | `I = Q / t` | A, C, s | Supplement |
 | e.m.f. | `E = W / Q` | V, J, C | Supplement |
 | p.d. | `V = W / Q` | V, J, C | Supplement |
-| Resistance definition | `R = V / I` | Ω, V, A | Core |
-| Ohm's law (same equation as `R = V/I`) | `V = I R` | V, A, Ω | Core identity; valid for a metallic conductor at constant temperature |
+| Resistance definition | `R = V / I` | Ω, V, A | Core; rearranged as `V = IR` (valid for a metallic conductor at constant temperature) |
 | Electrical power | `P = I V` | W, A, V | Core |
 | Electrical energy | `E = I V t` | J, A, V, s | Core |
 | Energy from power | `E = P t` | J, W, s | Core |
@@ -1394,19 +1398,19 @@ E = P t
 
 | Situation | Why only one field shows |
 |---|---|
-| **Current-carrying wire** | Charges moving → E + B should appear; the + and − charges cancel their E fields, the same-direction B fields add up → **net B only**. |
-| **Permanent magnet** | Electrons moving → E + B; neutral atoms cancel E, aligned order adds B → **B only**. |
-| **Electromagnetic wave** | Moving charges radiate E + B; once launched the disturbance travels on its own through empty space. |
-| **Changing E → B** | A changing E acts like moving charge → a magnetic field appears. |
-| **Changing B → E** | E and B are bound: when B changes, an induced E must appear. |
-| **Moving magnet** | The magnet's field moves with it; a conductor in that moving field sees a changing B → induced E. |
+| **Current-carrying wire** | Charges moving → E + B expected. The wire is neutral, so **outside** the E fields cancel and the same-direction B fields add → net B only. **Inside** the wire an E field along it still drives the current (`E = V/L`). |
+| **Permanent magnet** | Electron **spin** (plus some orbital motion) gives each atom a magnetic moment; **domains** align through exchange interaction → macroscopic B. Neutral atoms → no net E outside. |
+| **Electromagnetic wave** | Only **accelerating/oscillating** charges radiate E + B. Once produced, E and B sustain each other and travel through vacuum at `c` — **no medium needed**. |
+| **Changing E → B** | A changing E acts like a current (**displacement current**), so it produces B even where no charge is moving. |
+| **Changing B → E** | A changing B **induces** an E field around it (Faraday). A new E appears; the existing E does not merely "change". |
+| **Moving magnet** | Moving the magnet makes B at each point change with time (changing flux) → induced E in the conductor → current only if the circuit is closed. Only **relative motion** matters. |
 
 | Core rule | Statement |
 |---|---|
 | **Stationary charge → E** | A charge at rest produces an electric field only. |
 | **Moving charge → E + B** | A charge in motion (a current) produces both. |
-| **Binding rule** | A changing B is always accompanied by an induced E. |
-| **Perpendicular and coupled** | E and B are perpendicular; a change in one excites the other. |
+| **Faraday: changing B → induced E** | A changing B induces an E field around it. |
+| **In an EM wave: E ⊥ B ⊥ direction of travel** | This is a property of electromagnetic waves, not a rule for every field. |
 
 **① Why moving charge creates a magnetic field**
 
@@ -1439,7 +1443,7 @@ E = P t
 **⑤ A changing magnetic field creates an electric field**
 
 - Faraday: a changing B induces an **e.m.f.**, i.e. an induced E field that can drive a current in a conductor (4.5.1).
-- **Package rule**: E and B are bound together. If B changes in a region, an E field must appear around it; the induced effect always **opposes** the change (Lenz's law, 4.5.1).
+- **Faraday's law** (qualitative): if B changes in a region, an induced E field appears around it; the induced effect always **opposes** the change (Lenz's law, 4.5.1).
 - This is the principle of the generator, transformer, induction cooker and wireless charging (extension).
 
 **⑥ Why a moving magnet induces a current**

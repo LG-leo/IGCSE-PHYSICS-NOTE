@@ -1140,7 +1140,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 ---
 
-### 例题 6｜4.2.4 电阻与 I–V 图像（Core + Supplement）[6 marks]
+### 例题 6｜4.2.4 电阻与 I–V 图像（Core + Supplement）[9 marks]
 
 **题目 / Question：** A student obtains these readings for a fixed resistor.
 
@@ -1151,15 +1151,17 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 (a) Calculate the resistance of the resistor. [2]
 (b) Describe the shape of the I–V graph for this resistor. [2]
 (c) The resistor is replaced by a filament lamp. Explain why the I–V graph for the lamp is curved. [2]
+(d) A uniform wire of resistance 8.0 Ω is folded in half, and the two halves are connected in parallel. Calculate the resistance of the folded wire. [3, Supplement]
 
 **中文对照 / Chinese：**
-- 题意：由 I–V 数据求电阻；描述电阻的 I–V 图形；解释灯丝 I–V 曲线为什么弯曲。
-- 答案要点：R = V/I = 5.0 Ω；固定电阻的 I–V 图为过原点直线，体现欧姆行为；灯丝温度升高使电阻增大，所以曲线弯曲。
+- 题意：由 I–V 数据求电阻；描述电阻的 I–V 图形；解释灯丝 I–V 曲线为什么弯曲；(d) 用 `R ∝ L` 与 `R ∝ 1/A` 求对折后的电阻。
+- 答案要点：R = V/I = 5.0 Ω；固定电阻的 I–V 图为过原点直线，体现欧姆行为；灯丝温度升高使电阻增大，所以曲线弯曲；(d) 长度减半 → 每半 4.0 Ω，两段并联 → 2.0 Ω。
 
 **参考答案 / Model answer：**
 (a) `R = V/I = 1.0/0.20 = 5.0 Ω` (using any pair gives 5.0 Ω).
 (b) A **straight line through the origin**; the resistance is constant, so the resistor is **ohmic**.
 (c) As the current increases, the filament’s **temperature increases**, so its **resistance increases**. Therefore `V/I` is not constant and the graph curves.
+(d) Folding halves the length, so each half has `R = 8.0/2 = 4.0 Ω` (`R ∝ L`). The two halves in parallel: `1/R = 1/4.0 + 1/4.0 = 1/2`, so `R = 2.0 Ω`. (Equivalent route: folding doubles the cross-sectional area, and `R ∝ 1/A`.)
 
 **Mark scheme / 评分标准：**
 
@@ -1171,6 +1173,9 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 | B1 | constant resistance / ohmic conductor |
 | B1 | current increases → filament temperature increases |
 | B1 | resistance increases → graph is not straight / V/I not constant |
+| M1 | uses `R ∝ L` to get `4.0 Ω` for each half |
+| M1 | combines the two halves in parallel, or uses `R ∝ 1/A` |
+| A1 | `2.0 Ω` (unit required) |
 
 **IGCSE 易错提醒 / Trap：** 欧姆定律只适用于**温度不变**的金属导体。灯丝发热后电阻变大，是**非欧姆**元件。
 
@@ -1532,8 +1537,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | Electric current | `I = Q / t` | A, C, s | Supplement |
 | e.m.f. | `E = W / Q` | V, J, C | Supplement |
 | p.d. | `V = W / Q` | V, J, C | Supplement |
-| Resistance definition | `R = V / I` | Ω, V, A | Core |
-| Ohm's law | `V = I R` | V, A, Ω | Supplement (constant temperature) |
+| Resistance definition | `R = V / I` | Ω, V, A | Core; rearranged as `V = IR` (valid for a metallic conductor at constant temperature) |
 | Electrical power | `P = I V` | W, A, V | Core |
 | Electrical energy | `E = I V t` | J, A, V, s | Core |
 | Energy from power | `E = P t` | J, W, s | Core |
@@ -1552,8 +1556,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | 电流 | `I = Q / t` | A、C、s | Supplement |
 | e.m.f. | `E = W / Q` | V、J、C | Supplement |
 | p.d. | `V = W / Q` | V、J、C | Supplement |
-| 电阻定义 | `R = V / I` | Ω、V、A | Core |
-| 欧姆定律（`R = V/I` 的移项） | `V = I R` | V、A、Ω | Core 恒等式；只对**恒温**金属导体成立 |
+| 电阻定义 | `R = V / I` | Ω、V、A | Core；移项即 `V = IR`（仅对**恒温**金属导体成立） |
 | 电功率 | `P = I V` | W、A、V | Core |
 | 电能 | `E = I V t` | J、A、V、s | Core |
 | 由功率算电能 | `E = P t` | J、W、s | Core |
@@ -1935,19 +1938,19 @@ E = P t
 
 | 情况 (Situation) | 一句话解释 (One-line explanation) |
 |---|---|
-| **通电导线**<br>(Current-carrying wire) | 电荷在动 → 该有 E+B；正负抵消掉 E，同向叠加留下 B → 只剩磁场<br>*Charges moving → should give E+B; +/− cancel out E, same-direction B adds up → magnetic field only* |
-| **永久磁铁**<br>(Permanent magnet) | 电子在动 → E+B；原子中性抵消 E，整齐排列叠加 B → 只剩磁场<br>*Electrons moving → E+B; neutral atoms cancel E, aligned order adds B → magnetic field only* |
-| **电磁波**<br>(Electromagnetic wave) | 运动电荷甩出 E+B，甩出去后自己就能赶路（像甩绳子）→ 空处也有 E+B<br>*Moving charges fling out E+B; once flung, they travel alone (like a flicked rope) → E+B exists in empty space* |
-| **变化的 E → B**<br>(Changing E → B) | 电场在变 ≈ 电荷在动的效果 → 按规则 2，生出磁场<br>*Changing E ≈ effect of moving charges → by Rule 2, a magnetic field is produced* |
-| **变化的 B → E**<br>(Changing B → E) | 打包规则：B 一变，E 必须跟着出现 → 感应电场<br>*Package rule: when B changes, E must appear → induced electric field* |
-| **运动磁铁**<br>(Moving magnet) | 磁铁动 = 内部动电子换位置 → B 地盘移动 → E 打包跟着到 → 感应电场<br>*Magnet moves = inner moving electrons shift → B's territory moves → E arrives as a package → induced E* |
+| **通电导线**<br>(Current-carrying wire) | 电荷在动 → 该有 E+B。导线整体**中性**，所以**外部**的 E 相互抵消、同向的 B 叠加 → 外部只剩磁场；但**导线内部**始终有沿导线的 E 场在推电子（`E = V/L`）。<br>*Charges moving → E + B expected. The wire is neutral, so **outside** the E fields cancel and the same-direction B fields add → net B only. **Inside** the wire an E field along it still drives the current (`E = V/L`).* |
+| **永久磁铁**<br>(Permanent magnet) | 电子的**自旋**（加少量轨道运动）提供原子磁矩；**磁畴**在交换作用下取向一致 → 宏观 B。原子整体电中性 → 外部无净 E。<br>*Electron **spin** (plus some orbital motion) gives each atom a magnetic moment; **domains** align through exchange interaction → macroscopic B. Neutral atoms → no net E outside.* |
+| **电磁波**<br>(Electromagnetic wave) | 只有**加速/振荡**的电荷才辐射 E+B。波一旦产生，E 与 B 互相激发，在真空中以 `c` 传播，**不需要介质**。<br>*Only **accelerating/oscillating** charges radiate E + B. Once produced, E and B sustain each other and travel through vacuum at `c` — **no medium needed**.* |
+| **变化的 E → B**<br>(Changing E → B) | 变化的 E 等效于一股电流（**位移电流**），因此在没有电荷运动的地方也能产生 B。<br>*A changing E acts like a current (**displacement current**), so it produces B even where no charge is moving.* |
+| **变化的 B → E**<br>(Changing B → E) | 变化的 B 在周围**感应出**一个 E 场（法拉第）。注意是"产生新的 E"，不是"让已有的 E 变化"。<br>*A changing B **induces** an E field around it (Faraday). A new E appears — the existing E does not merely change.* |
+| **运动磁铁**<br>(Moving magnet) | 磁铁移动 → 它周围空间各点的 B 随时间变化（磁通变化）→ 导体中感应 E → 闭合回路才有电流。**相对运动**才重要。<br>*Moving the magnet makes B at each point change with time (changing flux) → induced E in the conductor → current only if the circuit is closed. Only **relative motion** matters.* |
 
 | 核心规则 (Core rule) | 中文 | English |
 |---|---|---|
 | **静止电荷 → 电场** | 静止电荷只产生电场 | Stationary charge → electric field only |
 | **运动电荷 → 电场 + 磁场** | 运动电荷（电流）同时产生电场和磁场 | Moving charge → electric field + magnetic field |
-| **打包规则：B 变，E 必须跟着变** | 变化的磁场一定伴随感应电场 | When B changes, E must change too |
-| **方向互相垂直，变化互相绑定** | E、B 方向互相垂直，变化互相激发 | Directions are perpendicular; changes are bound together |
+| **法拉第：B 变 → 感应 E** | 变化的磁场在周围**感应出**电场 | A changing B **induces** an E field around it |
+| **只有在电磁波中 E ⊥ B ⊥ 传播方向** | 这是**电磁波**的特征，不是所有场的普遍规律 | In an **EM wave**, E ⊥ B ⊥ direction of travel — not a rule for every field |
 
 **① 为什么"电荷在动"会出现磁场 / Why moving charge creates a magnetic field**
 - A current **is** moving charge. Oersted (1820) found that a compass needle deflects near a current-carrying wire — current creates a magnetic field (4.5.3).
@@ -1992,8 +1995,8 @@ E = P t
 **⑤ 变化的磁场产生电场（电磁感应）/ A changing magnetic field creates an electric field**
 - Faraday: a changing B induces an **e.m.f.**, i.e. an induced E field that can drive a current in a conductor (4.5.1).
 - 法拉第：变化的 B 感应出 **e.m.f.**，即感应电场，可在导体中驱动电流（4.5.1）。
-- **Package rule**: E and B are bound together. If B changes in a region, an E field must appear around it; the induced effect always **opposes** the change (Lenz's law, 4.5.1).
-- **打包规则**：E 与 B 绑定。某区域 B 变化，周围必出现 E；感应效果总是**阻碍**这个变化（楞次定律，4.5.1）。
+- **Faraday's law** (qualitative): if B changes in a region, an induced E field appears around it; the induced effect always **opposes** the change (Lenz's law, 4.5.1).
+- **法拉第定律**（定性）：某区域 B 变化，周围就出现感应 E；感应效果总是**阻碍**这个变化（楞次定律，4.5.1）。
 - This is the principle of the generator, transformer, induction cooker and wireless charging (extension).
 - 这是发电机、变压器、电磁炉、无线充电的原理（扩展）。
 
