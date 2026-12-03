@@ -40,6 +40,7 @@
 ## Part 2: 考点整理（Knowledge Points）
 
 ### 4.1 简单磁现象（Simple Phenomena of Magnetism）
+
 - Magnetic poles: **north (N)** and **south (S)**; **like poles repel, unlike poles attract**.
 - 磁极：**N 极（north pole）** 与 **S 极（south pole）**；**同名磁极相斥，异名磁极相吸**（repulsion / attraction）。
 - Magnets attract **magnetic materials** (iron, steel, nickel, cobalt); they do not attract non-magnetic materials such as copper, aluminium, plastic, glass and wood.
@@ -68,6 +69,7 @@
   - 电磁铁：起重机、继电器、电动机、发电机、扬声器线圈。
 
 ### 4.2 电学量（Electrical Quantities）
+
 - 4.2 answers five questions about charge: **how much** (Q), **how fast it flows** (I), **how much energy each coulomb carries or gives up** (e.m.f. and p.d.), **how hard the flow is** (R), and **how fast energy is transferred** (P).
 - 4.2 围绕电荷回答五个问题：**有多少电荷**（Q）、**流得多快**（I）、**每库仑携带或交出多少能量**（e.m.f. 与 p.d.）、**流动有多难**（R）、**能量转移多快**（P）。
 - All the equations come from the definitions: `I = Q/t`, `V = W/Q`, `R = V/I`, `P = IV`, `E = IVt`.
@@ -75,7 +77,8 @@
 - ⚠️ The **底层原理（Underlying principles）** blocks go beyond the syllabus and are for understanding only; in the exam, write the syllabus statements. Numbers marked "不要求记忆 / not required" will not be examined.
 - ⚠️ 标有**底层原理（Underlying principles）**的段落超出考纲，仅供理解；考试写考纲表述即可。标注"不要求记忆"的数值不会考。
 
-#### 4.2.1 电荷与电场（Core）（Electric Charge and Electric Fields）
+#### 4.2.1 电荷（Core）（Electric Charge）
+
 - Two types of charge: **positive** and **negative**.
 - 两种电荷：**正电荷（positive）** 与 **负电荷（negative）**。
 - **Like charges repel, unlike charges attract**.
@@ -100,6 +103,7 @@
   - 绝缘体（塑料、玻璃、干木头）：电子被束缚，电荷不易移动。
 
 #### 4.2.2 电流（Core）（Electric Current）
+
 - Electric current is the **rate of flow of charge**.
 - 电流是**电荷的流动率**。
 - **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges.
@@ -115,6 +119,7 @@
 > 图：a.c. 的电流方向每半个周期反转一次；红色/蓝色分别表示两个相反的电流方向。
 
 #### 4.2.3 电动势与电势差（Core）（Electromotive Force and Potential Difference）
+
 - **e.m.f.**: the electrical work done by a source in moving **unit charge** around a **complete circuit**; measured in **volts (V)**.
 - **电动势（e.m.f.）**：电源把**单位电荷**沿**完整回路**移动所做的电功；单位**伏特（V）**。
 - **p.d.**: the work done by **unit charge** as it passes through a **component**; measured in **volts (V)**.
@@ -123,6 +128,7 @@
 - **电压表（voltmeter）**：**并联**接在被测元件/电源两端；模拟/数字电压表有不同量程。
 
 #### 4.2.4 电阻（Core）（Resistance）
+
 - `R = V / I`, unit **ohm (Ω)**.
 - 电阻定义式：`R = V / I`，单位**欧姆（Ω）**。
 - **Experiment to determine resistance**:
@@ -141,6 +147,7 @@
   - **横截面积越大**，电阻越小。
 
 #### 4.2.5 电能与电功率（Core）（Electrical Energy and Electrical Power）
+
 - Circuits transfer energy from a source (cell or mains supply) to components and then to the surroundings.
 - 电路把电能从电源（电池/市电）传给元件，再转化为其他形式散失到环境。
 - Power: `P = I V`, unit **watt (W)**.
@@ -152,11 +159,12 @@
 - Cost: `cost = energy used in kWh × price per kWh`.
 - 电费：`费用 = 能耗(kWh) × 单价`。
 
-> 🚀 **第一遍请跳过这里。** IGCSE 只需要记住上面列出的考纲内容。想深入理解，见文末 **附录 A.6**。
-
 ### 4.3 电路（Electric Circuits）
+
 #### 4.3.1 电路图与元件（Core）（Circuit Diagrams and Circuit Components）
+
 **Core: recognise the symbols and know how the components behave / Core：需要认识符号并知道其在电路中的行为**
+
 | Component | Behaviour |
 |---|---|
 | cell / battery / power supply / generator | source of e.m.f. |
@@ -198,6 +206,7 @@
 | relay | 电磁开关 |
 
 #### 4.3.2 串联与并联（Core）（Series and Parallel Circuits）
+
 - In a series circuit the **current is the same at every point**.
 - 串联电路：**电流处处相同**。
 - Construct and use series and parallel circuits.
@@ -214,10 +223,12 @@
 - **灯泡并联的优点**：每个灯泡都有完整电压；一个坏了其他仍工作；可独立开关。
 
 #### 4.3.3 元件的作用与分压器（Core）（Action and Use of Circuit Components）
+
 - For a constant current, the p.d. across a conductor increases as its resistance increases (`V = IR`).
 - 对**恒定电流**，导体两端 p.d. 随电阻增大而增大（`V = IR`）。
 
 ### 4.4 用电安全（Core）（Electrical Safety）
+
 - **Hazards**:
 - **危险来源**：
   - damaged insulation;
@@ -252,7 +263,9 @@
 - 双重绝缘电器即使**没有地线**，保险丝仍能保护电路和电缆。
 
 ### 4.5 电磁效应（Electromagnetic Effects）
+
 #### 4.5.1 电磁感应（Core）（Electromagnetic Induction）
+
 - An e.m.f. is induced in a conductor when it **moves across a magnetic field** (cuts field lines) or when the **magnetic field linking it changes**.
 - **导体切割磁感线**，或**穿过导体的磁场发生变化**时，导体中会产生**感应 e.m.f.**。
 - Experiment: moving a magnet into or out of a coil causes a galvanometer to deflect.
@@ -261,6 +274,7 @@
 - **影响感应 e.m.f. 大小的因素**：运动速度、磁场强弱、线圈匝数（切割方式/角度也有影响）。
 
 #### 4.5.3 电流的磁效应（Core）（Magnetic Effect of a Current）
+
 - **Straight wire**: the field lines are **concentric circles**; direction given by the **right-hand grip rule** (thumb = current, fingers = field).
 - **直导线**：周围磁感线是**同心圆**；方向用**右手螺旋定则**（拇指指电流，四指指磁场）。
 - **Solenoid**: the field outside is like that of a bar magnet; inside it is strong and fairly uniform; polarity found with the right-hand grip rule (fingers = current, thumb = N pole).
@@ -275,18 +289,21 @@
   - 扬声器：通电线圈在永磁体磁场中受力，带动纸盆振动发声。
 
 #### 4.5.4 磁场对通电导体的力（Core）（Force on a Current-Carrying Conductor）
+
 - A current-carrying conductor in a magnetic field experiences a **force** (motor effect).
 - 通电导体在磁场中会受到**力**（motor effect）。
 - Experiment: a wire between magnet poles moves when current flows; reversing either the current or the field reverses the force.
 - 实验：导体夹在两磁极之间，通电后运动；**改变电流方向**或**改变磁场方向**，受力方向反向。
 
 #### 4.5.5 直流电动机（Core）（The d.c. Motor）
+
 - A current-carrying coil in a magnetic field may experience a **turning effect**.
 - 通电线圈在磁场中可能受到**转动力矩**。
 - The turning effect is increased by: **more turns on the coil, a larger current, a stronger magnetic field**.
 - 增强转动效果：**增加线圈匝数、增大电流、增强磁场**。
 
 #### 4.5.6 变压器（Core）（The Transformer）
+
 - Construction: **soft-iron core** + primary coil + secondary coil.
 - 构造：**软铁芯（soft-iron core）** + 原线圈（primary）+ 副线圈（secondary）。
 - Terms: **step-up** (`N_s > N_p`) and **step-down** (`N_s < N_p`).

@@ -34,7 +34,9 @@
 ## Part 2: Knowledge Points
 
 ### 2.1 Kinetic Particle Model of Matter
+
 #### 2.1.1 States of Matter (Core)
+
 | State | Arrangement | Separation | Motion | Intermolecular forces | Shape / volume |
 |-------|-------------|------------|--------|-----------------------|----------------|
 | Solid | regular | very small | **vibrate** about fixed positions | very strong | fixed shape, fixed volume |
@@ -46,6 +48,7 @@
 - The three states can be represented using **simple particle diagrams**.
 
 #### 2.1.2 Particle Model (Core)
+
 - **Temperature** is a measure of the **average kinetic energy** of the particles; the higher the temperature, the faster they move.
 - **Absolute zero**: −273 °C (0 K), the lowest possible temperature; particles have the **least kinetic energy**.
   - **Exam wording (official)**: `particles have the least kinetic energy` (2023/42 mark scheme, B1); the same question also awards a separate B1 for `lowest possible temperature`.
@@ -60,13 +63,16 @@
   - Note: what is seen moving is the **microscopic particle**, not a molecule; the particle is much larger than a molecule.
 
 #### 2.1.3 Gases and the Absolute Temperature Scale (Core)
+
 - Temperature conversion: `T(K) = θ(°C) + 273`; a temperature **interval** is the same in K and °C (a rise of 10 °C = a rise of 10 K).
 - Qualitative descriptions (fixed mass of gas):
   - **Constant volume**: temperature increases → pressure increases (particles move faster; collisions more frequent and more forceful).
   - **Constant temperature**: volume decreases → pressure increases (collisions more frequent; particle speed unchanged).
 
 ### 2.2 Thermal Properties and Temperature
+
 #### 2.2.1 Thermal Expansion (Core)
+
 - **Core**: describe qualitatively the thermal expansion of solids, liquids and gases **at constant pressure**; describe everyday applications and consequences.
 - Mechanism: heating → particles vibrate with greater amplitude → average separation increases → volume increases.
 - Order: **gases expand most, liquids next, solids least** (Supplement requires a particle explanation).
@@ -74,9 +80,11 @@
 - Consequences: **expansion gaps** in bridges, gaps in railway tracks, sagging power lines in summer.
 
 #### 2.2.2 Specific Heat Capacity (Core)
+
 - A rise in the temperature of an object **increases its internal energy**.
 
 #### 2.2.3 Melting, Boiling and Evaporation (Core)
+
 - **Melting/boiling**: energy is supplied continuously but the **temperature does not change**; the energy is used to overcome the forces between particles and change their arrangement and separation (increasing potential energy), not their average kinetic energy.
 - Melting point of water **0 °C**, boiling point **100 °C** (at standard atmospheric pressure).
 - **Condensation**: gas particles lose energy, move less freely and come closer together → liquid.
@@ -85,10 +93,13 @@
 - Evaporation causes **cooling**: the most energetic particles leave first, so the average kinetic energy of the remaining particles decreases → the liquid cools.
 
 ### 2.3 Transfer of Thermal Energy
+
 #### 2.3.1 Conduction (Core)
+
 - Describe experiments comparing good and bad thermal conductors/insulators: e.g. wax melting along metal and plastic rods, or comparing cooling rates of hot water wrapped in different materials.
 
 #### 2.3.2 Convection (Core)
+
 - Convection is an important method of thermal energy transfer in **liquids and gases**; at normal temperature and pressure it **cannot occur in solids** (under extreme temperature/pressure, solids can creep slowly – see the extension note in 2.3.1).
 - Mechanism:
   1. The fluid is heated → particles gain kinetic energy → the fluid expands → **density decreases**.
@@ -99,6 +110,7 @@
 - Applications: radiators heating a room, hot water circulation, sea/land breezes.
 
 #### 2.3.3 Radiation (Core)
+
 - Thermal radiation is **infrared radiation**; **all objects** emit it.
 - Radiation **does not require a medium** – it can travel through a vacuum (the Sun's energy reaches the Earth).
 - Effect of surface colour and texture:
@@ -106,6 +118,7 @@
   - **White/light, shiny** surfaces: poor absorbers and poor emitters, good reflectors.
 
 #### 2.3.4 Consequences of Thermal Energy Transfer (Core)
+
 - Explain everyday applications and consequences, e.g.:
   - **Kitchen pans**: the base is metal (good conductor, transfers energy quickly to the food); the handle is plastic/wood (insulator, prevents burning).
   - **Heating a room with a radiator**: air is heated, rises, and cooler air sinks, forming a **convection current**.

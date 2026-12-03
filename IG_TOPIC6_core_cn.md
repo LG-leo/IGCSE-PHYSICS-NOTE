@@ -29,7 +29,9 @@
 ## Part 2: 考点整理（Knowledge Points）
 
 ### 6.1 地球与太阳系（The Earth and the Solar System）
+
 #### 6.1.1 地球（Core）（The Earth）
+
 - The Earth is a planet that rotates on its **tilted axis** once every **approximately 24 hours**.
 - 地球是一颗**绕倾斜地轴自转**的行星，自转一周约 **24 小时**。
   - The Earth is opaque, so only the half facing the Sun is illuminated; rotation carries each place into and out of the illuminated half → **day and night**;
@@ -46,6 +48,7 @@
   - 月球本身不发光，我们看到的是它被太阳照亮的一半；日、地、月相对位置变化 → 看到的亮面比例变化 → 月相。
 
 #### 6.1.2 太阳系（Core）（The Solar System）
+
 - The Solar System contains:
 - 太阳系包含：
   - **one star, the Sun**;
@@ -76,13 +79,16 @@
 - 维持行星绕太阳运动的力是**太阳对行星的万有引力**。
 
 ### 6.2 恒星与宇宙（Stars and the Universe）
+
 #### 6.2.1 太阳（Core）（The Sun as a Star）
+
 - The Sun is a star of **medium size**, consisting mostly of **hydrogen and helium**.
 - 太阳是一颗**中等大小**的恒星，主要由**氢和氦**组成。
 - It radiates most of its energy in the **infrared, visible and ultraviolet** regions of the electromagnetic spectrum.
 - 太阳辐射的能量主要集中在**红外、可见光和紫外**波段。
 
 #### 6.2.2 恒星（Core）（Stars）
+
 - Galaxies are each made up of **many billions of stars**.
 - 星系由**数十亿颗恒星**组成。
 - The Sun is a star in the galaxy known as the **Milky Way**.
@@ -93,6 +99,7 @@
 - 天文距离用**光年（light-year）** 表示：光在真空中**一年**传播的距离。
 
 #### 6.2.3 宇宙（Core）（The Universe）
+
 - The Milky Way is one of **many billions of galaxies** making up the Universe; its diameter is approximately **100 000 light-years**.
 - 银河系只是宇宙中**数十亿个星系**之一；银河系直径约 **100 000 光年**。
 - **Redshift**: an increase in the observed **wavelength** of electromagnetic radiation emitted from **receding** stars and galaxies.
@@ -134,7 +141,6 @@
 | A light-year is a unit of time | It is a unit of **distance** |
 | Light travel time is Supplement | It is **6.1.2 Core** |
 | Redshift is Supplement content | Redshift is **Core**; CMBR/Hubble's law are Supplement |
-| The Sun is a chemical fire | It is powered by **nuclear fusion** |
 
 | 错误说法 | 正确理解 |
 |---|---|
@@ -144,7 +150,6 @@
 | 光年是时间单位 | 是**距离**单位 |
 | 光传播时间属于 Supplement | 属于 **6.1.2 Core** |
 | 红移是整个 6.2.3 的 Supplement | 红移是 **Core**；CMBR/哈勃定律才是 Supplement |
-| 太阳是燃烧的化学火 | 是**核聚变** |
 
 ---
 

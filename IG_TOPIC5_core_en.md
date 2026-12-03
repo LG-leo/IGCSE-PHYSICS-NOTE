@@ -30,13 +30,16 @@
 ## Part 2: Knowledge Points
 
 ### 5.1 The Nuclear Model of the Atom
+
 #### 5.1.1 The Atom (Core)
+
 - An atom consists of a **positively charged nucleus** surrounded by **negatively charged electrons** in orbit.
 - **Ion formation**:
   - an atom that **loses electrons** becomes a **positive ion**;
   - an atom that **gains electrons** becomes a **negative ion**.
 
 #### 5.1.2 The Nucleus (Core)
+
 - The nucleus contains **protons** and **neutrons**.
 - Relative charges: proton **+1**, neutron **0**, electron **−1**.
 - **Proton number Z (atomic number)**: number of protons; determines the element.
@@ -47,7 +50,9 @@
 - **Isotopes**: atoms of the same element with the **same number of protons but different numbers of neutrons**; an element may have more than one isotope.
 
 ### 5.2 Radioactivity
+
 #### 5.2.1 Detection of Radioactivity (Core)
+
 - **Background radiation**: ionising radiation that is always present in the environment.
 - Main sources:
   1. **radon gas** (from rocks and soil);
@@ -58,6 +63,7 @@
 - **Count rate**: counts per unit time, in **counts/s** or **counts/min**.
 
 #### 5.2.2 The Three Types of Nuclear Emission (Core)
+
 - Nuclear emission is **spontaneous** and **random** in direction.
 - The three emissions:
 
@@ -70,10 +76,12 @@
 > Syllabus note: **β⁺ is not included**; "β" refers to the β⁻ particle.
 
 #### 5.2.3 Radioactive Decay (Core)
+
 - **Radioactive decay**: an unstable nucleus spontaneously emits α particles, β particles and/or γ radiation, becoming more stable; the process is **spontaneous** and **random**.
 - After **α or β decay**, the nucleus changes into that of a **different element**.
 
 #### 5.2.4 Half-life (Core)
+
 - **Half-life**: the time taken for **half the nuclei** of a particular isotope in any sample to decay.
 - After n half-lives:
   - fraction remaining = **(1/2)^n**;
@@ -81,6 +89,7 @@
 - Half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
 
 #### 5.2.5 Safety Precautions (Core)
+
 - Effects of ionising radiation on living things:
   - **cell death**;
   - **mutations**;

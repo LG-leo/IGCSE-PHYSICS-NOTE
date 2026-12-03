@@ -35,7 +35,9 @@
 ## Part 2: 考点整理（Knowledge Points）
 
 ### 2.1 物质的粒子模型（Kinetic Particle Model of Matter）
+
 #### 2.1.1 三态（Core）（States of Matter）
+
 | State | Arrangement | Separation | Motion | Intermolecular forces | Shape / volume |
 |-------|-------------|------------|--------|-----------------------|----------------|
 | Solid | regular | very small | **vibrate** about fixed positions | very strong | fixed shape, fixed volume |
@@ -56,6 +58,7 @@
 - 三态可通过**粒子模型图**表示（小圆点 + 排列方式）。
 
 #### 2.1.2 粒子模型（Core）（Particle Model）
+
 - **Temperature** is a measure of the **average kinetic energy** of the particles; the higher the temperature, the faster they move.
 - **温度**是粒子**平均动能**的量度；温度越高，粒子运动越快。
 - **Absolute zero**: −273 °C (0 K), the lowest possible temperature; particles have the **least kinetic energy**.
@@ -82,6 +85,7 @@
   - 注意：看到的是**微粒**，不是分子本身；微粒比分子大得多。
 
 #### 2.1.3 气体与绝对温标（Core）（Gases and the Absolute Temperature Scale）
+
 - Temperature conversion: `T(K) = θ(°C) + 273`; a temperature **interval** is the same in K and °C (a rise of 10 °C = a rise of 10 K).
 - 温度换算：`T(K) = θ(°C) + 273`；温度**间隔**在 K 与 °C 下数值相同（升高 10 °C = 升高 10 K）。
 - Qualitative descriptions (fixed mass of gas):
@@ -92,7 +96,9 @@
   - **温度不变**：体积减小 → 压强增大（碰撞更频繁，粒子速率不变）。
 
 ### 2.2 热性质与温度（Thermal Properties and Temperature）
+
 #### 2.2.1 热膨胀（Core）（Thermal Expansion）
+
 - **Core**: describe qualitatively the thermal expansion of solids, liquids and gases **at constant pressure**; describe everyday applications and consequences.
 - **Core**：定性描述固体、液体、气体在**压强不变**时的热膨胀；举例说明日常应用与后果。
 - Mechanism: heating → particles vibrate with greater amplitude → average separation increases → volume increases.
@@ -105,10 +111,12 @@
 - 后果：桥梁**伸缩缝**、铁轨留缝、电线夏天松弛等。
 
 #### 2.2.2 比热容（Core）（Specific Heat Capacity）
+
 - A rise in the temperature of an object **increases its internal energy**.
 - 物体温度升高，**内能增加**。
 
 #### 2.2.3 熔化、沸腾与蒸发（Core）（Melting, Boiling and Evaporation）
+
 - **Melting/boiling**: energy is supplied continuously but the **temperature does not change**; the energy is used to overcome the forces between particles and change their arrangement and separation (increasing potential energy), not their average kinetic energy.
 - **熔化/沸腾**：持续输入能量，但**温度不变**；能量用于克服粒子间作用力、改变粒子的排列与间距（增加势能），而不是增加平均动能。
 - Melting point of water **0 °C**, boiling point **100 °C** (at standard atmospheric pressure).
@@ -123,11 +131,14 @@
 - 蒸发**致冷**：能量最大的粒子先离开 → 剩余粒子平均动能下降 → 液体温度降低。
 
 ### 2.3 热传递（Transfer of Thermal Energy）
+
 #### 2.3.1 传导（Conduction，Core + Supplement）
+
 - Describe experiments comparing good and bad thermal conductors/insulators: e.g. wax melting along metal and plastic rods, or comparing cooling rates of hot water wrapped in different materials.
 - 通过实验比较良导体与不良导体（热绝缘体）：如金属棒与塑料/木棒上蜡的熔化快慢、不同材料包裹热水降温快慢。
 
 #### 2.3.2 对流（Convection，Core）
+
 - Convection is an important method of thermal energy transfer in **liquids and gases**; at normal temperature and pressure it **cannot occur in solids** (under extreme temperature/pressure, solids can creep slowly – see the extension note in 2.3.1).
 - 对流是**液体和气体**中重要的传热方式；**常温常压下固体不能对流**（极高温高压下固体可通过蠕变缓慢流动，见 2.3.1 的延伸说明）。
 - Mechanism:
@@ -146,6 +157,7 @@
 - 应用：暖气片加热房间、热水循环、海陆风。
 
 #### 2.3.3 辐射（Radiation，Core + Supplement）
+
 - Thermal radiation is **infrared radiation**; **all objects** emit it.
 - 热辐射本质是**红外辐射（infrared radiation）**；**所有物体**都发射红外辐射。
 - Radiation **does not require a medium** – it can travel through a vacuum (the Sun's energy reaches the Earth).
@@ -158,6 +170,7 @@
   - **白色/浅色、光滑/光亮（shiny）**：不良吸收体、不良发射体，良反射体。
 
 #### 2.3.4 热传递的后果（Core）（Consequences of Thermal Energy Transfer）
+
 - Explain everyday applications and consequences, e.g.:
 - 解释日常应用与后果，例如：
   - **Kitchen pans**: the base is metal (good conductor, transfers energy quickly to the food); the handle is plastic/wood (insulator, prevents burning).

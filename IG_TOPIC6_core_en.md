@@ -28,7 +28,9 @@
 ## Part 2: Knowledge Points
 
 ### 6.1 The Earth and the Solar System
+
 #### 6.1.1 The Earth (Core)
+
 - The Earth is a planet that rotates on its **tilted axis** once every **approximately 24 hours**.
   - The Earth is opaque, so only the half facing the Sun is illuminated; rotation carries each place into and out of the illuminated half → **day and night**;
   - Rotation also causes the **apparent daily motion of the Sun** (rising in the east and setting in the west).
@@ -38,6 +40,7 @@
   - The Moon does not emit light; we see the half illuminated by the Sun. As the Sun–Earth–Moon positions change, the fraction of the illuminated half that we can see changes → moon phases.
 
 #### 6.1.2 The Solar System (Core)
+
 - The Solar System contains:
   - **one star, the Sun**;
   - **eight named planets**, in order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune;
@@ -54,17 +57,21 @@
 - The force that keeps an object in orbit around the Sun is the **gravitational attraction of the Sun**.
 
 ### 6.2 Stars and the Universe
+
 #### 6.2.1 The Sun as a Star (Core)
+
 - The Sun is a star of **medium size**, consisting mostly of **hydrogen and helium**.
 - It radiates most of its energy in the **infrared, visible and ultraviolet** regions of the electromagnetic spectrum.
 
 #### 6.2.2 Stars (Core)
+
 - Galaxies are each made up of **many billions of stars**.
 - The Sun is a star in the galaxy known as the **Milky Way**.
 - Other stars in the Milky Way are **much further from Earth** than the Sun is.
 - Astronomical distances are measured in **light-years**: one light-year is the distance travelled by light in a vacuum in **one year**.
 
 #### 6.2.3 The Universe (Core)
+
 - The Milky Way is one of **many billions of galaxies** making up the Universe; its diameter is approximately **100 000 light-years**.
 - **Redshift**: an increase in the observed **wavelength** of electromagnetic radiation emitted from **receding** stars and galaxies.
 - Light emitted from distant galaxies appears **redshifted** compared with light emitted on Earth.
@@ -94,7 +101,6 @@
 | A light-year is a unit of time | It is a unit of **distance** |
 | Light travel time is Supplement | It is **6.1.2 Core** |
 | Redshift is Supplement content | Redshift is **Core**; CMBR/Hubble's law are Supplement |
-| The Sun is a chemical fire | It is powered by **nuclear fusion** |
 
 ---
 

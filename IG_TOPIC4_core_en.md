@@ -39,6 +39,7 @@
 ## Part 2: Knowledge Points
 
 ### 4.1 Simple Phenomena of Magnetism
+
 - Magnetic poles: **north (N)** and **south (S)**; **like poles repel, unlike poles attract**.
 - Magnets attract **magnetic materials** (iron, steel, nickel, cobalt); they do not attract non-magnetic materials such as copper, aluminium, plastic, glass and wood.
 - **Induced magnetism**: a magnetic material placed near a magnet becomes magnetised; the end nearest the magnet acquires the **opposite polarity**.
@@ -54,11 +55,13 @@
   - Electromagnets: cranes, relays, motors, generators, loudspeaker coils.
 
 ### 4.2 Electrical Quantities
+
 - 4.2 answers five questions about charge: **how much** (Q), **how fast it flows** (I), **how much energy each coulomb carries or gives up** (e.m.f. and p.d.), **how hard the flow is** (R), and **how fast energy is transferred** (P).
 - All the equations come from the definitions: `I = Q/t`, `V = W/Q`, `R = V/I`, `P = IV`, `E = IVt`.
 - ⚠️ The **underlying-principles** material in this chapter goes beyond the syllabus and is for understanding only; in the exam, write the syllabus statements. Numbers marked "not required" will not be examined.
 
-#### 4.2.1 Electric Charge and Electric Fields (Core)
+#### 4.2.1 Electric Charge (Core)
+
 - Two types of charge: **positive** and **negative**.
 - **Like charges repel, unlike charges attract**.
 - A **neutral** object contains **equal amounts** of positive and negative charge — it is not "charge-free".
@@ -71,6 +74,7 @@
   - Insulators (plastic, glass, dry wood) have electrons that are not free to move.
 
 #### 4.2.2 Electric Current (Core)
+
 - Electric current is related to the **flow of charge**.
 - **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges.
 - **Conduction in metals**: due to the movement of **free electrons**.
@@ -82,11 +86,13 @@
 > Figure: the current reverses direction every half cycle; red and blue show the two opposite directions.
 
 #### 4.2.3 Electromotive Force and Potential Difference (Core)
+
 - **e.m.f.**: the electrical work done by a source in moving **unit charge** around a **complete circuit**; measured in **volts (V)**.
 - **p.d.**: the work done by **unit charge** as it passes through a **component**; measured in **volts (V)**.
 - **Voltmeter**: connected **in parallel** across the component or supply; analogue and digital voltmeters have different ranges.
 
 #### 4.2.4 Resistance (Core)
+
 - `R = V / I`, unit **ohm (Ω)**.
 - **Experiment to determine resistance**:
   - ammeter in series with the resistor; voltmeter in parallel across it;
@@ -97,17 +103,19 @@
   - the greater the cross-sectional area, the smaller the resistance.
 
 #### 4.2.5 Electrical Energy and Electrical Power (Core)
+
 - Circuits transfer energy from a source (cell or mains supply) to components and then to the surroundings.
 - Power: `P = I V`, unit **watt (W)**.
 - Energy: `E = I V t`, unit **joule (J)**.
 - **Kilowatt-hour (kWh)**: a practical unit of energy; `1 kWh = 3.6 × 10⁶ J`.
 - Cost: `cost = energy used in kWh × price per kWh`.
 
-> 🚀 **Skip this on the first pass.** IGCSE only needs the syllabus points above; for the deeper picture see **Appendix A.6**.
-
 ### 4.3 Electric Circuits
+
 #### 4.3.1 Circuit Diagrams and Circuit Components (Core)
+
 **Core: recognise the symbols and know how the components behave**
+
 | Component | Behaviour |
 |---|---|
 | cell / battery / power supply / generator | source of e.m.f. |
@@ -129,6 +137,7 @@
 | relay | electromagnetic switch |
 
 #### 4.3.2 Series and Parallel Circuits (Core)
+
 - In a series circuit the **current is the same at every point**.
 - Construct and use series and parallel circuits.
 - Sources in series: the combined e.m.f. is the sum of the individual e.m.f.s **when they are connected in the same direction**; a reversed cell subtracts from the total.
@@ -138,9 +147,11 @@
 - **Advantages of connecting lamps in parallel**: each lamp receives the full supply p.d.; if one lamp fails, the others continue to work; lamps can be switched independently.
 
 #### 4.3.3 Action and Use of Circuit Components (Core)
+
 - For a constant current, the p.d. across a conductor increases as its resistance increases (`V = IR`).
 
 ### 4.4 Electrical Safety (Core)
+
 - **Hazards**:
   - damaged insulation;
   - overheating cables;
@@ -159,12 +170,15 @@
 - A fuse without an earth wire still protects the circuit and cabling of a double-insulated appliance.
 
 ### 4.5 Electromagnetic Effects
+
 #### 4.5.1 Electromagnetic Induction (Core)
+
 - An e.m.f. is induced in a conductor when it **moves across a magnetic field** (cuts field lines) or when the **magnetic field linking it changes**.
 - Experiment: moving a magnet into or out of a coil causes a galvanometer to deflect.
 - **Factors affecting the magnitude of the induced e.m.f.**: speed of movement, strength of the magnetic field, number of turns on the coil.
 
 #### 4.5.3 Magnetic Effect of a Current (Core)
+
 - **Straight wire**: the field lines are **concentric circles**; direction given by the **right-hand grip rule** (thumb = current, fingers = field).
 - **Solenoid**: the field outside is like that of a bar magnet; inside it is strong and fairly uniform; polarity found with the right-hand grip rule (fingers = current, thumb = N pole).
 - Experiments: iron filings and plotting compasses to show the pattern and direction.
@@ -173,14 +187,17 @@
   - Loudspeaker: the current-carrying coil experiences a force in the permanent magnet's field, making the cone vibrate.
 
 #### 4.5.4 Force on a Current-Carrying Conductor (Core)
+
 - A current-carrying conductor in a magnetic field experiences a **force** (motor effect).
 - Experiment: a wire between magnet poles moves when current flows; reversing either the current or the field reverses the force.
 
 #### 4.5.5 The d.c. Motor (Core)
+
 - A current-carrying coil in a magnetic field may experience a **turning effect**.
 - The turning effect is increased by: **more turns on the coil, a larger current, a stronger magnetic field**.
 
 #### 4.5.6 The Transformer (Core)
+
 - Construction: **soft-iron core** + primary coil + secondary coil.
 - Terms: **step-up** (`N_s > N_p`) and **step-down** (`N_s < N_p`).
 - `V_p / V_s = N_p / N_s`.

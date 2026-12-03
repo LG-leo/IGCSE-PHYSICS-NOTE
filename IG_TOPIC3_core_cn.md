@@ -30,6 +30,7 @@
 ## Part 2: 考点整理（Knowledge Points）
 
 ### 3.1 波的基本性质（General Properties of Waves）
+
 - A **wave transfers energy without transferring matter**: particles of the medium vibrate about their equilibrium positions.
 - **波传递能量，但不传递物质**：介质中的粒子只在原地振动，能量沿传播方向传递。
 - **Wave motion** can be illustrated by vibrations in ropes and springs and by experiments using water waves.
@@ -101,6 +102,7 @@
 | 角度 | 入射角 = 反射角 | `n = sin i / sin r` |
 
 **Paper 4 ways to test the ripple tank / Paper 4 常见考法（ripple tank）**
+
 - **Measure wave speed**: set the dipper frequency f, measure the wavelength λ, use `v = fλ`.
 - **测波速**：已知振子频率 f，测波长 λ，用 `v = fλ`；
 - **Refraction in shallow water**: f is unchanged, λ becomes shorter, v becomes smaller, wavefronts bend.
@@ -117,6 +119,7 @@
 - Paper 4 曾要求画窄缝后的**圆形波前**。
 
 **Mark scheme wording (official) / mark scheme 原句（官方）**
+
 - **Drawing wavefronts (narrow gap)**
 - **画波前（窄缝）**
   - 0625/42 Oct/Nov 2022 Q6(b): `at least two correct arcs (after the gap in the barrier)`; `three circular arcs (after the gap on the barrier) centred on gap`; `wavelength same as wavelength of incident wavefronts`.
@@ -139,7 +142,9 @@
 - **注意**：浅水区折射、反射属于 3.1 Core 8，可考；但近十年 P4 原句主要集中在画波前/测波速。频闪不是直接给分点。
 
 ### 3.2 光（Light）
+
 #### 3.2.1 光的反射（Core）（Reflection of Light）
+
 - Terms:
 - 术语：
   - **normal**: the line perpendicular to the mirror/surface;
@@ -162,6 +167,7 @@
   - 常见补充：正立、左右相反。
 
 #### 3.2.2 光的折射（Core）（Refraction of Light）
+
 - Terms: normal, angle of incidence, angle of refraction (all measured from the normal).
 - 术语：normal、angle of incidence、angle of refraction（均相对法线）。
 - **Cause**: light travels at **different speeds** in different media.
@@ -184,6 +190,7 @@
   - 例子：光纤、棱镜潜望镜、钻石闪耀。
 
 #### 3.2.3 薄透镜（Core）（Thin Lenses）
+
 - **Converging lens**: thicker in the middle, brings a parallel beam to a focus; **diverging lens**: thinner in the middle, spreads a parallel beam.
 - **凸透镜（converging）**：中间厚，使平行光**会聚**；**凹透镜（diverging）**：中间薄，使平行光**发散**。
 - Terms:
@@ -208,6 +215,7 @@
 - **虚像**：出射光线发散，反向延长线相交而成，**不能投影到光屏**。
 
 #### 3.2.4 光的色散（Core）（Dispersion of Light）
+
 - **Dispersion**: white light is split into the seven colours when refracted by a glass prism.
 - **色散**：白光经玻璃棱镜折射后分解成七色光谱。
 - Order of the seven colours (**left to right: frequency increases, wavelength decreases**): **red, orange, yellow, green, blue, indigo, violet**.
@@ -218,6 +226,7 @@
 - 棱镜中**紫光偏折最大，红光偏折最小**。
 
 ### 3.3 电磁波谱（Electromagnetic Spectrum）
+
 - **Common properties**: all are transverse; all travel at the same speed in a vacuum; no medium is required.
 - **共同性质**：都是横波；在真空中速度相同；不需要介质。
 - **Order** (increasing frequency / decreasing wavelength):
@@ -264,6 +273,7 @@
 - **卫星通信**主要用**微波**：部分卫星电话用低轨卫星；部分卫星电话和直播卫星电视用**地球同步卫星**。
 
 ### 3.4 声（Sound）
+
 - Sound is produced by **vibrating sources**.
 - 声音由**振动源**产生。
 - Sound waves are **longitudinal**: regions of **compression** and **rarefaction** travel through the medium.

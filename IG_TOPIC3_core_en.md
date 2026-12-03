@@ -29,6 +29,7 @@
 ## Part 2: Knowledge Points
 
 ### 3.1 General Properties of Waves
+
 - A **wave transfers energy without transferring matter**: particles of the medium vibrate about their equilibrium positions.
 - **Wave motion** can be illustrated by vibrations in ropes and springs and by experiments using water waves.
 - **Features of a wave**:
@@ -70,6 +71,7 @@
 | Angles | angle of incidence = angle of reflection | `n = sin i / sin r` |
 
 **Paper 4 ways to test the ripple tank**
+
 - **Measure wave speed**: set the dipper frequency f, measure the wavelength λ, use `v = fλ`.
 - **Refraction in shallow water**: f is unchanged, λ becomes shorter, v becomes smaller, wavefronts bend.
 - **Gap width/wavelength**: a narrower gap and a longer wavelength give more diffraction.
@@ -79,6 +81,7 @@
 - Paper 4 has asked candidates to draw the **circular wavefronts** after a narrow gap.
 
 **Mark scheme wording (official)**
+
 - **Drawing wavefronts (narrow gap)**
   - 0625/42 Oct/Nov 2022 Q6(b): `at least two correct arcs (after the gap in the barrier)`; `three circular arcs (after the gap on the barrier) centred on gap`; `wavelength same as wavelength of incident wavefronts`.
   - 0625 Feb/March 2025 Q7(a)(iii): `at least two curved wavefronts`; `three semi-circular wavefronts centred on (centre of) gap`; `wavelength is unchanged`.
@@ -91,7 +94,9 @@
 - **Note**: shallow-water refraction and reflection are required by 3.1 Core 8 and can be examined, but recent Paper 4 mark schemes focus mainly on drawing wavefronts and measuring speed. The stroboscope is not a direct mark-scheme point.
 
 ### 3.2 Light
+
 #### 3.2.1 Reflection of Light (Core)
+
 - Terms:
   - **normal**: the line perpendicular to the mirror/surface;
   - **angle of incidence**: angle between the incident ray and the normal;
@@ -104,6 +109,7 @@
   - Commonly added: upright and laterally inverted.
 
 #### 3.2.2 Refraction of Light (Core)
+
 - Terms: normal, angle of incidence, angle of refraction (all measured from the normal).
 - **Cause**: light travels at **different speeds** in different media.
   - air → water/glass: slower → bends **towards** the normal;
@@ -116,6 +122,7 @@
   - Examples: optical fibres, prism periscopes, diamond sparkle.
 
 #### 3.2.3 Thin Lenses (Core)
+
 - **Converging lens**: thicker in the middle, brings a parallel beam to a focus; **diverging lens**: thinner in the middle, spreads a parallel beam.
 - Terms:
   - **principal axis**: the line through the centre of the lens, perpendicular to the lens;
@@ -129,12 +136,14 @@
 - A **virtual image** is formed where diverging rays are extrapolated backwards; it **cannot be projected on a screen**.
 
 #### 3.2.4 Dispersion of Light (Core)
+
 - **Dispersion**: white light is split into the seven colours when refracted by a glass prism.
 - Order of the seven colours (**left to right: frequency increases, wavelength decreases**): **red, orange, yellow, green, blue, indigo, violet**.
   - That is: **red** has the lowest frequency and longest wavelength; **violet** has the highest frequency and shortest wavelength.
 - In a prism, **violet bends the most** and **red bends the least**.
 
 ### 3.3 Electromagnetic Spectrum
+
 - **Common properties**: all are transverse; all travel at the same speed in a vacuum; no medium is required.
 - **Order** (increasing frequency / decreasing wavelength):
   **radio → microwave → infrared → visible → ultraviolet → X-ray → gamma ray**
@@ -159,6 +168,7 @@
 - **Satellite communication** mainly uses **microwaves**: some satellite phones use low-orbit satellites; some satellite phones and direct broadcast satellite television use **geostationary** satellites.
 
 ### 3.4 Sound
+
 - Sound is produced by **vibrating sources**.
 - Sound waves are **longitudinal**: regions of **compression** and **rarefaction** travel through the medium.
 - A **medium is needed**; sound cannot travel through a vacuum.

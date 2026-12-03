@@ -33,6 +33,7 @@
 ## Part 2: 考点整理（Knowledge Points）
 
 ### 1.1 物理量与测量技术（Core）（Physical Quantities and Measurement Techniques）
+
 - Use **rulers** and **measuring cylinders** to find a length or volume.
 - 用**直尺（ruler）**和**量筒（measuring cylinder）**测量长度或体积。
   - Read a measuring cylinder with the eye level with the **bottom of the meniscus**.
@@ -45,6 +46,7 @@
   - 测 n 次全振动的总时间 t，周期 `T = t/n`。
 
 ### 1.2 运动（Core）（Motion）
+
 - **Speed**: distance travelled per unit time, `v = s / t`.
 - **速率（speed）**：单位时间走过的距离，`v = s / t`。
 - **Velocity**: speed in a given direction.
@@ -65,6 +67,7 @@
 - 近地表**自由落体**的加速度 `g` 近似恒定，约 **9.8 m/s²**。
 
 ### 1.3 质量与重量（Core）（Mass and Weight）
+
 - **Mass**: the quantity of matter in an object at rest relative to the observer; unit kg.
 - **质量（mass）**：物体中物质的多少（相对观察者静止时）；单位 kg。
 - **Weight**: the gravitational force acting on an object with mass; unit N, directed vertically downwards.
@@ -75,6 +78,7 @@
 - 天平（balances）可用来比较质量/重量。
 
 ### 1.4 密度（Core）（Density）
+
 - **Density**: mass per unit volume, `ρ = m / V`; units kg/m³ or g/cm³.
 - **密度**：单位体积的质量，`ρ = m / V`；单位 kg/m³ 或 g/cm³。
 - Determine density:
@@ -95,7 +99,9 @@
   - `ρ_object > ρ_fluid` → 下沉。
 
 ### 1.5 力的作用（Core）（Forces）
+
 #### 1.5.1 力的效果（Core）（Effects of Forces）
+
 - Forces may produce changes in the **size and shape** of an object.
 - 力可能使物体**大小/形状**改变。
 - Sketch, plot and interpret **load–extension graphs** for an elastic solid; describe the experimental procedure.
@@ -112,6 +118,7 @@
 - **阻力（drag）**：物体在液体或气体（如空气阻力）中运动时受到的阻力。
 
 #### 1.5.2 力矩（Core）（Turning Effect of Forces）
+
 - The **moment** of a force is a measure of its turning effect; `moment = force × perpendicular distance from the pivot`.
 - **力矩**是力使物体绕支点转动效果的量度；`moment = force × perpendicular distance from pivot`。
 - **Principle of moments**: with one force on each side of the pivot, the sum of clockwise moments equals the sum of anticlockwise moments (e.g. a balanced beam).
@@ -120,6 +127,7 @@
 - **平衡（equilibrium）**：没有合力，也没有合力矩。
 
 #### 1.5.3 重心（Core）（Centre of Gravity）
+
 - **Centre of gravity**: the point through which the weight of an object acts.
 - **重心**：物体重力作用的点。
 - Experiment: use a **plumb line** to find the centre of gravity of an irregular plane lamina.
@@ -128,7 +136,9 @@
 - **稳定性**：重心越低、底面积越大，物体越稳定。
 
 ### 1.7 能量、做功与功率（Energy, Work and Power）
+
 #### 1.7.1 能量（Core）（Energy）
+
 - Energy may be stored as: **kinetic, gravitational potential, chemical, elastic strain, nuclear, electrostatic and internal (thermal)**.
 - 能量可以储存在：**动能、重力势能、化学能、弹性形变能、核能、静电势能、内能（thermal）**。
 - Describe energy transfers between stores during events/processes, including transfer by:
@@ -145,12 +155,14 @@
 - **能量守恒**：能量不能被创造或消灭，只能转移或转化；能用简单流程图表示。
 
 #### 1.7.2 功（Core）（Work）
+
 - Mechanical or electrical work done = energy transferred.
 - 机械功或电功 = 转移的能量。
 - `W = F d = ΔE`, where d is the distance moved in the direction of the force.
 - `W = F d = ΔE`（d 是沿力方向的位移）。
 
 #### 1.7.3 能源资源（Core）（Energy Resources）
+
 - Describe how useful energy or electrical power is obtained from:
 - 描述如何从以下资源获得有用能量/发电：
   - **fossil fuels** (chemical energy);
@@ -177,12 +189,14 @@
 - 定性理解**效率**。
 
 #### 1.7.4 功率（Core）（Power）
+
 - **Power**: work done per unit time, or energy transferred per unit time.
 - **功率**：单位时间做的功，或单位时间转移的能量。
 - `P = W / t = E / t`, unit W (J/s).
 - `P = W / t = E / t`，单位 W（J/s）。
 
 ### 1.8 压力（Core）（Pressure）
+
 - **Pressure**: force per unit area, `P = F / A`, unit Pa (N/m²).
 - **压力（压强）**：单位面积上的力，`P = F / A`，单位 Pa（N/m²）。
 - Describe how pressure varies with force and area in everyday examples (e.g. knife edge, pin).
@@ -232,6 +246,7 @@
 | Spring length is proportional to force | **Extension** is proportional to force |
 | Moment = force × distance from pivot to force | Force × **perpendicular** distance to the line of action |
 | Moments are Extended | Moments are **1.5.2 Core**; multi-force cases are Supplement |
+| Efficiency can reach 100% | Always less than 100% |
 | Deeper water has higher pressure because there is more water | Only because **depth h** is greater (not total volume) |
 | Atmospheric pressure is in 1.8 | The current 1.8 does **not** include atmospheric pressure/barometers/manometers |
 
@@ -245,6 +260,7 @@
 | 弹簧长度与力成正比 | **伸长量**与力成正比 |
 | 力矩 = 力 × 支点到力的距离 | 力 × 到力作用线的**垂直距离** |
 | 力矩是 Extended | 力矩是 **1.5.2 Core**；多力平衡才是 Supplement |
+| 效率可以到 100% | 永远小于 100% |
 | 液体越深压强越大是因为水多 | 只因为 **深度 h 大**（与总量无关） |
 | 大气压是 1.8 考点 | 现行 1.8 **不考**大气压/气压计/压力计 |
 
@@ -304,7 +320,7 @@
 6. 力的效果、合力、牛顿第一定律？
 7. What are moments, the principle of moments, equilibrium, centre of gravity and stability?
 7. 力矩与力矩原理？平衡条件？重心与稳定性？
-8. What are energy stores and transfers, work and power?
-8. 能量储存/转移、功、功率？
+8. What are energy stores and transfers, work, power and the qualitative idea of efficiency?
+8. 能量储存/转移、功、功率与效率的定性理解？
 9. What are the advantages/disadvantages of energy resources? Why is the Sun the main source?
 9. 各种能源的优缺点？为什么太阳是大多数能源的最终来源？
