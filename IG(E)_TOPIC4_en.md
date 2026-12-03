@@ -6,8 +6,6 @@
 
 > 🎯 **This is an IGCSE 0625-focused revision note.** Everything is organised around one question: **what does CAIE IGCSE Physics 0625 actually test, and how do you earn marks?**
 >
-> - ✅ **Core**: required for all candidates.
-> - ➕ **Supplement**: required for Extended candidates only.
 > - 🚫 **Content marked “extension / not examined”** is for understanding only and is **not required in the exam**. Skip it on your first pass.
 > - 🧪 The “IGCSE examples” below are **original questions written in 0625 style**. The mark schemes use the usual **M1 / A1 / B1** style; they are not official past-paper mark schemes.
 
@@ -18,9 +16,7 @@ This document follows the **CAIE 0625 Syllabus for 2026, 2027 and 2028** (Versio
 Points to note compared with older resources:
 
 - **Digital electronics / logic gates are not in the syllabus** (NOT, AND, OR, etc. have been removed).
-- **Digital and analogue signals** now belong to **Topic 3, section 3.3 Supplement**, not Topic 4.
 - Current structure: **4.4 is Electrical safety** and **4.5 is Electromagnetic effects**; older numbering such as "4.4 Digital electronics, 4.5 Dangers, 4.6 EM effects" is out of date.
-- **4.5.2 The a.c. generator is Supplement only (Extended).**
 
 Sources:
 
@@ -126,7 +122,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 
 | Pass | Focus on | Goal |
 |---|---|---|
-| **Pass 1: Understand** | **🧠 One-line idea** + **🏠 Everyday example** + **Core** | know what each section is about |
+| **Pass 1: Understand** | **🧠 One-line idea** + **🏠 Everyday example** + **the knowledge points** | know what each section is about |
 | **Pass 2: Practise** | **Part 2.6 examples + mark schemes** + **Part 5 answer templates** | turn knowledge into marks |
 | **Pass 3: Connect** | **Part 2.7 knowledge connections** + **Part 4 traps** + **Part 7 self-check** | find gaps and build the whole picture |
 
@@ -143,34 +139,34 @@ cause (because…) → mechanism (so…) → result (therefore…)
 | test myself before the exam | Part 7 |
 | read the deeper physics (not examined) | Appendix A (skip on the first pass) |
 
-> ✅ **IGCSE revision rule:** secure all Core content first, then add Supplement. Explain definitions and phenomena clearly before chasing hard calculations.
+> ✅ **IGCSE revision rule:** secure the fundamentals first, then tackle harder work. Explain definitions and phenomena clearly before chasing hard calculations.
 
 
 ---
 
 ## Part 1: Syllabus Structure
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 4.1 | Simple phenomena of magnetism | 简单磁现象 | Core + Supplement |
-| 4.2 | Electrical quantities | 电学量 | — |
-| 4.2.1 | Electric charge | 电荷 | Core + Supplement |
-| 4.2.2 | Electric current | 电流 | Core + Supplement |
-| 4.2.3 | Electromotive force and potential difference | 电动势与电势差 | Core + Supplement |
-| 4.2.4 | Resistance | 电阻 | Core + Supplement |
-| 4.2.5 | Electrical energy and electrical power | 电能与电功率 | Core |
-| 4.3 | Electric circuits | 电路 | — |
-| 4.3.1 | Circuit diagrams and circuit components | 电路图与元件 | Core + Supplement |
-| 4.3.2 | Series and parallel circuits | 串联与并联 | Core + Supplement |
-| 4.3.3 | Action and use of circuit components | 元件的作用 | Core + Supplement |
-| 4.4 | Electrical safety | 用电安全 | Core |
-| 4.5 | Electromagnetic effects | 电磁效应 | — |
-| 4.5.1 | Electromagnetic induction | 电磁感应 | Core + Supplement |
-| 4.5.2 | The a.c. generator | 交流发电机 | Supplement |
-| 4.5.3 | Magnetic effect of a current | 电流的磁效应 | Core + Supplement |
-| 4.5.4 | Force on a current-carrying conductor | 磁场对通电导体的力 | Core + Supplement |
-| 4.5.5 | The d.c. motor | 直流电动机 | Core + Supplement |
-| 4.5.6 | The transformer | 变压器 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 4.1 | Simple phenomena of magnetism | 简单磁现象 |
+| 4.2 | Electrical quantities | 电学量 |
+| 4.2.1 | Electric charge | 电荷 |
+| 4.2.2 | Electric current | 电流 |
+| 4.2.3 | Electromotive force and potential difference | 电动势与电势差 |
+| 4.2.4 | Resistance | 电阻 |
+| 4.2.5 | Electrical energy and electrical power | 电能与电功率 |
+| 4.3 | Electric circuits | 电路 |
+| 4.3.1 | Circuit diagrams and circuit components | 电路图与元件 |
+| 4.3.2 | Series and parallel circuits | 串联与并联 |
+| 4.3.3 | Action and use of circuit components | 元件的作用 |
+| 4.4 | Electrical safety | 用电安全 |
+| 4.5 | Electromagnetic effects | 电磁效应 |
+| 4.5.1 | Electromagnetic induction | 电磁感应 |
+| 4.5.2 | The a.c. generator | 交流发电机 |
+| 4.5.3 | Magnetic effect of a current | 电流的磁效应 |
+| 4.5.4 | Force on a current-carrying conductor | 磁场对通电导体的力 |
+| 4.5.5 | The d.c. motor | 直流电动机 |
+| 4.5.6 | The transformer | 变压器 |
 
 > Memory hook: **magnetism (4.1) → electrical quantities (4.2) → circuits (4.3) → safety (4.4) → electromagnetic effects (4.5)**.
 
@@ -317,7 +313,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
   - **fixed resistor**: a straight line through the origin (constant resistance);
   - **filament lamp**: a curve; as current and temperature increase, resistance increases and the curve flattens;
   - **diode**: negligible current in reverse; in forward direction it conducts only after a certain voltage.
-- **Quantitative relationships (Supplement item 5)**: for a uniform metallic conductor, `R ∝ L` and `R ∝ 1/A` — you must be able to **calculate**: double the length → double the resistance; double the cross-sectional area → half the resistance.
+- **Quantitative relationships (syllabus item 5)**: for a uniform metallic conductor, `R ∝ L` and `R ∝ 1/A` — you must be able to **calculate**: double the length → double the resistance; double the cross-sectional area → half the resistance.
 
 > 🚀 **Skip this on the first pass.** IGCSE only needs the syllabus points above; for the deeper picture see **Appendix A.5**.
 
@@ -360,7 +356,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 > 🔗 **Knowledge links:** thermistors/LDRs in a potential divider (4.3.3); relays are electromagnetic switches (4.5.3); motors transfer electrical energy to kinetic energy (4.5.5).
 
 
-**Core: recognise the symbols and know how the components behave**
+**Recognise the symbols and know how the components behave**
 | Component | Behaviour |
 |---|---|
 | cell / battery / power supply / generator | source of e.m.f. |
@@ -742,7 +738,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 (a) Calculate the resistance of the resistor. [2]
 (b) Describe the shape of the I–V graph for this resistor. [2]
 (c) The resistor is replaced by a filament lamp. Explain why the I–V graph for the lamp is curved. [2]
-(d) A uniform wire of resistance 8.0 Ω is folded in half, and the two halves are connected in parallel. Calculate the resistance of the folded wire. [3, Supplement]
+(d) A uniform wire of resistance 8.0 Ω is folded in half, and the two halves are connected in parallel. Calculate the resistance of the folded wire. [3]
 
 **Model answer:**
 (a) `R = V/I = 1.0/0.20 = 5.0 Ω` (using any pair gives 5.0 Ω).
@@ -1052,24 +1048,24 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 ## Part 3: Equations and Constants
 
-| Quantity | Equation | Unit | Tier/notes |
-|---|---|---|---|
-| Electric current | `I = Q / t` | A, C, s | Supplement |
-| e.m.f. | `E = W / Q` | V, J, C | Supplement |
-| p.d. | `V = W / Q` | V, J, C | Supplement |
-| Resistance definition | `R = V / I` | Ω, V, A | Core; rearranged as `V = IR` (valid for a metallic conductor at constant temperature) |
-| Electrical power | `P = I V` | W, A, V | Core |
-| Electrical energy | `E = I V t` | J, A, V, s | Core |
-| Energy from power | `E = P t` | J, W, s | Core |
-| Power in a resistor | `P = I² R` | W, A, Ω | Derived from `P = IV` and `V = IR` |
-| Power in a resistor (p.d. form) | `P = V² / R` | W, V, Ω | Derived from `P = IV` and `I = V/R` |
-| Kilowatt-hour | `1 kWh = 3.6 × 10⁶ J` | kWh, J | Core |
-| Resistors in series | `R = R₁ + R₂ + …` | Ω | Core |
-| Two resistors in parallel | `1/R = 1/R₁ + 1/R₂` | Ω | Supplement |
-| Potential divider | `R₁ / R₂ = V₁ / V₂` | — | Supplement |
-| Transformer voltage ratio | `V_p / V_s = N_p / N_s` | V, turns | Core |
-| Ideal transformer | `I_p V_p = I_s V_s` | A, V | Supplement |
-| Cable power loss | `P = I² R` | W, A, Ω | Supplement |
+| Quantity | Equation | Unit |
+|---|---|---|
+| Electric current | `I = Q / t` | A, C, s |
+| e.m.f. | `E = W / Q` | V, J, C |
+| p.d. | `V = W / Q` | V, J, C |
+| Resistance definition (rearranged as `V = IR`, valid for a metallic conductor at constant temperature) | `R = V / I` | Ω, V, A |
+| Electrical power | `P = I V` | W, A, V |
+| Electrical energy | `E = I V t` | J, A, V, s |
+| Energy from power | `E = P t` | J, W, s |
+| Power in a resistor (Derived from `P = IV` and `V = IR`) | `P = I² R` | W, A, Ω |
+| Power in a resistor (p.d. form) (Derived from `P = IV` and `I = V/R`) | `P = V² / R` | W, V, Ω |
+| Kilowatt-hour | `1 kWh = 3.6 × 10⁶ J` | kWh, J |
+| Resistors in series | `R = R₁ + R₂ + …` | Ω |
+| Two resistors in parallel | `1/R = 1/R₁ + 1/R₂` | Ω |
+| Potential divider | `R₁ / R₂ = V₁ / V₂` | — |
+| Transformer voltage ratio | `V_p / V_s = N_p / N_s` | V, turns |
+| Ideal transformer | `I_p V_p = I_s V_s` | A, V |
+| Cable power loss | `P = I² R` | W, A, Ω |
 
 > ⚠️ **Symbol alert:** `E` = e.m.f. (`E = W/Q`), electrical energy (`E = IVt`) or electric field strength (`E = F/Q`, not examined).
 
@@ -1093,7 +1089,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 ### 3.2 Unit conversions
 
 | Conversion | Relationship |
-|---|---|
+|---|---|---|
 | time | `1 min = 60 s`; `1 h = 3600 s` |
 | power | `1 kW = 1000 W` |
 | energy | `1 kWh = 3.6 × 10⁶ J` |
@@ -1284,7 +1280,7 @@ E = P t
 
 ## Appendix A: Underlying Principles (4.2.1–4.2.5, not examined)
 
-> ⚠️ **Scope: this appendix only covers 4.2.1–4.2.5.** There is no deep-dive section for 4.3 circuits, 4.4 safety or 4.5 electromagnetic effects; the 4.5 links are collected in **A.2 ⑧**. Everything here is for understanding — in the exam, write the Core / Supplement statements from Part 2.
+> ⚠️ **Scope: this appendix only covers 4.2.1–4.2.5.** There is no deep-dive section for 4.3 circuits, 4.4 safety or 4.5 electromagnetic effects; the 4.5 links are collected in **A.2 ⑧**. Everything here is for understanding — in the exam, write the syllabus statements from Part 2.
 >
 > 🚀 **Skip this whole appendix on your first pass.**
 
@@ -1355,7 +1351,7 @@ E = P t
 | **Changing B → E** | A changing B **induces** an E field around it (Faraday). A new E appears; the existing E does not merely "change". |
 | **Moving magnet** | Moving the magnet makes B at each point change with time (changing flux) → induced E in the conductor → current only if the circuit is closed. Only **relative motion** matters. |
 
-| Core rule | Statement |
+| Rule | Statement |
 |---|---|
 | **Stationary charge → E** | A charge at rest produces an electric field only. |
 | **Moving charge → E + B** | A charge in motion (a current) produces both. |

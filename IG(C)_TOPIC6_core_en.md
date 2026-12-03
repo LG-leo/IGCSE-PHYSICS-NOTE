@@ -12,19 +12,19 @@
 
 ## Part 1: Syllabus Structure
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 6.1 | The Earth and the Solar System | 地球与太阳系 | — |
-| 6.1.1 | The Earth | 地球 | Core + Supplement |
-| 6.1.2 | The Solar System | 太阳系 | Core + Supplement |
-| 6.2 | Stars and the Universe | 恒星与宇宙 | — |
-| 6.2.1 | The Sun as a star | 太阳（作为恒星） | Core + Supplement |
-| 6.2.2 | Stars | 恒星 | Core + Supplement |
-| 6.2.3 | The Universe | 宇宙 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 6.1 | The Earth and the Solar System | 地球与太阳系 |
+| 6.1.1 | The Earth | 地球 |
+| 6.1.2 | The Solar System | 太阳系 |
+| 6.2 | Stars and the Universe | 恒星与宇宙 |
+| 6.2.1 | The Sun as a star | 太阳（作为恒星） |
+| 6.2.2 | Stars | 恒星 |
+| 6.2.3 | The Universe | 宇宙 |
 
 > Memory hook: **Earth's motion (6.1.1) → the Solar System (6.1.2) → the Sun (6.2.1) → the life of stars (6.2.2) → cosmology (6.2.3)**.
 
-> Note: the Tier column shows the original syllabus tier of each section; this edition contains only its Core part.
+> Note: this edition contains only Core content; Supplement material is not included.
 
 ---
 
@@ -32,7 +32,7 @@
 
 ### 6.1 The Earth and the Solar System
 
-#### 6.1.1 The Earth (Core)
+#### 6.1.1 The Earth
 
 - The Earth is a planet that rotates on its **tilted axis** once every **approximately 24 hours**.
   - The Earth is opaque, so only the half facing the Sun is illuminated; rotation carries each place into and out of the illuminated half → **day and night**;
@@ -42,7 +42,7 @@
 - The Moon orbits the Earth once every **approximately one month**; this explains the **periodic cycle of the Moon's phases**.
   - The Moon does not emit light; we see the half illuminated by the Sun. As the Sun–Earth–Moon positions change, the fraction of the illuminated half that we can see changes → moon phases.
 
-#### 6.1.2 The Solar System (Core)
+#### 6.1.2 The Solar System
 
 - The Solar System contains:
   - **one star, the Sun**;
@@ -61,19 +61,19 @@
 
 ### 6.2 Stars and the Universe
 
-#### 6.2.1 The Sun as a Star (Core)
+#### 6.2.1 The Sun as a Star
 
 - The Sun is a star of **medium size**, consisting mostly of **hydrogen and helium**.
 - It radiates most of its energy in the **infrared, visible and ultraviolet** regions of the electromagnetic spectrum.
 
-#### 6.2.2 Stars (Core)
+#### 6.2.2 Stars
 
 - Galaxies are each made up of **many billions of stars**.
 - The Sun is a star in the galaxy known as the **Milky Way**.
 - Other stars in the Milky Way are **much further from Earth** than the Sun is.
 - Astronomical distances are measured in **light-years**: one light-year is the distance travelled by light in a vacuum in **one year**.
 
-#### 6.2.3 The Universe (Core)
+#### 6.2.3 The Universe
 
 - The Milky Way is one of **many billions of galaxies** making up the Universe; its diameter is approximately **100 000 light-years**.
 - **Redshift**: an increase in the observed **wavelength** of electromagnetic radiation emitted from **receding** stars and galaxies.
@@ -86,11 +86,11 @@
 
 | Quantity | Equation/Value | Notes |
 |---|---|---|
-| Light travel time (Core) | `t = d / c` | c = 3.0 × 10⁸ m/s |
+| Light travel time | `t = d / c` | c = 3.0 × 10⁸ m/s |
 | Earth's rotation | about 24 hours | day/night, apparent solar motion |
 | Earth's orbit | about 365 days | seasons |
 | Moon's orbit | about one month | moon phases |
-| Milky Way diameter | about 100 000 light-years | Core |
+| Milky Way diameter | about 100 000 light-years | — |
 
 ---
 

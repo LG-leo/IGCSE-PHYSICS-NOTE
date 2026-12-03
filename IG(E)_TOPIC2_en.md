@@ -11,7 +11,7 @@ Points to note compared with older resources:
 
 - **No specific latent heat calculation**: `E = mL` is not required, nor are the values of `L_f` and `L_v`; melting and boiling are examined **qualitatively** only.
 - **No thermal capacity** (`C = mc`); only specific heat capacity `c = E/(mΔθ)` remains.
-- **Gas laws: only `pV = constant`** (Supplement); `p/T` and `V/T` are not required.
+- **Gas laws: only `pV = constant`** ; `p/T` and `V/T` are not required.
 - Older resources often label "consequences of thermal energy transfer" as 2.4; in the current syllabus it is **2.3.4**, part of 2.3.
 
 Sources:
@@ -27,21 +27,21 @@ Sources:
 
 ## Part 1: Syllabus Structure
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 2.1 | Kinetic particle model of matter | 物质的粒子模型 | — |
-| 2.1.1 | States of matter | 三态 | Core |
-| 2.1.2 | Particle model | 粒子模型 | Core + Supplement |
-| 2.1.3 | Gases and the absolute scale of temperature | 气体与绝对温标 | Core + Supplement |
-| 2.2 | Thermal properties and temperature | 热性质与温度 | — |
-| 2.2.1 | Thermal expansion of solids, liquids and gases | 热膨胀 | Core + Supplement |
-| 2.2.2 | Specific heat capacity | 比热容 | Core + Supplement |
-| 2.2.3 | Melting, boiling and evaporation | 熔化、沸腾与蒸发 | Core + Supplement |
-| 2.3 | Transfer of thermal energy | 热传递 | — |
-| 2.3.1 | Conduction | 传导 | Core + Supplement |
-| 2.3.2 | Convection | 对流 | Core |
-| 2.3.3 | Radiation | 辐射 | Core + Supplement |
-| 2.3.4 | Consequences of thermal energy transfer | 热传递的后果 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 2.1 | Kinetic particle model of matter | 物质的粒子模型 |
+| 2.1.1 | States of matter | 三态 |
+| 2.1.2 | Particle model | 粒子模型 |
+| 2.1.3 | Gases and the absolute scale of temperature | 气体与绝对温标 |
+| 2.2 | Thermal properties and temperature | 热性质与温度 |
+| 2.2.1 | Thermal expansion of solids, liquids and gases | 热膨胀 |
+| 2.2.2 | Specific heat capacity | 比热容 |
+| 2.2.3 | Melting, boiling and evaporation | 熔化、沸腾与蒸发 |
+| 2.3 | Transfer of thermal energy | 热传递 |
+| 2.3.1 | Conduction | 传导 |
+| 2.3.2 | Convection | 对流 |
+| 2.3.3 | Radiation | 辐射 |
+| 2.3.4 | Consequences of thermal energy transfer | 热传递的后果 |
 
 > Memory hook: **particles in three states (2.1) → expand, absorb energy, change state (2.2) → conduction, convection, radiation and their consequences (2.3)**.
 
@@ -118,9 +118,9 @@ Sources:
 
 #### 2.2.1 Thermal Expansion
 
-- **Core**: describe qualitatively the thermal expansion of solids, liquids and gases **at constant pressure**; describe everyday applications and consequences.
+- Describe qualitatively the thermal expansion of solids, liquids and gases **at constant pressure**; describe everyday applications and consequences.
 - Mechanism: heating → particles vibrate with greater amplitude → average separation increases → volume increases.
-- Order: **gases expand most, liquids next, solids least** (Supplement requires a particle explanation).
+- Order: **gases expand most, liquids next, solids least** (requires a particle explanation).
 - Applications: **bimetallic strip** (two metals expand by different amounts → bends) used in thermostats; thermometers.
 - Consequences: **expansion gaps** in bridges, gaps in railway tracks, sagging power lines in summer.
 
@@ -148,7 +148,6 @@ Sources:
 - The unit `J/kg` or `J/°C` is wrong; it must be `J/(kg·°C)`.
 - With heat loss, the measured **c is too high** (less energy than calculated actually raised the temperature).
 - If the question asks for the final temperature, add the initial temperature after finding Δθ.
-- Core candidates only need "temperature rise → internal energy increases"; the `c` calculation is Supplement.
 
 #### 2.2.3 Melting, Boiling and Evaporation
 
@@ -286,11 +285,11 @@ Sources:
 
 ## Part 3: Equations and Constants
 
-| Quantity | Equation | Unit | Tier | Condition |
-|----------|----------|------|------|-----------|
-| Celsius–kelvin conversion | `T(K) = θ(°C) + 273` | K, °C | Core | 1 K interval = 1 °C interval |
-| Specific heat capacity | `c = E/(mΔθ)` (i.e. `E = mcΔθ`) | J/(kg·°C) | Supplement | no change of state |
-| Boyle's law | `pV = constant` (`p₁V₁ = p₂V₂`) | Pa·m³ etc. | Supplement | fixed mass, constant temperature |
+| Quantity | Equation | Unit |
+|---|---|---|
+| Celsius–kelvin conversion (1 K interval = 1 °C interval) | `T(K) = θ(°C) + 273` | K, °C |
+| Specific heat capacity (no change of state) | `c = E/(mΔθ)` (i.e. `E = mcΔθ`) | J/(kg·°C) |
+| Boyle's law (fixed mass, constant temperature) | `pV = constant` (`p₁V₁ = p₂V₂`) | Pa·m³ etc. |
 
 Constants: specific heat capacity of water `4200 J/(kg·°C)`; melting point of water `0 °C`, boiling point `100 °C` (standard atmospheric pressure).
 

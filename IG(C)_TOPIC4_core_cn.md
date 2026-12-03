@@ -12,31 +12,31 @@
 
 ## Part 1: 考纲结构（Syllabus Structure）
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 4.1 | Simple phenomena of magnetism | 简单磁现象 | Core + Supplement |
-| 4.2 | Electrical quantities | 电学量 | — |
-| 4.2.1 | Electric charge | 电荷 | Core + Supplement |
-| 4.2.2 | Electric current | 电流 | Core + Supplement |
-| 4.2.3 | Electromotive force and potential difference | 电动势与电势差 | Core + Supplement |
-| 4.2.4 | Resistance | 电阻 | Core + Supplement |
-| 4.2.5 | Electrical energy and electrical power | 电能与电功率 | Core |
-| 4.3 | Electric circuits | 电路 | — |
-| 4.3.1 | Circuit diagrams and circuit components | 电路图与元件 | Core + Supplement |
-| 4.3.2 | Series and parallel circuits | 串联与并联 | Core + Supplement |
-| 4.3.3 | Action and use of circuit components | 元件的作用 | Core + Supplement |
-| 4.4 | Electrical safety | 用电安全 | Core |
-| 4.5 | Electromagnetic effects | 电磁效应 | — |
-| 4.5.1 | Electromagnetic induction | 电磁感应 | Core + Supplement |
-| 4.5.3 | Magnetic effect of a current | 电流的磁效应 | Core + Supplement |
-| 4.5.4 | Force on a current-carrying conductor | 磁场对通电导体的力 | Core + Supplement |
-| 4.5.5 | The d.c. motor | 直流电动机 | Core + Supplement |
-| 4.5.6 | The transformer | 变压器 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 4.1 | Simple phenomena of magnetism | 简单磁现象 |
+| 4.2 | Electrical quantities | 电学量 |
+| 4.2.1 | Electric charge | 电荷 |
+| 4.2.2 | Electric current | 电流 |
+| 4.2.3 | Electromotive force and potential difference | 电动势与电势差 |
+| 4.2.4 | Resistance | 电阻 |
+| 4.2.5 | Electrical energy and electrical power | 电能与电功率 |
+| 4.3 | Electric circuits | 电路 |
+| 4.3.1 | Circuit diagrams and circuit components | 电路图与元件 |
+| 4.3.2 | Series and parallel circuits | 串联与并联 |
+| 4.3.3 | Action and use of circuit components | 元件的作用 |
+| 4.4 | Electrical safety | 用电安全 |
+| 4.5 | Electromagnetic effects | 电磁效应 |
+| 4.5.1 | Electromagnetic induction | 电磁感应 |
+| 4.5.3 | Magnetic effect of a current | 电流的磁效应 |
+| 4.5.4 | Force on a current-carrying conductor | 磁场对通电导体的力 |
+| 4.5.5 | The d.c. motor | 直流电动机 |
+| 4.5.6 | The transformer | 变压器 |
 
 > Memory hook: **magnetism (4.1) → electrical quantities (4.2) → circuits (4.3) → safety (4.4) → electromagnetic effects (4.5)**.
 > 记忆框架：**磁（4.1）→ 电学量（4.2）→ 电路（4.3）→ 安全（4.4）→ 电磁效应（4.5）**。
 
-> 说明：Tier 列沿用原文件的小节层级；本文件只收录其中的 Core 部分。
+> 说明：本文件只收录 Core 内容，不含 Supplement。
 
 ---
 
@@ -76,7 +76,7 @@
 - 4.2 answers five questions about charge: **how much** (Q), **how fast it flows** (I), **how much energy each unit charge carries or gives up** (e.m.f. and p.d.), **how hard the flow is** (R), and **how fast energy is transferred** (P).
 - 4.2 围绕电荷回答五个问题：**有多少电荷**（Q）、**流得多快**（I）、**每单位电荷携带或交出多少能量**（e.m.f. 与 p.d.）、**流动有多难**（R）、**能量转移多快**（P）。
 
-#### 4.2.1 电荷（Core）（Electric Charge）
+#### 4.2.1 电荷（Electric Charge）
 
 - Two types of charge: **positive** and **negative**.
 - 两种电荷：**正电荷（positive）** 与 **负电荷（negative）**。
@@ -101,7 +101,7 @@
   - Insulators (plastic, glass, dry wood) have electrons that are not free to move.
   - 绝缘体（塑料、玻璃、干木头）：电子被束缚，电荷不易移动。
 
-#### 4.2.2 电流（Core）（Electric Current）
+#### 4.2.2 电流（Electric Current）
 
 - Electric current is the **rate of flow of charge**.
 - 电流是**电荷的流动率**。
@@ -117,7 +117,7 @@
 > Figure: the current reverses direction every half cycle; red and blue show the two opposite directions.
 > 图：a.c. 的电流方向每半个周期反转一次；红色/蓝色分别表示两个相反的电流方向。
 
-#### 4.2.3 电动势与电势差（Core）（Electromotive Force and Potential Difference）
+#### 4.2.3 电动势与电势差（Electromotive Force and Potential Difference）
 
 - **e.m.f.**: the electrical work done by a source in moving **unit charge** around a **complete circuit**; measured in **volts (V)**.
 - **电动势（e.m.f.）**：电源把**单位电荷**沿**完整回路**移动所做的电功；单位**伏特（V）**。
@@ -126,7 +126,7 @@
 - **Voltmeter**: connected **in parallel** across the component or supply; analogue and digital voltmeters have different ranges.
 - **电压表（voltmeter）**：**并联**接在被测元件/电源两端；模拟/数字电压表有不同量程。
 
-#### 4.2.4 电阻（Core）（Resistance）
+#### 4.2.4 电阻（Resistance）
 
 - `R = V / I`, unit **ohm (Ω)**.
 - 电阻定义式：`R = V / I`，单位**欧姆（Ω）**。
@@ -145,7 +145,7 @@
   - the greater the cross-sectional area, the smaller the resistance.
   - **横截面积越大**，电阻越小。
 
-#### 4.2.5 电能与电功率（Core）（Electrical Energy and Electrical Power）
+#### 4.2.5 电能与电功率（Electrical Energy and Electrical Power）
 
 - Circuits transfer energy from a source (cell or mains supply) to components and then to the surroundings.
 - 电路把电能从电源（电池/市电）传给元件，再转化为其他形式散失到环境。
@@ -160,7 +160,7 @@
 
 ### 4.3 电路（Electric Circuits）
 
-#### 4.3.1 电路图与元件（Core）（Circuit Diagrams and Circuit Components）
+#### 4.3.1 电路图与元件（Circuit Diagrams and Circuit Components）
 
 **Core: recognise the symbols and know how the components behave / Core：需要认识符号并知道其在电路中的行为**
 
@@ -208,7 +208,7 @@
 
 - **要会画、会读电路图**：包含上表列出的元件。
 
-#### 4.3.2 串联与并联（Core）（Series and Parallel Circuits）
+#### 4.3.2 串联与并联（Series and Parallel Circuits）
 
 - In a series circuit the **current is the same at every point**.
 - 串联电路：**电流处处相同**。
@@ -225,12 +225,12 @@
 - **Advantages of connecting lamps in parallel**: each lamp receives the full supply p.d.; if one lamp fails, the others continue to work; lamps can be switched independently.
 - **灯泡并联的优点**：每个灯泡都有完整电压；一个坏了其他仍工作；可独立开关。
 
-#### 4.3.3 元件的作用与分压器（Core）（Action and Use of Circuit Components）
+#### 4.3.3 元件的作用与分压器（Action and Use of Circuit Components）
 
 - For a constant current, the p.d. across a conductor increases as its resistance increases (`V = IR`).
 - 对**恒定电流**，导体两端 p.d. 随电阻增大而增大（`V = IR`）。
 
-### 4.4 用电安全（Core）（Electrical Safety）
+### 4.4 用电安全（Electrical Safety）
 
 - **Hazards**:
 - **危险来源**：
@@ -267,7 +267,7 @@
 
 ### 4.5 电磁效应（Electromagnetic Effects）
 
-#### 4.5.1 电磁感应（Core）（Electromagnetic Induction）
+#### 4.5.1 电磁感应（Electromagnetic Induction）
 
 - An e.m.f. is induced in a conductor when it **moves across a magnetic field** (cuts field lines) or when the **magnetic field linking it changes**.
 - **导体切割磁感线**，或**穿过导体的磁场发生变化**时，导体中会产生**感应 e.m.f.**。
@@ -278,7 +278,7 @@
 
 > 说明：**4.5.2 交流发电机（The a.c. Generator）** 属于 Supplement，本 Core 版已省略。
 
-#### 4.5.3 电流的磁效应（Core）（Magnetic Effect of a Current）
+#### 4.5.3 电流的磁效应（Magnetic Effect of a Current）
 
 - **Straight wire**: the field lines are **concentric circles**; direction given by the **right-hand grip rule** (thumb = current, fingers = field).
 - **直导线**：周围磁感线是**同心圆**；方向用**右手螺旋定则**（拇指指电流，四指指磁场）。
@@ -293,21 +293,21 @@
   - Loudspeaker: the current-carrying coil experiences a force in the permanent magnet's field, making the cone vibrate.
   - 扬声器：通电线圈在永磁体磁场中受力，带动纸盆振动发声。
 
-#### 4.5.4 磁场对通电导体的力（Core）（Force on a Current-Carrying Conductor）
+#### 4.5.4 磁场对通电导体的力（Force on a Current-Carrying Conductor）
 
 - A current-carrying conductor in a magnetic field experiences a **force** (motor effect).
 - 通电导体在磁场中会受到**力**（motor effect）。
 - Experiment: a wire between magnet poles moves when current flows; reversing either the current or the field reverses the force.
 - 实验：导体夹在两磁极之间，通电后运动；**改变电流方向**或**改变磁场方向**，受力方向反向。
 
-#### 4.5.5 直流电动机（Core）（The d.c. Motor）
+#### 4.5.5 直流电动机（The d.c. Motor）
 
 - A current-carrying coil in a magnetic field may experience a **turning effect**.
 - 通电线圈在磁场中可能受到**转动力矩**。
 - The turning effect is increased by: **more turns on the coil, a larger current, a stronger magnetic field**.
 - 增强转动效果：**增加线圈匝数、增大电流、增强磁场**。
 
-#### 4.5.6 变压器（Core）（The Transformer）
+#### 4.5.6 变压器（The Transformer）
 
 - Construction: **soft-iron core** + primary coil + secondary coil.
 - 构造：**软铁芯（soft-iron core）** + 原线圈（primary）+ 副线圈（secondary）。
@@ -324,29 +324,29 @@
 
 ## Part 3: 必背公式（Equations and Constants）
 
-| Quantity | Equation | Unit | Tier/notes |
-|---|---|---|---|
-| Resistance definition | `R = V / I` | Ω, V, A | Core; rearranged as `V = IR` (valid for a metallic conductor at constant temperature) |
-| Electrical power | `P = I V` | W, A, V | Core |
-| Electrical energy | `E = I V t` | J, A, V, s | Core |
-| Energy from power | `E = P t` | J, W, s | Core |
-| Power in a resistor | `P = I² R` | W, A, Ω | Derived from `P = IV` and `V = IR` |
-| Power in a resistor (p.d. form) | `P = V² / R` | W, V, Ω | Derived from `P = IV` and `I = V/R` |
-| Kilowatt-hour | `1 kWh = 3.6 × 10⁶ J` | kWh, J | Core |
-| Resistors in series | `R = R₁ + R₂ + …` | Ω | Core |
-| Transformer voltage ratio | `V_p / V_s = N_p / N_s` | V, turns | Core |
+| Quantity | Equation | Unit |
+|---|---|---|
+| Resistance definition (rearranged as `V = IR`, valid for a metallic conductor at constant temperature) | `R = V / I` | Ω, V, A |
+| Electrical power | `P = I V` | W, A, V |
+| Electrical energy | `E = I V t` | J, A, V, s |
+| Energy from power | `E = P t` | J, W, s |
+| Power in a resistor (Derived from `P = IV` and `V = IR`) | `P = I² R` | W, A, Ω |
+| Power in a resistor (p.d. form) (Derived from `P = IV` and `I = V/R`) | `P = V² / R` | W, V, Ω |
+| Kilowatt-hour | `1 kWh = 3.6 × 10⁶ J` | kWh, J |
+| Resistors in series | `R = R₁ + R₂ + …` | Ω |
+| Transformer voltage ratio | `V_p / V_s = N_p / N_s` | V, turns |
 
-| 名称 | 公式 | 单位 | 层级/说明 |
-|---|---|---|---|
-| 电阻定义 | `R = V / I` | Ω、V、A | Core；移项即 `V = IR`（仅对**恒温**金属导体成立） |
-| 电功率 | `P = I V` | W、A、V | Core |
-| 电能 | `E = I V t` | J、A、V、s | Core |
-| 由功率算电能 | `E = P t` | J、W、s | Core |
-| 电阻功率 | `P = I² R` | W、A、Ω | 由 `P=IV`、`V=IR` 推出 |
-| 电阻功率（电压形式） | `P = V² / R` | W、V、Ω | 由 `P=IV`、`I=V/R` 推出 |
-| 千瓦时 | `1 kWh = 3.6 × 10⁶ J` | kWh、J | Core |
-| 串联电阻 | `R = R₁ + R₂ + …` | Ω | Core |
-| 变压器电压比 | `V_p / V_s = N_p / N_s` | V、匝 | Core |
+| 名称 (层级/说明) | 公式 | 单位 |
+|---|---|---|
+| 电阻定义 (移项即 `V = IR`（仅对**恒温**金属导体成立）) | `R = V / I` | Ω、V、A |
+| 电功率 | `P = I V` | W、A、V |
+| 电能 | `E = I V t` | J、A、V、s |
+| 由功率算电能 | `E = P t` | J、W、s |
+| 电阻功率 (由 `P=IV`、`V=IR` 推出) | `P = I² R` | W、A、Ω |
+| 电阻功率（电压形式） (由 `P=IV`、`I=V/R` 推出) | `P = V² / R` | W、V、Ω |
+| 千瓦时 | `1 kWh = 3.6 × 10⁶ J` | kWh、J |
+| 串联电阻 | `R = R₁ + R₂ + …` | Ω |
+| 变压器电压比 | `V_p / V_s = N_p / N_s` | V、匝 |
 
 > ⚠️ **符号提醒：** `E` 可能表示 e.m.f. 或电能；答题时在符号旁写清物理量名称。
 
@@ -367,7 +367,7 @@
 ### 3.2 单位换算速查
 
 | 换算 | 关系 |
-|---|---|
+|---|---|---|
 | 时间 | `1 min = 60 s`；`1 h = 3600 s` |
 | 功率 | `1 kW = 1000 W` |
 | 电能 | `1 kWh = 3.6 × 10⁶ J` |

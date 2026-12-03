@@ -12,30 +12,30 @@
 
 ## Part 1: Syllabus Structure
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 4.1 | Simple phenomena of magnetism | 简单磁现象 | Core + Supplement |
-| 4.2 | Electrical quantities | 电学量 | — |
-| 4.2.1 | Electric charge | 电荷 | Core + Supplement |
-| 4.2.2 | Electric current | 电流 | Core + Supplement |
-| 4.2.3 | Electromotive force and potential difference | 电动势与电势差 | Core + Supplement |
-| 4.2.4 | Resistance | 电阻 | Core + Supplement |
-| 4.2.5 | Electrical energy and electrical power | 电能与电功率 | Core |
-| 4.3 | Electric circuits | 电路 | — |
-| 4.3.1 | Circuit diagrams and circuit components | 电路图与元件 | Core + Supplement |
-| 4.3.2 | Series and parallel circuits | 串联与并联 | Core + Supplement |
-| 4.3.3 | Action and use of circuit components | 元件的作用 | Core + Supplement |
-| 4.4 | Electrical safety | 用电安全 | Core |
-| 4.5 | Electromagnetic effects | 电磁效应 | — |
-| 4.5.1 | Electromagnetic induction | 电磁感应 | Core + Supplement |
-| 4.5.3 | Magnetic effect of a current | 电流的磁效应 | Core + Supplement |
-| 4.5.4 | Force on a current-carrying conductor | 磁场对通电导体的力 | Core + Supplement |
-| 4.5.5 | The d.c. motor | 直流电动机 | Core + Supplement |
-| 4.5.6 | The transformer | 变压器 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 4.1 | Simple phenomena of magnetism | 简单磁现象 |
+| 4.2 | Electrical quantities | 电学量 |
+| 4.2.1 | Electric charge | 电荷 |
+| 4.2.2 | Electric current | 电流 |
+| 4.2.3 | Electromotive force and potential difference | 电动势与电势差 |
+| 4.2.4 | Resistance | 电阻 |
+| 4.2.5 | Electrical energy and electrical power | 电能与电功率 |
+| 4.3 | Electric circuits | 电路 |
+| 4.3.1 | Circuit diagrams and circuit components | 电路图与元件 |
+| 4.3.2 | Series and parallel circuits | 串联与并联 |
+| 4.3.3 | Action and use of circuit components | 元件的作用 |
+| 4.4 | Electrical safety | 用电安全 |
+| 4.5 | Electromagnetic effects | 电磁效应 |
+| 4.5.1 | Electromagnetic induction | 电磁感应 |
+| 4.5.3 | Magnetic effect of a current | 电流的磁效应 |
+| 4.5.4 | Force on a current-carrying conductor | 磁场对通电导体的力 |
+| 4.5.5 | The d.c. motor | 直流电动机 |
+| 4.5.6 | The transformer | 变压器 |
 
 > Memory hook: **magnetism (4.1) → electrical quantities (4.2) → circuits (4.3) → safety (4.4) → electromagnetic effects (4.5)**.
 
-> Note: the Tier column shows the original syllabus tier of each section; this edition contains only its Core part.
+> Note: this edition contains only Core content; Supplement material is not included.
 
 ---
 
@@ -61,7 +61,7 @@
 
 - 4.2 answers five questions about charge: **how much** (Q), **how fast it flows** (I), **how much energy each unit charge carries or gives up** (e.m.f. and p.d.), **how hard the flow is** (R), and **how fast energy is transferred** (P).
 
-#### 4.2.1 Electric Charge (Core)
+#### 4.2.1 Electric Charge
 
 - Two types of charge: **positive** and **negative**.
 - **Like charges repel, unlike charges attract**.
@@ -74,7 +74,7 @@
   - Conductors (copper, aluminium, graphite) have **free electrons** that can move;
   - Insulators (plastic, glass, dry wood) have electrons that are not free to move.
 
-#### 4.2.2 Electric Current (Core)
+#### 4.2.2 Electric Current
 
 - Electric current is related to the **flow of charge**.
 - **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges.
@@ -85,13 +85,13 @@
 
 > Figure: the current reverses direction every half cycle; red and blue show the two opposite directions.
 
-#### 4.2.3 Electromotive Force and Potential Difference (Core)
+#### 4.2.3 Electromotive Force and Potential Difference
 
 - **e.m.f.**: the electrical work done by a source in moving **unit charge** around a **complete circuit**; measured in **volts (V)**.
 - **p.d.**: the work done by **unit charge** as it passes through a **component**; measured in **volts (V)**.
 - **Voltmeter**: connected **in parallel** across the component or supply; analogue and digital voltmeters have different ranges.
 
-#### 4.2.4 Resistance (Core)
+#### 4.2.4 Resistance
 
 - `R = V / I`, unit **ohm (Ω)**.
 - **Experiment to determine resistance**:
@@ -102,7 +102,7 @@
   - the longer the wire, the greater the resistance;
   - the greater the cross-sectional area, the smaller the resistance.
 
-#### 4.2.5 Electrical Energy and Electrical Power (Core)
+#### 4.2.5 Electrical Energy and Electrical Power
 
 - Circuits transfer energy from a source (cell or mains supply) to components and then to the surroundings.
 - Power: `P = I V`, unit **watt (W)**.
@@ -112,7 +112,7 @@
 
 ### 4.3 Electric Circuits
 
-#### 4.3.1 Circuit Diagrams and Circuit Components (Core)
+#### 4.3.1 Circuit Diagrams and Circuit Components
 
 **Core: recognise the symbols and know how the components behave**
 
@@ -138,7 +138,7 @@
 
 - **Draw and interpret circuit diagrams** containing the components listed above.
 
-#### 4.3.2 Series and Parallel Circuits (Core)
+#### 4.3.2 Series and Parallel Circuits
 
 - In a series circuit the **current is the same at every point**.
 - Construct and use series and parallel circuits.
@@ -148,11 +148,11 @@
 - The combined resistance of two resistors in parallel is **less than the resistance of either resistor**.
 - **Advantages of connecting lamps in parallel**: each lamp receives the full supply p.d.; if one lamp fails, the others continue to work; lamps can be switched independently.
 
-#### 4.3.3 Action and Use of Circuit Components (Core)
+#### 4.3.3 Action and Use of Circuit Components
 
 - For a constant current, the p.d. across a conductor increases as its resistance increases (`V = IR`).
 
-### 4.4 Electrical Safety (Core)
+### 4.4 Electrical Safety
 
 - **Hazards**:
   - damaged insulation;
@@ -173,7 +173,7 @@
 
 ### 4.5 Electromagnetic Effects
 
-#### 4.5.1 Electromagnetic Induction (Core)
+#### 4.5.1 Electromagnetic Induction
 
 - An e.m.f. is induced in a conductor when it **moves across a magnetic field** (cuts field lines) or when the **magnetic field linking it changes**.
 - Experiment: moving a magnet into or out of a coil causes a galvanometer to deflect.
@@ -181,7 +181,7 @@
 
 > Note: **4.5.2 The a.c. Generator** is Supplement only and is omitted from this Core edition.
 
-#### 4.5.3 Magnetic Effect of a Current (Core)
+#### 4.5.3 Magnetic Effect of a Current
 
 - **Straight wire**: the field lines are **concentric circles**; direction given by the **right-hand grip rule** (thumb = current, fingers = field).
 - **Solenoid**: the field outside is like that of a bar magnet; inside it is strong and fairly uniform; polarity found with the right-hand grip rule (fingers = current, thumb = N pole).
@@ -190,17 +190,17 @@
   - Relay: an electromagnet attracts an armature to make or break another circuit.
   - Loudspeaker: the current-carrying coil experiences a force in the permanent magnet's field, making the cone vibrate.
 
-#### 4.5.4 Force on a Current-Carrying Conductor (Core)
+#### 4.5.4 Force on a Current-Carrying Conductor
 
 - A current-carrying conductor in a magnetic field experiences a **force** (motor effect).
 - Experiment: a wire between magnet poles moves when current flows; reversing either the current or the field reverses the force.
 
-#### 4.5.5 The d.c. Motor (Core)
+#### 4.5.5 The d.c. Motor
 
 - A current-carrying coil in a magnetic field may experience a **turning effect**.
 - The turning effect is increased by: **more turns on the coil, a larger current, a stronger magnetic field**.
 
-#### 4.5.6 The Transformer (Core)
+#### 4.5.6 The Transformer
 
 - Construction: **soft-iron core** + primary coil + secondary coil.
 - Terms: **step-up** (`N_s > N_p`) and **step-down** (`N_s < N_p`).
@@ -212,17 +212,17 @@
 
 ## Part 3: Equations and Constants
 
-| Quantity | Equation | Unit | Tier/notes |
-|---|---|---|---|
-| Resistance definition | `R = V / I` | Ω, V, A | Core; rearranged as `V = IR` (valid for a metallic conductor at constant temperature) |
-| Electrical power | `P = I V` | W, A, V | Core |
-| Electrical energy | `E = I V t` | J, A, V, s | Core |
-| Energy from power | `E = P t` | J, W, s | Core |
-| Power in a resistor | `P = I² R` | W, A, Ω | Derived from `P = IV` and `V = IR` |
-| Power in a resistor (p.d. form) | `P = V² / R` | W, V, Ω | Derived from `P = IV` and `I = V/R` |
-| Kilowatt-hour | `1 kWh = 3.6 × 10⁶ J` | kWh, J | Core |
-| Resistors in series | `R = R₁ + R₂ + …` | Ω | Core |
-| Transformer voltage ratio | `V_p / V_s = N_p / N_s` | V, turns | Core |
+| Quantity | Equation | Unit |
+|---|---|---|
+| Resistance definition (rearranged as `V = IR`, valid for a metallic conductor at constant temperature) | `R = V / I` | Ω, V, A |
+| Electrical power | `P = I V` | W, A, V |
+| Electrical energy | `E = I V t` | J, A, V, s |
+| Energy from power | `E = P t` | J, W, s |
+| Power in a resistor (Derived from `P = IV` and `V = IR`) | `P = I² R` | W, A, Ω |
+| Power in a resistor (p.d. form) (Derived from `P = IV` and `I = V/R`) | `P = V² / R` | W, V, Ω |
+| Kilowatt-hour | `1 kWh = 3.6 × 10⁶ J` | kWh, J |
+| Resistors in series | `R = R₁ + R₂ + …` | Ω |
+| Transformer voltage ratio | `V_p / V_s = N_p / N_s` | V, turns |
 
 > ⚠️ **Symbol alert:** `E` can mean e.m.f. or electrical energy; write the quantity name next to the symbol.
 
@@ -241,7 +241,7 @@
 ### 3.2 Unit conversions
 
 | Conversion | Relationship |
-|---|---|
+|---|---|---|
 | time | `1 min = 60 s`; `1 h = 3600 s` |
 | power | `1 kW = 1000 W` |
 | energy | `1 kWh = 3.6 × 10⁶ J` |

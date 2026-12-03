@@ -18,14 +18,10 @@ Corrections compared with the older version of this note:
 - **1.1 不考螺旋测微器、游标卡尺**：2026–2028 官方 1.1 只要求直尺、量筒、钟/数字计时器和单摆多次测量。
 - **No equations of motion** (`v = u + at`, `s = ut + ½at²`, `v² = u² + 2as`) in 1.2.
 - **1.2 不要求运动方程**（`v = u + at`、`s = ut + ½at²`、`v² = u² + 2as` 不在现行考纲中）。
-- **Moments are Core (1.5.2)**, not Extended; only "more than one force each side" is Supplement.
-- **力矩属于 1.5.2 Core**，不是 Extended；只有“支点两侧多个力”的情况才是 Supplement。
-- **The whole of 1.6 Momentum is Supplement**; Core candidates do not study it.
-- **1.6 动量整节都是 Supplement（Extended）**，Core 考生不考。
 - **No atmospheric pressure, barometer or manometer in 1.8**; only `P = F/A`, variation with force/area, qualitative liquid pressure and `Δp = ρgΔh`.
 - **1.8 不考大气压、气压计、U 形管压力计**：现行 1.8 只要求 `P = F/A`、随力/面积变化、液体压强随深度/密度变化，以及 `Δp = ρgΔh`。
-- **Scalars, vectors and the resultant of two perpendicular vectors are in 1.1 Supplement**, not 1.2.
-- **标量/矢量与两个垂直矢量的合成属于 1.1 Supplement**，旧版错误地放在 1.2。
+- **Scalars, vectors and the resultant of two perpendicular vectors are in 1.1**, not 1.2.
+- **标量/矢量与两个垂直矢量的合成属于 1.1**，旧版错误地放在 1.2。
 - Added missing content: qualitative circular motion, solid friction/drag, limit of proportionality, `F = Δp/Δt`, electrostatic energy, liquid layers, and the power form of efficiency.
 - 补入旧版缺失：圆周运动定性、固体摩擦/液体与气体阻力、比例极限、`F = Δp/Δt`、静电势能、液体分层、效率的功率形式等。
 
@@ -46,23 +42,23 @@ Sources:
 
 ## Part 1: 考纲结构（Syllabus Structure）
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 1.1 | Physical quantities and measurement techniques | 物理量与测量技术 | Core + Supplement |
-| 1.2 | Motion | 运动 | Core + Supplement |
-| 1.3 | Mass and weight | 质量与重量 | Core + Supplement |
-| 1.4 | Density | 密度 | Core + Supplement |
-| 1.5 | Forces | 力的作用 | Core + Supplement |
-| 1.5.1 | Effects of forces | 力的效果 | Core + Supplement |
-| 1.5.2 | Turning effect of forces | 力矩 | Core + Supplement |
-| 1.5.3 | Centre of gravity | 重心 | Core |
-| 1.6 | Momentum | 动量 | **Supplement** |
-| 1.7 | Energy, work and power | 能量、做功与功率 | Core + Supplement |
-| 1.7.1 | Energy | 能量 | Core + Supplement |
-| 1.7.2 | Work | 功 | Core |
-| 1.7.3 | Energy resources | 能源资源 | Core + Supplement |
-| 1.7.4 | Power | 功率 | Core |
-| 1.8 | Pressure | 压力 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 1.1 | Physical quantities and measurement techniques | 物理量与测量技术 |
+| 1.2 | Motion | 运动 |
+| 1.3 | Mass and weight | 质量与重量 |
+| 1.4 | Density | 密度 |
+| 1.5 | Forces | 力的作用 |
+| 1.5.1 | Effects of forces | 力的效果 |
+| 1.5.2 | Turning effect of forces | 力矩 |
+| 1.5.3 | Centre of gravity | 重心 |
+| 1.6 | Momentum | 动量 |
+| 1.7 | Energy, work and power | 能量、做功与功率 |
+| 1.7.1 | Energy | 能量 |
+| 1.7.2 | Work | 功 |
+| 1.7.3 | Energy resources | 能源资源 |
+| 1.7.4 | Power | 功率 |
+| 1.8 | Pressure | 压力 |
 
 > Memory hook: **measurement → motion → mass/weight → density → forces → momentum → energy → pressure**.
 > 记忆框架：**测量 → 运动 → 质量/重量 → 密度 → 力 → 动量 → 能量 → 压力**。
@@ -89,8 +85,8 @@ Sources:
 - 标量：**distance、speed、time、mass、energy、temperature**。
 - Vectors: **force, weight, velocity, acceleration, momentum, electric field strength, gravitational field strength**.
 - 矢量：**force、weight、velocity、acceleration、momentum、electric field strength、gravitational field strength**。
-- Determine the **resultant of two vectors at right angles**, by calculation or graphically, **limited to forces or velocities only** (syllabus 1.1 Supplement 7; Extended only):
-- 求**两个互相垂直的矢量**的合力：可用计算或作图，**只限力或速度**（官方 1.1 Supplement 7，仅 Extended）。
+- Determine the **resultant of two vectors at right angles**, by calculation or graphically, **limited to forces or velocities only** (syllabus 1.1 item 7):
+- 求**两个互相垂直的矢量**的合力：可用计算或作图，**只限力或速度**（官方 1.1 第 7 条）。
   - magnitude: `R = √(F₁² + F₂²)`;
   - 大小：`R = √(F₁² + F₂²)`；
   - direction: `tan θ = F₂ / F₁` (relative to F₁);
@@ -308,9 +304,6 @@ Sources:
 
 ### 1.6 动量（Momentum）
 
-> The whole of 1.6 is Supplement; Core candidates do not study it.
-> 整节 1.6 都是 Supplement；Core 考生不考。
-
 - **Momentum**: `p = m v`, unit kg·m/s; a vector in the direction of velocity.
 - **动量**：`p = m v`，单位 kg·m/s，矢量（方向与速度相同）。
 - **Impulse**: `F Δt = Δp = m v − m u`.
@@ -505,51 +498,51 @@ Sources:
 
 ## Part 3: 必背公式与常量（Equations and Constants）
 
-| Quantity | Equation | Unit | Tier/condition |
-|---|---|---|---|
-| Speed | `v = s / t` | m/s | Core |
-| Average speed | `average speed = total distance / total time` | m/s | Core |
-| Acceleration | `a = Δv / Δt` | m/s² | Supplement |
-| Free-fall acceleration | `g ≈ 9.8 m/s²` | m/s² | Core |
-| Weight | `W = m g`; `g = W/m` | N, N/kg | Core |
-| Density | `ρ = m / V` | kg/m³ | Core |
-| Spring constant | `k = F / x` | N/m | Supplement |
-| Newton's second law | `F = m a` | N | Supplement |
-| Moment | `moment = F × d⊥` | N·m | Core |
-| Momentum | `p = m v` | kg·m/s | Supplement |
-| Impulse | `F Δt = Δp = m v − m u` | N·s | Supplement |
-| Force and momentum | `F = Δp / Δt` | N | Supplement |
-| Kinetic energy | `KE = ½ m v²` | J | Supplement |
-| Change in GPE | `ΔGPE = m g Δh` | J | Supplement |
-| Work | `W = F d = ΔE` | J | Core |
-| Power | `P = W / t = E / t` | W | Core |
-| Efficiency | `useful output / total input × 100%` | % | Supplement |
-| Pressure | `P = F / A` | Pa | Core |
-| Change in liquid pressure | `Δp = ρ g Δh` | Pa | Supplement |
-| Resultant of two perpendicular vectors | `R = √(F₁² + F₂²)` | — | Supplement (forces or velocities only) |
+| Quantity | Equation | Unit |
+|---|---|---|
+| Speed | `v = s / t` | m/s |
+| Average speed | `average speed = total distance / total time` | m/s |
+| Acceleration | `a = Δv / Δt` | m/s² |
+| Free-fall acceleration | `g ≈ 9.8 m/s²` | m/s² |
+| Weight | `W = m g`; `g = W/m` | N, N/kg |
+| Density | `ρ = m / V` | kg/m³ |
+| Spring constant | `k = F / x` | N/m |
+| Newton's second law | `F = m a` | N |
+| Moment | `moment = F × d⊥` | N·m |
+| Momentum | `p = m v` | kg·m/s |
+| Impulse | `F Δt = Δp = m v − m u` | N·s |
+| Force and momentum | `F = Δp / Δt` | N |
+| Kinetic energy | `KE = ½ m v²` | J |
+| Change in GPE | `ΔGPE = m g Δh` | J |
+| Work | `W = F d = ΔE` | J |
+| Power | `P = W / t = E / t` | W |
+| Efficiency | `useful output / total input × 100%` | % |
+| Pressure | `P = F / A` | Pa |
+| Change in liquid pressure | `Δp = ρ g Δh` | Pa |
+| Resultant of two perpendicular vectors (forces or velocities only) | `R = √(F₁² + F₂²)` | — |
 
-| 名称 | 公式 | 单位 | 层级/条件 |
-|---|---|---|---|
-| 速率 | `v = s / t` | m/s | Core |
-| 平均速率 | `average speed = total distance / total time` | m/s | Core |
-| 加速度 | `a = Δv / Δt` | m/s² | Supplement |
-| 自由落体加速度 | `g ≈ 9.8 m/s²` | m/s² | Core |
-| 重量 | `W = m g`；`g = W/m` | N、N/kg | Core |
-| 密度 | `ρ = m / V` | kg/m³ | Core |
-| 弹簧常数 | `k = F / x` | N/m | Supplement |
-| 牛顿第二定律 | `F = m a` | N | Supplement |
-| 力矩 | `moment = F × d⊥` | N·m | Core |
-| 动量 | `p = m v` | kg·m/s | Supplement |
-| 冲量 | `F Δt = Δp = m v − m u` | N·s | Supplement |
-| 合力与动量 | `F = Δp / Δt` | N | Supplement |
-| 动能 | `KE = ½ m v²` | J | Supplement |
-| 重力势能变化 | `ΔGPE = m g Δh` | J | Supplement |
-| 功 | `W = F d = ΔE` | J | Core |
-| 功率 | `P = W / t = E / t` | W | Core |
-| 效率 | `useful output / total input × 100%` | % | Supplement |
-| 压力 | `P = F / A` | Pa | Core |
-| 液体压力变化 | `Δp = ρ g Δh` | Pa | Supplement |
-| 两个垂直矢量合力 | `R = √(F₁² + F₂²)` | — | Supplement（限力/速度） |
+| 名称 (层级/条件) | 公式 | 单位 |
+|---|---|---|
+| 速率 | `v = s / t` | m/s |
+| 平均速率 | `average speed = total distance / total time` | m/s |
+| 加速度 | `a = Δv / Δt` | m/s² |
+| 自由落体加速度 | `g ≈ 9.8 m/s²` | m/s² |
+| 重量 | `W = m g`；`g = W/m` | N、N/kg |
+| 密度 | `ρ = m / V` | kg/m³ |
+| 弹簧常数 | `k = F / x` | N/m |
+| 牛顿第二定律 | `F = m a` | N |
+| 力矩 | `moment = F × d⊥` | N·m |
+| 动量 | `p = m v` | kg·m/s |
+| 冲量 | `F Δt = Δp = m v − m u` | N·s |
+| 合力与动量 | `F = Δp / Δt` | N |
+| 动能 | `KE = ½ m v²` | J |
+| 重力势能变化 | `ΔGPE = m g Δh` | J |
+| 功 | `W = F d = ΔE` | J |
+| 功率 | `P = W / t = E / t` | W |
+| 效率 | `useful output / total input × 100%` | % |
+| 压力 | `P = F / A` | Pa |
+| 液体压力变化 | `Δp = ρ g Δh` | Pa |
+| 两个垂直矢量合力 (（限力/速度）) | `R = √(F₁² + F₂²)` | — |
 
 ---
 
@@ -565,7 +558,6 @@ Sources:
 | 1 g/cm³ = 100 kg/m³ | 1 g/cm³ = **1000 kg/m³** |
 | Spring length is proportional to force | **Extension** is proportional to force |
 | Moment = force × distance from pivot to force | Force × **perpendicular** distance to the line of action |
-| Moments are Extended | Moments are **1.5.2 Core**; multi-force cases are Supplement |
 | F in F = ma is the applied force | F is the **resultant** force |
 | At terminal velocity acceleration is maximum | Acceleration is **zero**; speed is maximum and constant |
 | Momentum conservation ignores direction | It is a vector; choose a **positive direction** |
@@ -583,7 +575,6 @@ Sources:
 | 1 g/cm³ = 100 kg/m³ | = **1000 kg/m³** |
 | 弹簧长度与力成正比 | **伸长量**与力成正比 |
 | 力矩 = 力 × 支点到力的距离 | 力 × 到力作用线的**垂直距离** |
-| 力矩是 Extended | 力矩是 **1.5.2 Core**；多力平衡才是 Supplement |
 | F=ma 中的 F 是拉力 | F 是**合力** |
 | 终端速度时加速度最大 | 加速度为 **0**，速度最大且恒定 |
 | 动量守恒不用管方向 | 矢量，先**规定正方向** |
@@ -595,30 +586,20 @@ Sources:
 
 ## Part 5: Paper 4 答题模板（Paper 4 Answer Templates）
 
-- **Average speed**: Average speed is the total distance travelled divided by the total time taken.
-- **平均速率**：Average speed is the total distance travelled divided by the total time taken.
-- **Speed vs velocity**: Velocity is speed in a given direction; speed is a scalar.
-- **速度 vs 速率**：Velocity is speed in a given direction; speed is a scalar.
-- **Distance–time graph**: The gradient of a distance–time graph gives the speed; a horizontal line means the object is at rest.
-- **d–t 图**：The gradient of a distance–time graph gives the speed; a horizontal line means the object is at rest.
-- **Speed–time graph**: The gradient gives the acceleration; the area under the graph gives the distance travelled.
-- **v–t 图**：The gradient of a speed–time graph gives the acceleration; the area under the graph gives the distance travelled.
-- **Terminal velocity**: Initially weight is greater than air resistance, so the object accelerates. As speed increases, air resistance increases until it equals the weight; the resultant force is then zero, so the object falls at a constant terminal velocity.
-- **终端速度**：Initially weight is greater than air resistance, so the object accelerates. As speed increases, air resistance increases until it equals the weight; the resultant force is then zero, so the object falls at a constant terminal velocity.
-- **Newton's second law**: The resultant force on an object is directly proportional to its acceleration and acts in the same direction: `F = ma`.
-- **牛顿第二定律**：The resultant force on an object is directly proportional to its acceleration and acts in the same direction: `F = ma`.
-- **Hooke's law/limit of proportionality**: The extension is directly proportional to the load, provided the limit of proportionality is not exceeded.
-- **胡克定律/比例极限**：The extension is directly proportional to the load, provided the limit of proportionality is not exceeded.
-- **Moments**: The moment of a force is the force multiplied by the perpendicular distance from the pivot. In equilibrium, the sum of clockwise moments equals the sum of anticlockwise moments.
-- **力矩**：The moment of a force is the force multiplied by the perpendicular distance from the pivot. In equilibrium, the sum of clockwise moments equals the sum of anticlockwise moments.
-- **Conservation of momentum**: In a closed system with no external resultant force, the total momentum before a collision equals the total momentum after it.
-- **动量守恒**：In a closed system with no external resultant force, the total momentum before a collision equals the total momentum after it.
-- **Conservation of energy**: Energy cannot be created or destroyed, only transferred between stores; state the stores involved explicitly.
-- **能量守恒**：Energy cannot be created or destroyed, only transferred between stores; state the stores involved explicitly.
-- **Efficiency**: Efficiency = useful energy output ÷ total energy input × 100% (or the power version).
-- **效率**：Efficiency = useful energy output ÷ total energy input × 100% (or the power version).
-- **Liquid pressure**: The change in pressure beneath a liquid surface is `Δp = ρgΔh`, where h is the change in depth.
-- **液体压力**：The change in pressure beneath a liquid surface is `Δp = ρgΔh`, where h is the change in depth.
+> 说明：答题模板的答案保留英文原文，便于直接背诵；标题为中英对照。
+
+- **Average speed / 平均速率**：Average speed is the total distance travelled divided by the total time taken.
+- **Speed vs velocity / 速度 vs 速率**：Velocity is speed in a given direction; speed is a scalar.
+- **Distance–time graph / d–t 图**：The gradient of a distance–time graph gives the speed; a horizontal line means the object is at rest.
+- **Speed–time graph / v–t 图**：The gradient of a speed–time graph gives the acceleration; the area under the graph gives the distance travelled.
+- **Terminal velocity / 终端速度**：Initially weight is greater than air resistance, so the object accelerates. As speed increases, air resistance increases until it equals the weight; the resultant force is then zero, so the object falls at a constant terminal velocity.
+- **Newton's second law / 牛顿第二定律**：The resultant force on an object is directly proportional to its acceleration and acts in the same direction: `F = ma`.
+- **Hooke's law/limit of proportionality / 胡克定律/比例极限**：The extension is directly proportional to the load, provided the limit of proportionality is not exceeded.
+- **Moments / 力矩**：The moment of a force is the force multiplied by the perpendicular distance from the pivot. In equilibrium, the sum of clockwise moments equals the sum of anticlockwise moments.
+- **Conservation of momentum / 动量守恒**：In a closed system with no external resultant force, the total momentum before a collision equals the total momentum after it.
+- **Conservation of energy / 能量守恒**：Energy cannot be created or destroyed, only transferred between stores; state the stores involved explicitly.
+- **Efficiency / 效率**：Efficiency = useful energy output ÷ total energy input × 100% (or the power version).
+- **Liquid pressure / 液体压力**：The change in pressure beneath a liquid surface is `Δp = ρgΔh`, where h is the change in depth.
 
 ---
 

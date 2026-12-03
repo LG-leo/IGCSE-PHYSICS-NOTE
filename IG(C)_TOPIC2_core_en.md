@@ -12,25 +12,25 @@
 
 ## Part 1: Syllabus Structure
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 2.1 | Kinetic particle model of matter | 物质的粒子模型 | — |
-| 2.1.1 | States of matter | 三态 | Core |
-| 2.1.2 | Particle model | 粒子模型 | Core + Supplement |
-| 2.1.3 | Gases and the absolute scale of temperature | 气体与绝对温标 | Core + Supplement |
-| 2.2 | Thermal properties and temperature | 热性质与温度 | — |
-| 2.2.1 | Thermal expansion of solids, liquids and gases | 热膨胀 | Core + Supplement |
-| 2.2.2 | Specific heat capacity | 比热容 | Core + Supplement |
-| 2.2.3 | Melting, boiling and evaporation | 熔化、沸腾与蒸发 | Core + Supplement |
-| 2.3 | Transfer of thermal energy | 热传递 | — |
-| 2.3.1 | Conduction | 传导 | Core + Supplement |
-| 2.3.2 | Convection | 对流 | Core |
-| 2.3.3 | Radiation | 辐射 | Core + Supplement |
-| 2.3.4 | Consequences of thermal energy transfer | 热传递的后果 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 2.1 | Kinetic particle model of matter | 物质的粒子模型 |
+| 2.1.1 | States of matter | 三态 |
+| 2.1.2 | Particle model | 粒子模型 |
+| 2.1.3 | Gases and the absolute scale of temperature | 气体与绝对温标 |
+| 2.2 | Thermal properties and temperature | 热性质与温度 |
+| 2.2.1 | Thermal expansion of solids, liquids and gases | 热膨胀 |
+| 2.2.2 | Specific heat capacity | 比热容 |
+| 2.2.3 | Melting, boiling and evaporation | 熔化、沸腾与蒸发 |
+| 2.3 | Transfer of thermal energy | 热传递 |
+| 2.3.1 | Conduction | 传导 |
+| 2.3.2 | Convection | 对流 |
+| 2.3.3 | Radiation | 辐射 |
+| 2.3.4 | Consequences of thermal energy transfer | 热传递的后果 |
 
 > Memory hook: **particles in three states (2.1) → expand, absorb energy, change state (2.2) → conduction, convection, radiation and their consequences (2.3)**.
 
-> Note: the Tier column shows the original syllabus tier of each section; this edition contains only its Core part.
+> Note: this edition contains only Core content; Supplement material is not included.
 
 ---
 
@@ -38,7 +38,7 @@
 
 ### 2.1 Kinetic Particle Model of Matter
 
-#### 2.1.1 States of Matter (Core)
+#### 2.1.1 States of Matter
 
 | State | Arrangement | Separation | Motion | Shape / volume |
 |-------|-------------|------------|--------|----------------|
@@ -50,7 +50,7 @@
 - The syllabus explicitly **does not require** direct solid ↔ gas changes (sublimation / deposition).
 - The three states can be represented using **simple particle diagrams**.
 
-#### 2.1.2 Particle Model (Core)
+#### 2.1.2 Particle Model
 
 - **Temperature** is a measure of the **average kinetic energy** of the particles; the higher the temperature, the faster they move.
 - **Absolute zero**: −273 °C (0 K), the lowest possible temperature; particles have the **least kinetic energy**.
@@ -64,7 +64,7 @@
   - Significance: Brownian motion is **evidence for the kinetic particle model**.
   - Note: what is seen moving is the **microscopic particle**, not a molecule; the particle is much larger than a molecule.
 
-#### 2.1.3 Gases and the Absolute Temperature Scale (Core)
+#### 2.1.3 Gases and the Absolute Temperature Scale
 
 - Temperature conversion: `T(K) = θ(°C) + 273`; a temperature **interval** is the same in K and °C (a rise of 10 °C = a rise of 10 K).
 - Qualitative descriptions (fixed mass of gas):
@@ -73,17 +73,17 @@
 
 ### 2.2 Thermal Properties and Temperature
 
-#### 2.2.1 Thermal Expansion (Core)
+#### 2.2.1 Thermal Expansion
 
 - **Core**: describe qualitatively the thermal expansion of solids, liquids and gases **at constant pressure**; describe everyday applications and consequences.
 - Applications: **bimetallic strip** (two metals expand by different amounts → bends) used in thermostats; thermometers.
 - Consequences: **expansion gaps** in bridges, gaps in railway tracks, sagging power lines in summer.
 
-#### 2.2.2 Specific Heat Capacity (Core)
+#### 2.2.2 Specific Heat Capacity
 
 - A rise in the temperature of an object **increases its internal energy**.
 
-#### 2.2.3 Melting, Boiling and Evaporation (Core)
+#### 2.2.3 Melting, Boiling and Evaporation
 
 - **Melting/boiling**: energy is supplied continuously but the **temperature does not change**; the energy is used to overcome the forces between particles and change their arrangement and separation (increasing potential energy), not their average kinetic energy.
 - Melting point of water **0 °C**, boiling point **100 °C** (at standard atmospheric pressure).
@@ -94,11 +94,11 @@
 
 ### 2.3 Transfer of Thermal Energy
 
-#### 2.3.1 Conduction (Core)
+#### 2.3.1 Conduction
 
 - Describe experiments comparing good and bad thermal conductors/insulators: e.g. wax melting along metal and plastic rods, or comparing cooling rates of hot water wrapped in different materials.
 
-#### 2.3.2 Convection (Core)
+#### 2.3.2 Convection
 
 - Convection is an important method of thermal energy transfer in **liquids and gases**; at normal temperature and pressure it **cannot occur in solids**.
 - Mechanism:
@@ -109,7 +109,7 @@
 - Experiments: potassium permanganate crystal in heated water, convection tube, smoke box.
 - Applications: radiators heating a room, hot water circulation, sea/land breezes.
 
-#### 2.3.3 Radiation (Core)
+#### 2.3.3 Radiation
 
 - Thermal radiation is **infrared radiation**; **all objects** emit it.
 - Radiation **does not require a medium** – it can travel through a vacuum (the Sun's energy reaches the Earth).
@@ -119,7 +119,7 @@
 - Experiments: compare good and bad emitters/absorbers of infrared radiation using black dull and white shiny surfaces.
 - The rate of emission depends on the object's **surface temperature** and **surface area**.
 
-#### 2.3.4 Consequences of Thermal Energy Transfer (Core)
+#### 2.3.4 Consequences of Thermal Energy Transfer
 
 - Explain everyday applications and consequences, e.g.:
   - **Kitchen pans**: the base is metal (good conductor, transfers energy quickly to the food); the handle is plastic/wood (insulator, prevents burning).
@@ -129,9 +129,9 @@
 
 ## Part 3: Equations and Constants
 
-| Quantity | Equation | Unit | Tier | Condition |
-|----------|----------|------|------|-----------|
-| Celsius–kelvin conversion | `T(K) = θ(°C) + 273` | K, °C | Core | 1 K interval = 1 °C interval |
+| Quantity | Equation | Unit |
+|---|---|---|
+| Celsius–kelvin conversion (1 K interval = 1 °C interval) | `T(K) = θ(°C) + 273` | K, °C |
 
 Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atmospheric pressure).
 

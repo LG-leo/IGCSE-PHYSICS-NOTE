@@ -12,21 +12,21 @@
 
 ## Part 1: Syllabus Structure
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 5.1 | The nuclear model of the atom | 原子的核模型 | — |
-| 5.1.1 | The atom | 原子 | Core + Supplement |
-| 5.1.2 | The nucleus | 原子核 | Core + Supplement |
-| 5.2 | Radioactivity | 放射性 | — |
-| 5.2.1 | Detection of radioactivity | 放射性的探测 | Core + Supplement |
-| 5.2.2 | The three types of nuclear emission | 三种核辐射 | Core + Supplement |
-| 5.2.3 | Radioactive decay | 放射性衰变 | Core + Supplement |
-| 5.2.4 | Half-life | 半衰期 | Core + Supplement |
-| 5.2.5 | Safety precautions | 安全防护 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 5.1 | The nuclear model of the atom | 原子的核模型 |
+| 5.1.1 | The atom | 原子 |
+| 5.1.2 | The nucleus | 原子核 |
+| 5.2 | Radioactivity | 放射性 |
+| 5.2.1 | Detection of radioactivity | 放射性的探测 |
+| 5.2.2 | The three types of nuclear emission | 三种核辐射 |
+| 5.2.3 | Radioactive decay | 放射性衰变 |
+| 5.2.4 | Half-life | 半衰期 |
+| 5.2.5 | Safety precautions | 安全防护 |
 
 > Memory hook: **atomic structure (5.1) → radioactivity and decay (5.2) → half-life and applications (5.2.4) → safety (5.2.5)**.
 
-> Note: the Tier column shows the original syllabus tier of each section; this edition contains only its Core part.
+> Note: this edition contains only Core content; Supplement material is not included.
 
 ---
 
@@ -34,14 +34,14 @@
 
 ### 5.1 The Nuclear Model of the Atom
 
-#### 5.1.1 The Atom (Core)
+#### 5.1.1 The Atom
 
 - An atom consists of a **positively charged nucleus** surrounded by **negatively charged electrons** in orbit.
 - **Ion formation**:
   - an atom that **loses electrons** becomes a **positive ion**;
   - an atom that **gains electrons** becomes a **negative ion**.
 
-#### 5.1.2 The Nucleus (Core)
+#### 5.1.2 The Nucleus
 
 - The nucleus contains **protons** and **neutrons**.
 - Relative charges: proton **+1**, neutron **0**, electron **−1**.
@@ -54,7 +54,7 @@
 
 ### 5.2 Radioactivity
 
-#### 5.2.1 Detection of Radioactivity (Core)
+#### 5.2.1 Detection of Radioactivity
 
 - **Background radiation**: ionising radiation that is always present in the environment.
 - Main sources:
@@ -65,7 +65,7 @@
 - Ionising radiation can be measured using a **detector (e.g. GM tube) connected to a counter**.
 - **Count rate**: counts per unit time, in **counts/s** or **counts/min**.
 
-#### 5.2.2 The Three Types of Nuclear Emission (Core)
+#### 5.2.2 The Three Types of Nuclear Emission
 
 - Nuclear emission is **spontaneous** and **random** in direction.
 - The three emissions:
@@ -78,12 +78,12 @@
 
 > Syllabus note: **β⁺ is not included**; "β" refers to the β⁻ particle.
 
-#### 5.2.3 Radioactive Decay (Core)
+#### 5.2.3 Radioactive Decay
 
 - **Radioactive decay**: an unstable nucleus spontaneously emits α particles, β particles and/or γ radiation, becoming more stable; the process is **spontaneous** and **random**.
 - After **α or β decay**, the nucleus changes into that of a **different element**.
 
-#### 5.2.4 Half-life (Core)
+#### 5.2.4 Half-life
 
 - **Half-life**: the time taken for **half the nuclei** of a particular isotope in any sample to decay.
 - After n half-lives:
@@ -91,7 +91,7 @@
   - the count rate falls by the same factor.
 - Half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
 
-#### 5.2.5 Safety Precautions (Core)
+#### 5.2.5 Safety Precautions
 
 - Effects of ionising radiation on living things:
   - **cell death**;

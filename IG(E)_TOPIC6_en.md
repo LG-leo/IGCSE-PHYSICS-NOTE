@@ -10,9 +10,6 @@ This document follows the **CAIE 0625 Syllabus for 2026, 2027 and 2028** (versio
 Corrections compared with the older version of this note:
 
 - **The syllabus has only five sub-sections: 6.1.1, 6.1.2, 6.2.1, 6.2.2 and 6.2.3.** The old 6.1.3, 6.1.4 and 6.1.5 were invented; their content has been moved back to the correct official sub-sections.
-- **Seasons, moon phases and light travel time are Core**, not Supplement.
-- **The definition of the light-year is in 6.2.2 Core**; only `1 ly = 9.5 × 10¹⁵ m` is Supplement.
-- **Redshift is Core in 6.2.3**; the old version labelled the whole of 6.2.3 as Supplement.
 - Missing content added: the gravity/thermal-pressure balance in star formation, galactic and stellar distances, distance from supernova brightness, and recession speed from redshift.
 - Useful but non-examined figures (23.5°, 365.25 days, 27.3/29.5 days, 4.6 billion years, 8 solar masses, etc.) are collected in "Part 2.5 — Intuitive understanding" and marked as not examined.
 
@@ -27,15 +24,15 @@ Sources:
 
 ## Part 1: Syllabus Structure
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 6.1 | The Earth and the Solar System | 地球与太阳系 | — |
-| 6.1.1 | The Earth | 地球 | Core + Supplement |
-| 6.1.2 | The Solar System | 太阳系 | Core + Supplement |
-| 6.2 | Stars and the Universe | 恒星与宇宙 | — |
-| 6.2.1 | The Sun as a star | 太阳（作为恒星） | Core + Supplement |
-| 6.2.2 | Stars | 恒星 | Core + Supplement |
-| 6.2.3 | The Universe | 宇宙 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 6.1 | The Earth and the Solar System | 地球与太阳系 |
+| 6.1.1 | The Earth | 地球 |
+| 6.1.2 | The Solar System | 太阳系 |
+| 6.2 | Stars and the Universe | 恒星与宇宙 |
+| 6.2.1 | The Sun as a star | 太阳（作为恒星） |
+| 6.2.2 | Stars | 恒星 |
+| 6.2.3 | The Universe | 宇宙 |
 
 > Memory hook: **Earth's motion (6.1.1) → the Solar System (6.1.2) → the Sun (6.2.1) → the life of stars (6.2.2) → cosmology (6.2.3)**.
 
@@ -61,7 +58,6 @@ Sources:
 
 **Common traps**
 - Day/night is caused by **rotation**; seasons are caused by **revolution + axial tilt**, not by changing distance from the Sun.
-- Seasons and moon phases are **Core**, not Supplement.
 - In `v = 2πr/t`, r must be the distance from the **centre** of the central body; add the radius of the central body if an altitude is given.
 
 #### 6.1.2 The Solar System
@@ -168,15 +164,15 @@ Sources:
 
 | Quantity | Equation/Value | Notes |
 |---|---|---|
-| Average orbital speed (Supp) | `v = 2πr / t` | r from centre of central body; t = period |
-| Light travel time (Core) | `t = d / c` | c = 3.0 × 10⁸ m/s |
-| Light-year | `1 ly = 9.5 × 10¹⁵ m` | Supp |
-| Hubble's law (Supp) | `H₀ = v / d`, i.e. `v = H₀ d` | H₀ = 2.2 × 10⁻¹⁸ s⁻¹ |
-| Age of Universe (Supp) | `t ≈ 1 / H₀` | about 13.8 billion years |
+| Average orbital speed | `v = 2πr / t` | r from centre of central body; t = period |
+| Light travel time | `t = d / c` | c = 3.0 × 10⁸ m/s |
+| Light-year | `1 ly = 9.5 × 10¹⁵ m` | — |
+| Hubble's law | `H₀ = v / d`, i.e. `v = H₀ d` | H₀ = 2.2 × 10⁻¹⁸ s⁻¹ |
+| Age of Universe | `t ≈ 1 / H₀` | about 13.8 billion years |
 | Earth's rotation | about 24 hours | day/night, apparent solar motion |
 | Earth's orbit | about 365 days | seasons |
 | Moon's orbit | about one month | moon phases |
-| Milky Way diameter | about 100 000 light-years | Core |
+| Milky Way diameter | about 100 000 light-years | — |
 
 ---
 
@@ -186,11 +182,8 @@ Sources:
 |---|---|
 | Seasons are caused by distance from the Sun | Caused by **revolution + axial tilt** |
 | Day/night is caused by revolution | Caused by **rotation** |
-| Seasons/moon phases are Supplement | Both are **Core** |
 | A light-year is a unit of time | It is a unit of **distance** |
 | The Sun is at the centre of the elliptical orbit | The Sun is at one **focus** |
-| Light travel time is Supplement | It is **6.1.2 Core** |
-| Redshift is Supplement content | Redshift is **Core**; CMBR/Hubble's law are Supplement |
 | H₀ has units km/s | Units are **s⁻¹** |
 | The age of the Universe is H₀ | The age is approximately **1/H₀** |
 | The Sun is a chemical fire | It is powered by **nuclear fusion** |

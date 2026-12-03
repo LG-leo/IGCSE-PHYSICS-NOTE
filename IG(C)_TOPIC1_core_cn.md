@@ -12,30 +12,30 @@
 
 ## Part 1: 考纲结构（Syllabus Structure）
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 1.1 | Physical quantities and measurement techniques | 物理量与测量技术 | Core + Supplement |
-| 1.2 | Motion | 运动 | Core + Supplement |
-| 1.3 | Mass and weight | 质量与重量 | Core + Supplement |
-| 1.4 | Density | 密度 | Core + Supplement |
-| 1.5 | Forces | 力的作用 | Core + Supplement |
-| 1.5.1 | Effects of forces | 力的效果 | Core + Supplement |
-| 1.5.2 | Turning effect of forces | 力矩 | Core + Supplement |
-| 1.5.3 | Centre of gravity | 重心 | Core |
-| 1.7 | Energy, work and power | 能量、做功与功率 | Core + Supplement |
-| 1.7.1 | Energy | 能量 | Core + Supplement |
-| 1.7.2 | Work | 功 | Core |
-| 1.7.3 | Energy resources | 能源资源 | Core + Supplement |
-| 1.7.4 | Power | 功率 | Core |
-| 1.8 | Pressure | 压力 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 1.1 | Physical quantities and measurement techniques | 物理量与测量技术 |
+| 1.2 | Motion | 运动 |
+| 1.3 | Mass and weight | 质量与重量 |
+| 1.4 | Density | 密度 |
+| 1.5 | Forces | 力的作用 |
+| 1.5.1 | Effects of forces | 力的效果 |
+| 1.5.2 | Turning effect of forces | 力矩 |
+| 1.5.3 | Centre of gravity | 重心 |
+| 1.7 | Energy, work and power | 能量、做功与功率 |
+| 1.7.1 | Energy | 能量 |
+| 1.7.2 | Work | 功 |
+| 1.7.3 | Energy resources | 能源资源 |
+| 1.7.4 | Power | 功率 |
+| 1.8 | Pressure | 压力 |
 
-> 说明：Tier 列沿用原文件的小节层级；本文件只收录其中的 Core 部分。
+> 说明：本文件只收录 Core 内容，不含 Supplement。
 
 ---
 
 ## Part 2: 考点整理（Knowledge Points）
 
-### 1.1 物理量与测量技术（Core）（Physical Quantities and Measurement Techniques）
+### 1.1 物理量与测量技术（Physical Quantities and Measurement Techniques）
 
 - Use **rulers** and **measuring cylinders** to find a length or volume.
 - 用**直尺（ruler）**和**量筒（measuring cylinder）**测量长度或体积。
@@ -48,7 +48,7 @@
   - measure the total time t for n complete oscillations; `T = t/n`.
   - 测 n 次全振动的总时间 t，周期 `T = t/n`。
 
-### 1.2 运动（Core）（Motion）
+### 1.2 运动（Motion）
 
 - **Speed**: distance travelled per unit time, `v = s / t`.
 - **速率（speed）**：单位时间走过的距离，`v = s / t`。
@@ -69,7 +69,7 @@
 - The acceleration of free fall `g` near the Earth's surface is approximately constant, about **9.8 m/s²**.
 - 近地表**自由落体**的加速度 `g` 近似恒定，约 **9.8 m/s²**。
 
-### 1.3 质量与重量（Core）（Mass and Weight）
+### 1.3 质量与重量（Mass and Weight）
 
 - **Mass**: the quantity of matter in an object at rest relative to the observer; unit kg.
 - **质量（mass）**：物体中物质的多少（相对观察者静止时）；单位 kg。
@@ -80,7 +80,7 @@
 - Balances can be used to compare masses/weights.
 - 天平（balances）可用来比较质量/重量。
 
-### 1.4 密度（Core）（Density）
+### 1.4 密度（Density）
 
 - **Density**: mass per unit volume, `ρ = m / V`; units kg/m³ or g/cm³.
 - **密度**：单位体积的质量，`ρ = m / V`；单位 kg/m³ 或 g/cm³。
@@ -101,9 +101,9 @@
   - `ρ_object > ρ_fluid` → sinks.
   - `ρ_object > ρ_fluid` → 下沉。
 
-### 1.5 力的作用（Core）（Forces）
+### 1.5 力的作用（Forces）
 
-#### 1.5.1 力的效果（Core）（Effects of Forces）
+#### 1.5.1 力的效果（Effects of Forces）
 
 - Forces may produce changes in the **size and shape** of an object.
 - 力可能使物体**大小/形状**改变。
@@ -120,7 +120,7 @@
 - **Drag**: friction on an object moving through a liquid or a gas (e.g. air resistance).
 - **阻力（drag）**：物体在液体或气体（如空气阻力）中运动时受到的阻力。
 
-#### 1.5.2 力矩（Core）（Turning Effect of Forces）
+#### 1.5.2 力矩（Turning Effect of Forces）
 
 - The **moment** of a force is a measure of its turning effect; `moment = force × perpendicular distance from the pivot`.
 - **力矩**是力使物体绕支点转动效果的量度；`moment = force × perpendicular distance from pivot`。
@@ -131,7 +131,7 @@
 - **Everyday examples**: a spanner on a nut, a door handle, a see-saw.
 - **日常例子**：扳手拧螺母、门把手、跷跷板。
 
-#### 1.5.3 重心（Core）（Centre of Gravity）
+#### 1.5.3 重心（Centre of Gravity）
 
 - **Centre of gravity**: the point through which the weight of an object acts.
 - **重心**：物体重力作用的点。
@@ -144,7 +144,7 @@
 
 ### 1.7 能量、做功与功率（Energy, Work and Power）
 
-#### 1.7.1 能量（Core）（Energy）
+#### 1.7.1 能量（Energy）
 
 - Energy may be stored as: **kinetic, gravitational potential, chemical, elastic strain, nuclear, electrostatic and internal (thermal)**.
 - 能量可以储存在：**动能、重力势能、化学能、弹性形变能、核能、静电势能、内能（thermal）**。
@@ -161,14 +161,14 @@
 - **Conservation of energy**: energy cannot be created or destroyed, only transferred/converted; interpret simple flow diagrams.
 - **能量守恒**：能量不能被创造或消灭，只能转移或转化；能用简单流程图表示。
 
-#### 1.7.2 功（Core）（Work）
+#### 1.7.2 功（Work）
 
 - Mechanical or electrical work done = energy transferred.
 - 机械功或电功 = 转移的能量。
 - `W = F d = ΔE`, where d is the distance moved in the direction of the force.
 - `W = F d = ΔE`（d 是沿力方向的位移）。
 
-#### 1.7.3 能源资源（Core）（Energy Resources）
+#### 1.7.3 能源资源（Energy Resources）
 
 - Describe how useful energy or electrical power is obtained from:
 - 描述如何从以下资源获得有用能量/发电：
@@ -195,14 +195,14 @@
 - Understand **efficiency** qualitatively.
 - 定性理解**效率**。
 
-#### 1.7.4 功率（Core）（Power）
+#### 1.7.4 功率（Power）
 
 - **Power**: work done per unit time, or energy transferred per unit time.
 - **功率**：单位时间做的功，或单位时间转移的能量。
 - `P = W / t = E / t`, unit W (J/s).
 - `P = W / t = E / t`，单位 W（J/s）。
 
-### 1.8 压力（Core）（Pressure）
+### 1.8 压力（Pressure）
 
 - **Pressure**: force per unit area, `P = F / A`, unit Pa (N/m²).
 - **压力（压强）**：单位面积上的力，`P = F / A`，单位 Pa（N/m²）。
@@ -215,29 +215,29 @@
 
 ## Part 3: 必背公式与常量（Equations and Constants）
 
-| Quantity | Equation | Unit | Tier/condition |
-|---|---|---|---|
-| Speed | `v = s / t` | m/s | Core |
-| Average speed | `average speed = total distance / total time` | m/s | Core |
-| Free-fall acceleration | `g ≈ 9.8 m/s²` | m/s² | Core |
-| Weight | `W = m g`; `g = W/m` | N, N/kg | Core |
-| Density | `ρ = m / V` | kg/m³ | Core |
-| Moment | `moment = F × d⊥` | N·m | Core |
-| Work | `W = F d = ΔE` | J | Core |
-| Power | `P = W / t = E / t` | W | Core |
-| Pressure | `P = F / A` | Pa | Core |
+| Quantity | Equation | Unit |
+|---|---|---|
+| Speed | `v = s / t` | m/s |
+| Average speed | `average speed = total distance / total time` | m/s |
+| Free-fall acceleration | `g ≈ 9.8 m/s²` | m/s² |
+| Weight | `W = m g`; `g = W/m` | N, N/kg |
+| Density | `ρ = m / V` | kg/m³ |
+| Moment | `moment = F × d⊥` | N·m |
+| Work | `W = F d = ΔE` | J |
+| Power | `P = W / t = E / t` | W |
+| Pressure | `P = F / A` | Pa |
 
-| 名称 | 公式 | 单位 | 层级/条件 |
-|---|---|---|---|
-| 速率 | `v = s / t` | m/s | Core |
-| 平均速率 | `average speed = total distance / total time` | m/s | Core |
-| 自由落体加速度 | `g ≈ 9.8 m/s²` | m/s² | Core |
-| 重量 | `W = m g`；`g = W/m` | N、N/kg | Core |
-| 密度 | `ρ = m / V` | kg/m³ | Core |
-| 力矩 | `moment = F × d⊥` | N·m | Core |
-| 功 | `W = F d = ΔE` | J | Core |
-| 功率 | `P = W / t = E / t` | W | Core |
-| 压力 | `P = F / A` | Pa | Core |
+| 名称 (层级/条件) | 公式 | 单位 |
+|---|---|---|
+| 速率 | `v = s / t` | m/s |
+| 平均速率 | `average speed = total distance / total time` | m/s |
+| 自由落体加速度 | `g ≈ 9.8 m/s²` | m/s² |
+| 重量 | `W = m g`；`g = W/m` | N、N/kg |
+| 密度 | `ρ = m / V` | kg/m³ |
+| 力矩 | `moment = F × d⊥` | N·m |
+| 功 | `W = F d = ΔE` | J |
+| 功率 | `P = W / t = E / t` | W |
+| 压力 | `P = F / A` | Pa |
 
 ---
 

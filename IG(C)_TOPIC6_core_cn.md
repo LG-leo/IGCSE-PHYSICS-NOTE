@@ -12,20 +12,20 @@
 
 ## Part 1: 考纲结构（Syllabus Structure）
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 6.1 | The Earth and the Solar System | 地球与太阳系 | — |
-| 6.1.1 | The Earth | 地球 | Core + Supplement |
-| 6.1.2 | The Solar System | 太阳系 | Core + Supplement |
-| 6.2 | Stars and the Universe | 恒星与宇宙 | — |
-| 6.2.1 | The Sun as a star | 太阳（作为恒星） | Core + Supplement |
-| 6.2.2 | Stars | 恒星 | Core + Supplement |
-| 6.2.3 | The Universe | 宇宙 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 6.1 | The Earth and the Solar System | 地球与太阳系 |
+| 6.1.1 | The Earth | 地球 |
+| 6.1.2 | The Solar System | 太阳系 |
+| 6.2 | Stars and the Universe | 恒星与宇宙 |
+| 6.2.1 | The Sun as a star | 太阳（作为恒星） |
+| 6.2.2 | Stars | 恒星 |
+| 6.2.3 | The Universe | 宇宙 |
 
 > Memory hook: **Earth's motion (6.1.1) → the Solar System (6.1.2) → the Sun (6.2.1) → the life of stars (6.2.2) → cosmology (6.2.3)**.
 > 记忆框架：**地球运动（6.1.1）→ 太阳系（6.1.2）→ 太阳（6.2.1）→ 恒星一生（6.2.2）→ 宇宙学（6.2.3）**。
 
-> 说明：Tier 列沿用原文件的小节层级；本文件只收录其中的 Core 部分。
+> 说明：本文件只收录 Core 内容，不含 Supplement。
 
 ---
 
@@ -33,7 +33,7 @@
 
 ### 6.1 地球与太阳系（The Earth and the Solar System）
 
-#### 6.1.1 地球（Core）（The Earth）
+#### 6.1.1 地球（The Earth）
 
 - The Earth is a planet that rotates on its **tilted axis** once every **approximately 24 hours**.
 - 地球是一颗**绕倾斜地轴自转**的行星，自转一周约 **24 小时**。
@@ -50,7 +50,7 @@
   - The Moon does not emit light; we see the half illuminated by the Sun. As the Sun–Earth–Moon positions change, the fraction of the illuminated half that we can see changes → moon phases.
   - 月球本身不发光，我们看到的是它被太阳照亮的一半；日、地、月相对位置变化 → 看到的亮面比例变化 → 月相。
 
-#### 6.1.2 太阳系（Core）（The Solar System）
+#### 6.1.2 太阳系（The Solar System）
 
 - The Solar System contains:
 - 太阳系包含：
@@ -83,14 +83,14 @@
 
 ### 6.2 恒星与宇宙（Stars and the Universe）
 
-#### 6.2.1 太阳（Core）（The Sun as a Star）
+#### 6.2.1 太阳（The Sun as a Star）
 
 - The Sun is a star of **medium size**, consisting mostly of **hydrogen and helium**.
 - 太阳是一颗**中等大小**的恒星，主要由**氢和氦**组成。
 - It radiates most of its energy in the **infrared, visible and ultraviolet** regions of the electromagnetic spectrum.
 - 太阳辐射的能量主要集中在**红外、可见光和紫外**波段。
 
-#### 6.2.2 恒星（Core）（Stars）
+#### 6.2.2 恒星（Stars）
 
 - Galaxies are each made up of **many billions of stars**.
 - 星系由**数十亿颗恒星**组成。
@@ -101,7 +101,7 @@
 - Astronomical distances are measured in **light-years**: one light-year is the distance travelled by light in a vacuum in **one year**.
 - 天文距离用**光年（light-year）** 表示：光在真空中**一年**传播的距离。
 
-#### 6.2.3 宇宙（Core）（The Universe）
+#### 6.2.3 宇宙（The Universe）
 
 - The Milky Way is one of **many billions of galaxies** making up the Universe; its diameter is approximately **100 000 light-years**.
 - 银河系只是宇宙中**数十亿个星系**之一；银河系直径约 **100 000 光年**。
@@ -118,19 +118,19 @@
 
 | Quantity | Equation/Value | Notes |
 |---|---|---|
-| Light travel time (Core) | `t = d / c` | c = 3.0 × 10⁸ m/s |
+| Light travel time | `t = d / c` | c = 3.0 × 10⁸ m/s |
 | Earth's rotation | about 24 hours | day/night, apparent solar motion |
 | Earth's orbit | about 365 days | seasons |
 | Moon's orbit | about one month | moon phases |
-| Milky Way diameter | about 100 000 light-years | Core |
+| Milky Way diameter | about 100 000 light-years | — |
 
 | 名称 | 公式/数值 | 说明 |
 |---|---|---|
-| 光传播时间（Core） | `t = d / c` | c = 3.0 × 10⁸ m/s |
+| 光传播时间 | `t = d / c` | c = 3.0 × 10⁸ m/s |
 | 地球自转 | 约 24 小时 | 昼夜、太阳视运动 |
 | 地球公转 | 约 365 天 | 季节 |
 | 月球公转 | 约 1 个月 | 月相 |
-| 银河系直径 | 约 100 000 光年 | Core |
+| 银河系直径 | 约 100 000 光年 | — |
 
 ---
 

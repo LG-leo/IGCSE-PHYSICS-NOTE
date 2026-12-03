@@ -12,22 +12,22 @@
 
 ## Part 1: 考纲结构（Syllabus Structure）
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 5.1 | The nuclear model of the atom | 原子的核模型 | — |
-| 5.1.1 | The atom | 原子 | Core + Supplement |
-| 5.1.2 | The nucleus | 原子核 | Core + Supplement |
-| 5.2 | Radioactivity | 放射性 | — |
-| 5.2.1 | Detection of radioactivity | 放射性的探测 | Core + Supplement |
-| 5.2.2 | The three types of nuclear emission | 三种核辐射 | Core + Supplement |
-| 5.2.3 | Radioactive decay | 放射性衰变 | Core + Supplement |
-| 5.2.4 | Half-life | 半衰期 | Core + Supplement |
-| 5.2.5 | Safety precautions | 安全防护 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 5.1 | The nuclear model of the atom | 原子的核模型 |
+| 5.1.1 | The atom | 原子 |
+| 5.1.2 | The nucleus | 原子核 |
+| 5.2 | Radioactivity | 放射性 |
+| 5.2.1 | Detection of radioactivity | 放射性的探测 |
+| 5.2.2 | The three types of nuclear emission | 三种核辐射 |
+| 5.2.3 | Radioactive decay | 放射性衰变 |
+| 5.2.4 | Half-life | 半衰期 |
+| 5.2.5 | Safety precautions | 安全防护 |
 
 > Memory hook: **atomic structure (5.1) → radioactivity and decay (5.2) → half-life and applications (5.2.4) → safety (5.2.5)**.
 > 记忆框架：**原子结构（5.1）→ 放射性与衰变（5.2）→ 半衰期与应用（5.2.4）→ 安全（5.2.5）**。
 
-> 说明：Tier 列沿用原文件的小节层级；本文件只收录其中的 Core 部分。
+> 说明：本文件只收录 Core 内容，不含 Supplement。
 
 ---
 
@@ -35,7 +35,7 @@
 
 ### 5.1 原子的核模型（The Nuclear Model of the Atom）
 
-#### 5.1.1 原子（Core）（The Atom）
+#### 5.1.1 原子（The Atom）
 
 - An atom consists of a **positively charged nucleus** surrounded by **negatively charged electrons** in orbit.
 - 原子由**带正电的原子核（nucleus）** 和**绕核运动的带负电电子（electrons）** 组成。
@@ -46,7 +46,7 @@
   - an atom that **gains electrons** becomes a **negative ion**.
   - 原子**得到电子** → 带负电（负离子）。
 
-#### 5.1.2 原子核（Core）（The Nucleus）
+#### 5.1.2 原子核（The Nucleus）
 
 - The nucleus contains **protons** and **neutrons**.
 - 原子核由**质子（protons）** 和**中子（neutrons）** 组成。
@@ -67,7 +67,7 @@
 
 ### 5.2 放射性（Radioactivity）
 
-#### 5.2.1 放射性的探测（Core）（Detection of Radioactivity）
+#### 5.2.1 放射性的探测（Detection of Radioactivity）
 
 - **Background radiation**: ionising radiation that is always present in the environment.
 - **背景辐射（background radiation）**：环境中天然存在的电离辐射。
@@ -86,7 +86,7 @@
 - **Count rate**: counts per unit time, in **counts/s** or **counts/min**.
 - **计数率（count rate）**：单位时间内的计数，单位 **counts/s** 或 **counts/min**。
 
-#### 5.2.2 三种核辐射（Core）（The Three Types of Nuclear Emission）
+#### 5.2.2 三种核辐射（The Three Types of Nuclear Emission）
 
 - Nuclear emission is **spontaneous** and **random** in direction.
 - 放射性发射是**自发的、随机的**，方向也随机。
@@ -108,14 +108,14 @@
 > Syllabus note: **β⁺ is not included**; "β" refers to the β⁻ particle.
 > 考纲说明：**β⁺ 不考**；β 指 β⁻ 粒子。
 
-#### 5.2.3 放射性衰变（Core）（Radioactive Decay）
+#### 5.2.3 放射性衰变（Radioactive Decay）
 
 - **Radioactive decay**: an unstable nucleus spontaneously emits α particles, β particles and/or γ radiation, becoming more stable; the process is **spontaneous** and **random**.
 - **放射性衰变**：不稳定原子核自发发射 α 粒子、β 粒子或 γ 辐射，变成更稳定的核；过程**自发、随机**。
 - After **α or β decay**, the nucleus changes into that of a **different element**.
 - 发生 **α 衰变或 β 衰变**后，原子核变成**另一种元素**。
 
-#### 5.2.4 半衰期（Core）（Half-life）
+#### 5.2.4 半衰期（Half-life）
 
 - **Half-life**: the time taken for **half the nuclei** of a particular isotope in any sample to decay.
 - **半衰期（half-life）**：某同位素的**一半原子核**发生衰变所需的时间。
@@ -128,7 +128,7 @@
 - Half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
 - 可从**表格或衰变曲线**求半衰期；Core 计算**不涉及背景**。
 
-#### 5.2.5 安全防护（Core）（Safety Precautions）
+#### 5.2.5 安全防护（Safety Precautions）
 
 - Effects of ionising radiation on living things:
 - 电离辐射对生物的影响：

@@ -11,10 +11,8 @@ Corrections compared with the older version of this note:
 
 - **No micrometer screw gauge or vernier caliper in 1.1**: the current syllabus requires only rulers, measuring cylinders, clocks/digital timers and multiples for a pendulum.
 - **No equations of motion** (`v = u + at`, `s = ut + ½at²`, `v² = u² + 2as`) in 1.2.
-- **Moments are Core (1.5.2)**, not Extended; only "more than one force each side" is Supplement.
-- **The whole of 1.6 Momentum is Supplement**; Core candidates do not study it.
 - **No atmospheric pressure, barometer or manometer in 1.8**; only `P = F/A`, variation with force/area, qualitative liquid pressure and `Δp = ρgΔh`.
-- **Scalars, vectors and the resultant of two perpendicular vectors are in 1.1 Supplement**, not 1.2.
+- **Scalars, vectors and the resultant of two perpendicular vectors are in 1.1**, not 1.2.
 - Added missing content: qualitative circular motion, solid friction/drag, limit of proportionality, `F = Δp/Δt`, electrostatic energy, liquid layers, and the power form of efficiency.
 
 Sources:
@@ -28,23 +26,23 @@ Sources:
 
 ## Part 1: Syllabus Structure
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 1.1 | Physical quantities and measurement techniques | 物理量与测量技术 | Core + Supplement |
-| 1.2 | Motion | 运动 | Core + Supplement |
-| 1.3 | Mass and weight | 质量与重量 | Core + Supplement |
-| 1.4 | Density | 密度 | Core + Supplement |
-| 1.5 | Forces | 力的作用 | Core + Supplement |
-| 1.5.1 | Effects of forces | 力的效果 | Core + Supplement |
-| 1.5.2 | Turning effect of forces | 力矩 | Core + Supplement |
-| 1.5.3 | Centre of gravity | 重心 | Core |
-| 1.6 | Momentum | 动量 | **Supplement** |
-| 1.7 | Energy, work and power | 能量、做功与功率 | Core + Supplement |
-| 1.7.1 | Energy | 能量 | Core + Supplement |
-| 1.7.2 | Work | 功 | Core |
-| 1.7.3 | Energy resources | 能源资源 | Core + Supplement |
-| 1.7.4 | Power | 功率 | Core |
-| 1.8 | Pressure | 压力 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 1.1 | Physical quantities and measurement techniques | 物理量与测量技术 |
+| 1.2 | Motion | 运动 |
+| 1.3 | Mass and weight | 质量与重量 |
+| 1.4 | Density | 密度 |
+| 1.5 | Forces | 力的作用 |
+| 1.5.1 | Effects of forces | 力的效果 |
+| 1.5.2 | Turning effect of forces | 力矩 |
+| 1.5.3 | Centre of gravity | 重心 |
+| 1.6 | Momentum | 动量 |
+| 1.7 | Energy, work and power | 能量、做功与功率 |
+| 1.7.1 | Energy | 能量 |
+| 1.7.2 | Work | 功 |
+| 1.7.3 | Energy resources | 能源资源 |
+| 1.7.4 | Power | 功率 |
+| 1.8 | Pressure | 压力 |
 
 > Memory hook: **measurement → motion → mass/weight → density → forces → momentum → energy → pressure**.
 
@@ -62,7 +60,7 @@ Sources:
 - **Scalars** have magnitude only; **vectors** have magnitude and direction.
 - Scalars: **distance, speed, time, mass, energy, temperature**.
 - Vectors: **force, weight, velocity, acceleration, momentum, electric field strength, gravitational field strength**.
-- Determine the **resultant of two vectors at right angles**, by calculation or graphically, **limited to forces or velocities only** (syllabus 1.1 Supplement 7; Extended only):
+- Determine the **resultant of two vectors at right angles**, by calculation or graphically, **limited to forces or velocities only** (syllabus 1.1 item 7):
   - magnitude: `R = √(F₁² + F₂²)`;
   - direction: `tan θ = F₂ / F₁` (relative to F₁);
   - **Past-paper example (0625/42 Feb/March 2023 Q1)**: a boat crosses at 3.5 m/s while a current of 2.5 m/s flows at right angles; `R = √(3.5² + 2.5²) ≈ 4.3 m/s`, and `tan θ = 3.5/2.5` → θ ≈ 54° to the bank.
@@ -195,8 +193,6 @@ Sources:
 
 ### 1.6 Momentum
 
-> The whole of 1.6 is Supplement; Core candidates do not study it.
-
 - **Momentum**: `p = m v`, unit kg·m/s; a vector in the direction of velocity.
 - **Impulse**: `F Δt = Δp = m v − m u`.
 - **Conservation of momentum**: in a closed system (no external resultant force), total momentum before a collision equals total momentum after; used in one dimension.
@@ -317,28 +313,28 @@ Sources:
 
 ## Part 3: Equations and Constants
 
-| Quantity | Equation | Unit | Tier/condition |
-|---|---|---|---|
-| Speed | `v = s / t` | m/s | Core |
-| Average speed | `average speed = total distance / total time` | m/s | Core |
-| Acceleration | `a = Δv / Δt` | m/s² | Supplement |
-| Free-fall acceleration | `g ≈ 9.8 m/s²` | m/s² | Core |
-| Weight | `W = m g`; `g = W/m` | N, N/kg | Core |
-| Density | `ρ = m / V` | kg/m³ | Core |
-| Spring constant | `k = F / x` | N/m | Supplement |
-| Newton's second law | `F = m a` | N | Supplement |
-| Moment | `moment = F × d⊥` | N·m | Core |
-| Momentum | `p = m v` | kg·m/s | Supplement |
-| Impulse | `F Δt = Δp = m v − m u` | N·s | Supplement |
-| Force and momentum | `F = Δp / Δt` | N | Supplement |
-| Kinetic energy | `KE = ½ m v²` | J | Supplement |
-| Change in GPE | `ΔGPE = m g Δh` | J | Supplement |
-| Work | `W = F d = ΔE` | J | Core |
-| Power | `P = W / t = E / t` | W | Core |
-| Efficiency | `useful output / total input × 100%` | % | Supplement |
-| Pressure | `P = F / A` | Pa | Core |
-| Change in liquid pressure | `Δp = ρ g Δh` | Pa | Supplement |
-| Resultant of two perpendicular vectors | `R = √(F₁² + F₂²)` | — | Supplement (forces or velocities only) |
+| Quantity | Equation | Unit |
+|---|---|---|
+| Speed | `v = s / t` | m/s |
+| Average speed | `average speed = total distance / total time` | m/s |
+| Acceleration | `a = Δv / Δt` | m/s² |
+| Free-fall acceleration | `g ≈ 9.8 m/s²` | m/s² |
+| Weight | `W = m g`; `g = W/m` | N, N/kg |
+| Density | `ρ = m / V` | kg/m³ |
+| Spring constant | `k = F / x` | N/m |
+| Newton's second law | `F = m a` | N |
+| Moment | `moment = F × d⊥` | N·m |
+| Momentum | `p = m v` | kg·m/s |
+| Impulse | `F Δt = Δp = m v − m u` | N·s |
+| Force and momentum | `F = Δp / Δt` | N |
+| Kinetic energy | `KE = ½ m v²` | J |
+| Change in GPE | `ΔGPE = m g Δh` | J |
+| Work | `W = F d = ΔE` | J |
+| Power | `P = W / t = E / t` | W |
+| Efficiency | `useful output / total input × 100%` | % |
+| Pressure | `P = F / A` | Pa |
+| Change in liquid pressure | `Δp = ρ g Δh` | Pa |
+| Resultant of two perpendicular vectors (forces or velocities only) | `R = √(F₁² + F₂²)` | — |
 
 ---
 
@@ -354,7 +350,6 @@ Sources:
 | 1 g/cm³ = 100 kg/m³ | 1 g/cm³ = **1000 kg/m³** |
 | Spring length is proportional to force | **Extension** is proportional to force |
 | Moment = force × distance from pivot to force | Force × **perpendicular** distance to the line of action |
-| Moments are Extended | Moments are **1.5.2 Core**; multi-force cases are Supplement |
 | F in F = ma is the applied force | F is the **resultant** force |
 | At terminal velocity acceleration is maximum | Acceleration is **zero**; speed is maximum and constant |
 | Momentum conservation ignores direction | It is a vector; choose a **positive direction** |

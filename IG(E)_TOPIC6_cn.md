@@ -16,12 +16,6 @@ Corrections compared with the older version of this note:
 
 - **The syllabus has only five sub-sections: 6.1.1, 6.1.2, 6.2.1, 6.2.2 and 6.2.3.** The old 6.1.3, 6.1.4 and 6.1.5 were invented; their content has been moved back to the correct official sub-sections.
 - **官方只有 6.1.1、6.1.2、6.2.1、6.2.2、6.2.3 五个小节**；旧版的 6.1.3、6.1.4、6.1.5 是自造编号，已把内容归回官方小节。
-- **Seasons, moon phases and light travel time are Core**, not Supplement.
-- **四季、月相、光的传播时间都是 Core**，旧版误标为 Supplement。
-- **The definition of the light-year is in 6.2.2 Core**; only `1 ly = 9.5 × 10¹⁵ m` is Supplement.
-- **光年定义属于 6.2.2 Core**；`1 ly = 9.5 × 10¹⁵ m` 才是 Supplement。
-- **Redshift is Core in 6.2.3**; the old version labelled the whole of 6.2.3 as Supplement.
-- **红移属于 6.2.3 Core**；旧版把整个 6.2.3 标成 Supplement。
 - Missing content added: the gravity/thermal-pressure balance in star formation, galactic and stellar distances, distance from supernova brightness, and recession speed from redshift.
 - 旧版缺少：恒星生命周期中“星云→原恒星→稳定星”的能量平衡、银河系/恒星距离、超新星测距、由红移求退行速度等。
 - Useful but non-examined figures (23.5°, 365.25 days, 27.3/29.5 days, 4.6 billion years, 8 solar masses, etc.) are collected in "Part 2.5 — Intuitive understanding" and marked as not examined.
@@ -44,15 +38,15 @@ Sources:
 
 ## Part 1: 考纲结构（Syllabus Structure）
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 6.1 | The Earth and the Solar System | 地球与太阳系 | — |
-| 6.1.1 | The Earth | 地球 | Core + Supplement |
-| 6.1.2 | The Solar System | 太阳系 | Core + Supplement |
-| 6.2 | Stars and the Universe | 恒星与宇宙 | — |
-| 6.2.1 | The Sun as a star | 太阳（作为恒星） | Core + Supplement |
-| 6.2.2 | Stars | 恒星 | Core + Supplement |
-| 6.2.3 | The Universe | 宇宙 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 6.1 | The Earth and the Solar System | 地球与太阳系 |
+| 6.1.1 | The Earth | 地球 |
+| 6.1.2 | The Solar System | 太阳系 |
+| 6.2 | Stars and the Universe | 恒星与宇宙 |
+| 6.2.1 | The Sun as a star | 太阳（作为恒星） |
+| 6.2.2 | Stars | 恒星 |
+| 6.2.3 | The Universe | 宇宙 |
 
 > Memory hook: **Earth's motion (6.1.1) → the Solar System (6.1.2) → the Sun (6.2.1) → the life of stars (6.2.2) → cosmology (6.2.3)**.
 > 记忆框架：**地球运动（6.1.1）→ 太阳系（6.1.2）→ 太阳（6.2.1）→ 恒星一生（6.2.2）→ 宇宙学（6.2.3）**。
@@ -91,8 +85,6 @@ Sources:
 **Common traps / 易错点**
 - Day/night is caused by **rotation**; seasons are caused by **revolution + axial tilt**, not by changing distance from the Sun.
 - 昼夜由**自转**造成；四季由**公转 + 地轴倾斜**造成，不是“离太阳远近”。
-- Seasons and moon phases are **Core**, not Supplement.
-- 四季是 **Core**，月相也是 **Core**，不要误标为 Supplement。
 - In `v = 2πr/t`, r must be the distance from the **centre** of the central body; add the radius of the central body if an altitude is given.
 - 算轨道速度时，`r` 要用**到中心天体中心**的距离；题目给“高度”时要加中心天体半径。
 
@@ -268,27 +260,27 @@ Sources:
 
 | Quantity | Equation/Value | Notes |
 |---|---|---|
-| Average orbital speed (Supp) | `v = 2πr / t` | r from centre of central body; t = period |
-| Light travel time (Core) | `t = d / c` | c = 3.0 × 10⁸ m/s |
-| Light-year | `1 ly = 9.5 × 10¹⁵ m` | Supp |
-| Hubble's law (Supp) | `H₀ = v / d`, i.e. `v = H₀ d` | H₀ = 2.2 × 10⁻¹⁸ s⁻¹ |
-| Age of Universe (Supp) | `t ≈ 1 / H₀` | about 13.8 billion years |
+| Average orbital speed | `v = 2πr / t` | r from centre of central body; t = period |
+| Light travel time | `t = d / c` | c = 3.0 × 10⁸ m/s |
+| Light-year | `1 ly = 9.5 × 10¹⁵ m` | — |
+| Hubble's law | `H₀ = v / d`, i.e. `v = H₀ d` | H₀ = 2.2 × 10⁻¹⁸ s⁻¹ |
+| Age of Universe | `t ≈ 1 / H₀` | about 13.8 billion years |
 | Earth's rotation | about 24 hours | day/night, apparent solar motion |
 | Earth's orbit | about 365 days | seasons |
 | Moon's orbit | about one month | moon phases |
-| Milky Way diameter | about 100 000 light-years | Core |
+| Milky Way diameter | about 100 000 light-years | — |
 
 | 名称 | 公式/数值 | 说明 |
 |---|---|---|
-| 平均轨道速度（Supp） | `v = 2πr / t` | r 到中心天体中心，t 为周期 |
-| 光传播时间（Core） | `t = d / c` | c = 3.0 × 10⁸ m/s |
-| 光年 | `1 ly = 9.5 × 10¹⁵ m` | Supp |
-| 哈勃定律（Supp） | `H₀ = v / d`，即 `v = H₀ d` | H₀ = 2.2 × 10⁻¹⁸ s⁻¹ |
-| 宇宙年龄估算（Supp） | `t ≈ 1 / H₀` | 约 138 亿年 |
+| 平均轨道速度 | `v = 2πr / t` | r 到中心天体中心，t 为周期 |
+| 光传播时间 | `t = d / c` | c = 3.0 × 10⁸ m/s |
+| 光年 | `1 ly = 9.5 × 10¹⁵ m` | — |
+| 哈勃定律 | `H₀ = v / d`，即 `v = H₀ d` | H₀ = 2.2 × 10⁻¹⁸ s⁻¹ |
+| 宇宙年龄估算 | `t ≈ 1 / H₀` | 约 138 亿年 |
 | 地球自转 | 约 24 小时 | 昼夜、太阳视运动 |
 | 地球公转 | 约 365 天 | 季节 |
 | 月球公转 | 约 1 个月 | 月相 |
-| 银河系直径 | 约 100 000 光年 | Core |
+| 银河系直径 | 约 100 000 光年 | — |
 
 ---
 
@@ -298,11 +290,8 @@ Sources:
 |---|---|
 | Seasons are caused by distance from the Sun | Caused by **revolution + axial tilt** |
 | Day/night is caused by revolution | Caused by **rotation** |
-| Seasons/moon phases are Supplement | Both are **Core** |
 | A light-year is a unit of time | It is a unit of **distance** |
 | The Sun is at the centre of the elliptical orbit | The Sun is at one **focus** |
-| Light travel time is Supplement | It is **6.1.2 Core** |
-| Redshift is Supplement content | Redshift is **Core**; CMBR/Hubble's law are Supplement |
 | H₀ has units km/s | Units are **s⁻¹** |
 | The age of the Universe is H₀ | The age is approximately **1/H₀** |
 | The Sun is a chemical fire | It is powered by **nuclear fusion** |
@@ -313,11 +302,8 @@ Sources:
 |---|---|
 | 四季由地球离太阳远近造成 | 由**公转 + 地轴倾斜**造成 |
 | 昼夜由公转造成 | 由**自转**造成 |
-| 四季/月相是 Supplement | 都是 **Core** |
 | 光年是时间单位 | 是**距离**单位 |
 | 太阳在椭圆轨道的中心 | 太阳在**一个焦点**上 |
-| 光传播时间属于 Supplement | 属于 **6.1.2 Core** |
-| 红移是整个 6.2.3 的 Supplement | 红移是 **Core**；CMBR/哈勃定律才是 Supplement |
 | H₀ 单位是 km/s | 是 **s⁻¹** |
 | 宇宙年龄 = H₀ | 宇宙年龄 ≈ **1/H₀** |
 | 太阳是燃烧的化学火 | 是**核聚变** |
@@ -328,28 +314,19 @@ Sources:
 
 ## Part 5: Paper 4 答题模板（Paper 4 Answer Templates）
 
-- **Day/night**: The Earth rotates on its tilted axis once about every 24 hours, so the side facing the Sun is in daylight while the other side is in darkness.
-- **Day/night**：The Earth rotates on its tilted axis once about every 24 hours, so the side facing the Sun is in daylight while the other side is in darkness.
-- **Seasons**: The Earth orbits the Sun once about every 365 days; because its axis is tilted, the angle at which sunlight strikes each hemisphere changes during the year, producing the seasons.
-- **Seasons**：The Earth orbits the Sun once about every 365 days; because its axis is tilted, the angle at which sunlight strikes each hemisphere changes during the year, producing the seasons.
-- **Moon phases**: The Moon orbits the Earth about once a month; the changing relative positions of the Sun, Earth and Moon change the fraction of the Moon's illuminated half that we can see.
-- **Moon phases**：The Moon orbits the Earth about once a month; the changing relative positions of the Sun, Earth and Moon change the fraction of the Moon's illuminated half that we can see.
-- **Orbital speed**: For a nearly circular orbit, average orbital speed `v = 2πr / t`, where r is the orbital radius and t is the orbital period.
-- **Orbital speed**：For a nearly circular orbit, average orbital speed `v = 2πr / t`, where r is the orbital radius and t is the orbital period.
-- **Solar System formation**: A cloud of gas and dust collapsed under gravity, rotated and formed an accretion disc; the inner region was hot, so only rocky materials condensed to form small rocky planets, while the outer region was cold enough for gases to accumulate and form large gas giants.
-- **Solar system formation**：A cloud of gas and dust collapsed under gravity, rotated and formed an accretion disc; the inner region was hot, so only rocky materials condensed to form small rocky planets, while the outer region was cold enough for gases to accumulate and form large gas giants.
-- **Light travel time**: `t = d / c`, where c is the speed of light.
-- **Light travel time**：`t = d / c`, where c is the speed of light.
-- **Elliptical orbit**: A body moves fastest when it is closest to the Sun because gravitational potential energy is smallest and kinetic energy is largest (energy is conserved).
-- **Elliptical orbit**：A body moves fastest when it is closest to the Sun because gravitational potential energy is smallest and kinetic energy is largest (energy is conserved).
-- **Life cycle of a star**: A nebula collapses to form a protostar; when gravity is balanced by thermal pressure from hydrogen fusion, it becomes a stable star. When the hydrogen runs out, a low-mass star becomes a red giant and then a planetary nebula with a white dwarf, while a high-mass star becomes a red supergiant and then a supernova, leaving a neutron star or black hole.
-- **Life cycle of a star**：A nebula collapses to form a protostar; when gravity is balanced by thermal pressure from hydrogen fusion, it becomes a stable star. When the hydrogen runs out, a low-mass star becomes a red giant and then a planetary nebula with a white dwarf, while a high-mass star becomes a red supergiant and then a supernova, leaving a neutron star or black hole.
-- **Redshift**: Light from a receding galaxy has a longer observed wavelength (redshift); this is evidence that the Universe is expanding and supports the Big Bang theory.
-- **Redshift**：Light from a receding galaxy has a longer observed wavelength (redshift); this is evidence that the Universe is expanding and supports the Big Bang theory.
-- **Hubble's law**: `v = H₀d`; the Hubble constant is the ratio of recession speed to distance, and `1/H₀` gives an estimate of the age of the Universe.
-- **Hubble's law**：`v = H₀d`; the Hubble constant is the ratio of recession speed to distance, and `1/H₀` gives an estimate of the age of the Universe.
-- **CMBR**: Cosmic microwave background radiation is microwave radiation observed in all directions; it was produced shortly after the Universe formed and has been stretched into the microwave region as the Universe expanded.
-- **CMBR**：Cosmic microwave background radiation is microwave radiation observed in all directions; it was produced shortly after the Universe formed and has been stretched into the microwave region as the Universe expanded.
+> 说明：答题模板的答案保留英文原文，便于直接背诵；标题为中英对照。
+
+- **Day/night / Day/night**：The Earth rotates on its tilted axis once about every 24 hours, so the side facing the Sun is in daylight while the other side is in darkness.
+- **Seasons / Seasons**：The Earth orbits the Sun once about every 365 days; because its axis is tilted, the angle at which sunlight strikes each hemisphere changes during the year, producing the seasons.
+- **Moon phases / Moon phases**：The Moon orbits the Earth about once a month; the changing relative positions of the Sun, Earth and Moon change the fraction of the Moon's illuminated half that we can see.
+- **Orbital speed / Orbital speed**：For a nearly circular orbit, average orbital speed `v = 2πr / t`, where r is the orbital radius and t is the orbital period.
+- **Solar System formation / Solar system formation**：A cloud of gas and dust collapsed under gravity, rotated and formed an accretion disc; the inner region was hot, so only rocky materials condensed to form small rocky planets, while the outer region was cold enough for gases to accumulate and form large gas giants.
+- **Light travel time / Light travel time**：`t = d / c`, where c is the speed of light.
+- **Elliptical orbit / Elliptical orbit**：A body moves fastest when it is closest to the Sun because gravitational potential energy is smallest and kinetic energy is largest (energy is conserved).
+- **Life cycle of a star / Life cycle of a star**：A nebula collapses to form a protostar; when gravity is balanced by thermal pressure from hydrogen fusion, it becomes a stable star. When the hydrogen runs out, a low-mass star becomes a red giant and then a planetary nebula with a white dwarf, while a high-mass star becomes a red supergiant and then a supernova, leaving a neutron star or black hole.
+- **Redshift / Redshift**：Light from a receding galaxy has a longer observed wavelength (redshift); this is evidence that the Universe is expanding and supports the Big Bang theory.
+- **Hubble's law / Hubble's law**：`v = H₀d`; the Hubble constant is the ratio of recession speed to distance, and `1/H₀` gives an estimate of the age of the Universe.
+- **CMBR / CMBR**：Cosmic microwave background radiation is microwave radiation observed in all directions; it was produced shortly after the Universe formed and has been stretched into the microwave region as the Universe expanded.
 
 ---
 

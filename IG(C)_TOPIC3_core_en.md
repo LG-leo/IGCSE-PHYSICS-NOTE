@@ -12,20 +12,20 @@
 
 ## Part 1: Syllabus Structure
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 3.1 | General properties of waves | 波的基本性质 | Core + Supplement |
-| 3.2 | Light | 光 | — |
-| 3.2.1 | Reflection of light | 光的反射 | Core + Supplement |
-| 3.2.2 | Refraction of light | 光的折射 | Core + Supplement |
-| 3.2.3 | Thin lenses | 薄透镜 | Core + Supplement |
-| 3.2.4 | Dispersion of light | 光的色散 | Core + Supplement |
-| 3.3 | Electromagnetic spectrum | 电磁波谱 | Core + Supplement |
-| 3.4 | Sound | 声 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 3.1 | General properties of waves | 波的基本性质 |
+| 3.2 | Light | 光 |
+| 3.2.1 | Reflection of light | 光的反射 |
+| 3.2.2 | Refraction of light | 光的折射 |
+| 3.2.3 | Thin lenses | 薄透镜 |
+| 3.2.4 | Dispersion of light | 光的色散 |
+| 3.3 | Electromagnetic spectrum | 电磁波谱 |
+| 3.4 | Sound | 声 |
 
 > Memory hook: **how waves move (3.1) → how light travels (3.2) → the EM spectrum (3.3) → sound (3.4)**.
 
-> Note: the Tier column shows the original syllabus tier of each section; this edition contains only its Core part.
+> Note: this edition contains only Core content; Supplement material is not included.
 
 ---
 
@@ -74,7 +74,7 @@
 
 ### 3.2 Light
 
-#### 3.2.1 Reflection of Light (Core)
+#### 3.2.1 Reflection of Light
 
 - Terms:
   - **normal**: the line perpendicular to the mirror/surface;
@@ -87,7 +87,7 @@
   - **virtual** (cannot be projected on a screen).
   - Commonly added: upright and laterally inverted.
 
-#### 3.2.2 Refraction of Light (Core)
+#### 3.2.2 Refraction of Light
 
 - Terms: normal, angle of incidence, angle of refraction (all measured from the normal).
 - **Cause**: light travels at **different speeds** in different media.
@@ -100,7 +100,7 @@
   - both conditions required: (1) light travels from a **denser** to a **less dense** medium; (2) the angle of incidence is **greater than the critical angle**.
   - Examples: prism periscopes, diamond sparkle.
 
-#### 3.2.3 Thin Lenses (Core)
+#### 3.2.3 Thin Lenses
 
 - **Converging lens**: thicker in the middle, brings a parallel beam to a focus; **diverging lens**: thinner in the middle, spreads a parallel beam.
 - Terms:
@@ -114,7 +114,7 @@
 - A **real image** formed by a converging lens is inverted and can be projected on a screen; describe images using enlarged/same size/diminished, upright/inverted and real/virtual.
 - A **virtual image** is formed where diverging rays are extrapolated backwards; it **cannot be projected on a screen**.
 
-#### 3.2.4 Dispersion of Light (Core)
+#### 3.2.4 Dispersion of Light
 
 - **Dispersion**: white light is split into the seven colours when refracted by a glass prism.
 - Order of the seven colours (**left to right: frequency increases, wavelength decreases**): **red, orange, yellow, green, blue, indigo, violet**.
@@ -162,12 +162,12 @@
 
 ## Part 3: Equations and Constants
 
-| Quantity | Equation | Unit | Condition/notes |
-|---|---|---|---|
-| Wave speed | `v = f λ` | m/s, Hz, m | all waves |
-| Period | `T = 1/f` | s, Hz | all waves |
-| Law of reflection | `i = r` | degrees | angles measured from the normal |
-| Echo distance | `d = v t / 2` | m, m/s, s | t is the round-trip time |
+| Quantity | Equation | Unit |
+|---|---|---|
+| Wave speed (all waves) | `v = f λ` | m/s, Hz, m |
+| Period (all waves) | `T = 1/f` | s, Hz |
+| Law of reflection (angles measured from the normal) | `i = r` | degrees |
+| Echo distance (t is the round-trip time) | `d = v t / 2` | m, m/s, s |
 
 ---
 

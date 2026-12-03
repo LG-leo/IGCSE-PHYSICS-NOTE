@@ -12,26 +12,26 @@
 
 ## Part 1: 考纲结构（Syllabus Structure）
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 2.1 | Kinetic particle model of matter | 物质的粒子模型 | — |
-| 2.1.1 | States of matter | 三态 | Core |
-| 2.1.2 | Particle model | 粒子模型 | Core + Supplement |
-| 2.1.3 | Gases and the absolute scale of temperature | 气体与绝对温标 | Core + Supplement |
-| 2.2 | Thermal properties and temperature | 热性质与温度 | — |
-| 2.2.1 | Thermal expansion of solids, liquids and gases | 热膨胀 | Core + Supplement |
-| 2.2.2 | Specific heat capacity | 比热容 | Core + Supplement |
-| 2.2.3 | Melting, boiling and evaporation | 熔化、沸腾与蒸发 | Core + Supplement |
-| 2.3 | Transfer of thermal energy | 热传递 | — |
-| 2.3.1 | Conduction | 传导 | Core + Supplement |
-| 2.3.2 | Convection | 对流 | Core |
-| 2.3.3 | Radiation | 辐射 | Core + Supplement |
-| 2.3.4 | Consequences of thermal energy transfer | 热传递的后果 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 2.1 | Kinetic particle model of matter | 物质的粒子模型 |
+| 2.1.1 | States of matter | 三态 |
+| 2.1.2 | Particle model | 粒子模型 |
+| 2.1.3 | Gases and the absolute scale of temperature | 气体与绝对温标 |
+| 2.2 | Thermal properties and temperature | 热性质与温度 |
+| 2.2.1 | Thermal expansion of solids, liquids and gases | 热膨胀 |
+| 2.2.2 | Specific heat capacity | 比热容 |
+| 2.2.3 | Melting, boiling and evaporation | 熔化、沸腾与蒸发 |
+| 2.3 | Transfer of thermal energy | 热传递 |
+| 2.3.1 | Conduction | 传导 |
+| 2.3.2 | Convection | 对流 |
+| 2.3.3 | Radiation | 辐射 |
+| 2.3.4 | Consequences of thermal energy transfer | 热传递的后果 |
 
 > Memory hook: **particles in three states (2.1) → expand, absorb energy, change state (2.2) → conduction, convection, radiation and their consequences (2.3)**.
 > 记忆口诀：**三态粒子（2.1）→ 热胀、吸热、变相（2.2）→ 传导、对流、辐射及其后果（2.3）**。
 
-> 说明：Tier 列沿用原文件的小节层级；本文件只收录其中的 Core 部分。
+> 说明：本文件只收录 Core 内容，不含 Supplement。
 
 ---
 
@@ -39,7 +39,7 @@
 
 ### 2.1 物质的粒子模型（Kinetic Particle Model of Matter）
 
-#### 2.1.1 三态（Core）（States of Matter）
+#### 2.1.1 三态（States of Matter）
 
 | State | Arrangement | Separation | Motion | Shape / volume |
 |-------|-------------|------------|--------|----------------|
@@ -60,7 +60,7 @@
 - The three states can be represented using **simple particle diagrams**.
 - 三态可通过**粒子模型图**表示（小圆点 + 排列方式）。
 
-#### 2.1.2 粒子模型（Core）（Particle Model）
+#### 2.1.2 粒子模型（Particle Model）
 
 - **Temperature** is a measure of the **average kinetic energy** of the particles; the higher the temperature, the faster they move.
 - **温度**是粒子**平均动能**的量度；温度越高，粒子运动越快。
@@ -85,7 +85,7 @@
   - Note: what is seen moving is the **microscopic particle**, not a molecule; the particle is much larger than a molecule.
   - 注意：看到的是**微粒**，不是分子本身；微粒比分子大得多。
 
-#### 2.1.3 气体与绝对温标（Core）（Gases and the Absolute Temperature Scale）
+#### 2.1.3 气体与绝对温标（Gases and the Absolute Temperature Scale）
 
 - Temperature conversion: `T(K) = θ(°C) + 273`; a temperature **interval** is the same in K and °C (a rise of 10 °C = a rise of 10 K).
 - 温度换算：`T(K) = θ(°C) + 273`；温度**间隔**在 K 与 °C 下数值相同（升高 10 °C = 升高 10 K）。
@@ -98,7 +98,7 @@
 
 ### 2.2 热性质与温度（Thermal Properties and Temperature）
 
-#### 2.2.1 热膨胀（Core）（Thermal Expansion）
+#### 2.2.1 热膨胀（Thermal Expansion）
 
 - **Core**: describe qualitatively the thermal expansion of solids, liquids and gases **at constant pressure**; describe everyday applications and consequences.
 - **Core**：定性描述固体、液体、气体在**压强不变**时的热膨胀；举例说明日常应用与后果。
@@ -107,12 +107,12 @@
 - Consequences: **expansion gaps** in bridges, gaps in railway tracks, sagging power lines in summer.
 - 后果：桥梁**伸缩缝**、铁轨留缝、电线夏天松弛等。
 
-#### 2.2.2 比热容（Core）（Specific Heat Capacity）
+#### 2.2.2 比热容（Specific Heat Capacity）
 
 - A rise in the temperature of an object **increases its internal energy**.
 - 物体温度升高，**内能增加**。
 
-#### 2.2.3 熔化、沸腾与蒸发（Core）（Melting, Boiling and Evaporation）
+#### 2.2.3 熔化、沸腾与蒸发（Melting, Boiling and Evaporation）
 
 - **Melting/boiling**: energy is supplied continuously but the **temperature does not change**; the energy is used to overcome the forces between particles and change their arrangement and separation (increasing potential energy), not their average kinetic energy.
 - **熔化/沸腾**：持续输入能量，但**温度不变**；能量用于克服粒子间作用力、改变粒子的排列与间距（增加势能），而不是增加平均动能。
@@ -129,12 +129,12 @@
 
 ### 2.3 热传递（Transfer of Thermal Energy）
 
-#### 2.3.1 传导（Conduction，Core）
+#### 2.3.1 传导（Conduction）
 
 - Describe experiments comparing good and bad thermal conductors/insulators: e.g. wax melting along metal and plastic rods, or comparing cooling rates of hot water wrapped in different materials.
 - 通过实验比较良导体与不良导体（热绝缘体）：如金属棒与塑料/木棒上蜡的熔化快慢、不同材料包裹热水降温快慢。
 
-#### 2.3.2 对流（Convection，Core）
+#### 2.3.2 对流（Convection）
 
 - Convection is an important method of thermal energy transfer in **liquids and gases**; at normal temperature and pressure it **cannot occur in solids**.
 - 对流是**液体和气体**中重要的传热方式；**常温常压下固体不能对流**。
@@ -153,7 +153,7 @@
 - Applications: radiators heating a room, hot water circulation, sea/land breezes.
 - 应用：暖气片加热房间、热水循环、海陆风。
 
-#### 2.3.3 辐射（Radiation，Core）
+#### 2.3.3 辐射（Radiation）
 
 - Thermal radiation is **infrared radiation**; **all objects** emit it.
 - 热辐射本质是**红外辐射（infrared radiation）**；**所有物体**都发射红外辐射。
@@ -170,7 +170,7 @@
 - The rate of emission depends on the object's **surface temperature** and **surface area**.
 - 发射速率取决于物体的**表面温度**和**表面积**。
 
-#### 2.3.4 热传递的后果（Core）（Consequences of Thermal Energy Transfer）
+#### 2.3.4 热传递的后果（Consequences of Thermal Energy Transfer）
 
 - Explain everyday applications and consequences, e.g.:
 - 解释日常应用与后果，例如：
@@ -183,13 +183,13 @@
 
 ## Part 3: 必背公式与常量（Equations and Constants）
 
-| Quantity | Equation | Unit | Tier | Condition |
-|----------|----------|------|------|-----------|
-| Celsius–kelvin conversion | `T(K) = θ(°C) + 273` | K, °C | Core | 1 K interval = 1 °C interval |
+| Quantity | Equation | Unit |
+|---|---|---|
+| Celsius–kelvin conversion (1 K interval = 1 °C interval) | `T(K) = θ(°C) + 273` | K, °C |
 
-| 名称 | 公式 | 单位 | 层级 | 条件 |
-|------|------|------|------|------|
-| 摄氏–开尔文换算 | `T(K) = θ(°C) + 273` | K、°C | Core | 温度间隔 1 K = 1 °C |
+| 名称 (层级; 条件) | 公式 | 单位 |
+|---|---|---|
+| 摄氏–开尔文换算 (温度间隔 1 K = 1 °C) | `T(K) = θ(°C) + 273` | K、°C |
 
 Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atmospheric pressure).
 

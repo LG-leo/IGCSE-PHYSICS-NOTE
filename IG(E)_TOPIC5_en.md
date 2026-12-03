@@ -26,17 +26,17 @@ Sources:
 
 ## Part 1: Syllabus Structure
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 5.1 | The nuclear model of the atom | 原子的核模型 | — |
-| 5.1.1 | The atom | 原子 | Core + Supplement |
-| 5.1.2 | The nucleus | 原子核 | Core + Supplement |
-| 5.2 | Radioactivity | 放射性 | — |
-| 5.2.1 | Detection of radioactivity | 放射性的探测 | Core + Supplement |
-| 5.2.2 | The three types of nuclear emission | 三种核辐射 | Core + Supplement |
-| 5.2.3 | Radioactive decay | 放射性衰变 | Core + Supplement |
-| 5.2.4 | Half-life | 半衰期 | Core + Supplement |
-| 5.2.5 | Safety precautions | 安全防护 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 5.1 | The nuclear model of the atom | 原子的核模型 |
+| 5.1.1 | The atom | 原子 |
+| 5.1.2 | The nucleus | 原子核 |
+| 5.2 | Radioactivity | 放射性 |
+| 5.2.1 | Detection of radioactivity | 放射性的探测 |
+| 5.2.2 | The three types of nuclear emission | 三种核辐射 |
+| 5.2.3 | Radioactive decay | 放射性衰变 |
+| 5.2.4 | Half-life | 半衰期 |
+| 5.2.5 | Safety precautions | 安全防护 |
 
 > Memory hook: **atomic structure (5.1) → radioactivity and decay (5.2) → half-life and applications (5.2.4) → safety (5.2.5)**.
 
@@ -53,7 +53,7 @@ Sources:
   - an atom that **loses electrons** becomes a **positive ion**;
   - an atom that **gains electrons** becomes a **negative ion**.
 
-**Supplement: alpha-particle scattering experiment**
+**Alpha-particle scattering experiment**
 - A beam of alpha particles is directed at a **very thin sheet of metal** (e.g. gold foil); a detector/fluorescent screen records the scattered particles.
 - Observations:
   - **most alpha particles pass straight through**;
@@ -67,7 +67,6 @@ Sources:
 **Common traps**
 - "Most pass straight through" shows the atom is mostly empty space, not that the nucleus is positive.
 - "Very few bounce back" shows the nucleus is small, massive and positive – do not just say "a nucleus exists".
-- Alpha scattering is **Supplement**; Core only requires the structure of the atom.
 
 #### 5.1.2 The Nucleus
 
@@ -173,7 +172,7 @@ Sources:
 - After n half-lives:
   - fraction remaining = **(1/2)^n**;
   - the count rate falls by the same factor (after subtracting background).
-- Half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
+- Half-life can be found from **tables or decay curves**; Calculations do **not** include background.
 - Calculate half-life from data or decay curves **from which background radiation has not been subtracted** (deal with the background first).
 - The **type of radiation** and the **half-life** determine which isotope is used:
   - **household smoke alarms**: α source with a long half-life (e.g. americium-241);

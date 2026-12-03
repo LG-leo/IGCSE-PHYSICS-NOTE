@@ -18,8 +18,8 @@ Points to note compared with older resources:
 - **不要求潜热计算**：不考 `E = mL`，也不要求背 `L_f`、`L_v` 的数值；熔化、沸腾只做**定性**解释。
 - **No thermal capacity** (`C = mc`); only specific heat capacity `c = E/(mΔθ)` remains.
 - **不要求热容**（thermal capacity，`C = mc`）；比热容只保留 `c = E/(mΔθ)`。
-- **Gas laws: only `pV = constant`** (Supplement); `p/T` and `V/T` are not required.
-- **气体定律只要求 `pV = 常数`**（Supplement），不要求 `p/T`、`V/T`。
+- **Gas laws: only `pV = constant`** ; `p/T` and `V/T` are not required.
+- **气体定律只要求 `pV = 常数`**，不要求 `p/T`、`V/T`。
 - Older resources often label "consequences of thermal energy transfer" as 2.4; in the current syllabus it is **2.3.4**, part of 2.3.
 - 旧资料常把「热传递的后果」写成 2.4；现行考纲中它是 **2.3.4**，属于 2.3。
 
@@ -44,21 +44,21 @@ Sources:
 
 ## Part 1: 考纲结构（Syllabus Structure）
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 2.1 | Kinetic particle model of matter | 物质的粒子模型 | — |
-| 2.1.1 | States of matter | 三态 | Core |
-| 2.1.2 | Particle model | 粒子模型 | Core + Supplement |
-| 2.1.3 | Gases and the absolute scale of temperature | 气体与绝对温标 | Core + Supplement |
-| 2.2 | Thermal properties and temperature | 热性质与温度 | — |
-| 2.2.1 | Thermal expansion of solids, liquids and gases | 热膨胀 | Core + Supplement |
-| 2.2.2 | Specific heat capacity | 比热容 | Core + Supplement |
-| 2.2.3 | Melting, boiling and evaporation | 熔化、沸腾与蒸发 | Core + Supplement |
-| 2.3 | Transfer of thermal energy | 热传递 | — |
-| 2.3.1 | Conduction | 传导 | Core + Supplement |
-| 2.3.2 | Convection | 对流 | Core |
-| 2.3.3 | Radiation | 辐射 | Core + Supplement |
-| 2.3.4 | Consequences of thermal energy transfer | 热传递的后果 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 2.1 | Kinetic particle model of matter | 物质的粒子模型 |
+| 2.1.1 | States of matter | 三态 |
+| 2.1.2 | Particle model | 粒子模型 |
+| 2.1.3 | Gases and the absolute scale of temperature | 气体与绝对温标 |
+| 2.2 | Thermal properties and temperature | 热性质与温度 |
+| 2.2.1 | Thermal expansion of solids, liquids and gases | 热膨胀 |
+| 2.2.2 | Specific heat capacity | 比热容 |
+| 2.2.3 | Melting, boiling and evaporation | 熔化、沸腾与蒸发 |
+| 2.3 | Transfer of thermal energy | 热传递 |
+| 2.3.1 | Conduction | 传导 |
+| 2.3.2 | Convection | 对流 |
+| 2.3.3 | Radiation | 辐射 |
+| 2.3.4 | Consequences of thermal energy transfer | 热传递的后果 |
 
 > Memory hook: **particles in three states (2.1) → expand, absorb energy, change state (2.2) → conduction, convection, radiation and their consequences (2.3)**.
 > 记忆口诀：**三态粒子（2.1）→ 热胀、吸热、变相（2.2）→ 传导、对流、辐射及其后果（2.3）**。
@@ -180,12 +180,12 @@ Sources:
 
 #### 2.2.1 热膨胀（Thermal Expansion）
 
-- **Core**: describe qualitatively the thermal expansion of solids, liquids and gases **at constant pressure**; describe everyday applications and consequences.
-- **Core**：定性描述固体、液体、气体在**压强不变**时的热膨胀；举例说明日常应用与后果。
+- Describe qualitatively the thermal expansion of solids, liquids and gases **at constant pressure**; describe everyday applications and consequences.
+- 定性描述固体、液体、气体在**压强不变**时的热膨胀；举例说明日常应用与后果。
 - Mechanism: heating → particles vibrate with greater amplitude → average separation increases → volume increases.
 - 现象：加热 → 粒子振动幅度增大 → 平均间距增大 → 体积膨胀。
-- Order: **gases expand most, liquids next, solids least** (Supplement requires a particle explanation).
-- 顺序：**气体膨胀最大，液体次之，固体最小**（Supplement 要求用粒子运动与排列解释）。
+- Order: **gases expand most, liquids next, solids least** (requires a particle explanation).
+- 顺序：**气体膨胀最大，液体次之，固体最小**（要求用粒子运动与排列解释）。
 - Applications: **bimetallic strip** (two metals expand by different amounts → bends) used in thermostats; thermometers.
 - 应用：**双金属片**（两种金属膨胀程度不同 → 受热弯曲）用于恒温器/温控开关；温度计。
 - Consequences: **expansion gaps** in bridges, gaps in railway tracks, sagging power lines in summer.
@@ -233,8 +233,6 @@ Sources:
 - 有热量散失时，测得 **c 偏大**（因为实际用于升温的能量小于计算值）。
 - If the question asks for the final temperature, add the initial temperature after finding Δθ.
 - 题目问"末温"时，算出 Δθ 后还要加上初温。
-- Core candidates only need "temperature rise → internal energy increases"; the `c` calculation is Supplement.
-- Core 考生只需知道"升温 → 内能增加"，不要求 `c` 的计算。
 
 #### 2.2.3 熔化、沸腾与蒸发（Melting, Boiling and Evaporation）
 
@@ -461,17 +459,17 @@ Sources:
 
 ## Part 3: 必背公式与常量（Equations and Constants）
 
-| Quantity | Equation | Unit | Tier | Condition |
-|----------|----------|------|------|-----------|
-| Celsius–kelvin conversion | `T(K) = θ(°C) + 273` | K, °C | Core | 1 K interval = 1 °C interval |
-| Specific heat capacity | `c = E/(mΔθ)` (i.e. `E = mcΔθ`) | J/(kg·°C) | Supplement | no change of state |
-| Boyle's law | `pV = constant` (`p₁V₁ = p₂V₂`) | Pa·m³ etc. | Supplement | fixed mass, constant temperature |
+| Quantity | Equation | Unit |
+|---|---|---|
+| Celsius–kelvin conversion (1 K interval = 1 °C interval) | `T(K) = θ(°C) + 273` | K, °C |
+| Specific heat capacity (no change of state) | `c = E/(mΔθ)` (i.e. `E = mcΔθ`) | J/(kg·°C) |
+| Boyle's law (fixed mass, constant temperature) | `pV = constant` (`p₁V₁ = p₂V₂`) | Pa·m³ etc. |
 
-| 名称 | 公式 | 单位 | 层级 | 条件 |
-|------|------|------|------|------|
-| 摄氏–开尔文换算 | `T(K) = θ(°C) + 273` | K、°C | Core | 温度间隔 1 K = 1 °C |
-| 比热容 | `c = E/(mΔθ)`（即 `E = mcΔθ`） | J/(kg·°C) | Supplement | 无状态变化 |
-| 玻意耳定律 | `pV = 常数`（`p₁V₁ = p₂V₂`） | Pa·m³ 等 | Supplement | 固定质量、温度不变 |
+| 名称 (层级; 条件) | 公式 | 单位 |
+|---|---|---|
+| 摄氏–开尔文换算 (温度间隔 1 K = 1 °C) | `T(K) = θ(°C) + 273` | K、°C |
+| 比热容 (无状态变化) | `c = E/(mΔθ)`（即 `E = mcΔθ`） | J/(kg·°C) |
+| 玻意耳定律 (固定质量、温度不变) | `pV = 常数`（`p₁V₁ = p₂V₂`） | Pa·m³ 等 |
 
 Constants: specific heat capacity of water `4200 J/(kg·°C)`; melting point of water `0 °C`, boiling point `100 °C` (standard atmospheric pressure).
 
@@ -522,28 +520,19 @@ Constants: specific heat capacity of water `4200 J/(kg·°C)`; melting point of 
 
 ## Part 5: Paper 4 答题模板（Paper 4 Answer Templates）
 
-- **Brownian motion**: Smoke particles are hit unevenly by air molecules moving randomly, so they move in a random path. This is evidence for the kinetic particle model of matter.
-- **布朗运动**：Smoke particles are hit unevenly by air molecules moving randomly, so they move in a random path. This is evidence for the kinetic particle model of matter.
-- **Gas pressure**: Gas particles move randomly and collide with the container walls, exerting a force. Pressure is force per unit area; heating makes the particles move faster, so collisions become more frequent and more forceful.
-- **气体压强**：Gas particles move randomly and collide with the container walls, exerting a force. Pressure is force per unit area; heating makes particles move faster, so collisions become more frequent and more forceful.
-- **Thermal expansion**: Heating increases the kinetic energy of the particles, so they vibrate with greater amplitude and the average separation increases, causing expansion.
-- **热膨胀**：Heating increases the kinetic energy of particles, so they vibrate with greater amplitude and the average separation increases, causing expansion.
-- **Specific heat capacity experiment**: Use an insulated container, measure the mass with a balance, heat with an electrical heater of known power for a measured time, and measure the temperature rise with a thermometer. `E = Pt = IVt`, then `c = E/(mΔθ)`. Lagging reduces heat loss to the surroundings.
-- **比热容实验**：Use an insulated container, measure the mass with a balance, heat with an electrical heater of known power for a measured time, and measure the temperature rise with a thermometer. `E = Pt = IVt`, then `c = E/(mΔθ)`. Lagging reduces heat loss to the surroundings.
-- **Change of state**: Energy supplied is used to overcome the forces between particles (increasing their potential energy), not to increase their average kinetic energy, so the temperature stays constant.
-- **状态变化**：Energy supplied is used to overcome the forces between particles (increasing potential energy), not to increase their average kinetic energy, so the temperature stays constant.
-- **Evaporative cooling**: The most energetic particles escape from the surface, so the average kinetic energy of the remaining particles decreases and the temperature of the liquid falls.
-- **蒸发致冷**：The most energetic particles escape from the surface, so the average kinetic energy of the remaining particles decreases and the temperature of the liquid falls.
-- **Conduction in metals**: Metals contain free electrons that move freely and transfer kinetic energy rapidly from the hot end to the cold end, in addition to lattice vibrations.
-- **传导（金属）**：Metals contain free electrons that move freely and transfer kinetic energy rapidly from the hot end to the cold end, in addition to lattice vibrations.
-- **Convection**: The fluid near the heat source expands, so its density decreases and it rises. Cooler, denser fluid sinks to replace it, setting up a convection current.
-- **对流**：The fluid near the heat source expands, so its density decreases and it rises. Cooler, denser fluid sinks to replace it, setting up a convection current.
-- **Radiation**: All objects emit infrared radiation. Black, dull surfaces are good absorbers and emitters; shiny, silvered surfaces are poor absorbers and emitters but good reflectors.
-- **辐射**：All objects emit infrared radiation. Black, dull surfaces are good absorbers and emitters; shiny, silvered surfaces are poor absorbers and emitters but good reflectors.
-- **Vacuum flask**: The vacuum between the walls prevents conduction and convection; the silvered surfaces reflect infrared radiation; the stopper reduces convection and evaporation.
-- **真空瓶**：The vacuum between the walls prevents conduction and convection; the silvered surfaces reflect infrared radiation; the stopper reduces convection and evaporation.
-- **Thermal balance**: At constant temperature, the object transfers energy away at the same rate as it receives energy.
-- **热平衡**：At constant temperature, the object transfers energy away at the same rate as it receives energy.
+> 说明：答题模板的答案保留英文原文，便于直接背诵；标题为中英对照。
+
+- **Brownian motion / 布朗运动**：Smoke particles are hit unevenly by air molecules moving randomly, so they move in a random path. This is evidence for the kinetic particle model of matter.
+- **Gas pressure / 气体压强**：Gas particles move randomly and collide with the container walls, exerting a force. Pressure is force per unit area; heating makes the particles move faster, so collisions become more frequent and more forceful.
+- **Thermal expansion / 热膨胀**：Heating increases the kinetic energy of the particles, so they vibrate with greater amplitude and the average separation increases, causing expansion.
+- **Specific heat capacity experiment / 比热容实验**：Use an insulated container, measure the mass with a balance, heat with an electrical heater of known power for a measured time, and measure the temperature rise with a thermometer. `E = Pt = IVt`, then `c = E/(mΔθ)`. Lagging reduces heat loss to the surroundings.
+- **Change of state / 状态变化**：Energy supplied is used to overcome the forces between particles (increasing their potential energy), not to increase their average kinetic energy, so the temperature stays constant.
+- **Evaporative cooling / 蒸发致冷**：The most energetic particles escape from the surface, so the average kinetic energy of the remaining particles decreases and the temperature of the liquid falls.
+- **Conduction in metals / 传导（金属）**：Metals contain free electrons that move freely and transfer kinetic energy rapidly from the hot end to the cold end, in addition to lattice vibrations.
+- **Convection / 对流**：The fluid near the heat source expands, so its density decreases and it rises. Cooler, denser fluid sinks to replace it, setting up a convection current.
+- **Radiation / 辐射**：All objects emit infrared radiation. Black, dull surfaces are good absorbers and emitters; shiny, silvered surfaces are poor absorbers and emitters but good reflectors.
+- **Vacuum flask / 真空瓶**：The vacuum between the walls prevents conduction and convection; the silvered surfaces reflect infrared radiation; the stopper reduces convection and evaporation.
+- **Thermal balance / 热平衡**：At constant temperature, the object transfers energy away at the same rate as it receives energy.
 
 ---
 

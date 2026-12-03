@@ -12,7 +12,7 @@ Points to note compared with older resources:
 - **No interference**: 0625 requires only reflection, refraction and diffraction.
 - **No lens formula** (`1/f = 1/u + 1/v`) and no magnification equation; thin lenses are examined through ray diagrams, image characteristics and vision correction.
 - **No Doppler effect** and no infrasound.
-- **Digital/analogue signals are in the syllabus** (3.3 Supplement): you must distinguish them and state the benefits of digital signalling.
+- **Digital/analogue signals are in the syllabus** (3.3): you must distinguish them and state the benefits of digital signalling.
 
 Sources:
 
@@ -25,16 +25,16 @@ Sources:
 
 ## Part 1: Syllabus Structure
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 3.1 | General properties of waves | 波的基本性质 | Core + Supplement |
-| 3.2 | Light | 光 | — |
-| 3.2.1 | Reflection of light | 光的反射 | Core + Supplement |
-| 3.2.2 | Refraction of light | 光的折射 | Core + Supplement |
-| 3.2.3 | Thin lenses | 薄透镜 | Core + Supplement |
-| 3.2.4 | Dispersion of light | 光的色散 | Core + Supplement |
-| 3.3 | Electromagnetic spectrum | 电磁波谱 | Core + Supplement |
-| 3.4 | Sound | 声 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 3.1 | General properties of waves | 波的基本性质 |
+| 3.2 | Light | 光 |
+| 3.2.1 | Reflection of light | 光的反射 |
+| 3.2.2 | Refraction of light | 光的折射 |
+| 3.2.3 | Thin lenses | 薄透镜 |
+| 3.2.4 | Dispersion of light | 光的色散 |
+| 3.3 | Electromagnetic spectrum | 电磁波谱 |
+| 3.4 | Sound | 声 |
 
 > Memory hook: **how waves move (3.1) → how light travels (3.2) → the EM spectrum (3.3) → sound (3.4)**.
 
@@ -103,7 +103,7 @@ Sources:
   - 0625/42 Oct/Nov 2022 Q6(c): `v = fλ` / `4.0 × 1.6`; answer `6.4 cm/s` or `0.064 m/s`.
 - **Gap width / wavelength**
   - 0625/43 May/June 2026 Q5(c)(ii): `decrease size of gap`; `increase wavelength` (guide: `gap size similar to wavelength`; `decrease frequency`).
-- **Note**: shallow-water refraction and reflection are required by 3.1 Core 8 and can be examined, but recent Paper 4 mark schemes focus mainly on drawing wavefronts and measuring speed. The stroboscope is not a direct mark-scheme point.
+- **Note**: shallow-water refraction and reflection are required by 3.1 item 8 and can be examined, but recent Paper 4 mark schemes focus mainly on drawing wavefronts and measuring speed. The stroboscope is not a direct mark-scheme point.
 - **Wavelength** and **gap size** affect diffraction through a gap: the narrower the gap and the longer the wavelength, the more the waves spread; diffraction is most obvious when gap width ≈ wavelength.
 - At an edge, a longer wavelength produces more diffraction.
 
@@ -283,16 +283,16 @@ Sources:
 
 ## Part 3: Equations and Constants
 
-| Quantity | Equation | Unit | Condition/notes |
-|---|---|---|---|
-| Wave speed | `v = f λ` | m/s, Hz, m | all waves |
-| Period | `T = 1/f` | s, Hz | all waves |
-| Law of reflection | `i = r` | degrees | angles measured from the normal |
-| Refractive index (angles) | `n = sin i / sin r` | none | i in air, r in medium |
-| Refractive index (speeds) | `n = v₁ / v₂` | none | 1 = incident medium, 2 = refracting medium |
-| Critical angle | `n = 1 / sin c` | none | medium → air |
-| Echo / sonar distance | `d = v t / 2` | m, m/s, s | t is the round-trip time |
-| Speed of light in vacuum | `c = 3.0 × 10⁸ m/s` | m/s | electromagnetic waves |
+| Quantity | Equation | Unit |
+|---|---|---|
+| Wave speed (all waves) | `v = f λ` | m/s, Hz, m |
+| Period (all waves) | `T = 1/f` | s, Hz |
+| Law of reflection (angles measured from the normal) | `i = r` | degrees |
+| Refractive index (angles) (i in air, r in medium) | `n = sin i / sin r` | none |
+| Refractive index (speeds) (1 = incident medium, 2 = refracting medium) | `n = v₁ / v₂` | none |
+| Critical angle (medium → air) | `n = 1 / sin c` | none |
+| Echo / sonar distance (t is the round-trip time) | `d = v t / 2` | m, m/s, s |
+| Speed of light in vacuum (electromagnetic waves) | `c = 3.0 × 10⁸ m/s` | m/s |
 
 ---
 

@@ -12,30 +12,30 @@
 
 ## Part 1: Syllabus Structure
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 1.1 | Physical quantities and measurement techniques | 物理量与测量技术 | Core + Supplement |
-| 1.2 | Motion | 运动 | Core + Supplement |
-| 1.3 | Mass and weight | 质量与重量 | Core + Supplement |
-| 1.4 | Density | 密度 | Core + Supplement |
-| 1.5 | Forces | 力的作用 | Core + Supplement |
-| 1.5.1 | Effects of forces | 力的效果 | Core + Supplement |
-| 1.5.2 | Turning effect of forces | 力矩 | Core + Supplement |
-| 1.5.3 | Centre of gravity | 重心 | Core |
-| 1.7 | Energy, work and power | 能量、做功与功率 | Core + Supplement |
-| 1.7.1 | Energy | 能量 | Core + Supplement |
-| 1.7.2 | Work | 功 | Core |
-| 1.7.3 | Energy resources | 能源资源 | Core + Supplement |
-| 1.7.4 | Power | 功率 | Core |
-| 1.8 | Pressure | 压力 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 1.1 | Physical quantities and measurement techniques | 物理量与测量技术 |
+| 1.2 | Motion | 运动 |
+| 1.3 | Mass and weight | 质量与重量 |
+| 1.4 | Density | 密度 |
+| 1.5 | Forces | 力的作用 |
+| 1.5.1 | Effects of forces | 力的效果 |
+| 1.5.2 | Turning effect of forces | 力矩 |
+| 1.5.3 | Centre of gravity | 重心 |
+| 1.7 | Energy, work and power | 能量、做功与功率 |
+| 1.7.1 | Energy | 能量 |
+| 1.7.2 | Work | 功 |
+| 1.7.3 | Energy resources | 能源资源 |
+| 1.7.4 | Power | 功率 |
+| 1.8 | Pressure | 压力 |
 
-> Note: the Tier column shows the original syllabus tier of each section; this edition contains only its Core part.
+> Note: this edition contains only Core content; Supplement material is not included.
 
 ---
 
 ## Part 2: Knowledge Points
 
-### 1.1 Physical Quantities and Measurement Techniques (Core)
+### 1.1 Physical Quantities and Measurement Techniques
 
 - Use **rulers** and **measuring cylinders** to find a length or volume.
   - Read a measuring cylinder with the eye level with the **bottom of the meniscus**.
@@ -43,7 +43,7 @@
 - Determine an average value for a small distance or short interval by **measuring multiples**, including the **period of a pendulum**:
   - measure the total time t for n complete oscillations; `T = t/n`.
 
-### 1.2 Motion (Core)
+### 1.2 Motion
 
 - **Speed**: distance travelled per unit time, `v = s / t`.
 - **Velocity**: speed in a given direction.
@@ -55,14 +55,14 @@
 - Calculate distance from the **area under** a speed–time graph (for constant speed or constant acceleration).
 - The acceleration of free fall `g` near the Earth's surface is approximately constant, about **9.8 m/s²**.
 
-### 1.3 Mass and Weight (Core)
+### 1.3 Mass and Weight
 
 - **Mass**: the quantity of matter in an object at rest relative to the observer; unit kg.
 - **Weight**: the gravitational force acting on an object with mass; unit N, directed vertically downwards.
 - **Gravitational field strength**: `g = W / m`, unit **N/kg**; it is equivalent to the **acceleration of free fall** (m/s²).
 - Balances can be used to compare masses/weights.
 
-### 1.4 Density (Core)
+### 1.4 Density
 
 - **Density**: mass per unit volume, `ρ = m / V`; units kg/m³ or g/cm³.
 - Determine density:
@@ -74,9 +74,9 @@
   - `ρ_object = ρ_fluid` → suspended;
   - `ρ_object > ρ_fluid` → sinks.
 
-### 1.5 Forces (Core)
+### 1.5 Forces
 
-#### 1.5.1 Effects of Forces (Core)
+#### 1.5.1 Effects of Forces
 
 - Forces may produce changes in the **size and shape** of an object.
 - Sketch, plot and interpret **load–extension graphs** for an elastic solid; describe the experimental procedure.
@@ -86,14 +86,14 @@
 - **Solid friction**: the force between surfaces that may impede motion and produce heating.
 - **Drag**: friction on an object moving through a liquid or a gas (e.g. air resistance).
 
-#### 1.5.2 Turning Effect of Forces (Core)
+#### 1.5.2 Turning Effect of Forces
 
 - The **moment** of a force is a measure of its turning effect; `moment = force × perpendicular distance from the pivot`.
 - **Principle of moments**: with one force on each side of the pivot, the sum of clockwise moments equals the sum of anticlockwise moments (e.g. a balanced beam).
 - **Equilibrium**: no resultant force and no resultant moment.
 - **Everyday examples**: a spanner on a nut, a door handle, a see-saw.
 
-#### 1.5.3 Centre of Gravity (Core)
+#### 1.5.3 Centre of Gravity
 
 - **Centre of gravity**: the point through which the weight of an object acts.
 - Experiment: use a **plumb line** to find the centre of gravity of an irregular plane lamina.
@@ -103,7 +103,7 @@
 
 ### 1.7 Energy, Work and Power
 
-#### 1.7.1 Energy (Core)
+#### 1.7.1 Energy
 
 - Energy may be stored as: **kinetic, gravitational potential, chemical, elastic strain, nuclear, electrostatic and internal (thermal)**.
 - Describe energy transfers between stores during events/processes, including transfer by:
@@ -113,12 +113,12 @@
   - **electromagnetic, sound and other waves**.
 - **Conservation of energy**: energy cannot be created or destroyed, only transferred/converted; interpret simple flow diagrams.
 
-#### 1.7.2 Work (Core)
+#### 1.7.2 Work
 
 - Mechanical or electrical work done = energy transferred.
 - `W = F d = ΔE`, where d is the distance moved in the direction of the force.
 
-#### 1.7.3 Energy Resources (Core)
+#### 1.7.3 Energy Resources
 
 - Describe how useful energy or electrical power is obtained from:
   - **fossil fuels** (chemical energy);
@@ -133,12 +133,12 @@
 - Compare advantages/disadvantages in terms of **renewability, availability, reliability, scale and environmental impact**.
 - Understand **efficiency** qualitatively.
 
-#### 1.7.4 Power (Core)
+#### 1.7.4 Power
 
 - **Power**: work done per unit time, or energy transferred per unit time.
 - `P = W / t = E / t`, unit W (J/s).
 
-### 1.8 Pressure (Core)
+### 1.8 Pressure
 
 - **Pressure**: force per unit area, `P = F / A`, unit Pa (N/m²).
 - Describe how pressure varies with force and area in everyday examples (e.g. knife edge, pin).
@@ -148,17 +148,17 @@
 
 ## Part 3: Equations and Constants
 
-| Quantity | Equation | Unit | Tier/condition |
-|---|---|---|---|
-| Speed | `v = s / t` | m/s | Core |
-| Average speed | `average speed = total distance / total time` | m/s | Core |
-| Free-fall acceleration | `g ≈ 9.8 m/s²` | m/s² | Core |
-| Weight | `W = m g`; `g = W/m` | N, N/kg | Core |
-| Density | `ρ = m / V` | kg/m³ | Core |
-| Moment | `moment = F × d⊥` | N·m | Core |
-| Work | `W = F d = ΔE` | J | Core |
-| Power | `P = W / t = E / t` | W | Core |
-| Pressure | `P = F / A` | Pa | Core |
+| Quantity | Equation | Unit |
+|---|---|---|
+| Speed | `v = s / t` | m/s |
+| Average speed | `average speed = total distance / total time` | m/s |
+| Free-fall acceleration | `g ≈ 9.8 m/s²` | m/s² |
+| Weight | `W = m g`; `g = W/m` | N, N/kg |
+| Density | `ρ = m / V` | kg/m³ |
+| Moment | `moment = F × d⊥` | N·m |
+| Work | `W = F d = ΔE` | J |
+| Power | `P = W / t = E / t` | W |
+| Pressure | `P = F / A` | Pa |
 
 ---
 

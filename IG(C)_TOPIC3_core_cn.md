@@ -12,21 +12,21 @@
 
 ## Part 1: 考纲结构（Syllabus Structure）
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 3.1 | General properties of waves | 波的基本性质 | Core + Supplement |
-| 3.2 | Light | 光 | — |
-| 3.2.1 | Reflection of light | 光的反射 | Core + Supplement |
-| 3.2.2 | Refraction of light | 光的折射 | Core + Supplement |
-| 3.2.3 | Thin lenses | 薄透镜 | Core + Supplement |
-| 3.2.4 | Dispersion of light | 光的色散 | Core + Supplement |
-| 3.3 | Electromagnetic spectrum | 电磁波谱 | Core + Supplement |
-| 3.4 | Sound | 声 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 3.1 | General properties of waves | 波的基本性质 |
+| 3.2 | Light | 光 |
+| 3.2.1 | Reflection of light | 光的反射 |
+| 3.2.2 | Refraction of light | 光的折射 |
+| 3.2.3 | Thin lenses | 薄透镜 |
+| 3.2.4 | Dispersion of light | 光的色散 |
+| 3.3 | Electromagnetic spectrum | 电磁波谱 |
+| 3.4 | Sound | 声 |
 
 > Memory hook: **how waves move (3.1) → how light travels (3.2) → the EM spectrum (3.3) → sound (3.4)**.
 > 记忆框架：**波怎么动（3.1）→ 光怎么走（3.2）→ 电磁波谱（3.3）→ 声音（3.4）**。
 
-> 说明：Tier 列沿用原文件的小节层级；本文件只收录其中的 Core 部分。
+> 说明：本文件只收录 Core 内容，不含 Supplement。
 
 ---
 
@@ -104,7 +104,7 @@
 
 ### 3.2 光（Light）
 
-#### 3.2.1 光的反射（Core）（Reflection of Light）
+#### 3.2.1 光的反射（Reflection of Light）
 
 - Terms:
 - 术语：
@@ -127,7 +127,7 @@
   - Commonly added: upright and laterally inverted.
   - 常见补充：正立、左右相反。
 
-#### 3.2.2 光的折射（Core）（Refraction of Light）
+#### 3.2.2 光的折射（Refraction of Light）
 
 - Terms: normal, angle of incidence, angle of refraction (all measured from the normal).
 - 术语：normal、angle of incidence、angle of refraction（均相对法线）。
@@ -150,7 +150,7 @@
   - Examples: prism periscopes, diamond sparkle.
   - 例子：光纤、棱镜潜望镜、钻石闪耀。
 
-#### 3.2.3 薄透镜（Core）（Thin Lenses）
+#### 3.2.3 薄透镜（Thin Lenses）
 
 - **Converging lens**: thicker in the middle, brings a parallel beam to a focus; **diverging lens**: thinner in the middle, spreads a parallel beam.
 - **凸透镜（converging）**：中间厚，使平行光**会聚**；**凹透镜（diverging）**：中间薄，使平行光**发散**。
@@ -175,7 +175,7 @@
 - A **virtual image** is formed where diverging rays are extrapolated backwards; it **cannot be projected on a screen**.
 - **虚像**：出射光线发散，反向延长线相交而成，**不能投影到光屏**。
 
-#### 3.2.4 光的色散（Core）（Dispersion of Light）
+#### 3.2.4 光的色散（Dispersion of Light）
 
 - **Dispersion**: white light is split into the seven colours when refracted by a glass prism.
 - **色散**：白光经玻璃棱镜折射后分解成七色光谱。
@@ -258,19 +258,19 @@
 
 ## Part 3: 必背公式（Equations and Constants）
 
-| Quantity | Equation | Unit | Condition/notes |
-|---|---|---|---|
-| Wave speed | `v = f λ` | m/s, Hz, m | all waves |
-| Period | `T = 1/f` | s, Hz | all waves |
-| Law of reflection | `i = r` | degrees | angles measured from the normal |
-| Echo / sonar distance | `d = v t / 2` | m, m/s, s | t is the round-trip time |
+| Quantity | Equation | Unit |
+|---|---|---|
+| Wave speed (all waves) | `v = f λ` | m/s, Hz, m |
+| Period (all waves) | `T = 1/f` | s, Hz |
+| Law of reflection (angles measured from the normal) | `i = r` | degrees |
+| Echo / sonar distance (t is the round-trip time) | `d = v t / 2` | m, m/s, s |
 
-| 名称 | 公式 | 单位 | 条件/说明 |
-|---|---|---|---|
-| 波速 | `v = f λ` | m/s、Hz、m | 所有波 |
-| 周期 | `T = 1/f` | s、Hz | 所有波 |
-| 反射定律 | `i = r` | 度 | 角度相对法线 |
-| 回声测距 | `d = v t / 2` | m、m/s、s | t 为往返时间 |
+| 名称 (条件/说明) | 公式 | 单位 |
+|---|---|---|
+| 波速 (所有波) | `v = f λ` | m/s、Hz、m |
+| 周期 (所有波) | `T = 1/f` | s、Hz |
+| 反射定律 (角度相对法线) | `i = r` | 度 |
+| 回声测距 (t 为往返时间) | `d = v t / 2` | m、m/s、s |
 
 ---
 

@@ -22,7 +22,7 @@
 | `IG(C)_TOPICn_core_xx.md` | 仅考纲 **Core** 层级 | **Core 考生**（Paper 1 + Paper 3） | `IG(C)_TOPIC1_core_en.md` |
 
 > **怎么选：`(E)` 是给 Supplement 考生的，`(C)` 是给 Core 考生的。**
-> - **`(E)` — Supplement / Extended 考生**：Core 与 Supplement 全都在，而且正文已经去掉 `Core` / `Supplement` 标记、不再分栏（Supplement 考生两边都要学，顺着读就行）。
+> - **`(E)` — Supplement / Extended 考生**：Core 与 Supplement 全都在，而且全文已不再标注层级、不再分栏（Supplement 考生两边都要学，顺着读就行）。
 > - **`(C)` — Core 考生**：只保留 Core，Supplement 内容、Paper 4 答题模板、附录全部剔除。
 
 > `(E)` = Extended / Entire syllabus，`(C)` = Core。
@@ -65,7 +65,7 @@
 
 | Part | 全考纲版 `(E)` | Core 版 `(C)` |
 |:---:|---|---|
-| 1 | 考纲结构（逐条标注 Core / Supplement） | 考纲结构（删除仅 Supplement 的行，Tier 列保留原标注） |
+| 1 | 考纲结构 | 考纲结构（仅 Core 条目） |
 | 2 | 考点整理（全量，已去掉 `Core` / `Supplement` 标记） | 考点整理（仅 Core 内容） |
 | 2.5 | 直观理解（帮助记忆，不考） | — |
 | 3 | 必背公式与常量 | 必背公式与常量（仅 Core） |
@@ -74,7 +74,7 @@
 | 6 | 关键词词汇表 | 考前自检 |
 | 7 | 考前自检 | — |
 
-> `(E)` 版 Part 2 已删除全部 `Core` / `Supplement` 标记，两部分内容合并为一条连续列表（Supplement 考生两样都要学）；`(C)` 版只保留 Core 内容，小节级的 *Common traps* 不重复，易错点统一收在 Part 4。
+> `(E)` 版全文已不再出现 `Core` / `Supplement` 字样：Part 1 / Part 3 的 Tier 列已删除，Part 2 两部分内容合并为一条连续列表（Supplement 考生两样都要学）；`(C)` 版同样去掉了 Tier 列和标题里的 `(Core)` 后缀，只保留 Core 内容。
 >
 > **Topic 4（电与磁）** 结构更细：全考纲版另有 Part 0 学习路线、Part 2.6 例题 + Mark Scheme、Part 2.7 知识网络、附录 A 底层原理（不考），这些属 Extended 专属，`(C)` 版不含。
 

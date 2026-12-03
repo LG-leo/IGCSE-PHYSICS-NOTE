@@ -42,17 +42,17 @@ Sources:
 
 ## Part 1: 考纲结构（Syllabus Structure）
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 5.1 | The nuclear model of the atom | 原子的核模型 | — |
-| 5.1.1 | The atom | 原子 | Core + Supplement |
-| 5.1.2 | The nucleus | 原子核 | Core + Supplement |
-| 5.2 | Radioactivity | 放射性 | — |
-| 5.2.1 | Detection of radioactivity | 放射性的探测 | Core + Supplement |
-| 5.2.2 | The three types of nuclear emission | 三种核辐射 | Core + Supplement |
-| 5.2.3 | Radioactive decay | 放射性衰变 | Core + Supplement |
-| 5.2.4 | Half-life | 半衰期 | Core + Supplement |
-| 5.2.5 | Safety precautions | 安全防护 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 5.1 | The nuclear model of the atom | 原子的核模型 |
+| 5.1.1 | The atom | 原子 |
+| 5.1.2 | The nucleus | 原子核 |
+| 5.2 | Radioactivity | 放射性 |
+| 5.2.1 | Detection of radioactivity | 放射性的探测 |
+| 5.2.2 | The three types of nuclear emission | 三种核辐射 |
+| 5.2.3 | Radioactive decay | 放射性衰变 |
+| 5.2.4 | Half-life | 半衰期 |
+| 5.2.5 | Safety precautions | 安全防护 |
 
 > Memory hook: **atomic structure (5.1) → radioactivity and decay (5.2) → half-life and applications (5.2.4) → safety (5.2.5)**.
 > 记忆框架：**原子结构（5.1）→ 放射性与衰变（5.2）→ 半衰期与应用（5.2.4）→ 安全（5.2.5）**。
@@ -74,7 +74,7 @@ Sources:
   - an atom that **gains electrons** becomes a **negative ion**.
   - 原子**得到电子** → 带负电（负离子）。
 
-**Supplement: alpha-particle scattering experiment / Supplement：α 粒子散射实验**
+**Alpha-particle scattering experiment / α 粒子散射实验**
 - A beam of alpha particles is directed at a **very thin sheet of metal** (e.g. gold foil); a detector/fluorescent screen records the scattered particles.
 - 实验：用 α 粒子（带正电）轰击**很薄的金属箔**（如金箔），用荧光屏/探测器观察。
 - Observations:
@@ -99,8 +99,6 @@ Sources:
 - “大多数直穿”证明“原子空旷”，不是证明“核带正电”。
 - "Very few bounce back" shows the nucleus is small, massive and positive – do not just say "a nucleus exists".
 - “极少数反弹”证明“核小而重”，不要只说“核存在”。
-- Alpha scattering is **Supplement**; Core only requires the structure of the atom.
-- α 散射是 **Supplement**；Core 只需知道原子结构。
 
 #### 5.1.2 原子核（The Nucleus）
 
@@ -280,8 +278,8 @@ Sources:
   - 剩余未衰变比例 = **(1/2)^n**；
   - the count rate falls by the same factor (after subtracting background).
   - 计数率也按同样比例下降（先扣背景）。
-- Half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
-- 可从**表格或衰变曲线**求半衰期；Core 计算**不涉及背景**。
+- Half-life can be found from **tables or decay curves**; Calculations do **not** include background.
+- 可从**表格或衰变曲线**求半衰期；计算**不涉及背景**。
 - Calculate half-life from data or decay curves **from which background radiation has not been subtracted** (deal with the background first).
 - 从未扣除背景的数据/曲线中求半衰期（需要先处理背景）。
 - The **type of radiation** and the **half-life** determine which isotope is used:
@@ -454,30 +452,20 @@ Decay examples:
 
 ## Part 5: Paper 4 答题模板（Paper 4 Answer Templates）
 
-- **Alpha scattering**: Most alpha particles passed straight through, showing that the atom is mostly empty space. A few were deflected and very few bounced back, showing that the mass and positive charge are concentrated in a very small nucleus.
-- **α 散射结论**：Most alpha particles passed straight through, showing that the atom is mostly empty space. A few were deflected and very few bounced back, showing that the mass and positive charge are concentrated in a very small nucleus.
-- **Ion formation**: An atom becomes a positive ion by losing electrons and a negative ion by gaining electrons.
-- **离子形成**：An atom becomes a positive ion by losing electrons and a negative ion by gaining electrons.
-- **Isotopes**: Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons.
-- **同位素**：Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons.
-- **Fission/fusion**: Nuclear fission is the splitting of a heavy nucleus into lighter nuclei, releasing energy. Nuclear fusion is the joining of light nuclei to form a heavier nucleus, releasing energy.
-- **裂变/聚变**：Nuclear fission is the splitting of a heavy nucleus into lighter nuclei, releasing energy. Nuclear fusion is the joining of light nuclei to form a heavier nucleus, releasing energy.
-- **Background radiation**: Background radiation is ionising radiation present in the environment from natural sources such as radon, rocks and buildings, food and drink, and cosmic rays.
-- **背景辐射**：Background radiation is ionising radiation present in the environment from natural sources such as radon, rocks and buildings, food and drink, and cosmic rays.
-- **Corrected count rate**: Corrected count rate = measured count rate − background count rate.
-- **校正计数率**：Corrected count rate = measured count rate − background count rate.
-- **Three emissions**: Alpha particles are helium nuclei, beta particles are fast electrons, and gamma radiation is electromagnetic radiation. Alpha is the most ionising and least penetrating; gamma is the least ionising and most penetrating.
-- **三种辐射**：Alpha particles are helium nuclei, beta particles are fast electrons, and gamma radiation is electromagnetic radiation. Alpha is the most ionising and least penetrating; gamma is the least ionising and most penetrating.
-- **Electric field deflection**: Alpha particles are deflected towards the negative plate, beta particles towards the positive plate, and gamma radiation is not deflected.
-- **电场偏转**：Alpha particles are deflected towards the negative plate, beta particles towards the positive plate, and gamma radiation is not deflected.
-- **Alpha decay**: In alpha decay, the nucleon number decreases by 4 and the proton number decreases by 2.
-- **α 衰变**：In alpha decay, the nucleon number decreases by 4 and the proton number decreases by 2.
-- **Beta decay**: In beta decay, a neutron in the nucleus changes into a proton and an electron; the nucleon number is unchanged and the proton number increases by 1.
-- **β 衰变**：In beta decay, a neutron in the nucleus changes into a proton and an electron; the nucleon number is unchanged and the proton number increases by 1.
-- **Half-life**: The half-life is the time taken for half the nuclei of a radioactive isotope in a sample to decay. After n half-lives, the fraction remaining is `(1/2)^n`.
-- **半衰期**：The half-life is the time taken for half the nuclei of a radioactive isotope in a sample to decay. After n half-lives, the fraction remaining is `(1/2)^n`.
-- **Safety**: Reduce exposure time, increase the distance from the source, and use appropriate shielding (paper for alpha, aluminium for beta, thick lead for gamma).
-- **安全防护**：Reduce exposure time, increase distance from the source, and use appropriate shielding (paper for alpha, aluminium for beta, thick lead for gamma).
+> 说明：答题模板的答案保留英文原文，便于直接背诵；标题为中英对照。
+
+- **Alpha scattering / α 散射结论**：Most alpha particles passed straight through, showing that the atom is mostly empty space. A few were deflected and very few bounced back, showing that the mass and positive charge are concentrated in a very small nucleus.
+- **Ion formation / 离子形成**：An atom becomes a positive ion by losing electrons and a negative ion by gaining electrons.
+- **Isotopes / 同位素**：Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons.
+- **Fission/fusion / 裂变/聚变**：Nuclear fission is the splitting of a heavy nucleus into lighter nuclei, releasing energy. Nuclear fusion is the joining of light nuclei to form a heavier nucleus, releasing energy.
+- **Background radiation / 背景辐射**：Background radiation is ionising radiation present in the environment from natural sources such as radon, rocks and buildings, food and drink, and cosmic rays.
+- **Corrected count rate / 校正计数率**：Corrected count rate = measured count rate − background count rate.
+- **Three emissions / 三种辐射**：Alpha particles are helium nuclei, beta particles are fast electrons, and gamma radiation is electromagnetic radiation. Alpha is the most ionising and least penetrating; gamma is the least ionising and most penetrating.
+- **Electric field deflection / 电场偏转**：Alpha particles are deflected towards the negative plate, beta particles towards the positive plate, and gamma radiation is not deflected.
+- **Alpha decay / α 衰变**：In alpha decay, the nucleon number decreases by 4 and the proton number decreases by 2.
+- **Beta decay / β 衰变**：In beta decay, a neutron in the nucleus changes into a proton and an electron; the nucleon number is unchanged and the proton number increases by 1.
+- **Half-life / 半衰期**：The half-life is the time taken for half the nuclei of a radioactive isotope in a sample to decay. After n half-lives, the fraction remaining is `(1/2)^n`.
+- **Safety / 安全防护**：Reduce exposure time, increase the distance from the source, and use appropriate shielding (paper for alpha, aluminium for beta, thick lead for gamma).
 
 ---
 

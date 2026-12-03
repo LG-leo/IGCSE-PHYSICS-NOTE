@@ -21,8 +21,8 @@ Points to note compared with older resources:
 - **不考透镜公式**（`1/f = 1/u + 1/v`）和放大率公式；薄透镜只考作图、像的性质和矫正视力。
 - **No Doppler effect** and no infrasound.
 - **不考多普勒效应**，也不考次声波（infrasound）。
-- **Digital/analogue signals are in the syllabus** (3.3 Supplement): you must distinguish them and state the benefits of digital signalling.
-- **数字/模拟信号在考纲内**（3.3 Supplement）：要求区别二者、说明数字信号的优点。
+- **Digital/analogue signals are in the syllabus** (3.3): you must distinguish them and state the benefits of digital signalling.
+- **数字/模拟信号在考纲内**（3.3）：要求区别二者、说明数字信号的优点。
 
 Sources:
 
@@ -41,16 +41,16 @@ Sources:
 
 ## Part 1: 考纲结构（Syllabus Structure）
 
-| No. | Content | Chinese | Tier |
-|-----|---------|---------|------|
-| 3.1 | General properties of waves | 波的基本性质 | Core + Supplement |
-| 3.2 | Light | 光 | — |
-| 3.2.1 | Reflection of light | 光的反射 | Core + Supplement |
-| 3.2.2 | Refraction of light | 光的折射 | Core + Supplement |
-| 3.2.3 | Thin lenses | 薄透镜 | Core + Supplement |
-| 3.2.4 | Dispersion of light | 光的色散 | Core + Supplement |
-| 3.3 | Electromagnetic spectrum | 电磁波谱 | Core + Supplement |
-| 3.4 | Sound | 声 | Core + Supplement |
+| No. | Content | Chinese |
+|-----|---------|---------|
+| 3.1 | General properties of waves | 波的基本性质 |
+| 3.2 | Light | 光 |
+| 3.2.1 | Reflection of light | 光的反射 |
+| 3.2.2 | Refraction of light | 光的折射 |
+| 3.2.3 | Thin lenses | 薄透镜 |
+| 3.2.4 | Dispersion of light | 光的色散 |
+| 3.3 | Electromagnetic spectrum | 电磁波谱 |
+| 3.4 | Sound | 声 |
 
 > Memory hook: **how waves move (3.1) → how light travels (3.2) → the EM spectrum (3.3) → sound (3.4)**.
 > 记忆框架：**波怎么动（3.1）→ 光怎么走（3.2）→ 电磁波谱（3.3）→ 声音（3.4）**。
@@ -166,8 +166,8 @@ Sources:
 - **缝宽/波长**
   - 0625/43 May/June 2026 Q5(c)(ii): `decrease size of gap`; `increase wavelength` (guide: `gap size similar to wavelength`; `decrease frequency`).
   - 0625/43 May/June 2026 Q5(c)(ii)：`decrease size of gap`；`increase wavelength`（guide：`gap size similar to wavelength`；`decrease frequency`）。
-- **Note**: shallow-water refraction and reflection are required by 3.1 Core 8 and can be examined, but recent Paper 4 mark schemes focus mainly on drawing wavefronts and measuring speed. The stroboscope is not a direct mark-scheme point.
-- **注意**：浅水区折射、反射属于 3.1 Core 8，可考；但近十年 P4 原句主要集中在画波前/测波速。频闪不是直接给分点。
+- **Note**: shallow-water refraction and reflection are required by 3.1 item 8 and can be examined, but recent Paper 4 mark schemes focus mainly on drawing wavefronts and measuring speed. The stroboscope is not a direct mark-scheme point.
+- **注意**：浅水区折射、反射属于 3.1 item 8，可考；但近十年 P4 原句主要集中在画波前/测波速。频闪不是直接给分点。
 - **Wavelength** and **gap size** affect diffraction through a gap: the narrower the gap and the longer the wavelength, the more the waves spread; diffraction is most obvious when gap width ≈ wavelength.
 - **缝宽**与**波长**共同影响通过窄缝的衍射：缝越窄、波长越长，衍射越明显；缝宽 ≈ 波长时最明显。
 - At an edge, a longer wavelength produces more diffraction.
@@ -478,27 +478,27 @@ Sources:
 
 ## Part 3: 必背公式（Equations and Constants）
 
-| Quantity | Equation | Unit | Condition/notes |
-|---|---|---|---|
-| Wave speed | `v = f λ` | m/s, Hz, m | all waves |
-| Period | `T = 1/f` | s, Hz | all waves |
-| Law of reflection | `i = r` | degrees | angles measured from the normal |
-| Refractive index (angles) | `n = sin i / sin r` | none | i in air, r in medium |
-| Refractive index (speeds) | `n = v₁ / v₂` | none | 1 = incident medium, 2 = refracting medium |
-| Critical angle | `n = 1 / sin c` | none | medium → air |
-| Echo / sonar distance | `d = v t / 2` | m, m/s, s | t is the round-trip time |
-| Speed of light in vacuum | `c = 3.0 × 10⁸ m/s` | m/s | electromagnetic waves |
+| Quantity | Equation | Unit |
+|---|---|---|
+| Wave speed (all waves) | `v = f λ` | m/s, Hz, m |
+| Period (all waves) | `T = 1/f` | s, Hz |
+| Law of reflection (angles measured from the normal) | `i = r` | degrees |
+| Refractive index (angles) (i in air, r in medium) | `n = sin i / sin r` | none |
+| Refractive index (speeds) (1 = incident medium, 2 = refracting medium) | `n = v₁ / v₂` | none |
+| Critical angle (medium → air) | `n = 1 / sin c` | none |
+| Echo / sonar distance (t is the round-trip time) | `d = v t / 2` | m, m/s, s |
+| Speed of light in vacuum (electromagnetic waves) | `c = 3.0 × 10⁸ m/s` | m/s |
 
-| 名称 | 公式 | 单位 | 条件/说明 |
-|---|---|---|---|
-| 波速 | `v = f λ` | m/s、Hz、m | 所有波 |
-| 周期 | `T = 1/f` | s、Hz | 所有波 |
-| 反射定律 | `i = r` | 度 | 角度相对法线 |
-| 折射率（角度） | `n = sin i / sin r` | 无单位 | i 在空气，r 在介质 |
-| 折射率（速度） | `n = v₁ / v₂` | 无单位 | 1 入射介质、2 折射介质 |
-| 临界角 | `n = 1 / sin c` | 无单位 | 介质 → 空气 |
-| 回声/声呐测距 | `d = v t / 2` | m、m/s、s | t 为往返时间 |
-| 真空中光速 | `c = 3.0 × 10⁸ m/s` | m/s | 电磁波 |
+| 名称 (条件/说明) | 公式 | 单位 |
+|---|---|---|
+| 波速 (所有波) | `v = f λ` | m/s、Hz、m |
+| 周期 (所有波) | `T = 1/f` | s、Hz |
+| 反射定律 (角度相对法线) | `i = r` | 度 |
+| 折射率（角度） (i 在空气，r 在介质) | `n = sin i / sin r` | 无单位 |
+| 折射率（速度） (1 入射介质、2 折射介质) | `n = v₁ / v₂` | 无单位 |
+| 临界角 (介质 → 空气) | `n = 1 / sin c` | 无单位 |
+| 回声/声呐测距 (t 为往返时间) | `d = v t / 2` | m、m/s、s |
+| 真空中光速 (电磁波) | `c = 3.0 × 10⁸ m/s` | m/s |
 
 ---
 
@@ -546,34 +546,22 @@ Sources:
 
 ## Part 5: Paper 4 答题模板（Paper 4 Answer Templates）
 
-- **Wave energy**: Waves transfer energy from one place to another without transferring matter; the particles of the medium vibrate about fixed positions.
-- **波传递能量**：Waves transfer energy from one place to another without transferring matter; the particles of the medium vibrate about fixed positions.
-- **Ripple tank**: A ripple tank is used to demonstrate reflection, refraction and diffraction of water waves. For diffraction, circular wavefronts spread out from a narrow gap; the narrower the gap and the longer the wavelength, the more the waves spread. The wave speed can be found from `v = fλ` by measuring the wavelength for a known frequency.
-- **波纹槽（ripple tank）**：A ripple tank is used to demonstrate reflection, refraction and diffraction of water waves. For diffraction, circular wavefronts spread out from a narrow gap; the narrower the gap and the longer the wavelength, the more the waves spread. The wave speed can be found from `v = fλ`.
-- **Transverse/longitudinal**: In a transverse wave the vibration is perpendicular to the direction of propagation; in a longitudinal wave it is parallel.
-- **横波/纵波**：In a transverse wave the vibration is perpendicular to the direction of propagation; in a longitudinal wave it is parallel.
-- **Refraction**: Light changes speed when it crosses the boundary between two media, so it changes direction (unless it strikes the boundary normally).
-- **折射原因**：Light changes speed when it crosses the boundary between two media, so it changes direction (unless it strikes the boundary normally).
-- **TIR**: Total internal reflection occurs when light travels from a denser medium to a less dense medium and the angle of incidence is greater than the critical angle.
-- **全内反射**：Total internal reflection occurs when light travels from a denser medium to a less dense medium and the angle of incidence is greater than the critical angle.
-- **Refractive index**: The refractive index is the ratio of the speeds of the wave in the two media, and `n = sin i / sin r`.
-- **折射率**：The refractive index is the ratio of the speeds of the wave in the two media, and `n = sin i / sin r`.
-- **Plane mirror**: The image formed by a plane mirror is virtual, the same size as the object and the same distance behind the mirror as the object is in front.
-- **平面镜**：The image formed by a plane mirror is virtual, the same size as the object and the same distance behind the mirror as the object is in front.
-- **Real image**: A real image is formed where the refracted rays actually meet; it is inverted and can be projected onto a screen.
-- **凸透镜实像**：A real image is formed where the refracted rays actually meet; it is inverted and can be projected onto a screen.
-- **Virtual image**: A virtual image is formed where the diverging rays appear to come from; it cannot be projected onto a screen.
-- **虚像**：A virtual image is formed where the diverging rays appear to come from; it cannot be projected onto a screen.
-- **Dispersion**: White light is dispersed by a glass prism because different colours travel at different speeds in glass, so they refract by different amounts; violet bends the most.
-- **色散**：White light is dispersed by a glass prism because different colours travel at different speeds in glass, so they refract by different amounts; violet bends the most.
-- **EM waves**: All electromagnetic waves are transverse, travel at the same speed in a vacuum (`3.0 × 10⁸ m/s`) and do not require a medium.
-- **电磁波**：All electromagnetic waves are transverse, travel at the same speed in a vacuum (`3.0 × 10⁸ m/s`) and do not require a medium.
-- **Speed of sound**: Measure a known distance and the time taken for the sound to travel it, then use `v = s / t`; an echo method uses `v = 2s / t`.
-- **声速测量**：Measure a known distance and the time taken for the sound to travel it, then use `v = s / t`; an echo method uses `v = 2s / t`.
-- **Sonar**: The pulse travels to the seabed and back, so the depth is `d = v t / 2`; forgetting the factor of 2 gives the total path length.
-- **声呐/回声**：The pulse travels to the seabed and back, so the depth is `d = v t / 2`; forgetting the factor of 2 gives the total path length.
-- **Digital signals**: Digital signals can be regenerated accurately, so they can travel further, and they allow a higher rate of data transmission.
-- **数字信号优点**：Digital signals can be regenerated accurately, so they can travel further, and they allow a higher rate of data transmission.
+> 说明：答题模板的答案保留英文原文，便于直接背诵；标题为中英对照。
+
+- **Wave energy / 波传递能量**：Waves transfer energy from one place to another without transferring matter; the particles of the medium vibrate about fixed positions.
+- **Ripple tank / 波纹槽（ripple tank）**：A ripple tank is used to demonstrate reflection, refraction and diffraction of water waves. For diffraction, circular wavefronts spread out from a narrow gap; the narrower the gap and the longer the wavelength, the more the waves spread. The wave speed can be found from `v = fλ` by measuring the wavelength for a known frequency.
+- **Transverse/longitudinal / 横波/纵波**：In a transverse wave the vibration is perpendicular to the direction of propagation; in a longitudinal wave it is parallel.
+- **Refraction / 折射原因**：Light changes speed when it crosses the boundary between two media, so it changes direction (unless it strikes the boundary normally).
+- **TIR / 全内反射**：Total internal reflection occurs when light travels from a denser medium to a less dense medium and the angle of incidence is greater than the critical angle.
+- **Refractive index / 折射率**：The refractive index is the ratio of the speeds of the wave in the two media, and `n = sin i / sin r`.
+- **Plane mirror / 平面镜**：The image formed by a plane mirror is virtual, the same size as the object and the same distance behind the mirror as the object is in front.
+- **Real image / 凸透镜实像**：A real image is formed where the refracted rays actually meet; it is inverted and can be projected onto a screen.
+- **Virtual image / 虚像**：A virtual image is formed where the diverging rays appear to come from; it cannot be projected onto a screen.
+- **Dispersion / 色散**：White light is dispersed by a glass prism because different colours travel at different speeds in glass, so they refract by different amounts; violet bends the most.
+- **EM waves / 电磁波**：All electromagnetic waves are transverse, travel at the same speed in a vacuum (`3.0 × 10⁸ m/s`) and do not require a medium.
+- **Speed of sound / 声速测量**：Measure a known distance and the time taken for the sound to travel it, then use `v = s / t`; an echo method uses `v = 2s / t`.
+- **Sonar / 声呐/回声**：The pulse travels to the seabed and back, so the depth is `d = v t / 2`; forgetting the factor of 2 gives the total path length.
+- **Digital signals / 数字信号优点**：Digital signals can be regenerated accurately, so they can travel further, and they allow a higher rate of data transmission.
 
 ---
 
