@@ -1,6 +1,7 @@
 # IGCSE Physics 0625 – Topic 4: Electricity and Magnetism — Core Only Edition
 
 > **Core-only edition.** Extracted from the original topic file; Supplement, Extension and not-examined content has been removed. The original file is unchanged.
+> Section-level *Common traps* are omitted; the chapter's Core trap list is in Part 4.
 > 本文件只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
@@ -34,6 +35,8 @@
 
 > Memory hook: **magnetism (4.1) → electrical quantities (4.2) → circuits (4.3) → safety (4.4) → electromagnetic effects (4.5)**.
 
+> Note: the Tier column shows the original syllabus tier of each section; this edition contains only its Core part.
+
 ---
 
 ## Part 2: Knowledge Points
@@ -57,8 +60,6 @@
 ### 4.2 Electrical Quantities
 
 - 4.2 answers five questions about charge: **how much** (Q), **how fast it flows** (I), **how much energy each coulomb carries or gives up** (e.m.f. and p.d.), **how hard the flow is** (R), and **how fast energy is transferred** (P).
-- All the equations come from the definitions: `I = Q/t`, `V = W/Q`, `R = V/I`, `P = IV`, `E = IVt`.
-- ⚠️ The **underlying-principles** material in this chapter goes beyond the syllabus and is for understanding only; in the exam, write the syllabus statements. Numbers marked "not required" will not be examined.
 
 #### 4.2.1 Electric Charge (Core)
 
@@ -177,6 +178,8 @@
 - Experiment: moving a magnet into or out of a coil causes a galvanometer to deflect.
 - **Factors affecting the magnitude of the induced e.m.f.**: speed of movement, strength of the magnetic field, number of turns on the coil.
 
+> Note: **4.5.2 The a.c. Generator** is Supplement only and is omitted from this Core edition.
+
 #### 4.5.3 Magnetic Effect of a Current (Core)
 
 - **Straight wire**: the field lines are **concentric circles**; direction given by the **right-hand grip rule** (thumb = current, fingers = field).
@@ -257,6 +260,7 @@
 | Ammeter in parallel, voltmeter in series | Ammeter in series, voltmeter in parallel |
 | e.m.f. and p.d. are identical | Both are W/Q, but e.m.f. is for the source/circuit and p.d. for a component |
 | Voltage is the same across series components | Current is the same; p.d. is shared |
+| Parallel resistance is larger than each branch | It is **smaller** than either resistor |
 | Thermistor resistance increases with temperature | NTC: temperature ↑ → resistance ↓ |
 | LDR resistance increases in bright light | Bright light → resistance ↓ |
 | Fuse/switch on the neutral wire | They must be on the **live** wire |
@@ -277,7 +281,7 @@
 | **Magnetic field** | region in which a magnetic pole experiences a force |
 | **Magnetic field line** | imaginary line showing the direction and strength of a magnetic field |
 | **Electric charge** | positive or negative charge; measured in coulombs (C) |
-| **Electric current** | rate of flow of charge, `I = Q/t` |
+| **Electric current** | rate of flow of charge |
 | **e.m.f.** | work done by a source per unit charge around a complete circuit |
 | **p.d.** | work done per unit charge through a component |
 | **Resistance** | `R = V/I`; unit ohm (Ω) |

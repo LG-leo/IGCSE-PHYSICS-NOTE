@@ -1,6 +1,7 @@
 # IGCSE Physics 0625 – Topic 6: Space Physics（空间物理）（Core 专用版）
 
 > **Core 专用版**：只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
+> 小节内的 *Common traps* 已省略；Core 易错点汇总见 Part 4。
 > **Core-only edition.** Supplement, Extension and not-examined content has been removed.
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
@@ -23,6 +24,8 @@
 
 > Memory hook: **Earth's motion (6.1.1) → the Solar System (6.1.2) → the Sun (6.2.1) → the life of stars (6.2.2) → cosmology (6.2.3)**.
 > 记忆框架：**地球运动（6.1.1）→ 太阳系（6.1.2）→ 太阳（6.2.1）→ 恒星一生（6.2.2）→ 宇宙学（6.2.3）**。
+
+> 说明：Tier 列沿用原文件的小节层级；本文件只收录其中的 Core 部分。
 
 ---
 
@@ -209,7 +212,7 @@
 6. 行星表面引力场强度与质量、距离的关系？
 7. How do you calculate the time for light to travel a given distance?
 7. 光在太阳系中传播时间怎么算？
-8. What is the Sun made of, what radiation does it emit most, and what powers it?
-8. 太阳的组成、辐射波段、能量来源？
+8. What is the Sun made of, and what radiation does it emit most?
+8. 太阳的组成、主要辐射波段？
 9. Can you define redshift and explain why it is evidence that the Universe is expanding?
 9. 红移的定义？为什么红移是宇宙膨胀的证据？

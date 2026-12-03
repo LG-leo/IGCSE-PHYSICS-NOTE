@@ -1,6 +1,7 @@
 # IGCSE Physics 0625 – Topic 1: Motion, Forces and Energy — Core Only Edition
 
 > **Core-only edition.** Extracted from the original topic file; Supplement, Extension and not-examined content has been removed. The original file is unchanged.
+> Section-level *Common traps* are omitted; the chapter's Core trap list is in Part 4.
 > 本文件只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
@@ -27,6 +28,8 @@
 | 1.7.3 | Energy resources | 能源资源 | Core + Supplement |
 | 1.7.4 | Power | 功率 | Core |
 | 1.8 | Pressure | 压力 | Core + Supplement |
+
+> Note: the Tier column shows the original syllabus tier of each section; this edition contains only its Core part.
 
 ---
 
@@ -94,6 +97,8 @@
 - **Centre of gravity**: the point through which the weight of an object acts.
 - Experiment: use a **plumb line** to find the centre of gravity of an irregular plane lamina.
 - **Stability**: a lower centre of gravity and a wider base make an object more stable.
+
+> Note: **1.6 Momentum** is Supplement only and is omitted from this Core edition.
 
 ### 1.7 Energy, Work and Power
 

@@ -1,6 +1,7 @@
 # IGCSE Physics 0625 – Topic 5: Nuclear Physics（核物理）（Core 专用版）
 
 > **Core 专用版**：只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
+> 小节内的 *Common traps* 已省略；Core 易错点汇总见 Part 4。
 > **Core-only edition.** Supplement, Extension and not-examined content has been removed.
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
@@ -25,6 +26,8 @@
 
 > Memory hook: **atomic structure (5.1) → radioactivity and decay (5.2) → half-life and applications (5.2.4) → safety (5.2.5)**.
 > 记忆框架：**原子结构（5.1）→ 放射性与衰变（5.2）→ 半衰期与应用（5.2.4）→ 安全（5.2.5）**。
+
+> 说明：Tier 列沿用原文件的小节层级；本文件只收录其中的 Core 部分。
 
 ---
 
@@ -120,8 +123,8 @@
 - 经过 n 个半衰期：
   - fraction remaining = **(1/2)^n**;
   - 剩余未衰变比例 = **(1/2)^n**；
-  - the count rate falls by the same factor (after subtracting background).
-  - 计数率也按同样比例下降（先扣背景）。
+  - the count rate falls by the same factor.
+  - 计数率也按同样比例下降。
 - Half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
 - 可从**表格或衰变曲线**求半衰期；Core 计算**不涉及背景**。
 
@@ -172,6 +175,7 @@
 | Alpha is weakly ionising but highly penetrating | Alpha is the **most ionising, least penetrating** |
 | After 2 half-lives, half remains | **One quarter** remains: `(1/2)² = 1/4` |
 | Heating a sample changes its half-life | Half-life is a nuclear property, **unaffected** by external conditions |
+| Paper shields gamma | Gamma needs **thick lead/concrete** |
 
 | 错误说法 | 正确理解 |
 |---|---|
@@ -179,6 +183,7 @@
 | α 电离弱、穿透强 | α **电离最强、穿透最弱** |
 | 2 个半衰期后剩一半 | 剩 **(1/2)² = 1/4** |
 | 半衰期可被加热改变 | 半衰期是核性质，**不受外界影响** |
+| γ 用纸就能挡 | γ 需**厚铅/混凝土** |
 
 ---
 
@@ -208,6 +213,7 @@
 | **Radioactive decay** | unstable nucleus emits radiation and becomes more stable |
 | **Half-life** | time for half the nuclei in a sample to decay |
 | **Mutation** | change in genetic material caused by radiation |
+| **Shielding** | material used to absorb radiation |
 | **Dosimeter** | device that monitors accumulated radiation dose |
 
 | 关键词 | 定义 |
@@ -234,6 +240,7 @@
 | **Radioactive decay**（放射性衰变） | 不稳定核发射辐射变成更稳定的核 |
 | **Half-life**（半衰期） | 一半核衰变所需时间 |
 | **Mutation**（突变） | 辐射导致基因改变 |
+| **Shielding**（屏蔽） | 用材料吸收辐射 |
 | **Dosimeter**（剂量计） | 监测累积辐射剂量 |
 
 ---
@@ -252,5 +259,5 @@
 5. α/β/γ 的本质、电荷、电离能力、穿透能力能列表？
 6. Can you define half-life, use `(1/2)^n`, and find half-life from a curve?
 6. 半衰期定义、`(1/2)^n` 计算、从曲线求半衰期？
-7. Can you explain the effects of radiation on living things?
-7. 辐射对生物的影响？
+7. Can you explain the effects of radiation on living things and how radioactive materials are stored and used safely?
+7. 辐射对生物的影响？放射性物质如何安全存放和使用？

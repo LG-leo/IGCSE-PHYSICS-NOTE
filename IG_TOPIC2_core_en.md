@@ -1,6 +1,7 @@
 # IGCSE Physics 0625 – Topic 2: Thermal Physics — Core Only Edition
 
 > **Core-only edition.** Extracted from the original topic file; Supplement, Extension and not-examined content has been removed. The original file is unchanged.
+> Section-level *Common traps* are omitted; the chapter's Core trap list is in Part 4.
 > 本文件只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
@@ -28,6 +29,8 @@
 | 2.3.4 | Consequences of thermal energy transfer | 热传递的后果 | Core + Supplement |
 
 > Memory hook: **particles in three states (2.1) → expand, absorb energy, change state (2.2) → conduction, convection, radiation and their consequences (2.3)**.
+
+> Note: the Tier column shows the original syllabus tier of each section; this edition contains only its Core part.
 
 ---
 
@@ -152,6 +155,8 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 | Thermal expansion means particles get bigger | The **average separation** increases |
 | Gases expand least | Gases expand **most**; solids least |
 | Temperature rises during a change of state | Temperature is **constant**; energy changes potential energy |
+| Evaporation only happens at the boiling point | It happens at **any temperature**, only at the **surface** |
+| Evaporative cooling = heat escapes | The **average kinetic energy** of the remaining particles decreases |
 | Metal feels cold because it is colder | Same temperature; metal **conducts** heat away from the hand quickly |
 | The vacuum in a flask blocks radiation | The vacuum blocks **conduction and convection**; silvered surfaces reduce radiation |
 | Convection can occur in solids | Only in **fluids**, driven by density differences |
@@ -170,6 +175,7 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 | **Thermal expansion** | increase in volume when heated, due to increased average separation of particles |
 | **Melting / boiling point** | at standard atmospheric pressure, 0 °C and 100 °C for water |
 | **Condensation / solidification** | gas → liquid / liquid → solid; particles lose energy and their arrangement changes |
+| **Evaporation** | escape of more energetic particles from the surface of a liquid at any temperature |
 | **Conduction** | transfer of thermal energy by particle vibrations; in metals also by free electrons |
 | **Convection** | transfer of thermal energy in fluids by bulk movement due to density differences |
 | **Radiation** | transfer of thermal energy by infrared radiation; does not need a medium |
@@ -191,7 +197,7 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 4. What is absolute zero in °C and K? What happens to the particles?
 5. Can you use `T(K) = θ + 273` and explain the interval relationship?
 6. Can you explain thermal expansion with particles and give three applications?
-7. Why is the temperature constant during melting and boiling?
+7. Why is temperature constant during melting/boiling? Why does evaporation cause cooling?
 8. What are the mechanisms, conditions and factors for conduction, convection and radiation?
 9. Can you explain what each part of a vacuum flask blocks?
 10. Can you analyse multiple transfer methods in a kitchen pan, a radiator, burning fuel and a car radiator?

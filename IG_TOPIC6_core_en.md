@@ -1,6 +1,7 @@
 # IGCSE Physics 0625 – Topic 6: Space Physics — Core Only Edition
 
 > **Core-only edition.** Extracted from the original topic file; Supplement, Extension and not-examined content has been removed. The original file is unchanged.
+> Section-level *Common traps* are omitted; the chapter's Core trap list is in Part 4.
 > 本文件只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
@@ -22,6 +23,8 @@
 | 6.2.3 | The Universe | 宇宙 | Core + Supplement |
 
 > Memory hook: **Earth's motion (6.1.1) → the Solar System (6.1.2) → the Sun (6.2.1) → the life of stars (6.2.2) → cosmology (6.2.3)**.
+
+> Note: the Tier column shows the original syllabus tier of each section; this edition contains only its Core part.
 
 ---
 
@@ -135,5 +138,5 @@
 5. What is the difference between the inner and outer planets, and what are the three key points of the accretion model?
 6. How does gravitational field strength at a planet's surface depend on mass and distance?
 7. How do you calculate the time for light to travel a given distance?
-8. What is the Sun made of, what radiation does it emit most, and what powers it?
+8. What is the Sun made of, and what radiation does it emit most?
 9. Can you define redshift and explain why it is evidence that the Universe is expanding?

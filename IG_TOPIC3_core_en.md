@@ -1,6 +1,7 @@
 # IGCSE Physics 0625 – Topic 3: Waves — Core Only Edition
 
 > **Core-only edition.** Extracted from the original topic file; Supplement, Extension and not-examined content has been removed. The original file is unchanged.
+> Section-level *Common traps* are omitted; the chapter's Core trap list is in Part 4.
 > 本文件只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
@@ -23,6 +24,8 @@
 | 3.4 | Sound | 声 | Core + Supplement |
 
 > Memory hook: **how waves move (3.1) → how light travels (3.2) → the EM spectrum (3.3) → sound (3.4)**.
+
+> Note: the Tier column shows the original syllabus tier of each section; this edition contains only its Core part.
 
 ---
 
@@ -68,30 +71,6 @@
 | What happens | wave **bounces off** a surface | wave **changes direction** on entering a different medium/depth |
 | Cause | reflection at a surface | **change of wave speed** |
 | Examples | mirror, echo, reflection on water | bent pencil in water, prism dispersion |
-| Angles | angle of incidence = angle of reflection | `n = sin i / sin r` |
-
-**Paper 4 ways to test the ripple tank**
-
-- **Measure wave speed**: set the dipper frequency f, measure the wavelength λ, use `v = fλ`.
-- **Refraction in shallow water**: f is unchanged, λ becomes shorter, v becomes smaller, wavefronts bend.
-- **Gap width/wavelength**: a narrower gap and a longer wavelength give more diffraction.
-- **Reflection**: measure the angles of incidence and reflection and show they are equal.
-- **Draw wavefronts**: point source → circular; narrow gap → circular centred on the gap; wide gap → nearly straight.
-- **Stroboscope**: an experimental technique to "freeze" the wavefronts and measure λ; **it is not a direct mark-scheme point**.
-- Paper 4 has asked candidates to draw the **circular wavefronts** after a narrow gap.
-
-**Mark scheme wording (official)**
-
-- **Drawing wavefronts (narrow gap)**
-  - 0625/42 Oct/Nov 2022 Q6(b): `at least two correct arcs (after the gap in the barrier)`; `three circular arcs (after the gap on the barrier) centred on gap`; `wavelength same as wavelength of incident wavefronts`.
-  - 0625 Feb/March 2025 Q7(a)(iii): `at least two curved wavefronts`; `three semi-circular wavefronts centred on (centre of) gap`; `wavelength is unchanged`.
-- **Drawing wavefronts (wide gap)**
-  - 0625/42 Feb/March 2024 Q5(b): `three crests parallel to the barrier`; `central part of crest ... is straight`; `crests have curved ends`.
-- **Measuring wave speed**
-  - 0625/42 Oct/Nov 2022 Q6(c): `v = fλ` / `4.0 × 1.6`; answer `6.4 cm/s` or `0.064 m/s`.
-- **Gap width / wavelength**
-  - 0625/43 May/June 2026 Q5(c)(ii): `decrease size of gap`; `increase wavelength` (guide: `gap size similar to wavelength`; `decrease frequency`).
-- **Note**: shallow-water refraction and reflection are required by 3.1 Core 8 and can be examined, but recent Paper 4 mark schemes focus mainly on drawing wavefronts and measuring speed. The stroboscope is not a direct mark-scheme point.
 
 ### 3.2 Light
 
@@ -188,7 +167,7 @@
 | Wave speed | `v = f λ` | m/s, Hz, m | all waves |
 | Period | `T = 1/f` | s, Hz | all waves |
 | Law of reflection | `i = r` | degrees | angles measured from the normal |
-| Echo / sonar distance | `d = v t / 2` | m, m/s, s | t is the round-trip time |
+| Echo distance | `d = v t / 2` | m, m/s, s | t is the round-trip time |
 
 ---
 

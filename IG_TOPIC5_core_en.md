@@ -1,6 +1,7 @@
 # IGCSE Physics 0625 – Topic 5: Nuclear Physics — Core Only Edition
 
 > **Core-only edition.** Extracted from the original topic file; Supplement, Extension and not-examined content has been removed. The original file is unchanged.
+> Section-level *Common traps* are omitted; the chapter's Core trap list is in Part 4.
 > 本文件只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
@@ -24,6 +25,8 @@
 | 5.2.5 | Safety precautions | 安全防护 | Core + Supplement |
 
 > Memory hook: **atomic structure (5.1) → radioactivity and decay (5.2) → half-life and applications (5.2.4) → safety (5.2.5)**.
+
+> Note: the Tier column shows the original syllabus tier of each section; this edition contains only its Core part.
 
 ---
 
@@ -85,7 +88,7 @@
 - **Half-life**: the time taken for **half the nuclei** of a particular isotope in any sample to decay.
 - After n half-lives:
   - fraction remaining = **(1/2)^n**;
-  - the count rate falls by the same factor (after subtracting background).
+  - the count rate falls by the same factor.
 - Half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
 
 #### 5.2.5 Safety Precautions (Core)
@@ -120,6 +123,7 @@
 | Alpha is weakly ionising but highly penetrating | Alpha is the **most ionising, least penetrating** |
 | After 2 half-lives, half remains | **One quarter** remains: `(1/2)² = 1/4` |
 | Heating a sample changes its half-life | Half-life is a nuclear property, **unaffected** by external conditions |
+| Paper shields gamma | Gamma needs **thick lead/concrete** |
 
 ---
 
@@ -149,6 +153,7 @@
 | **Radioactive decay** | unstable nucleus emits radiation and becomes more stable |
 | **Half-life** | time for half the nuclei in a sample to decay |
 | **Mutation** | change in genetic material caused by radiation |
+| **Shielding** | material used to absorb radiation |
 | **Dosimeter** | device that monitors accumulated radiation dose |
 
 ---
@@ -161,4 +166,4 @@
 4. Do you know the four sources of background radiation?
 5. Can you compare α, β and γ in nature, charge, ionising power and penetrating power?
 6. Can you define half-life, use `(1/2)^n`, and find half-life from a curve?
-7. Can you explain the effects of radiation on living things?
+7. Can you explain the effects of radiation on living things and how radioactive materials are stored and used safely?

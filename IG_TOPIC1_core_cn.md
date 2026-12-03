@@ -1,6 +1,7 @@
 # IGCSE Physics 0625 – Topic 1: Motion, Forces and Energy（运动、力与能量）（Core 专用版）
 
 > **Core 专用版**：只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
+> 小节内的 *Common traps* 已省略；Core 易错点汇总见 Part 4。
 > **Core-only edition.** Supplement, Extension and not-examined content has been removed.
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
@@ -27,6 +28,8 @@
 | 1.7.3 | Energy resources | 能源资源 | Core + Supplement |
 | 1.7.4 | Power | 功率 | Core |
 | 1.8 | Pressure | 压力 | Core + Supplement |
+
+> 说明：Tier 列沿用原文件的小节层级；本文件只收录其中的 Core 部分。
 
 ---
 
@@ -134,6 +137,8 @@
 - 实验：用**铅垂线**确定不规则薄板的重心。
 - **Stability**: a lower centre of gravity and a wider base make an object more stable.
 - **稳定性**：重心越低、底面积越大，物体越稳定。
+
+> 说明：**1.6 动量（Momentum）** 属于 Supplement，本 Core 版已省略。
 
 ### 1.7 能量、做功与功率（Energy, Work and Power）
 

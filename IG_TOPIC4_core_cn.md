@@ -1,6 +1,7 @@
 # IGCSE Physics 0625 – Topic 4: Electricity and Magnetism（电与磁）（Core 专用版）
 
 > **Core 专用版**：只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
+> 小节内的 *Common traps* 已省略；Core 易错点汇总见 Part 4。
 > **Core-only edition.** Supplement, Extension and not-examined content has been removed.
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
@@ -34,6 +35,8 @@
 
 > Memory hook: **magnetism (4.1) → electrical quantities (4.2) → circuits (4.3) → safety (4.4) → electromagnetic effects (4.5)**.
 > 记忆框架：**磁（4.1）→ 电学量（4.2）→ 电路（4.3）→ 安全（4.4）→ 电磁效应（4.5）**。
+
+> 说明：Tier 列沿用原文件的小节层级；本文件只收录其中的 Core 部分。
 
 ---
 
@@ -72,10 +75,6 @@
 
 - 4.2 answers five questions about charge: **how much** (Q), **how fast it flows** (I), **how much energy each coulomb carries or gives up** (e.m.f. and p.d.), **how hard the flow is** (R), and **how fast energy is transferred** (P).
 - 4.2 围绕电荷回答五个问题：**有多少电荷**（Q）、**流得多快**（I）、**每库仑携带或交出多少能量**（e.m.f. 与 p.d.）、**流动有多难**（R）、**能量转移多快**（P）。
-- All the equations come from the definitions: `I = Q/t`, `V = W/Q`, `R = V/I`, `P = IV`, `E = IVt`.
-- 所有公式都来自定义：`I = Q/t`、`V = W/Q`、`R = V/I`、`P = IV`、`E = IVt`。
-- ⚠️ The **底层原理（Underlying principles）** blocks go beyond the syllabus and are for understanding only; in the exam, write the syllabus statements. Numbers marked "不要求记忆 / not required" will not be examined.
-- ⚠️ 标有**底层原理（Underlying principles）**的段落超出考纲，仅供理解；考试写考纲表述即可。标注"不要求记忆"的数值不会考。
 
 #### 4.2.1 电荷（Core）（Electric Charge）
 
@@ -273,6 +272,8 @@
 - **Factors affecting the magnitude of the induced e.m.f.**: speed of movement, strength of the magnetic field, number of turns on the coil.
 - **影响感应 e.m.f. 大小的因素**：运动速度、磁场强弱、线圈匝数（切割方式/角度也有影响）。
 
+> 说明：**4.5.2 交流发电机（The a.c. Generator）** 属于 Supplement，本 Core 版已省略。
+
 #### 4.5.3 电流的磁效应（Core）（Magnetic Effect of a Current）
 
 - **Straight wire**: the field lines are **concentric circles**; direction given by the **right-hand grip rule** (thumb = current, fingers = field).
@@ -384,6 +385,7 @@
 | Ammeter in parallel, voltmeter in series | Ammeter in series, voltmeter in parallel |
 | e.m.f. and p.d. are identical | Both are W/Q, but e.m.f. is for the source/circuit and p.d. for a component |
 | Voltage is the same across series components | Current is the same; p.d. is shared |
+| Parallel resistance is larger than each branch | It is **smaller** than either resistor |
 | Thermistor resistance increases with temperature | NTC: temperature ↑ → resistance ↓ |
 | LDR resistance increases in bright light | Bright light → resistance ↓ |
 | Fuse/switch on the neutral wire | They must be on the **live** wire |
@@ -397,6 +399,7 @@
 | 电流表并联、电压表串联 | 电流表串联，电压表并联 |
 | e.m.f. 和 p.d. 完全一样 | 都是 W/Q，但 e.m.f. 对应电源/整个回路，p.d. 对应元件 |
 | 串联电压处处相等 | 串联电流相等，电压按电阻分配 |
+| 并联总电阻大于支路 | 并联总电阻**小于任一支路** |
 | 热敏电阻温度升电阻升 | NTC：温度升 → 电阻降 |
 | LDR 光照强电阻大 | 光照强 → 电阻降 |
 | 保险丝/开关接中性线 | 必须接**火线** |
@@ -417,7 +420,7 @@
 | **Magnetic field** | region in which a magnetic pole experiences a force |
 | **Magnetic field line** | imaginary line showing the direction and strength of a magnetic field |
 | **Electric charge** | positive or negative charge; measured in coulombs (C) |
-| **Electric current** | rate of flow of charge, `I = Q/t` |
+| **Electric current** | rate of flow of charge |
 | **e.m.f.** | work done by a source per unit charge around a complete circuit |
 | **p.d.** | work done per unit charge through a component |
 | **Resistance** | `R = V/I`; unit ohm (Ω) |
@@ -441,7 +444,7 @@
 | **Magnetic field**（磁场） | 磁极受到磁力的区域 |
 | **Magnetic field line**（磁感线） | 表示磁场方向与强弱的假想线 |
 | **Electric charge**（电荷） | 正电荷或负电荷；单位库仑（C） |
-| **Electric current**（电流） | 电荷的流动率，`I = Q/t` |
+| **Electric current**（电流） | 电荷的流动率 |
 | **e.m.f.**（电动势） | 电源对单位电荷沿完整回路所做的功 |
 | **p.d.**（电势差） | 单位电荷通过元件时所做的功 |
 | **Resistance**（电阻） | `R = V/I`，单位 Ω |

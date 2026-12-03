@@ -1,6 +1,7 @@
 # IGCSE Physics 0625 – Topic 2: Thermal Physics（热物理）（Core 专用版）
 
 > **Core 专用版**：只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
+> 小节内的 *Common traps* 已省略；Core 易错点汇总见 Part 4。
 > **Core-only edition.** Supplement, Extension and not-examined content has been removed.
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
@@ -29,6 +30,8 @@
 
 > Memory hook: **particles in three states (2.1) → expand, absorb energy, change state (2.2) → conduction, convection, radiation and their consequences (2.3)**.
 > 记忆口诀：**三态粒子（2.1）→ 热胀、吸热、变相（2.2）→ 传导、对流、辐射及其后果（2.3）**。
+
+> 说明：Tier 列沿用原文件的小节层级；本文件只收录其中的 Core 部分。
 
 ---
 
@@ -218,6 +221,8 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 | Thermal expansion means particles get bigger | The **average separation** increases |
 | Gases expand least | Gases expand **most**; solids least |
 | Temperature rises during a change of state | Temperature is **constant**; energy changes potential energy |
+| Evaporation only happens at the boiling point | It happens at **any temperature**, only at the **surface** |
+| Evaporative cooling = heat escapes | The **average kinetic energy** of the remaining particles decreases |
 | Metal feels cold because it is colder | Same temperature; metal **conducts** heat away from the hand quickly |
 | The vacuum in a flask blocks radiation | The vacuum blocks **conduction and convection**; silvered surfaces reduce radiation |
 | Convection can occur in solids | Only in **fluids**, driven by density differences |
@@ -232,6 +237,8 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 | 热膨胀 = 粒子变大 | 是**粒子间距**变大 |
 | 气体膨胀最小 | 气体膨胀**最大**，固体最小 |
 | 状态变化时温度升高 | 温度**不变**，能量改变势能 |
+| 蒸发只在沸点发生 | 任何温度、只在**表面**发生 |
+| 蒸发致冷 = 热量跑掉 | **平均动能下降**，温度降低 |
 | 金属手感冷 = 温度低 | 同温；金属**导热快**，迅速带走手上的热 |
 | 真空瓶的真空挡辐射 | 真空挡**传导和对流**；辐射靠镀银层反射 |
 | 对流可在固体中发生 | 只在**流体**中，靠密度差 |
@@ -250,6 +257,7 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 | **Thermal expansion** | increase in volume when heated, due to increased average separation of particles |
 | **Melting / boiling point** | at standard atmospheric pressure, 0 °C and 100 °C for water |
 | **Condensation / solidification** | gas → liquid / liquid → solid; particles lose energy and their arrangement changes |
+| **Evaporation** | escape of more energetic particles from the surface of a liquid at any temperature |
 | **Conduction** | transfer of thermal energy by particle vibrations; in metals also by free electrons |
 | **Convection** | transfer of thermal energy in fluids by bulk movement due to density differences |
 | **Radiation** | transfer of thermal energy by infrared radiation; does not need a medium |
@@ -270,6 +278,7 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 | **Thermal expansion**（热膨胀） | 加热时粒子间距增大导致的体积增大 |
 | **Melting / boiling point**（熔点/沸点） | 标准大气压下，水分别为 0 °C 和 100 °C |
 | **Condensation / solidification**（凝结/凝固） | 气体→液体 / 液体→固体，粒子失去能量、排列改变 |
+| **Evaporation**（蒸发） | 液体表面动能较大的粒子逸出成为气体，任何温度下可发生 |
 | **Conduction**（传导） | 通过粒子振动（金属中还有自由电子）传递热能 |
 | **Convection**（对流） | 流体因密度差产生整体流动而传热 |
 | **Radiation**（辐射） | 以红外辐射传热，不需要介质 |
@@ -297,8 +306,8 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 5. `T(K) = θ + 273` 会不会用？间隔关系清不清楚？
 6. Can you explain thermal expansion with particles and give three applications?
 6. 热膨胀的微观解释与三个应用？
-7. Why is the temperature constant during melting and boiling?
-7. 熔化/沸腾为什么温度不变？
+7. Why is temperature constant during melting/boiling? Why does evaporation cause cooling?
+7. 熔化/沸腾为什么温度不变？蒸发为什么致冷？
 8. What are the mechanisms, conditions and factors for conduction, convection and radiation?
 8. 传导/对流/辐射的机制、条件、影响因素各是什么？
 9. Can you explain what each part of a vacuum flask blocks?
