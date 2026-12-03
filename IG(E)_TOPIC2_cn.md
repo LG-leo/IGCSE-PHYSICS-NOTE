@@ -69,7 +69,7 @@ Sources:
 
 ### 2.1 物质的粒子模型（Kinetic Particle Model of Matter）
 
-#### 2.1.1 三态（Core）（States of Matter）
+#### 2.1.1 三态（States of Matter）
 
 | State | Arrangement | Separation | Motion | Intermolecular forces | Shape / volume |
 |-------|-------------|------------|--------|-----------------------|----------------|
@@ -110,9 +110,8 @@ Sources:
 - The answer "larger distance between molecules + repulsive force small" matches these two B1 points exactly.
 - 答案 “larger distance between molecules + repulsive force small” 正好对应这两个 B1。
 
-#### 2.1.2 粒子模型（Core + Supplement）（Particle Model）
+#### 2.1.2 粒子模型（Particle Model）
 
-**Core**
 - **Temperature** is a measure of the **average kinetic energy** of the particles; the higher the temperature, the faster they move.
 - **温度**是粒子**平均动能**的量度；温度越高，粒子运动越快。
 - **Absolute zero**: −273 °C (0 K), the lowest possible temperature; particles have the **least kinetic energy**.
@@ -137,8 +136,6 @@ Sources:
   - 意义：布朗运动是**粒子模型（物质由不停运动的微粒组成）的证据**。
   - Note: what is seen moving is the **microscopic particle**, not a molecule; the particle is much larger than a molecule.
   - 注意：看到的是**微粒**，不是分子本身；微粒比分子大得多。
-
-**Supplement**
 - The **forces and distances between particles** (atoms, molecules, ions, electrons) and their motion determine the properties of solids, liquids and gases.
 - 粒子（原子、分子、离子、电子）之间的**作用力和距离**，以及粒子的运动，共同决定物质的性质。
 - Gas pressure can be described as particles colliding with a surface, creating a **force per unit area**.
@@ -154,9 +151,8 @@ Sources:
 - At 0 K particles have **least** kinetic energy; `not moving` is usually accepted, but do not write "no energy at all" (zero-point energy and potential energy remain).
 - 0 K 时粒子动能**最小**：写 `not moving` 通常也被接受，但别写成“完全没有能量”（零点能和势能仍在）。
 
-#### 2.1.3 气体与绝对温标（Core + Supplement）（Gases and the Absolute Temperature Scale）
+#### 2.1.3 气体与绝对温标（Gases and the Absolute Temperature Scale）
 
-**Core**
 - Temperature conversion: `T(K) = θ(°C) + 273`; a temperature **interval** is the same in K and °C (a rise of 10 °C = a rise of 10 K).
 - 温度换算：`T(K) = θ(°C) + 273`；温度**间隔**在 K 与 °C 下数值相同（升高 10 °C = 升高 10 K）。
 - Qualitative descriptions (fixed mass of gas):
@@ -165,8 +161,6 @@ Sources:
   - **体积不变**：温度升高 → 压强增大（粒子更快、碰撞更频繁、更猛烈）。
   - **Constant temperature**: volume decreases → pressure increases (collisions more frequent; particle speed unchanged).
   - **温度不变**：体积减小 → 压强增大（碰撞更频繁，粒子速率不变）。
-
-**Supplement**
 - **Boyle's law**: for a fixed mass of gas at constant temperature, `pV = constant`, i.e. `p₁V₁ = p₂V₂`.
 - **玻意耳定律**：固定质量气体、温度不变时，`pV = 常数`，即 `p₁V₁ = p₂V₂`。
 - Graph: `p–V` is a curve; `p–1/V` is a straight line through the origin.
@@ -184,7 +178,7 @@ Sources:
 
 ### 2.2 热性质与温度（Thermal Properties and Temperature）
 
-#### 2.2.1 热膨胀（Core + Supplement）（Thermal Expansion）
+#### 2.2.1 热膨胀（Thermal Expansion）
 
 - **Core**: describe qualitatively the thermal expansion of solids, liquids and gases **at constant pressure**; describe everyday applications and consequences.
 - **Core**：定性描述固体、液体、气体在**压强不变**时的热膨胀；举例说明日常应用与后果。
@@ -205,13 +199,10 @@ Sources:
 - Thermal expansion is a **volume** change; only a qualitative treatment is required.
 - 热膨胀是**体积**变化；固体线膨胀在考纲中只做定性要求。
 
-#### 2.2.2 比热容（Core + Supplement）（Specific Heat Capacity）
+#### 2.2.2 比热容（Specific Heat Capacity）
 
-**Core**
 - A rise in the temperature of an object **increases its internal energy**.
 - 物体温度升高，**内能增加**。
-
-**Supplement**
 - A temperature rise means an increase in the **average kinetic energy** of the particles (internal energy also includes potential energy).
 - 温度升高 = 粒子**平均动能**增加（内能还包括势能）。
 - **Specific heat capacity (c)**: the energy required to raise the temperature of **1 kg** of a substance by **1 °C**.
@@ -245,9 +236,8 @@ Sources:
 - Core candidates only need "temperature rise → internal energy increases"; the `c` calculation is Supplement.
 - Core 考生只需知道"升温 → 内能增加"，不要求 `c` 的计算。
 
-#### 2.2.3 熔化、沸腾与蒸发（Core + Supplement）（Melting, Boiling and Evaporation）
+#### 2.2.3 熔化、沸腾与蒸发（Melting, Boiling and Evaporation）
 
-**Core**
 - **Melting/boiling**: energy is supplied continuously but the **temperature does not change**; the energy is used to overcome the forces between particles and change their arrangement and separation (increasing potential energy), not their average kinetic energy.
 - **熔化/沸腾**：持续输入能量，但**温度不变**；能量用于克服粒子间作用力、改变粒子的排列与间距（增加势能），而不是增加平均动能。
 - Melting point of water **0 °C**, boiling point **100 °C** (at standard atmospheric pressure).
@@ -260,8 +250,6 @@ Sources:
 - **蒸发（evaporation）**：液体**表面**动能较大的粒子逸出成为气体；任何温度下都可发生。
 - Evaporation causes **cooling**: the most energetic particles leave first, so the average kinetic energy of the remaining particles decreases → the liquid cools.
 - 蒸发**致冷**：能量最大的粒子先离开 → 剩余粒子平均动能下降 → 液体温度降低。
-
-**Supplement**
 - **Boiling vs evaporation**:
 - **沸腾 vs 蒸发**：
 
@@ -309,13 +297,10 @@ Sources:
 
 ### 2.3 热传递（Transfer of Thermal Energy）
 
-#### 2.3.1 传导（Conduction，Core + Supplement）
+#### 2.3.1 传导（Conduction）
 
-**Core**
 - Describe experiments comparing good and bad thermal conductors/insulators: e.g. wax melting along metal and plastic rods, or comparing cooling rates of hot water wrapped in different materials.
 - 通过实验比较良导体与不良导体（热绝缘体）：如金属棒与塑料/木棒上蜡的熔化快慢、不同材料包裹热水降温快慢。
-
-**Supplement**
 - In **all solids**, thermal energy is transferred by **lattice vibrations**: particles at the hot end vibrate more vigorously and pass the vibrations to neighbouring particles.
 - 所有固体都能通过**晶格振动**传热：热端粒子振动更剧烈，把振动传给相邻粒子。
 - **Metals** also have **free (delocalised) electrons**, which move freely and carry kinetic energy rapidly from the hot end to the cold end → metals are good conductors.
@@ -345,7 +330,7 @@ Sources:
 - When extreme bulk migration occurs (mantle convection, plasma flow, superfluid helium), the transfer mechanism is **convection/flow**, not conduction.
 - 极端整体迁移（地幔对流、等离子体流动、超流氦）发生时，传热机制已是**对流/流动**，不是传导。
 
-#### 2.3.2 对流（Convection，Core）
+#### 2.3.2 对流（Convection）
 
 - Convection is an important method of thermal energy transfer in **liquids and gases**; at normal temperature and pressure it **cannot occur in solids** (under extreme temperature/pressure, solids can creep slowly – see the extension note in 2.3.1).
 - 对流是**液体和气体**中重要的传热方式；**常温常压下固体不能对流**（极高温高压下固体可通过蠕变缓慢流动，见 2.3.1 的延伸说明）。
@@ -372,9 +357,8 @@ Sources:
 - Convection transfers energy by **bulk movement** of the fluid, not by particle vibration.
 - 对流是**整体流动**传热，不是粒子振动传递。
 
-#### 2.3.3 辐射（Radiation，Core + Supplement）
+#### 2.3.3 辐射（Radiation）
 
-**Core**
 - Thermal radiation is **infrared radiation**; **all objects** emit it.
 - 热辐射本质是**红外辐射（infrared radiation）**；**所有物体**都发射红外辐射。
 - Radiation **does not require a medium** – it can travel through a vacuum (the Sun's energy reaches the Earth).
@@ -385,8 +369,6 @@ Sources:
   - **黑色、粗糙（dull）**：良吸收体、良发射体。
   - **White/light, shiny** surfaces: poor absorbers and poor emitters, good reflectors.
   - **白色/浅色、光滑/光亮（shiny）**：不良吸收体、不良发射体，良反射体。
-
-**Supplement**
 - An object at **constant temperature** transfers energy away at the **same rate** as it receives energy.
 - 物体温度**恒定**时：向外辐射能量的速率 = 吸收能量的速率。
 - If the rate of receiving energy is **less** than the rate of transferring it away → temperature falls; if **greater** → temperature rises.
@@ -406,9 +388,8 @@ Sources:
 - The rougher and blacker the surface, the better it both emits and absorbs (good emitters are good absorbers).
 - 表面越粗糙、越黑，发射与吸收都越强（发射体和吸收体性质一致）。
 
-#### 2.3.4 热传递的后果（Core + Supplement）（Consequences of Thermal Energy Transfer）
+#### 2.3.4 热传递的后果（Consequences of Thermal Energy Transfer）
 
-**Core**
 - Explain everyday applications and consequences, e.g.:
 - 解释日常应用与后果，例如：
   - **Kitchen pans**: the base is metal (good conductor, transfers energy quickly to the food); the handle is plastic/wood (insulator, prevents burning).
@@ -423,8 +404,6 @@ Sources:
   - **镀银表面**：反射红外辐射，减少辐射。
   - **Stopper/lid**: reduces convection and evaporation.
   - **瓶塞/盖子**：减少对流与蒸发。
-
-**Supplement**
 - Analyse complex situations where **more than one type of transfer** is significant:
 - 分析多种传热方式同时起作用的复杂情境：
   - **Burning wood or coal**: flames heat surroundings by **radiation**; hot gases rise by **convection**; heat travels along metal by **conduction**.

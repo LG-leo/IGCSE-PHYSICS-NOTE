@@ -184,8 +184,6 @@ cause (because…) → mechanism (so…) → result (therefore…)
 > 🏠 **Everyday examples:** fridge magnets, compasses, door catches, electromagnetic cranes.
 > 🔗 **Knowledge links:** 4.1 fields → 4.5.3 current creates a field → 4.5.4 force on a current → 4.5.5 motor; soft iron is also used in the 4.5.6 transformer core.
 
-
-**Core**
 - Magnetic poles: **north (N)** and **south (S)**; **like poles repel, unlike poles attract**.
 - Magnets attract **magnetic materials** (iron, steel, nickel, cobalt); they do not attract non-magnetic materials such as copper, aluminium, plastic, glass and wood.
 - **Induced magnetism**: a magnetic material placed near a magnet becomes magnetised; the end nearest the magnet acquires the **opposite polarity**.
@@ -199,8 +197,6 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - **Uses**:
   - Permanent magnets: compasses, permanent magnets in loudspeakers, door catches, fridge magnets.
   - Electromagnets: cranes, relays, motors, generators, loudspeaker coils.
-
-**Supplement**
 - Magnetic forces are due to **interactions between magnetic fields**.
 - The **spacing** of field lines represents the relative strength of the field: closer lines = stronger field.
 
@@ -218,14 +214,12 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - All the equations come from the definitions: `I = Q/t`, `V = W/Q`, `R = V/I`, `P = IV`, `E = IVt`.
 - ⚠️ The **underlying-principles** material in this chapter goes beyond the syllabus and is for understanding only; in the exam, write the syllabus statements. Numbers marked "not required" will not be examined.
 
-#### 4.2.1 Electric Charge and Electric Fields (Core + Supplement)
+#### 4.2.1 Electric Charge and Electric Fields
 
 > 🧠 **One-line idea:** friction transfers **electrons**, not protons; like charges repel and unlike charges attract; electric field direction = force on a **positive charge**.
 > 🏠 **Everyday examples:** a spark when taking off a jumper, a rubbed balloon sticking to a wall, an electroscope.
 > 🔗 **Knowledge links:** moving charge is the 4.2.2 current; current creates a magnetic field (4.5.3); a changing magnetic field induces an electric field (4.5.1).
 
-
-**Core**
 - Two types of charge: **positive** and **negative**.
 - **Like charges repel, unlike charges attract**.
 - A **neutral** object contains **equal amounts** of positive and negative charge — it is not "charge-free".
@@ -236,8 +230,6 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - **Electron model**:
   - Conductors (copper, aluminium, graphite) have **free electrons** that can move;
   - Insulators (plastic, glass, dry wood) have electrons that are not free to move.
-
-**Supplement**
 - Charge is measured in **coulombs (C)**.
 - **Electric field**: a region in which an electric charge experiences a force.
 - **Direction of an electric field**: the direction of the force on a **positive charge**.
@@ -254,14 +246,12 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - Electric field direction is defined by the force on a **positive** charge.
 - An uncharged light object can be attracted by a charged object because of induced polarisation; attraction alone does not prove it has the opposite charge.
 
-#### 4.2.2 Electric Current (Core + Supplement)
+#### 4.2.2 Electric Current
 
 > 🧠 **One-line idea:** current is **charge flowing per second** (`I = Q/t`); conventional current is + → −, while electrons drift − → + in a metal; an ammeter is connected **in series**.
 > 🏠 **Everyday example:** water flowing through a pipe; 1 A means 1 C of charge passes each second.
 > 🔗 **Knowledge links:** current comes from moving charge (4.2.1); a larger current gives a stronger magnetic field (4.5.3); fuses are chosen from the current (4.4).
 
-
-**Core**
 - Electric current is related to the **flow of charge**.
 - **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges.
 - **Conduction in metals**: due to the movement of **free electrons**.
@@ -271,8 +261,6 @@ cause (because…) → mechanism (so…) → result (therefore…)
 ![a.c.: the current reverses every half cycle](images/topic4_ac_current.png)
 
 > Figure: the current reverses direction every half cycle; red and blue show the two opposite directions.
-
-**Supplement**
 - `I = Q / t`, unit ampere (A), 1 A = 1 C/s.
 - **Conventional current**: from the **positive** terminal of the supply, through the external circuit, to the **negative** terminal.
 - **Free electrons** actually flow in the **opposite** direction (from negative to positive).
@@ -290,19 +278,15 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - An ammeter must be in series; connecting it in parallel can short-circuit the supply.
 - Current is the **rate of flow of charge**, not the amount of charge.
 
-#### 4.2.3 Electromotive Force and Potential Difference (Core + Supplement)
+#### 4.2.3 Electromotive Force and Potential Difference
 
 > 🧠 **One-line idea:** voltage is **energy transferred per coulomb**; the source gives energy (**e.m.f.**) and a component transfers it away (**p.d.**); a voltmeter is connected **in parallel**.
 > 🏠 **Everyday analogy:** a battery is a pump; a lamp is a turbine that takes energy from the flow.
 > 🔗 **Knowledge links:** `V = IR` (4.2.4), `P = IV` (4.2.5), p.d. sharing in series (4.3.2) and the transformer voltage ratio (4.5.6) all use voltage.
 
-
-**Core**
 - **e.m.f.**: the electrical work done by a source in moving **unit charge** around a **complete circuit**; measured in **volts (V)**.
 - **p.d.**: the work done by **unit charge** as it passes through a **component**; measured in **volts (V)**.
 - **Voltmeter**: connected **in parallel** across the component or supply; analogue and digital voltmeters have different ranges.
-
-**Supplement**
 - `E = W / Q` (e.m.f.)
 - `V = W / Q` (p.d.)
 - In a resistor: `V = I R` (link to 4.2.4).
@@ -314,14 +298,12 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - Both are "work per unit charge" in volts, but e.m.f. refers to the **source/complete circuit** and p.d. refers to a **component**.
 - A voltmeter is connected in parallel, never in series.
 
-#### 4.2.4 Resistance (Core + Supplement)
+#### 4.2.4 Resistance
 
 > 🧠 **One-line idea:** resistance is **how difficult it is for current to flow** (`R = V/I`); a longer wire has more resistance and a thicker wire has less; a hot filament has more resistance.
 > 🏠 **Everyday examples:** a narrow pipe is harder to push water through; the heating element of a kettle has significant resistance and gets hot.
 > 🔗 **Knowledge links:** series/parallel resistance (4.3.2); thermistors, LDRs and potential dividers (4.3.3); `P = I²R` (4.2.5); cable losses (4.5.6).
 
-
-**Core**
 - `R = V / I`, unit **ohm (Ω)**.
 - **Experiment to determine resistance**:
   - ammeter in series with the resistor; voltmeter in parallel across it;
@@ -330,8 +312,6 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - **Qualitative relationship for a metallic wire**:
   - the longer the wire, the greater the resistance;
   - the greater the cross-sectional area, the smaller the resistance.
-
-**Supplement**
 - **Ohm's law**: for a metallic conductor at **constant temperature**, the current is **proportional** to the p.d. (`V = I R`).
 - **I–V graphs**:
   - **fixed resistor**: a straight line through the origin (constant resistance);
@@ -349,7 +329,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - Do not swap the ammeter and voltmeter connections.
 - Axis convention: IGCSE uses the **I–V graph** (I on the vertical axis). On an I–V graph the filament curve **flattens**; on a V–I graph it **steepens**. `R = V/I` is the ratio of the coordinates at one point, not the slope of either graph.
 
-#### 4.2.5 Electrical Energy and Electrical Power (Core)
+#### 4.2.5 Electrical Energy and Electrical Power
 
 > 🧠 **One-line idea:** power is **energy transferred per second** (`P = IV`); energy is **power × time** (`E = IVt`); electricity bills use **kWh**.
 > 🏠 **Everyday example:** a 2 kW kettle used for 1 hour transfers 2 kWh of energy; the “unit” on a bill is 1 kWh.
@@ -373,7 +353,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 
 ### 4.3 Electric Circuits
 
-#### 4.3.1 Circuit Diagrams and Circuit Components (Core + Supplement)
+#### 4.3.1 Circuit Diagrams and Circuit Components
 
 > 🧠 **One-line idea:** learn the symbols and what each component does; ammeter in series, voltmeter in parallel; thermistor and LDR resistances **decrease** as temperature/light intensity increases.
 > 🏠 **Everyday examples:** dimmer switches, automatic street lights, thermostat-controlled appliances.
@@ -400,8 +380,6 @@ cause (because…) → mechanism (so…) → result (therefore…)
 | transformer | changes an alternating voltage |
 | fuse | melts when current is too large |
 | relay | electromagnetic switch |
-
-**Supplement**
 - **Diode**: allows current in one direction only.
 - **LED**: a diode that emits light when conducting.
 
@@ -416,14 +394,12 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - A diode conducts in one direction only.
 - A relay is an **electromagnetic switch**, not an ordinary switch.
 
-#### 4.3.2 Series and Parallel Circuits (Core + Supplement)
+#### 4.3.2 Series and Parallel Circuits
 
 > 🧠 **One-line idea:** **series = one path**: current is the same, p.d.s add and resistances add. **Parallel = many paths**: p.d. is the same, currents add and total resistance is less than any branch.
 > 🏠 **Everyday examples:** household lamps are in parallel; a string of series fairy lights goes out if one lamp fails.
 > 🔗 **Knowledge links:** the rules follow from `R = V/I` (4.2.4) and conservation of charge/energy; a potential divider is an application of series p.d. sharing (4.3.3).
 
-
-**Core**
 - In a series circuit the **current is the same at every point**.
 - Construct and use series and parallel circuits.
 - Sources in series: the combined e.m.f. is the sum of the individual e.m.f.s **when they are connected in the same direction**; a reversed cell subtracts from the total.
@@ -431,8 +407,6 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - In a parallel circuit, the **current from the source is larger than the current in each branch**.
 - The combined resistance of two resistors in parallel is **less than the resistance of either resistor**.
 - **Advantages of connecting lamps in parallel**: each lamp receives the full supply p.d.; if one lamp fails, the others continue to work; lamps can be switched independently.
-
-**Supplement**
 - At a junction, the **sum of currents entering = sum of currents leaving**.
 - In series, the **total p.d. = sum of the individual p.d.s**.
 - In parallel, the **p.d. across each branch is the same**.
@@ -443,17 +417,13 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - The combined resistance in parallel is **smaller** than either resistor, not the sum.
 - The source current in a parallel circuit is larger than any single branch current, while the branch p.d.s are equal.
 
-#### 4.3.3 Action and Use of Circuit Components (Core + Supplement)
+#### 4.3.3 Action and Use of Circuit Components
 
 > 🧠 **One-line idea:** a potential divider divides the supply p.d. in the ratio of the resistances: `V₁/V₂ = R₁/R₂`; a thermistor or LDR in a divider converts a change in temperature or light into a change in voltage.
 > 🏠 **Everyday examples:** volume controls, automatic street lights, temperature alarms.
 > 🔗 **Knowledge links:** potential divider = series p.d. sharing (4.3.2) + sensors (4.3.1); safety circuits also use current limiting and voltage division.
 
-
-**Core**
 - For a constant current, the p.d. across a conductor increases as its resistance increases (`V = IR`).
-
-**Supplement**
 - **Variable potential divider**: a variable resistor connected as a three-terminal device. The **sliding contact** divides the resistance track into two parts, R₁ (input end to slider) and R₂ (slider to the other end); the output is taken across one part. Moving the slider changes the ratio `R₁/R₂`, so the output p.d. `V_out = V_supply × R₂/(R₁ + R₂)` changes **continuously**.
 - **Potential divider equation**: `R₁ / R₂ = V₁ / V₂`.
 
@@ -463,7 +433,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 
 ---
 
-### 4.4 Electrical Safety (Core)
+### 4.4 Electrical Safety
 
 > 🧠 **One-line idea:** safety has three jobs: **prevent excess current (fuse)**, **prevent electric shock from a fault (earth / double insulation)** and **make sure the appliance is isolated from the high potential when switched off (switch in the live wire)**.
 > 🏠 **Everyday examples:** three-pin plugs, fuses, residual-current devices, earthed metal cases.
@@ -497,19 +467,15 @@ cause (because…) → mechanism (so…) → result (therefore…)
 
 ### 4.5 Electromagnetic Effects
 
-#### 4.5.1 Electromagnetic Induction (Core + Supplement)
+#### 4.5.1 Electromagnetic Induction
 
 > 🧠 **One-line idea:** an e.m.f. is induced only when a conductor **cuts magnetic field lines** or when the **magnetic flux through a coil changes**; the induced current **opposes the change** (Lenz’s law).
 > 🏠 **Everyday examples:** hand generators, bicycle dynamos, wireless charging (extension).
 > 🔗 **Knowledge links:** 4.1 magnetic fields + 4.5.3 current creates a field; induction is the basis of the 4.5.2 generator and the 4.5.6 transformer.
 
-
-**Core**
 - An e.m.f. is induced in a conductor when it **moves across a magnetic field** (cuts field lines) or when the **magnetic field linking it changes**.
 - Experiment: moving a magnet into or out of a coil causes a galvanometer to deflect.
 - **Factors affecting the magnitude of the induced e.m.f.**: speed of movement, strength of the magnetic field, number of turns on the coil.
-
-**Supplement**
 - **Lenz's law**: the direction of the induced e.m.f./current **opposes the change** that causes it.
 - **Fleming's right-hand rule** (generator): thumb = motion/force, first finger = field, second finger = induced current.
 
@@ -518,7 +484,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - The direction of the induced current is found from "opposing the change", not arbitrarily.
 - Right-hand rule is for **generators/induced current**; do not confuse it with the left-hand rule for motors.
 
-#### 4.5.2 The a.c. Generator (Supplement)
+#### 4.5.2 The a.c. Generator
 
 > 🧠 **One-line idea:** a coil rotating in a magnetic field has an induced e.m.f. that changes size and direction periodically; **slip rings** give an alternating output.
 > 🏠 **Everyday examples:** bicycle dynamo, hand generator, power-station generator.
@@ -535,22 +501,18 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - Generators use **slip rings**; d.c. motors use a **split-ring commutator**.
 - When the e.m.f. is zero, the flux is maximum, not zero.
 
-#### 4.5.3 Magnetic Effect of a Current (Core + Supplement)
+#### 4.5.3 Magnetic Effect of a Current
 
 > 🧠 **One-line idea:** a current always has a magnetic field; around a straight wire the field is a set of concentric circles, and a solenoid behaves like a bar magnet; use the **right-hand grip rule** for direction.
 > 🏠 **Everyday examples:** electromagnetic cranes, relays, loudspeakers, electromagnetic door locks.
 > 🔗 **Knowledge links:** 4.1 magnetism → 4.5.3 current creates magnetism → 4.5.4 force on a current → 4.5.5 motor.
 
-
-**Core**
 - **Straight wire**: the field lines are **concentric circles**; direction given by the **right-hand grip rule** (thumb = current, fingers = field).
 - **Solenoid**: the field outside is like that of a bar magnet; inside it is strong and fairly uniform; polarity found with the right-hand grip rule (fingers = current, thumb = N pole).
 - Experiments: iron filings and plotting compasses to show the pattern and direction.
 - **Uses**: **relays** and **loudspeakers**.
   - Relay: an electromagnet attracts an armature to make or break another circuit.
   - Loudspeaker: the current-carrying coil experiences a force in the permanent magnet's field, making the cone vibrate.
-
-**Supplement**
 - The field is stronger closer to the wire; it is increased by a larger current, more turns and a soft-iron core.
 - Reversing the current reverses the field direction.
 
@@ -559,18 +521,14 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - Inside a solenoid the field direction is opposite to the external field (closed loops).
 - A loudspeaker uses the **force on a current-carrying conductor** (motor effect).
 
-#### 4.5.4 Force on a Current-Carrying Conductor (Core + Supplement)
+#### 4.5.4 Force on a Current-Carrying Conductor
 
 > 🧠 **One-line idea:** a current-carrying conductor in a magnetic field experiences a force (the motor effect); the direction is given by **Fleming’s left-hand rule**.
 > 🏠 **Everyday examples:** electric motors, the cone of a loudspeaker.
 > 🔗 **Knowledge links:** 4.5.3 creates the field → 4.5.4 gives the force → 4.5.5 uses it in a motor; a loudspeaker uses both steps.
 
-
-**Core**
 - A current-carrying conductor in a magnetic field experiences a **force** (motor effect).
 - Experiment: a wire between magnet poles moves when current flows; reversing either the current or the field reverses the force.
-
-**Supplement**
 - **Fleming's left-hand rule**: first finger = field, second finger = current, thumb = force.
 - For a beam of **charged particles** in a magnetic field, use the left-hand rule with the conventional current direction; a negative charge experiences a force in the opposite direction.
 
@@ -578,18 +536,14 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - Left-hand rule → motor/force; right-hand rule → generator/induced current.
 - Reversing one of current/field reverses the force; reversing both leaves the force direction unchanged.
 
-#### 4.5.5 The d.c. Motor (Core + Supplement)
+#### 4.5.5 The d.c. Motor
 
 > 🧠 **One-line idea:** a current-carrying coil in a magnetic field experiences a turning effect; a **split-ring commutator** reverses the current every half-turn so the coil keeps rotating in the same direction.
 > 🏠 **Everyday examples:** toy motors, electric fans, electric car windows.
 > 🔗 **Knowledge links:** 4.5.3 current creates a field + 4.5.4 force on a current; the three ways to increase the turning effect match the ways to strengthen an electromagnet.
 
-
-**Core**
 - A current-carrying coil in a magnetic field may experience a **turning effect**.
 - The turning effect is increased by: **more turns on the coil, a larger current, a stronger magnetic field**.
-
-**Supplement**
 - Construction: coil + magnets + **split-ring commutator** + brushes.
 - The commutator reverses the current in the coil every half-turn, so the coil continues to rotate in the same direction.
 
@@ -597,21 +551,17 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - The commutator reverses the **current in the coil**, not the magnetic field.
 - Without a commutator, the coil would oscillate about its equilibrium position.
 
-#### 4.5.6 The Transformer (Core + Supplement)
+#### 4.5.6 The Transformer
 
 > 🧠 **One-line idea:** a transformer works only with **alternating current**; `Vp/Vs = Np/Ns`; step-up increases voltage and decreases current, so high-voltage transmission reduces `I²R` cable loss.
 > 🏠 **Everyday examples:** phone chargers, grid step-up/step-down transformers, substations.
 > 🔗 **Knowledge links:** 4.5.1 induction + 4.2.4 resistance heating + 4.2.5 power; the core is soft iron, linking back to 4.1 magnetic materials.
 
-
-**Core**
 - Construction: **soft-iron core** + primary coil + secondary coil.
 - Terms: **step-up** (`N_s > N_p`) and **step-down** (`N_s < N_p`).
 - `V_p / V_s = N_p / N_s`.
 - Used in **high-voltage transmission** of electricity.
 - **Advantage of high-voltage transmission**: for the same power, a higher voltage means a smaller current, so less energy is wasted as heat in the cables.
-
-**Supplement**
 - Principle: an alternating current in the primary produces a changing magnetic flux in the core, which induces an e.m.f. in the secondary.
 - Ideal transformer (100% efficiency): `I_p V_p = I_s V_s`.
 - Power loss: `P = I²R`, so a higher transmission voltage (smaller current) gives smaller cable losses.
@@ -676,7 +626,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 | 4.5.4 + 4.5.5 Motor effect and d.c. motor | Example 14 |
 | 4.5.6 Transformer and high-voltage transmission | Example 15 |
 
-### Example 1 | 4.1 Magnetic materials (Core) [3 marks]
+### Example 1 | 4.1 Magnetic materials [3 marks]
 
 **Question:** A student has soft iron and steel. Explain why soft iron is used for the core of an electromagnet, but steel is used to make a permanent magnet.
 
@@ -695,7 +645,7 @@ Soft iron is **easily magnetised**, so it becomes a strong electromagnet when cu
 
 ---
 
-### Example 2 | 4.2.1 Charging by friction (Core) [4 marks]
+### Example 2 | 4.2.1 Charging by friction [4 marks]
 
 **Question:** A plastic rod is rubbed with a dry cloth. The rod becomes negatively charged. Explain what happens, using the idea of electrons.
 
@@ -715,7 +665,7 @@ When the rod and cloth are rubbed, **electrons are transferred** from the cloth 
 
 ---
 
-### Example 3 | 4.2.1 Electric field lines (Supplement) [2 marks]
+### Example 3 | 4.2.1 Electric field lines [2 marks]
 
 **Question:** Two parallel metal plates are connected to a d.c. supply. Describe the electric field between the plates, including its direction.
 
@@ -733,7 +683,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 ---
 
-### Example 4 | 4.2.2 Current and charge (Supplement) [4 marks]
+### Example 4 | 4.2.2 Current and charge [4 marks]
 
 **Question:** A current of 0.50 A flows through a wire for 2.0 minutes.
 (a) Calculate the charge that passes a point in the wire.
@@ -756,7 +706,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 ---
 
-### Example 5 | 4.2.3 e.m.f. and p.d. (Core + Supplement) [4 marks]
+### Example 5 | 4.2.3 e.m.f. and p.d. [4 marks]
 
 **Question:**
 (a) Define electromotive force (e.m.f.).
@@ -781,7 +731,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 ---
 
-### Example 6 | 4.2.4 Resistance and I–V graph (Core + Supplement) [9 marks]
+### Example 6 | 4.2.4 Resistance and I–V graph [9 marks]
 
 **Question:** A student obtains these readings for a fixed resistor.
 
@@ -818,7 +768,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 ---
 
-### Example 7 | 4.2.5 Power, energy and cost (Core) [7 marks]
+### Example 7 | 4.2.5 Power, energy and cost [7 marks]
 
 **Question:** An electric kettle has a power rating of 2.0 kW at 230 V. It is used for 3.0 minutes.
 (a) Calculate the current in the kettle. [2]
@@ -848,7 +798,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 ---
 
-### Example 8 | 4.3.2 Series and parallel circuits (Core + Supplement) [9 marks]
+### Example 8 | 4.3.2 Series and parallel circuits [9 marks]
 
 **Question:** A 6.0 V battery is connected to a 4.0 Ω resistor `R₁` and a 6.0 Ω resistor `R₂`.
 (a) The resistors are connected in series. Calculate the total resistance, the current, and the p.d. across each resistor.
@@ -881,7 +831,7 @@ branch currents: `I₁ = 6.0/4.0 = 1.5 A`, `I₂ = 6.0/6.0 = 1.0 A`.
 
 ---
 
-### Example 9 | 4.3.3 Potential divider and sensors (Supplement) [5 marks]
+### Example 9 | 4.3.3 Potential divider and sensors [5 marks]
 
 **Question:** A 12 V supply is connected across a fixed 200 Ω resistor `R₁` in series with a 100 Ω resistor `R₂`. The output voltage `V_out` is taken across `R₂`.
 (a) Calculate `V_out`. [3]
@@ -905,7 +855,7 @@ branch currents: `I₁ = 6.0/4.0 = 1.5 A`, `I₂ = 6.0/6.0 = 1.0 A`.
 
 ---
 
-### Example 10 | 4.4 Electrical safety (Core) [5 marks]
+### Example 10 | 4.4 Electrical safety [5 marks]
 
 **Question:** A metal-cased electric kettle is connected to the mains. Explain how the fuse and the earth wire protect the user if the live wire touches the metal case.
 
@@ -926,7 +876,7 @@ The **fuse is in the live wire**. A fault causes a **large current**, so the fus
 
 ---
 
-### Example 11 | 4.5.1 Electromagnetic induction (Core + Supplement) [5 marks]
+### Example 11 | 4.5.1 Electromagnetic induction [5 marks]
 
 **Question:** A magnet is pushed into a coil connected to a galvanometer. The galvanometer deflects. Explain why a current is induced, and state two ways to increase the deflection.
 
@@ -947,7 +897,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 ---
 
-### Example 12 | 4.5.2 a.c. generator (Supplement) [4 marks]
+### Example 12 | 4.5.2 a.c. generator [4 marks]
 
 **Question:** A coil rotates between the poles of a magnet.
 (a) State the position of the coil when the induced e.m.f. is maximum, and explain why. [2]
@@ -970,7 +920,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 ---
 
-### Example 13 | 4.5.3 Magnetic field of a current (Core) [4 marks]
+### Example 13 | 4.5.3 Magnetic field of a current [4 marks]
 
 **Question:** Describe the magnetic field produced by (a) a long straight current-carrying wire and (b) a solenoid. State the rule used to find the direction.
 
@@ -991,7 +941,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 ---
 
-### Example 14 | 4.5.4 + 4.5.5 Motor effect and d.c. motor (Core + Supplement) [4 marks]
+### Example 14 | 4.5.4 + 4.5.5 Motor effect and d.c. motor [4 marks]
 
 **Question:** A simple d.c. motor has a coil in a magnetic field.
 (a) State two ways to increase the turning effect on the coil. [2]
@@ -1014,7 +964,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 ---
 
-### Example 15 | 4.5.6 Transformer and high-voltage transmission (Core + Supplement) [8 marks]
+### Example 15 | 4.5.6 Transformer and high-voltage transmission [8 marks]
 
 **Question:** A transformer has 1000 turns on the primary coil and 50 turns on the secondary coil. The primary is connected to a 240 V a.c. supply.
 (a) Calculate the secondary voltage. [2]

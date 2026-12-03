@@ -18,14 +18,18 @@
 
 | 文件名前缀 | 覆盖范围 | 适合谁 | 示例 |
 |---|---|---|---|
-| `IG(E)_TOPICn_xx.md` | 全考纲：Core + Supplement，含 Paper 4 答题模板 | **Extended** 考生（Paper 2 / Paper 4） | `IG(E)_TOPIC1_en.md` |
-| `IG(C)_TOPICn_core_xx.md` | 仅考纲 **Core** 层级 | **Core** 考生（Paper 1 / Paper 3） | `IG(C)_TOPIC1_core_en.md` |
+| `IG(E)_TOPICn_xx.md` | 全考纲：Core + Supplement，含 Paper 4 答题模板 | **Supplement 考生**（Extended，Paper 2 + Paper 4） | `IG(E)_TOPIC1_en.md` |
+| `IG(C)_TOPICn_core_xx.md` | 仅考纲 **Core** 层级 | **Core 考生**（Paper 1 + Paper 3） | `IG(C)_TOPIC1_core_en.md` |
+
+> **怎么选：`(E)` 是给 Supplement 考生的，`(C)` 是给 Core 考生的。**
+> - **`(E)` — Supplement / Extended 考生**：Core 与 Supplement 全都在，而且正文已经去掉 `Core` / `Supplement` 标记、不再分栏（Supplement 考生两边都要学，顺着读就行）。
+> - **`(C)` — Core 考生**：只保留 Core，Supplement 内容、Paper 4 答题模板、附录全部剔除。
 
 > `(E)` = Extended / Entire syllabus，`(C)` = Core。
 > `(C)` 版由 `(E)` 版按官方考纲的 Core 条目逐条抽取：Supplement 段落、Paper 4 答题模板、附录均已删除，只含 Supplement 的小节（如 Topic 1 的动量、Topic 4 的交流发电机）保留一行说明。**抽取过程不修改 `(E)` 原文件。**
 
 **适用对象**：
-- 学习 IGCSE Physics 的 Core 与 Extended 考生（按层级选 `(C)` 或 `(E)`）
+- Core 考生（用 `(C)`）与 Supplement / Extended 考生（用 `(E)`）
 - 备考冲刺阶段需要高效回顾考点的考生
 - 希望快速了解 IGCSE 物理知识框架的老师或自学者
 
@@ -62,7 +66,7 @@
 | Part | 全考纲版 `(E)` | Core 版 `(C)` |
 |:---:|---|---|
 | 1 | 考纲结构（逐条标注 Core / Supplement） | 考纲结构（删除仅 Supplement 的行，Tier 列保留原标注） |
-| 2 | 考点整理（`Core` / `Supplement` 分段） | 考点整理（仅 Core 段） |
+| 2 | 考点整理（全量，已去掉 `Core` / `Supplement` 标记） | 考点整理（仅 Core 内容） |
 | 2.5 | 直观理解（帮助记忆，不考） | — |
 | 3 | 必背公式与常量 | 必背公式与常量（仅 Core） |
 | 4 | 高频易错点 | 高频易错点（仅 Core） |
@@ -70,7 +74,7 @@
 | 6 | 关键词词汇表 | 考前自检 |
 | 7 | 考前自检 | — |
 
-> `(E)` 版 Part 2 的每个小节是 `Core` / `Supplement` / `Common traps` 三段；`(C)` 版只保留 `Core` 段，小节级的 *Common traps* 不再重复，易错点统一收在 Part 4。
+> `(E)` 版 Part 2 已删除全部 `Core` / `Supplement` 标记，两部分内容合并为一条连续列表（Supplement 考生两样都要学）；`(C)` 版只保留 Core 内容，小节级的 *Common traps* 不重复，易错点统一收在 Part 4。
 >
 > **Topic 4（电与磁）** 结构更细：全考纲版另有 Part 0 学习路线、Part 2.6 例题 + Mark Scheme、Part 2.7 知识网络、附录 A 底层原理（不考），这些属 Extended 专属，`(C)` 版不含。
 
@@ -78,11 +82,11 @@
 
 ## 🚀 如何使用这些笔记
 
-1. **先选层级**：考 Core 就用 `(C)`，考 Extended 就用 `(E)`；不确定时先看 Part 1 的考纲表，带 Tier 标注。
+1. **先选层级**：考 Core 用 `(C)`；考 Supplement / Extended 用 `(E)`。不确定时先看 Part 1 的考纲表，带 Tier 标注。
 2. **初次学习**：通读 Part 2 的“答案要点”，再配合关键词词汇表（`(E)` 版 Part 6、`(C)` 版 Part 5）建立知识框架。
 3. **考前冲刺**：背诵 Part 2 中加粗的关键词；`(E)` 版配合 Part 5 的答题模板和 Part 7 自检题，`(C)` 版配合 Part 4 易错点和 Part 6 自检题。
 4. **查漏补缺**：利用 **Part 4 高频易错点**，快速检验自己是否理解易错点。
-5. **实战练习**：配合官方历年真题（Core 刷 Paper 1/3，Extended 刷 Paper 2/4），做题时尽量闭卷，完成后对照笔记中的答题要点修正。
+5. **实战练习**：配合官方历年真题（Core 刷 Paper 1/3，Supplement / Extended 刷 Paper 2/4），做题时尽量闭卷，完成后对照笔记中的答题要点修正。
 
 ---
 

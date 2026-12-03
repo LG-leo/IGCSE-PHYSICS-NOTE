@@ -44,7 +44,6 @@ Sources:
 
 ### 3.1 General Properties of Waves
 
-**Core**
 - A **wave transfers energy without transferring matter**: particles of the medium vibrate about their equilibrium positions.
 - **Wave motion** can be illustrated by vibrations in ropes and springs and by experiments using water waves.
 - **Features of a wave**:
@@ -105,8 +104,6 @@ Sources:
 - **Gap width / wavelength**
   - 0625/43 May/June 2026 Q5(c)(ii): `decrease size of gap`; `increase wavelength` (guide: `gap size similar to wavelength`; `decrease frequency`).
 - **Note**: shallow-water refraction and reflection are required by 3.1 Core 8 and can be examined, but recent Paper 4 mark schemes focus mainly on drawing wavefronts and measuring speed. The stroboscope is not a direct mark-scheme point.
-
-**Supplement**
 - **Wavelength** and **gap size** affect diffraction through a gap: the narrower the gap and the longer the wavelength, the more the waves spread; diffraction is most obvious when gap width ≈ wavelength.
 - At an edge, a longer wavelength produces more diffraction.
 
@@ -121,9 +118,8 @@ Sources:
 
 ### 3.2 Light
 
-#### 3.2.1 Reflection of Light (Core + Supplement)
+#### 3.2.1 Reflection of Light
 
-**Core**
 - Terms:
   - **normal**: the line perpendicular to the mirror/surface;
   - **angle of incidence**: angle between the incident ray and the normal;
@@ -134,8 +130,6 @@ Sources:
   - **same distance** behind the mirror as the object is in front;
   - **virtual** (cannot be projected on a screen).
   - Commonly added: upright and laterally inverted.
-
-**Supplement**
 - Use **simple constructions, measurements and calculations** for reflection by plane mirrors: locate the image, calculate angles and distances.
 
 **Common traps**
@@ -143,9 +137,8 @@ Sources:
 - A plane mirror forms a **virtual** image that cannot be projected.
 - The image is symmetrical with the object about the mirror.
 
-#### 3.2.2 Refraction of Light (Core + Supplement)
+#### 3.2.2 Refraction of Light
 
-**Core**
 - Terms: normal, angle of incidence, angle of refraction (all measured from the normal).
 - **Cause**: light travels at **different speeds** in different media.
   - air → water/glass: slower → bends **towards** the normal;
@@ -156,8 +149,6 @@ Sources:
 - **Total internal reflection (TIR)**:
   - both conditions required: (1) light travels from a **denser** to a **less dense** medium; (2) the angle of incidence is **greater than the critical angle**.
   - Examples: optical fibres, prism periscopes, diamond sparkle.
-
-**Supplement**
 - **Refractive index n** is the ratio of the speeds of the wave in the two media: `n = v₁ / v₂` (1 = incident medium, 2 = refracting medium; from air into a medium, `n = c / v`).
 - `n = sin i / sin r` (i measured in air/vacuum, r in the medium).
 - `n = 1 / sin c` (for light going from the medium into air).
@@ -170,9 +161,8 @@ Sources:
 - The larger n is, the slower light travels and the more it bends.
 - Everyday explanations must state the direction of the light: a "broken" pencil and a shallower pool both involve light travelling **from water into air**.
 
-#### 3.2.3 Thin Lenses (Core + Supplement)
+#### 3.2.3 Thin Lenses
 
-**Core**
 - **Converging lens**: thicker in the middle, brings a parallel beam to a focus; **diverging lens**: thinner in the middle, spreads a parallel beam.
 - Terms:
   - **principal axis**: the line through the centre of the lens, perpendicular to the lens;
@@ -184,8 +174,6 @@ Sources:
   3. through the principal focus → emerges parallel to the principal axis.
 - A **real image** formed by a converging lens is inverted and can be projected on a screen; describe images using enlarged/same size/diminished, upright/inverted and real/virtual.
 - A **virtual image** is formed where diverging rays are extrapolated backwards; it **cannot be projected on a screen**.
-
-**Supplement**
 - Draw ray diagrams for a **virtual image** formed by a converging lens (object inside the focal length) – the magnifying glass.
 - **Magnifying glass**: a single converging lens with the object closer than the focal length.
 - **Vision correction**: long-sightedness with a **converging** lens; short-sightedness with a **diverging** lens.
@@ -196,15 +184,12 @@ Sources:
 - Always draw **at least two special rays** and mark the image position and characteristics.
 - When the object is inside the focal length, the rays diverge and the image is on the same side as the object.
 
-#### 3.2.4 Dispersion of Light (Core + Supplement)
+#### 3.2.4 Dispersion of Light
 
-**Core**
 - **Dispersion**: white light is split into the seven colours when refracted by a glass prism.
 - Order of the seven colours (**left to right: frequency increases, wavelength decreases**): **red, orange, yellow, green, blue, indigo, violet**.
   - That is: **red** has the lowest frequency and longest wavelength; **violet** has the highest frequency and shortest wavelength.
 - In a prism, **violet bends the most** and **red bends the least**.
-
-**Supplement**
 - Light of a single frequency is described as **monochromatic**.
 
 **Common traps**
@@ -215,7 +200,6 @@ Sources:
 
 ### 3.3 Electromagnetic Spectrum
 
-**Core**
 - **Common properties**: all are transverse; all travel at the same speed in a vacuum; no medium is required.
 - **Order** (increasing frequency / decreasing wavelength):
   **radio → microwave → infrared → visible → ultraviolet → X-ray → gamma ray**
@@ -238,8 +222,6 @@ Sources:
   - ultraviolet: damage to surface cells and eyes, leading to skin cancer and eye conditions;
   - X-rays and gamma rays: mutation or damage to cells in the body.
 - **Satellite communication** mainly uses **microwaves**: some satellite phones use low-orbit satellites; some satellite phones and direct broadcast satellite television use **geostationary** satellites.
-
-**Supplement**
 - The speed of electromagnetic waves in a vacuum is `c = 3.0 × 10⁸ m/s`, approximately the same in air.
 - Reasons for communication choices:
   - mobile phones / wireless internet use **microwaves** because they can penetrate some walls and require only a short aerial;
@@ -259,7 +241,6 @@ Sources:
 
 ### 3.4 Sound
 
-**Core**
 - Sound is produced by **vibrating sources**.
 - Sound waves are **longitudinal**: regions of **compression** and **rarefaction** travel through the medium.
 - A **medium is needed**; sound cannot travel through a vacuum.
@@ -269,8 +250,6 @@ Sources:
 - **Loudness** depends on **amplitude**; **pitch** depends on **frequency**.
 - An **echo** is the reflection of sound.
 - **Ultrasound**: sound with a frequency **above 20 kHz**, inaudible to humans.
-
-**Supplement**
 - **Compression and rarefaction**: regions where particles are closer together / further apart in a longitudinal wave.
 - In general, sound travels **faster in solids than in liquids**, and **faster in liquids than in gases**.
 - **Uses of ultrasound**:

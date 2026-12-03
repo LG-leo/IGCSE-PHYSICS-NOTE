@@ -61,7 +61,6 @@ Sources:
 
 ### 3.1 波的基本性质（General Properties of Waves）
 
-**Core**
 - A **wave transfers energy without transferring matter**: particles of the medium vibrate about their equilibrium positions.
 - **波传递能量，但不传递物质**：介质中的粒子只在原地振动，能量沿传播方向传递。
 - **Wave motion** can be illustrated by vibrations in ropes and springs and by experiments using water waves.
@@ -169,8 +168,6 @@ Sources:
   - 0625/43 May/June 2026 Q5(c)(ii)：`decrease size of gap`；`increase wavelength`（guide：`gap size similar to wavelength`；`decrease frequency`）。
 - **Note**: shallow-water refraction and reflection are required by 3.1 Core 8 and can be examined, but recent Paper 4 mark schemes focus mainly on drawing wavefronts and measuring speed. The stroboscope is not a direct mark-scheme point.
 - **注意**：浅水区折射、反射属于 3.1 Core 8，可考；但近十年 P4 原句主要集中在画波前/测波速。频闪不是直接给分点。
-
-**Supplement**
 - **Wavelength** and **gap size** affect diffraction through a gap: the narrower the gap and the longer the wavelength, the more the waves spread; diffraction is most obvious when gap width ≈ wavelength.
 - **缝宽**与**波长**共同影响通过窄缝的衍射：缝越窄、波长越长，衍射越明显；缝宽 ≈ 波长时最明显。
 - At an edge, a longer wavelength produces more diffraction.
@@ -192,9 +189,8 @@ Sources:
 
 ### 3.2 光（Light）
 
-#### 3.2.1 光的反射（Core + Supplement）（Reflection of Light）
+#### 3.2.1 光的反射（Reflection of Light）
 
-**Core**
 - Terms:
 - 术语：
   - **normal**: the line perpendicular to the mirror/surface;
@@ -215,8 +211,6 @@ Sources:
   - **虚像**（不能在光屏上承接）。
   - Commonly added: upright and laterally inverted.
   - 常见补充：正立、左右相反。
-
-**Supplement**
 - Use **simple constructions, measurements and calculations** for reflection by plane mirrors: locate the image, calculate angles and distances.
 - 能用**简单光路图、测量和计算**处理平面镜反射：确定像的位置、求角度/距离等。
 
@@ -228,9 +222,8 @@ Sources:
 - The image is symmetrical with the object about the mirror.
 - 像与物关于镜面对称，不是“像在镜子里”。
 
-#### 3.2.2 光的折射（Core + Supplement）（Refraction of Light）
+#### 3.2.2 光的折射（Refraction of Light）
 
-**Core**
 - Terms: normal, angle of incidence, angle of refraction (all measured from the normal).
 - 术语：normal、angle of incidence、angle of refraction（均相对法线）。
 - **Cause**: light travels at **different speeds** in different media.
@@ -251,8 +244,6 @@ Sources:
   - 条件（缺一不可）：① 从**光密**介质射向**光疏**介质；② 入射角 **大于临界角**。
   - Examples: optical fibres, prism periscopes, diamond sparkle.
   - 例子：光纤、棱镜潜望镜、钻石闪耀。
-
-**Supplement**
 - **Refractive index n** is the ratio of the speeds of the wave in the two media: `n = v₁ / v₂` (1 = incident medium, 2 = refracting medium; from air into a medium, `n = c / v`).
 - **折射率 n** 定义为波在两种介质中**速度之比**：`n = v₁ / v₂`（1 为入射介质，2 为折射介质；从空气进入介质时 `n = c / v`）。
 - `n = sin i / sin r` (i measured in air/vacuum, r in the medium).
@@ -274,9 +265,8 @@ Sources:
 - Everyday explanations must state the direction of the light: a "broken" pencil and a shallower pool both involve light travelling **from water into air**.
 - 常见现象解释要指明光路方向：筷子“折断”、池水变浅都是“水中 → 空气”。
 
-#### 3.2.3 薄透镜（Core + Supplement）（Thin Lenses）
+#### 3.2.3 薄透镜（Thin Lenses）
 
-**Core**
 - **Converging lens**: thicker in the middle, brings a parallel beam to a focus; **diverging lens**: thinner in the middle, spreads a parallel beam.
 - **凸透镜（converging）**：中间厚，使平行光**会聚**；**凹透镜（diverging）**：中间薄，使平行光**发散**。
 - Terms:
@@ -299,8 +289,6 @@ Sources:
 - 凸透镜成**实像**：倒立，可用光屏承接；像用 enlarged/same size/diminished、upright/inverted、real/virtual 描述。
 - A **virtual image** is formed where diverging rays are extrapolated backwards; it **cannot be projected on a screen**.
 - **虚像**：出射光线发散，反向延长线相交而成，**不能投影到光屏**。
-
-**Supplement**
 - Draw ray diagrams for a **virtual image** formed by a converging lens (object inside the focal length) – the magnifying glass.
 - 画**物在焦距内**的凸透镜成像光路图（放大镜）：正立、放大、虚像。
 - **Magnifying glass**: a single converging lens with the object closer than the focal length.
@@ -318,9 +306,8 @@ Sources:
 - When the object is inside the focal length, the rays diverge and the image is on the same side as the object.
 - 物在焦距内时，出射光发散，像与物同侧。
 
-#### 3.2.4 光的色散（Core + Supplement）（Dispersion of Light）
+#### 3.2.4 光的色散（Dispersion of Light）
 
-**Core**
 - **Dispersion**: white light is split into the seven colours when refracted by a glass prism.
 - **色散**：白光经玻璃棱镜折射后分解成七色光谱。
 - Order of the seven colours (**left to right: frequency increases, wavelength decreases**): **red, orange, yellow, green, blue, indigo, violet**.
@@ -329,8 +316,6 @@ Sources:
   - 即：**红光**频率最低、波长最长；**紫光**频率最高、波长最短。
 - In a prism, **violet bends the most** and **red bends the least**.
 - 棱镜中**紫光偏折最大，红光偏折最小**。
-
-**Supplement**
 - Light of a single frequency is described as **monochromatic**.
 - 单一频率的光称为 **monochromatic 单色光**。
 
@@ -344,7 +329,6 @@ Sources:
 
 ### 3.3 电磁波谱（Electromagnetic Spectrum）
 
-**Core**
 - **Common properties**: all are transverse; all travel at the same speed in a vacuum; no medium is required.
 - **共同性质**：都是横波；在真空中速度相同；不需要介质。
 - **Order** (increasing frequency / decreasing wavelength):
@@ -389,8 +373,6 @@ Sources:
   - X/γ：**细胞突变或损伤**。
 - **Satellite communication** mainly uses **microwaves**: some satellite phones use low-orbit satellites; some satellite phones and direct broadcast satellite television use **geostationary** satellites.
 - **卫星通信**主要用**微波**：部分卫星电话用低轨卫星；部分卫星电话和直播卫星电视用**地球同步卫星**。
-
-**Supplement**
 - The speed of electromagnetic waves in a vacuum is `c = 3.0 × 10⁸ m/s`, approximately the same in air.
 - 真空中电磁波速度 `c = 3.0 × 10⁸ m/s`，在空气中近似相同。
 - Reasons for communication choices:
@@ -422,7 +404,6 @@ Sources:
 
 ### 3.4 声（Sound）
 
-**Core**
 - Sound is produced by **vibrating sources**.
 - 声音由**振动源**产生。
 - Sound waves are **longitudinal**: regions of **compression** and **rarefaction** travel through the medium.
@@ -441,8 +422,6 @@ Sources:
 - **回声**是声波遇到障碍物后的**反射**。
 - **Ultrasound**: sound with a frequency **above 20 kHz**, inaudible to humans.
 - **超声波（ultrasound）**：频率 **高于 20 kHz**，人耳听不到。
-
-**Supplement**
 - **Compression and rarefaction**: regions where particles are closer together / further apart in a longitudinal wave.
 - **compression 压缩区 / rarefaction 稀疏区**：纵波中粒子密集/稀疏的区域。
 - In general, sound travels **faster in solids than in liquids**, and **faster in liquids than in gases**.

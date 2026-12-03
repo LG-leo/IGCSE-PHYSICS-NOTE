@@ -63,9 +63,8 @@ Sources:
 
 ### 6.1 地球与太阳系（The Earth and the Solar System）
 
-#### 6.1.1 地球（Core + Supplement）（The Earth）
+#### 6.1.1 地球（The Earth）
 
-**Core**
 - The Earth is a planet that rotates on its **tilted axis** once every **approximately 24 hours**.
 - 地球是一颗**绕倾斜地轴自转**的行星，自转一周约 **24 小时**。
   - The Earth is opaque, so only the half facing the Sun is illuminated; rotation carries each place into and out of the illuminated half → **day and night**;
@@ -80,8 +79,6 @@ Sources:
 - 月球绕地球公转一周约 **一个月**，由此解释**月相的周期性变化**。
   - The Moon does not emit light; we see the half illuminated by the Sun. As the Sun–Earth–Moon positions change, the fraction of the illuminated half that we can see changes → moon phases.
   - 月球本身不发光，我们看到的是它被太阳照亮的一半；日、地、月相对位置变化 → 看到的亮面比例变化 → 月相。
-
-**Supplement**
 - **Average orbital speed**: `v = 2πr / t`
 - **平均轨道速度**：`v = 2πr / t`
   - `r` = average orbital radius (distance from the centre of the central body);
@@ -99,9 +96,8 @@ Sources:
 - In `v = 2πr/t`, r must be the distance from the **centre** of the central body; add the radius of the central body if an altitude is given.
 - 算轨道速度时，`r` 要用**到中心天体中心**的距离；题目给“高度”时要加中心天体半径。
 
-#### 6.1.2 太阳系（Core + Supplement）（The Solar System）
+#### 6.1.2 太阳系（The Solar System）
 
-**Core**
 - The Solar System contains:
 - 太阳系包含：
   - **one star, the Sun**;
@@ -130,8 +126,6 @@ Sources:
 - 太阳包含太阳系的**绝大部分质量**，这解释了为什么行星绕太阳运动。
 - The force that keeps an object in orbit around the Sun is the **gravitational attraction of the Sun**.
 - 维持行星绕太阳运动的力是**太阳对行星的万有引力**。
-
-**Supplement**
 - Planets, minor planets and comets have **elliptical orbits**; the Sun is **not at the centre** of the ellipse (except when the orbit is approximately circular).
 - 行星、矮行星、彗星的轨道是**椭圆**；**太阳不在椭圆中心**（除非轨道近似圆形）。
 - Analyse and interpret planetary data: orbital distance, orbital duration, density, surface temperature and gravitational field strength at the surface.
@@ -155,15 +149,12 @@ Sources:
 
 ### 6.2 恒星与宇宙（Stars and the Universe）
 
-#### 6.2.1 太阳（Core + Supplement）（The Sun as a Star）
+#### 6.2.1 太阳（The Sun as a Star）
 
-**Core**
 - The Sun is a star of **medium size**, consisting mostly of **hydrogen and helium**.
 - 太阳是一颗**中等大小**的恒星，主要由**氢和氦**组成。
 - It radiates most of its energy in the **infrared, visible and ultraviolet** regions of the electromagnetic spectrum.
 - 太阳辐射的能量主要集中在**红外、可见光和紫外**波段。
-
-**Supplement**
 - Stars are powered by **nuclear reactions** that release energy; in stable stars the reactions involve the **fusion of hydrogen into helium**.
 - 恒星由**核反应**提供能量；稳定恒星中的核反应是**氢聚变为氦**。
 
@@ -173,9 +164,8 @@ Sources:
 - The Sun is a **medium-sized** star, not the largest or smallest.
 - 太阳是**中等大小**恒星，不是“最大”或“最小”。
 
-#### 6.2.2 恒星（Core + Supplement）（Stars）
+#### 6.2.2 恒星（Stars）
 
-**Core**
 - Galaxies are each made up of **many billions of stars**.
 - 星系由**数十亿颗恒星**组成。
 - The Sun is a star in the galaxy known as the **Milky Way**.
@@ -184,8 +174,6 @@ Sources:
 - 银河系中其他恒星离地球比太阳离地球**远得多**。
 - Astronomical distances are measured in **light-years**: one light-year is the distance travelled by light in a vacuum in **one year**.
 - 天文距离用**光年（light-year）** 表示：光在真空中**一年**传播的距离。
-
-**Supplement**
 - `1 light-year = 9.5 × 10¹⁵ m`.
 - `1 光年 = 9.5 × 10¹⁵ m`。
 - **Life cycle of a star**:
@@ -215,9 +203,8 @@ Sources:
 - Supernovae scatter **heavy elements** into space, providing material for the next generation of stars and planets.
 - 超新星把**重元素**撒回太空，为下一代恒星/行星提供原料。
 
-#### 6.2.3 宇宙（Core + Supplement）（The Universe）
+#### 6.2.3 宇宙（The Universe）
 
-**Core**
 - The Milky Way is one of **many billions of galaxies** making up the Universe; its diameter is approximately **100 000 light-years**.
 - 银河系只是宇宙中**数十亿个星系**之一；银河系直径约 **100 000 光年**。
 - **Redshift**: an increase in the observed **wavelength** of electromagnetic radiation emitted from **receding** stars and galaxies.
@@ -226,8 +213,6 @@ Sources:
 - 遥远星系的光与地球上光源相比，出现**红移**。
 - Redshift is evidence that the **Universe is expanding** and supports the **Big Bang theory**.
 - 红移是**宇宙膨胀**的证据，并支持**大爆炸理论**。
-
-**Supplement**
 - **Cosmic microwave background radiation (CMBR)**: microwave radiation of a specific frequency observed at all points in space around us.
 - **宇宙微波背景辐射（CMBR）**：在空间各点都能观测到的、特定频率的**微波辐射**。
 - The CMBR was produced **shortly after the Universe was formed**; as the Universe expanded, this radiation was stretched into the **microwave** region of the electromagnetic spectrum.

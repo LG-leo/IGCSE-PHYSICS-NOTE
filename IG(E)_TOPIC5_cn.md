@@ -63,9 +63,8 @@ Sources:
 
 ### 5.1 原子的核模型（The Nuclear Model of the Atom）
 
-#### 5.1.1 原子（Core + Supplement）（The Atom）
+#### 5.1.1 原子（The Atom）
 
-**Core**
 - An atom consists of a **positively charged nucleus** surrounded by **negatively charged electrons** in orbit.
 - 原子由**带正电的原子核（nucleus）** 和**绕核运动的带负电电子（electrons）** 组成。
 - **Ion formation**:
@@ -103,9 +102,8 @@ Sources:
 - Alpha scattering is **Supplement**; Core only requires the structure of the atom.
 - α 散射是 **Supplement**；Core 只需知道原子结构。
 
-#### 5.1.2 原子核（Core + Supplement）（The Nucleus）
+#### 5.1.2 原子核（The Nucleus）
 
-**Core**
 - The nucleus contains **protons** and **neutrons**.
 - 原子核由**质子（protons）** 和**中子（neutrons）** 组成。
 - Relative charges: proton **+1**, neutron **0**, electron **−1**.
@@ -122,8 +120,6 @@ Sources:
   - 例：`^12_6 C`（碳-12）、`^235_92 U`（铀-235）。
 - **Isotopes**: atoms of the same element with the **same number of protons but different numbers of neutrons**; an element may have more than one isotope.
 - **同位素（isotope）**：质子数相同、中子数不同的原子；同一元素可以有多种同位素。
-
-**Supplement**
 - **Nuclear fission**: a heavy nucleus **splits** into two smaller nuclei, releasing energy (and neutrons).
 - **核裂变（fission）**：重核**分裂**成两个较小的核，同时释放能量（和中子）。
 - **Nuclear fusion**: light nuclei **join** to form a heavier nucleus, releasing energy.
@@ -153,9 +149,8 @@ Sources:
 
 ### 5.2 放射性（Radioactivity）
 
-#### 5.2.1 放射性的探测（Core + Supplement）（Detection of Radioactivity）
+#### 5.2.1 放射性的探测（Detection of Radioactivity）
 
-**Core**
 - **Background radiation**: ionising radiation that is always present in the environment.
 - **背景辐射（background radiation）**：环境中天然存在的电离辐射。
 - Main sources:
@@ -172,8 +167,6 @@ Sources:
 - 电离辐射可用**探测器（如 GM 管）+ 计数器**测量。
 - **Count rate**: counts per unit time, in **counts/s** or **counts/min**.
 - **计数率（count rate）**：单位时间内的计数，单位 **counts/s** 或 **counts/min**。
-
-**Supplement**
 - **Corrected count rate = measured count rate − background count rate**.
 - **校正计数率 = 实测计数率 − 背景计数率**。
 
@@ -185,9 +178,8 @@ Sources:
 - Background radiation is natural, not an instrument fault.
 - 背景辐射来自天然来源，不是“仪器故障”。
 
-#### 5.2.2 三种核辐射（Core + Supplement）（The Three Types of Nuclear Emission）
+#### 5.2.2 三种核辐射（The Three Types of Nuclear Emission）
 
-**Core**
 - Nuclear emission is **spontaneous** and **random** in direction.
 - 放射性发射是**自发的、随机的**，方向也随机。
 - The three emissions:
@@ -207,8 +199,6 @@ Sources:
 
 > Syllabus note: **β⁺ is not included**; "β" refers to the β⁻ particle.
 > 考纲说明：**β⁺ 不考**；β 指 β⁻ 粒子。
-
-**Supplement**
 - **Deflection in an electric field**:
 - **电场中的偏转**：
   - α (positive) → towards the **negative plate**;
@@ -242,15 +232,12 @@ Sources:
 - β particles are electrons, but they come from the **nucleus**, not from the electron shells.
 - β 是电子，但来自**原子核**，不是核外电子。
 
-#### 5.2.3 放射性衰变（Core + Supplement）（Radioactive Decay）
+#### 5.2.3 放射性衰变（Radioactive Decay）
 
-**Core**
 - **Radioactive decay**: an unstable nucleus spontaneously emits α particles, β particles and/or γ radiation, becoming more stable; the process is **spontaneous** and **random**.
 - **放射性衰变**：不稳定原子核自发发射 α 粒子、β 粒子或 γ 辐射，变成更稳定的核；过程**自发、随机**。
 - After **α or β decay**, the nucleus changes into that of a **different element**.
 - 发生 **α 衰变或 β 衰变**后，原子核变成**另一种元素**。
-
-**Supplement**
 - An isotope may be radioactive because it has **too many neutrons** and/or a **nucleus that is too heavy**.
 - 同位素可能因**中子过多**或**原子核太重**而具有放射性。
 - **Alpha decay**: emits `^4_2 He`.
@@ -283,9 +270,8 @@ Sources:
 - Balance A first, then Z, when writing equations.
 - 写方程时先配平 A，再配平 Z。
 
-#### 5.2.4 半衰期（Core + Supplement）（Half-life）
+#### 5.2.4 半衰期（Half-life）
 
-**Core**
 - **Half-life**: the time taken for **half the nuclei** of a particular isotope in any sample to decay.
 - **半衰期（half-life）**：某同位素的**一半原子核**发生衰变所需的时间。
 - After n half-lives:
@@ -296,8 +282,6 @@ Sources:
   - 计数率也按同样比例下降（先扣背景）。
 - Half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
 - 可从**表格或衰变曲线**求半衰期；Core 计算**不涉及背景**。
-
-**Supplement**
 - Calculate half-life from data or decay curves **from which background radiation has not been subtracted** (deal with the background first).
 - 从未扣除背景的数据/曲线中求半衰期（需要先处理背景）。
 - The **type of radiation** and the **half-life** determine which isotope is used:
@@ -323,9 +307,8 @@ Sources:
 - Half-life is a property of the nucleus and is **not affected** by temperature, pressure or chemical state.
 - 半衰期由核本身决定，**不受温度、压强、化学状态影响**。
 
-#### 5.2.5 安全防护（Core + Supplement）（Safety Precautions）
+#### 5.2.5 安全防护（Safety Precautions）
 
-**Core**
 - Effects of ionising radiation on living things:
 - 电离辐射对生物的影响：
   - **cell death**;
@@ -346,8 +329,6 @@ Sources:
   - 规范**储存与处置**放射性废料；
   - wear a **dosimeter** to monitor the accumulated dose.
   - 佩戴**剂量计**监测累积剂量。
-
-**Supplement**
 - Three principles of radiation protection:
 - 防护三原则：
   1. **reduce exposure time**;

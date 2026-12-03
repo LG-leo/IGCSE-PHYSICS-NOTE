@@ -212,8 +212,6 @@ Sources:
 > 🏠 **Everyday examples:** fridge magnets, compasses, door catches, electromagnetic cranes.
 > 🔗 **Knowledge links:** 4.1 fields → 4.5.3 current creates a field → 4.5.4 force on a current → 4.5.5 motor; soft iron is also used in the 4.5.6 transformer core.
 
-
-**Core**
 - Magnetic poles: **north (N)** and **south (S)**; **like poles repel, unlike poles attract**.
 - 磁极：**N 极（north pole）** 与 **S 极（south pole）**；**同名磁极相斥，异名磁极相吸**（repulsion / attraction）。
 - Magnets attract **magnetic materials** (iron, steel, nickel, cobalt); they do not attract non-magnetic materials such as copper, aluminium, plastic, glass and wood.
@@ -240,8 +238,6 @@ Sources:
   - 永久磁铁：指南针、扬声器中的永磁体、门吸、冰箱贴；
   - Electromagnets: cranes, relays, motors, generators, loudspeaker coils.
   - 电磁铁：起重机、继电器、电动机、发电机、扬声器线圈。
-
-**Supplement**
 - Magnetic forces are due to **interactions between magnetic fields**.
 - 磁力来源于**磁场之间的相互作用**。
 - The **spacing** of field lines represents the relative strength of the field: closer lines = stronger field.
@@ -268,7 +264,7 @@ Sources:
 - ⚠️ The **底层原理（Underlying principles）** blocks go beyond the syllabus and are for understanding only; in the exam, write the syllabus statements. Numbers marked "不要求记忆 / not required" will not be examined.
 - ⚠️ 标有**底层原理（Underlying principles）**的段落超出考纲，仅供理解；考试写考纲表述即可。标注"不要求记忆"的数值不会考。
 
-#### 4.2.1 电荷与电场（Core + Supplement）（Electric Charge and Electric Fields）
+#### 4.2.1 电荷与电场（Electric Charge and Electric Fields）
 
 > 🧠 **一句话理解：** 摩擦起电只转移**电子**；同种电荷相斥、异种相吸；电场方向 = **正电荷**受力方向。
 > 🏠 **生活例子：** 冬天脱毛衣有火花、气球摩擦后贴墙、验电器检测电荷。
@@ -278,8 +274,6 @@ Sources:
 > 🏠 **Everyday examples:** a spark when taking off a jumper, a rubbed balloon sticking to a wall, an electroscope.
 > 🔗 **Knowledge links:** moving charge is the 4.2.2 current; current creates a magnetic field (4.5.3); a changing magnetic field induces an electric field (4.5.1).
 
-
-**Core**
 - Two types of charge: **positive** and **negative**.
 - 两种电荷：**正电荷（positive）** 与 **负电荷（negative）**。
 - **Like charges repel, unlike charges attract**.
@@ -302,8 +296,6 @@ Sources:
   - 导体（铜、铝、石墨）：有**自由电子**，电荷容易移动；
   - Insulators (plastic, glass, dry wood) have electrons that are not free to move.
   - 绝缘体（塑料、玻璃、干木头）：电子被束缚，电荷不易移动。
-
-**Supplement**
 - Charge is measured in **coulombs (C)**.
 - 电荷单位：**库仑（coulomb, C）**。
 - **Electric field**: a region in which an electric charge experiences a force.
@@ -333,7 +325,7 @@ Sources:
 - An uncharged light object is attracted by a charged object because of **polarisation**; attraction alone does not prove it has the opposite charge.
 - 不带电轻小物体因**极化**被吸引；仅凭吸引不能判断它带异种电荷。
 
-#### 4.2.2 电流（Core + Supplement）（Electric Current）
+#### 4.2.2 电流（Electric Current）
 
 > 🧠 **一句话理解：** 电流 = **每秒通过多少电荷**（`I = Q/t`）；规定电流方向从 + 到 −，金属中电子实际从 − 到 +；电流表必须**串联**。
 > 🏠 **生活例子：** 水管里的水流；1 A 就是每秒有 1 C 电荷通过。
@@ -343,8 +335,6 @@ Sources:
 > 🏠 **Everyday example:** water flowing through a pipe; 1 A means 1 C of charge passes each second.
 > 🔗 **Knowledge links:** current comes from moving charge (4.2.1); a larger current gives a stronger magnetic field (4.5.3); fuses are chosen from the current (4.4).
 
-
-**Core**
 - Electric current is the **rate of flow of charge**.
 - 电流是**电荷的流动率**。
 - **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges.
@@ -358,8 +348,6 @@ Sources:
 
 > Figure: the current reverses direction every half cycle; red and blue show the two opposite directions.
 > 图：a.c. 的电流方向每半个周期反转一次；红色/蓝色分别表示两个相反的电流方向。
-
-**Supplement**
 - `I = Q / t`, unit ampere (A), 1 A = 1 C/s.
 - `I = Q / t`，单位安培（A），1 A = 1 C/s。
 - **Conventional current**: from the **positive** terminal of the supply, through the external circuit, to the **negative** terminal.
@@ -383,7 +371,7 @@ Sources:
 - Current is a scalar, not a vector.
 - 电流是标量，不是矢量。
 
-#### 4.2.3 电动势与电势差（Core + Supplement）（Electromotive Force and Potential Difference）
+#### 4.2.3 电动势与电势差（Electromotive Force and Potential Difference）
 
 > 🧠 **一句话理解：** 电压 = **每库仑电荷转移多少能量**；电源“给”的叫 **e.m.f.**，元件“用掉”的叫 **p.d.**；电压表必须**并联**。
 > 🏠 **生活例子：** 电池像水泵，给电荷能量；灯泡像水轮机，把能量转成光和热。
@@ -393,16 +381,12 @@ Sources:
 > 🏠 **Everyday analogy:** a battery is a pump; a lamp is a turbine that takes energy from the flow.
 > 🔗 **Knowledge links:** `V = IR` (4.2.4), `P = IV` (4.2.5), p.d. sharing in series (4.3.2) and the transformer voltage ratio (4.5.6) all use voltage.
 
-
-**Core**
 - **e.m.f.**: the electrical work done by a source in moving **unit charge** around a **complete circuit**; measured in **volts (V)**.
 - **电动势（e.m.f.）**：电源把**单位电荷**沿**完整回路**移动所做的电功；单位**伏特（V）**。
 - **p.d.**: the work done by **unit charge** as it passes through a **component**; measured in **volts (V)**.
 - **电势差（p.d.）**：**单位电荷通过某个元件**时所做的功；单位**伏特（V）**。
 - **Voltmeter**: connected **in parallel** across the component or supply; analogue and digital voltmeters have different ranges.
 - **电压表（voltmeter）**：**并联**接在被测元件/电源两端；模拟/数字电压表有不同量程。
-
-**Supplement**
 - `E = W / Q` (e.m.f.)
 - `E = W / Q`（e.m.f.）
 - `V = W / Q` (p.d.)
@@ -426,7 +410,7 @@ Sources:
 - e.m.f. is measured when **no current** flows (open circuit, high-resistance voltmeter).
 - 测 e.m.f. 时**没有电流**（开路、高阻电压表）。
 
-#### 4.2.4 电阻（Core + Supplement）（Resistance）
+#### 4.2.4 电阻（Resistance）
 
 > 🧠 **一句话理解：** 电阻 = **电流通过的困难程度**（`R = V/I`）；导线越长越难、越粗越易；灯丝越热电阻越大。
 > 🏠 **生活例子：** 细水管比粗水管更难流水；电水壶的加热丝有较大电阻，所以发热。
@@ -436,8 +420,6 @@ Sources:
 > 🏠 **Everyday examples:** a narrow pipe is harder to push water through; the heating element of a kettle has significant resistance and gets hot.
 > 🔗 **Knowledge links:** series/parallel resistance (4.3.2); thermistors, LDRs and potential dividers (4.3.3); `P = I²R` (4.2.5); cable losses (4.5.6).
 
-
-**Core**
 - `R = V / I`, unit **ohm (Ω)**.
 - 电阻定义式：`R = V / I`，单位**欧姆（Ω）**。
 - **Experiment to determine resistance**:
@@ -454,8 +436,6 @@ Sources:
   - 导线**越长**，电阻越大；
   - the greater the cross-sectional area, the smaller the resistance.
   - **横截面积越大**，电阻越小。
-
-**Supplement**
 - **Ohm's law**: for a metallic conductor at **constant temperature**, the current is **proportional** to the p.d.; `V = I R`.
 - **欧姆定律**：**温度不变**时，金属导体中的电流与电压**成正比**；`V = I R`。
 - **I–V graphs**:
@@ -487,7 +467,7 @@ Sources:
 - A diode is **not** an insulator in reverse: a very small current still flows.
 - 二极管反向**不是**完全绝缘：仍有极小电流。
 
-#### 4.2.5 电能与电功率（Core）（Electrical Energy and Electrical Power）
+#### 4.2.5 电能与电功率（Electrical Energy and Electrical Power）
 
 > 🧠 **一句话理解：** 功率 = **每秒用多少能量**（`P = IV`）；电能 = **功率 × 时间**（`E = IVt`）；电费按 **kWh** 算。
 > 🏠 **生活例子：** 2 kW 电水壶工作 1 小时用 2 kWh 电；电费单上的“度”就是 kWh。
@@ -527,7 +507,7 @@ Sources:
 
 ### 4.3 电路（Electric Circuits）
 
-#### 4.3.1 电路图与元件（Core + Supplement）（Circuit Diagrams and Circuit Components）
+#### 4.3.1 电路图与元件（Circuit Diagrams and Circuit Components）
 
 > 🧠 **一句话理解：** 先认符号，再记每个元件“干什么”：电流表串联、电压表并联；热敏电阻和 LDR 都是**温度/光强升高 → 电阻减小**。
 > 🏠 **生活例子：** 台灯调光、路灯天黑自动亮、电饭煲温控。
@@ -578,8 +558,6 @@ Sources:
 | transformer | 改变交流电压 |
 | fuse | 电流过大时熔断 |
 | relay | 电磁开关 |
-
-**Supplement**
 - **Diode**: allows current in one direction only.
 - **二极管（diode）**：只允许电流单向通过；
 - **LED**: a diode that emits light when conducting.
@@ -603,7 +581,7 @@ Sources:
 - A relay is an **electromagnetic switch**, not an ordinary switch.
 - 继电器是**电磁开关**，不是普通开关。
 
-#### 4.3.2 串联与并联（Core + Supplement）（Series and Parallel Circuits）
+#### 4.3.2 串联与并联（Series and Parallel Circuits）
 
 > 🧠 **一句话理解：** **串联一条路**：电流处处相同，电压分配，电阻相加；**并联多条路**：电压相同，电流分配，总电阻比任一支路都小。
 > 🏠 **生活例子：** 家里的灯是并联（坏一个不影响其他）；一串小彩灯常是串联（坏一个全灭）。
@@ -613,8 +591,6 @@ Sources:
 > 🏠 **Everyday examples:** household lamps are in parallel; a string of series fairy lights goes out if one lamp fails.
 > 🔗 **Knowledge links:** the rules follow from `R = V/I` (4.2.4) and conservation of charge/energy; a potential divider is an application of series p.d. sharing (4.3.3).
 
-
-**Core**
 - In a series circuit the **current is the same at every point**.
 - 串联电路：**电流处处相同**。
 - Construct and use series and parallel circuits.
@@ -629,8 +605,6 @@ Sources:
 - 两个电阻并联：**总电阻小于任一支路电阻**。
 - **Advantages of connecting lamps in parallel**: each lamp receives the full supply p.d.; if one lamp fails, the others continue to work; lamps can be switched independently.
 - **灯泡并联的优点**：每个灯泡都有完整电压；一个坏了其他仍工作；可独立开关。
-
-**Supplement**
 - At a junction, the **sum of currents entering = sum of currents leaving**.
 - 节点电流：**流入节点的电流之和 = 流出节点的电流之和**。
 - In series, the **total p.d. = sum of the individual p.d.s**.
@@ -648,7 +622,7 @@ Sources:
 - The source current in a parallel circuit is larger than any single branch current, while the branch p.d.s are equal.
 - 并联的电源电流大于任一支路，但各支路电压相同。
 
-#### 4.3.3 元件的作用与分压器（Core + Supplement）（Action and Use of Circuit Components）
+#### 4.3.3 元件的作用与分压器（Action and Use of Circuit Components）
 
 > 🧠 **一句话理解：** 分压器把电源电压按电阻比分出一部分：`V₁/V₂ = R₁/R₂`；把热敏电阻/LDR 放进分压器，就能把“温度/光强变化”变成“电压变化”。
 > 🏠 **生活例子：** 音量旋钮、路灯自动开关、温控报警器。
@@ -658,12 +632,8 @@ Sources:
 > 🏠 **Everyday examples:** volume controls, automatic street lights, temperature alarms.
 > 🔗 **Knowledge links:** potential divider = series p.d. sharing (4.3.2) + sensors (4.3.1); safety circuits also use current limiting and voltage division.
 
-
-**Core**
 - For a constant current, the p.d. across a conductor increases as its resistance increases (`V = IR`).
 - 对**恒定电流**，导体两端 p.d. 随电阻增大而增大（`V = IR`）。
-
-**Supplement**
 - **Variable potential divider**: a variable resistor connected as a three-terminal device. The **sliding contact** divides the resistance track into two parts, R₁ (input end to slider) and R₂ (slider to the other end); the output is taken across one part. Moving the slider changes the ratio `R₁/R₂`, so `V_out = V_supply × R₂/(R₁ + R₂)` changes **continuously**.
 - **可变分压器**：滑动变阻器接成三端。**滑动触点**把电阻轨道分成两段：R₁（输入端到触点）和 R₂（触点到另一端），输出取自其中一段。移动触点就改变 `R₁/R₂` 的比值，所以 `V_out = V_supply × R₂/(R₁ + R₂)` **连续变化**。
 - **Potential divider equation**: `R₁ / R₂ = V₁ / V₂`.
@@ -677,7 +647,7 @@ Sources:
 
 ---
 
-### 4.4 用电安全（Core）（Electrical Safety）
+### 4.4 用电安全（Electrical Safety）
 
 > 🧠 **一句话理解：** 用电安全抓三件事：**防过流（fuse）**、**防漏电（earth / double insulation）**、**断电后不带电（switch 接在 live wire）**。
 > 🏠 **生活例子：** 三脚插头、保险丝、漏电保护器、金属外壳接地。
@@ -735,7 +705,7 @@ Sources:
 
 ### 4.5 电磁效应（Electromagnetic Effects）
 
-#### 4.5.1 电磁感应（Core + Supplement）（Electromagnetic Induction）
+#### 4.5.1 电磁感应（Electromagnetic Induction）
 
 > 🧠 **一句话理解：** **导体切割磁感线**或**穿过线圈的磁场发生变化**时，才会产生感应 e.m.f.；感应电流的方向总是**阻碍**这个变化（Lenz’s law）。
 > 🏠 **生活例子：** 手摇发电机、自行车发电机、无线充电（拓展）。
@@ -745,16 +715,12 @@ Sources:
 > 🏠 **Everyday examples:** hand generators, bicycle dynamos, wireless charging (extension).
 > 🔗 **Knowledge links:** 4.1 magnetic fields + 4.5.3 current creates a field; induction is the basis of the 4.5.2 generator and the 4.5.6 transformer.
 
-
-**Core**
 - An e.m.f. is induced in a conductor when it **moves across a magnetic field** (cuts field lines) or when the **magnetic field linking it changes**.
 - **导体切割磁感线**，或**穿过导体的磁场发生变化**时，导体中会产生**感应 e.m.f.**。
 - Experiment: moving a magnet into or out of a coil causes a galvanometer to deflect.
 - 实验：磁铁插入/拔出线圈，电流计偏转；导体在磁场中运动。
 - **Factors affecting the magnitude of the induced e.m.f.**: speed of movement, strength of the magnetic field, number of turns on the coil.
 - **影响感应 e.m.f. 大小的因素**：运动速度、磁场强弱、线圈匝数（切割方式/角度也有影响）。
-
-**Supplement**
 - **Lenz's law**: the direction of the induced e.m.f./current **opposes the change** that causes it.
 - **楞次定律（Lenz's law）**：感应 e.m.f./电流的方向**阻碍**引起它的变化。
 - **Fleming's right-hand rule** (generator): thumb = motion/force, first finger = field, second finger = induced current.
@@ -768,7 +734,7 @@ Sources:
 - Right-hand rule is for **generators/induced current**; do not confuse it with the left-hand rule for motors.
 - 右手定则用于**发电机/感应电流**；不要与电动机的左手定则混。
 
-#### 4.5.2 交流发电机（Supplement）（The a.c. Generator）
+#### 4.5.2 交流发电机（The a.c. Generator）
 
 > 🧠 **一句话理解：** 线圈在磁场中转动 → 感应 e.m.f. 的大小和方向周期性变化 → 用**滑环**输出交流电。
 > 🏠 **生活例子：** 自行车发电机、手摇发电机、发电厂交流发电机。
@@ -796,7 +762,7 @@ Sources:
 - When the e.m.f. is zero, the flux is maximum, not zero.
 - e.m.f. 为零时磁通量最大，不是“没有磁场”。
 
-#### 4.5.3 电流的磁效应（Core + Supplement）（Magnetic Effect of a Current）
+#### 4.5.3 电流的磁效应（Magnetic Effect of a Current）
 
 > 🧠 **一句话理解：** 电流周围一定有磁场；直导线磁场是同心圆，螺线管像条形磁铁；方向用**右手螺旋定则**判断。
 > 🏠 **生活例子：** 电磁起重机、继电器、扬声器、电磁门锁。
@@ -806,8 +772,6 @@ Sources:
 > 🏠 **Everyday examples:** electromagnetic cranes, relays, loudspeakers, electromagnetic door locks.
 > 🔗 **Knowledge links:** 4.1 magnetism → 4.5.3 current creates magnetism → 4.5.4 force on a current → 4.5.5 motor.
 
-
-**Core**
 - **Straight wire**: the field lines are **concentric circles**; direction given by the **right-hand grip rule** (thumb = current, fingers = field).
 - **直导线**：周围磁感线是**同心圆**；方向用**右手螺旋定则**（拇指指电流，四指指磁场）。
 - **Solenoid**: the field outside is like that of a bar magnet; inside it is strong and fairly uniform; polarity found with the right-hand grip rule (fingers = current, thumb = N pole).
@@ -820,8 +784,6 @@ Sources:
   - 继电器：电磁铁吸引衔铁，接通/断开另一电路；
   - Loudspeaker: the current-carrying coil experiences a force in the permanent magnet's field, making the cone vibrate.
   - 扬声器：通电线圈在永磁体磁场中受力，带动纸盆振动发声。
-
-**Supplement**
 - The field is stronger closer to the wire; it is increased by a larger current, more turns and a soft-iron core.
 - 磁场强弱：离导线越近越强；增大电流、增加匝数、插入软铁芯会增强磁场。
 - Reversing the current reverses the field direction.
@@ -835,7 +797,7 @@ Sources:
 - A loudspeaker uses the **force on a current-carrying conductor** (motor effect).
 - 扬声器利用的是**磁场对电流的力**（电动机效应），本质与电流磁效应相关。
 
-#### 4.5.4 磁场对通电导体的力（Core + Supplement）（Force on a Current-Carrying Conductor）
+#### 4.5.4 磁场对通电导体的力（Force on a Current-Carrying Conductor）
 
 > 🧠 **一句话理解：** 通电导体放在磁场中会受力（motor effect）；方向用**左手定则**；改变电流或磁场方向，受力反向。
 > 🏠 **生活例子：** 电动机转动、扬声器纸盆振动。
@@ -845,14 +807,10 @@ Sources:
 > 🏠 **Everyday examples:** electric motors, the cone of a loudspeaker.
 > 🔗 **Knowledge links:** 4.5.3 creates the field → 4.5.4 gives the force → 4.5.5 uses it in a motor; a loudspeaker uses both steps.
 
-
-**Core**
 - A current-carrying conductor in a magnetic field experiences a **force** (motor effect).
 - 通电导体在磁场中会受到**力**（motor effect）。
 - Experiment: a wire between magnet poles moves when current flows; reversing either the current or the field reverses the force.
 - 实验：导体夹在两磁极之间，通电后运动；**改变电流方向**或**改变磁场方向**，受力方向反向。
-
-**Supplement**
 - **Fleming's left-hand rule**: first finger = field, second finger = current, thumb = force.
 - **电动机左手定则**：食指 = 磁场，中指 = 电流，拇指 = 力。
 - For a beam of **charged particles** in a magnetic field, use the left-hand rule with the conventional current direction; a negative charge experiences a force in the opposite direction.
@@ -864,7 +822,7 @@ Sources:
 - Reversing one of current/field reverses the force; reversing both leaves the force direction unchanged.
 - 电流方向、磁场方向只改变一个，力反向；两个都改变，力方向不变。
 
-#### 4.5.5 直流电动机（Core + Supplement）（The d.c. Motor）
+#### 4.5.5 直流电动机（The d.c. Motor）
 
 > 🧠 **一句话理解：** 通电线圈在磁场中受力而转动；**换向器**每半圈改变线圈中的电流方向，使线圈持续同向转。
 > 🏠 **生活例子：** 玩具电机、电风扇、电动车窗。
@@ -874,14 +832,10 @@ Sources:
 > 🏠 **Everyday examples:** toy motors, electric fans, electric car windows.
 > 🔗 **Knowledge links:** 4.5.3 current creates a field + 4.5.4 force on a current; the three ways to increase the turning effect match the ways to strengthen an electromagnet.
 
-
-**Core**
 - A current-carrying coil in a magnetic field may experience a **turning effect**.
 - 通电线圈在磁场中可能受到**转动力矩**。
 - The turning effect is increased by: **more turns on the coil, a larger current, a stronger magnetic field**.
 - 增强转动效果：**增加线圈匝数、增大电流、增强磁场**。
-
-**Supplement**
 - Construction: coil + magnets + **split-ring commutator** + brushes.
 - 构造：线圈 + 磁铁 + **换向器（split-ring commutator）** + 电刷。
 - The commutator reverses the current in the coil every half-turn, so the coil continues to rotate in the same direction.
@@ -893,7 +847,7 @@ Sources:
 - Without a commutator, the coil would oscillate about its equilibrium position.
 - 没有换向器，线圈会在平衡位置附近来回摆动。
 
-#### 4.5.6 变压器（Core + Supplement）（The Transformer）
+#### 4.5.6 变压器（The Transformer）
 
 > 🧠 **一句话理解：** 变压器只对**交流电**工作；`Vp/Vs = Np/Ns`；升压会降流，所以高压输电能用更小电流减少 `I²R` 电缆损耗。
 > 🏠 **生活例子：** 手机充电器、电网的升压/降压变压器、变电站。
@@ -903,8 +857,6 @@ Sources:
 > 🏠 **Everyday examples:** phone chargers, grid step-up/step-down transformers, substations.
 > 🔗 **Knowledge links:** 4.5.1 induction + 4.2.4 resistance heating + 4.2.5 power; the core is soft iron, linking back to 4.1 magnetic materials.
 
-
-**Core**
 - Construction: **soft-iron core** + primary coil + secondary coil.
 - 构造：**软铁芯（soft-iron core）** + 原线圈（primary）+ 副线圈（secondary）。
 - Terms: **step-up** (`N_s > N_p`) and **step-down** (`N_s < N_p`).
@@ -915,8 +867,6 @@ Sources:
 - 用途：**高压输电**。
 - **Advantage of high-voltage transmission**: for the same power, a higher voltage means a smaller current, so less energy is wasted as heat in the cables.
 - **高压输电的优点**：在输送功率一定时，电压越高电流越小，电缆发热损耗越小。
-
-**Supplement**
 - Principle: an alternating current in the primary produces a changing magnetic flux in the core, which induces an e.m.f. in the secondary.
 - 原理：原线圈通**交流** → 铁芯中产生交变磁通 → 副线圈感应 e.m.f.。
 - Ideal transformer (100% efficiency): `I_p V_p = I_s V_s`.
@@ -1000,7 +950,7 @@ Sources:
 | 4.5.4 + 4.5.5 电动机 | 例题 14 |
 | 4.5.6 变压器与高压输电 | 例题 15 |
 
-### 例题 1｜4.1 磁性材料（Core）[3 marks]
+### 例题 1｜4.1 磁性材料 [3 marks]
 
 **题目 / Question：** A student has soft iron and steel. Explain why soft iron is used for the core of an electromagnet, but steel is used to make a permanent magnet.
 
@@ -1026,7 +976,7 @@ Soft iron is **easily magnetised**, so it becomes a strong electromagnet when cu
 
 ---
 
-### 例题 2｜4.2.1 摩擦起电（Core）[4 marks]
+### 例题 2｜4.2.1 摩擦起电 [4 marks]
 
 **题目 / Question：** A plastic rod is rubbed with a dry cloth. The rod becomes negatively charged. Explain what happens, using the idea of electrons.
 
@@ -1053,7 +1003,7 @@ When the rod and cloth are rubbed, **electrons are transferred** from the cloth 
 
 ---
 
-### 例题 3｜4.2.1 电场线（Supplement）[2 marks]
+### 例题 3｜4.2.1 电场线 [2 marks]
 
 **题目 / Question：** Two parallel metal plates are connected to a d.c. supply. Describe the electric field between the plates, including its direction.
 
@@ -1078,7 +1028,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 ---
 
-### 例题 4｜4.2.2 电流与电荷（Supplement）[4 marks]
+### 例题 4｜4.2.2 电流与电荷 [4 marks]
 
 **题目 / Question：** A current of 0.50 A flows through a wire for 2.0 minutes.
 (a) Calculate the charge that passes a point in the wire.
@@ -1108,7 +1058,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 ---
 
-### 例题 5｜4.2.3 e.m.f. 与 p.d.（Core + Supplement）[4 marks]
+### 例题 5｜4.2.3 e.m.f. 与 p.d.[4 marks]
 
 **题目 / Question：**
 (a) Define electromotive force (e.m.f.).
@@ -1140,7 +1090,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 ---
 
-### 例题 6｜4.2.4 电阻与 I–V 图像（Core + Supplement）[9 marks]
+### 例题 6｜4.2.4 电阻与 I–V 图像 [9 marks]
 
 **题目 / Question：** A student obtains these readings for a fixed resistor.
 
@@ -1184,7 +1134,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 ---
 
-### 例题 7｜4.2.5 电功率、电能与电费（Core）[7 marks]
+### 例题 7｜4.2.5 电功率、电能与电费 [7 marks]
 
 **题目 / Question：** An electric kettle has a power rating of 2.0 kW at 230 V. It is used for 3.0 minutes.
 (a) Calculate the current in the kettle. [2]
@@ -1221,7 +1171,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 ---
 
-### 例题 8｜4.3.2 串联与并联（Core + Supplement）[9 marks]
+### 例题 8｜4.3.2 串联与并联 [9 marks]
 
 **题目 / Question：** A 6.0 V battery is connected to a 4.0 Ω resistor `R₁` and a 6.0 Ω resistor `R₂`.
 (a) The resistors are connected in series. Calculate the total resistance, the current, and the p.d. across each resistor.
@@ -1261,7 +1211,7 @@ branch currents: `I₁ = 6.0/4.0 = 1.5 A`, `I₂ = 6.0/6.0 = 1.0 A`.
 
 ---
 
-### 例题 9｜4.3.3 分压器与传感器（Supplement）[5 marks]
+### 例题 9｜4.3.3 分压器与传感器 [5 marks]
 
 **题目 / Question：** A 12 V supply is connected across a fixed 200 Ω resistor `R₁` in series with a 100 Ω resistor `R₂`. The output voltage `V_out` is taken across `R₂`.
 (a) Calculate `V_out`. [3]
@@ -1292,7 +1242,7 @@ branch currents: `I₁ = 6.0/4.0 = 1.5 A`, `I₂ = 6.0/6.0 = 1.0 A`.
 
 ---
 
-### 例题 10｜4.4 用电安全（Core）[5 marks]
+### 例题 10｜4.4 用电安全 [5 marks]
 
 **题目 / Question：** A metal-cased electric kettle is connected to the mains. Explain how the fuse and the earth wire protect the user if the live wire touches the metal case.
 
@@ -1320,7 +1270,7 @@ The **fuse is in the live wire**. A fault causes a **large current**, so the fus
 
 ---
 
-### 例题 11｜4.5.1 电磁感应（Core + Supplement）[5 marks]
+### 例题 11｜4.5.1 电磁感应 [5 marks]
 
 **题目 / Question：** A magnet is pushed into a coil connected to a galvanometer. The galvanometer deflects. Explain why a current is induced, and state two ways to increase the deflection.
 
@@ -1348,7 +1298,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 ---
 
-### 例题 12｜4.5.2 交流发电机（Supplement）[4 marks]
+### 例题 12｜4.5.2 交流发电机 [4 marks]
 
 **题目 / Question：** A coil rotates between the poles of a magnet.
 (a) State the position of the coil when the induced e.m.f. is maximum, and explain why. [2]
@@ -1378,7 +1328,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 ---
 
-### 例题 13｜4.5.3 电流的磁场（Core）[4 marks]
+### 例题 13｜4.5.3 电流的磁场 [4 marks]
 
 **题目 / Question：** Describe the magnetic field produced by (a) a long straight current-carrying wire and (b) a solenoid. State the rule used to find the direction.
 
@@ -1406,7 +1356,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 ---
 
-### 例题 14｜4.5.4 + 4.5.5 电动机（Core + Supplement）[4 marks]
+### 例题 14｜4.5.4 + 4.5.5 电动机 [4 marks]
 
 **题目 / Question：** A simple d.c. motor has a coil in a magnetic field.
 (a) State two ways to increase the turning effect on the coil. [2]
@@ -1436,7 +1386,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 ---
 
-### 例题 15｜4.5.6 变压器与高压输电（Core + Supplement）[8 marks]
+### 例题 15｜4.5.6 变压器与高压输电 [8 marks]
 
 **题目 / Question：** A transformer has 1000 turns on the primary coil and 50 turns on the secondary coil. The primary is connected to a 240 V a.c. supply.
 (a) Calculate the secondary voltage. [2]

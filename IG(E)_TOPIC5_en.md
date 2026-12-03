@@ -46,9 +46,8 @@ Sources:
 
 ### 5.1 The Nuclear Model of the Atom
 
-#### 5.1.1 The Atom (Core + Supplement)
+#### 5.1.1 The Atom
 
-**Core**
 - An atom consists of a **positively charged nucleus** surrounded by **negatively charged electrons** in orbit.
 - **Ion formation**:
   - an atom that **loses electrons** becomes a **positive ion**;
@@ -70,9 +69,8 @@ Sources:
 - "Very few bounce back" shows the nucleus is small, massive and positive – do not just say "a nucleus exists".
 - Alpha scattering is **Supplement**; Core only requires the structure of the atom.
 
-#### 5.1.2 The Nucleus (Core + Supplement)
+#### 5.1.2 The Nucleus
 
-**Core**
 - The nucleus contains **protons** and **neutrons**.
 - Relative charges: proton **+1**, neutron **0**, electron **−1**.
 - **Proton number Z (atomic number)**: number of protons; determines the element.
@@ -81,8 +79,6 @@ Sources:
 - **Nuclide notation**: `^A_Z X`.
   - Examples: `^12_6 C` (carbon-12), `^235_92 U` (uranium-235).
 - **Isotopes**: atoms of the same element with the **same number of protons but different numbers of neutrons**; an element may have more than one isotope.
-
-**Supplement**
 - **Nuclear fission**: a heavy nucleus **splits** into two smaller nuclei, releasing energy (and neutrons).
 - **Nuclear fusion**: light nuclei **join** to form a heavier nucleus, releasing energy.
 - Both can be represented by **nuclide equations**, which must conserve **A** and **Z**.
@@ -101,9 +97,8 @@ Sources:
 
 ### 5.2 Radioactivity
 
-#### 5.2.1 Detection of Radioactivity (Core + Supplement)
+#### 5.2.1 Detection of Radioactivity
 
-**Core**
 - **Background radiation**: ionising radiation that is always present in the environment.
 - Main sources:
   1. **radon gas** (from rocks and soil);
@@ -112,8 +107,6 @@ Sources:
   4. **cosmic rays**.
 - Ionising radiation can be measured using a **detector (e.g. GM tube) connected to a counter**.
 - **Count rate**: counts per unit time, in **counts/s** or **counts/min**.
-
-**Supplement**
 - **Corrected count rate = measured count rate − background count rate**.
 
 **Common traps**
@@ -121,9 +114,8 @@ Sources:
 - Count rate fluctuates randomly; a single reading is not enough.
 - Background radiation is natural, not an instrument fault.
 
-#### 5.2.2 The Three Types of Nuclear Emission (Core + Supplement)
+#### 5.2.2 The Three Types of Nuclear Emission
 
-**Core**
 - Nuclear emission is **spontaneous** and **random** in direction.
 - The three emissions:
 
@@ -134,8 +126,6 @@ Sources:
 | **γ** | high-frequency electromagnetic radiation / photon | 0 | **weakest** | **strongest** (thick lead/concrete) |
 
 > Syllabus note: **β⁺ is not included**; "β" refers to the β⁻ particle.
-
-**Supplement**
 - **Deflection in an electric field**:
   - α (positive) → towards the **negative plate**;
   - β (negative) → towards the **positive plate**;
@@ -154,13 +144,10 @@ Sources:
 - α is easily stopped by paper externally, but is dangerous if **inhaled or swallowed**.
 - β particles are electrons, but they come from the **nucleus**, not from the electron shells.
 
-#### 5.2.3 Radioactive Decay (Core + Supplement)
+#### 5.2.3 Radioactive Decay
 
-**Core**
 - **Radioactive decay**: an unstable nucleus spontaneously emits α particles, β particles and/or γ radiation, becoming more stable; the process is **spontaneous** and **random**.
 - After **α or β decay**, the nucleus changes into that of a **different element**.
-
-**Supplement**
 - An isotope may be radioactive because it has **too many neutrons** and/or a **nucleus that is too heavy**.
 - **Alpha decay**: emits `^4_2 He`.
   - `^A_Z X → ^(A−4)_(Z−2) Y + ^4_2 He`
@@ -180,16 +167,13 @@ Sources:
 - In alpha decay, Z decreases by 2, not 4 (A decreases by 4).
 - Balance A first, then Z, when writing equations.
 
-#### 5.2.4 Half-life (Core + Supplement)
+#### 5.2.4 Half-life
 
-**Core**
 - **Half-life**: the time taken for **half the nuclei** of a particular isotope in any sample to decay.
 - After n half-lives:
   - fraction remaining = **(1/2)^n**;
   - the count rate falls by the same factor (after subtracting background).
 - Half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
-
-**Supplement**
 - Calculate half-life from data or decay curves **from which background radiation has not been subtracted** (deal with the background first).
 - The **type of radiation** and the **half-life** determine which isotope is used:
   - **household smoke alarms**: α source with a long half-life (e.g. americium-241);
@@ -204,9 +188,8 @@ Sources:
 - Subtract the background **before** calculating with count rates.
 - Half-life is a property of the nucleus and is **not affected** by temperature, pressure or chemical state.
 
-#### 5.2.5 Safety Precautions (Core + Supplement)
+#### 5.2.5 Safety Precautions
 
-**Core**
 - Effects of ionising radiation on living things:
   - **cell death**;
   - **mutations**;
@@ -217,8 +200,6 @@ Sources:
   - use **remote handling tools** (long tongs, manipulators);
   - store and dispose of radioactive waste safely;
   - wear a **dosimeter** to monitor the accumulated dose.
-
-**Supplement**
 - Three principles of radiation protection:
   1. **reduce exposure time**;
   2. **increase distance** from the source;

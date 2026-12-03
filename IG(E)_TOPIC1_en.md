@@ -52,16 +52,13 @@ Sources:
 
 ## Part 2: Knowledge Points
 
-### 1.1 Physical Quantities and Measurement Techniques (Core + Supplement)
+### 1.1 Physical Quantities and Measurement Techniques
 
-**Core**
 - Use **rulers** and **measuring cylinders** to find a length or volume.
   - Read a measuring cylinder with the eye level with the **bottom of the meniscus**.
 - Use **clocks and digital timers** to measure a variety of time intervals.
 - Determine an average value for a small distance or short interval by **measuring multiples**, including the **period of a pendulum**:
   - measure the total time t for n complete oscillations; `T = t/n`.
-
-**Supplement**
 - **Scalars** have magnitude only; **vectors** have magnitude and direction.
 - Scalars: **distance, speed, time, mass, energy, temperature**.
 - Vectors: **force, weight, velocity, acceleration, momentum, electric field strength, gravitational field strength**.
@@ -78,24 +75,21 @@ Sources:
 
 ---
 
-### 1.2 Motion (Core + Supplement)
+### 1.2 Motion
 
-**Core**
 - **Speed**: distance travelled per unit time, `v = s / t`.
 - **Velocity**: speed in a given direction.
+- **Acceleration**: rate of change of velocity, `a = Δv / Δt`.
 - **Average speed**: `average speed = total distance travelled / total time taken`.
 - Sketch, plot and interpret **distance–time** and **speed–time** graphs:
   - distance–time: horizontal line → at rest; straight line → constant speed; curve → accelerating/decelerating;
   - speed–time: horizontal line → constant speed; straight line → constant acceleration/deceleration; curve → changing acceleration.
 - Calculate speed from the **gradient** of a straight section of a distance–time graph.
-- Calculate distance from the **area under** a speed–time graph (for constant speed or constant acceleration).
-- The acceleration of free fall `g` near the Earth's surface is approximately constant, about **9.8 m/s²**.
-
-**Supplement**
-- **Acceleration**: rate of change of velocity, `a = Δv / Δt`.
-- Determine from data or the shape of a speed–time graph whether acceleration is **constant** or **changing**.
 - Calculate acceleration from the **gradient** of a speed–time graph.
+- Calculate distance from the **area under** a speed–time graph (for constant speed or constant acceleration).
+- Determine from data or the shape of a speed–time graph whether acceleration is **constant** or **changing**.
 - **Deceleration** is negative acceleration; use it in calculations.
+- The acceleration of free fall `g` near the Earth's surface is approximately constant, about **9.8 m/s²**.
 - Describe motion in a gravitational field **with and without air/liquid resistance**, including **terminal velocity**:
   - weight > drag → acceleration; drag increases with speed;
   - weight = drag → resultant force zero → constant velocity (terminal velocity).
@@ -110,16 +104,13 @@ Sources:
 
 ---
 
-### 1.3 Mass and Weight (Core + Supplement)
+### 1.3 Mass and Weight
 
-**Core**
 - **Mass**: the quantity of matter in an object at rest relative to the observer; unit kg.
 - **Weight**: the gravitational force acting on an object with mass; unit N, directed vertically downwards.
+- Understand weight as the **effect of a gravitational field on a mass**.
 - **Gravitational field strength**: `g = W / m`, unit **N/kg**; it is equivalent to the **acceleration of free fall** (m/s²).
 - Balances can be used to compare masses/weights.
-
-**Supplement**
-- Understand weight as the **effect of a gravitational field on a mass**.
 
 **Common traps**
 - Mass is a **scalar** and does not change with position; weight is a **vector** and changes with g.
@@ -128,9 +119,8 @@ Sources:
 
 ---
 
-### 1.4 Density (Core + Supplement)
+### 1.4 Density
 
-**Core**
 - **Density**: mass per unit volume, `ρ = m / V`; units kg/m³ or g/cm³.
 - Determine density:
   - **liquid**: mass with a balance, volume with a measuring cylinder;
@@ -140,8 +130,6 @@ Sources:
   - `ρ_object < ρ_fluid` → floats;
   - `ρ_object = ρ_fluid` → suspended;
   - `ρ_object > ρ_fluid` → sinks.
-
-**Supplement**
 - Use density data to determine whether **one liquid floats on another** (liquids that do not mix).
 
 **Common traps**
@@ -152,20 +140,17 @@ Sources:
 
 ---
 
-### 1.5 Forces (Core + Supplement)
+### 1.5 Forces
 
-#### 1.5.1 Effects of Forces (Core + Supplement)
+#### 1.5.1 Effects of Forces
 
-**Core**
 - Forces may produce changes in the **size and shape** of an object.
-- Sketch, plot and interpret **load–extension graphs** for an elastic solid; describe the experimental procedure.
 - Determine the **resultant** of two or more forces acting along the same straight line.
 - **Newton's first law**: an object remains at rest or continues at constant speed in a straight line unless acted on by a resultant force.
 - A resultant force may change an object's **speed** or **direction of motion**.
 - **Solid friction**: the force between surfaces that may impede motion and produce heating.
 - **Drag**: friction on an object moving through a liquid or a gas (e.g. air resistance).
-
-**Supplement**
+- Sketch, plot and interpret **load–extension graphs** for an elastic solid; describe the experimental procedure.
 - **Spring constant**: `k = F / x`, unit N/m.
 - **Limit of proportionality**: the point beyond which the load–extension graph is no longer a straight line; identify it on a graph.
   - The syllabus states that **elastic limit is not required**.
@@ -183,14 +168,11 @@ Sources:
 - Friction/drag acts opposite to the **relative motion**.
 - For circular motion the force is **towards the centre**, perpendicular to the motion.
 
-#### 1.5.2 Turning Effect of Forces (Core + Supplement)
+#### 1.5.2 Turning Effect of Forces
 
-**Core**
 - The **moment** of a force is a measure of its turning effect; `moment = force × perpendicular distance from the pivot`.
 - **Principle of moments**: with one force on each side of the pivot, the sum of clockwise moments equals the sum of anticlockwise moments (e.g. a balanced beam).
 - **Equilibrium**: no resultant force and no resultant moment.
-
-**Supplement**
 - Apply the principle of moments with **more than one force on each side** of the pivot.
 - Describe an experiment demonstrating that there is **no resultant moment** on an object in equilibrium.
 
@@ -199,7 +181,7 @@ Sources:
 - The unit of moment is N·m, not J.
 - Equilibrium requires **both** zero resultant force and zero resultant moment.
 
-#### 1.5.3 Centre of Gravity (Core)
+#### 1.5.3 Centre of Gravity
 
 - **Centre of gravity**: the point through which the weight of an object acts.
 - Experiment: use a **plumb line** to find the centre of gravity of an irregular plane lamina.
@@ -211,7 +193,7 @@ Sources:
 
 ---
 
-### 1.6 Momentum (Supplement only)
+### 1.6 Momentum
 
 > The whole of 1.6 is Supplement; Core candidates do not study it.
 
@@ -230,9 +212,8 @@ Sources:
 
 ### 1.7 Energy, Work and Power
 
-#### 1.7.1 Energy (Core + Supplement)
+#### 1.7.1 Energy
 
-**Core**
 - Energy may be stored as: **kinetic, gravitational potential, chemical, elastic strain, nuclear, electrostatic and internal (thermal)**.
 - Describe energy transfers between stores during events/processes, including transfer by:
   - **forces/mechanical work**;
@@ -240,8 +221,6 @@ Sources:
   - **heating**;
   - **electromagnetic, sound and other waves**.
 - **Conservation of energy**: energy cannot be created or destroyed, only transferred/converted; interpret simple flow diagrams.
-
-**Supplement**
 - `KE = ½ m v²`.
 - Change in gravitational potential energy: `ΔGPE = m g Δh`.
 - Apply conservation of energy to **complex multi-stage processes**, including **Sankey diagrams**.
@@ -252,7 +231,7 @@ Sources:
 - Doubling speed makes kinetic energy **four times** larger.
 - Use the **change in height Δh** for GPE.
 
-#### 1.7.2 Work (Core)
+#### 1.7.2 Work
 
 - Mechanical or electrical work done = energy transferred.
 - `W = F d = ΔE`, where d is the distance moved in the direction of the force.
@@ -262,9 +241,8 @@ Sources:
 - The unit of work is J, not N or W.
 - Work done against friction increases internal energy.
 
-#### 1.7.3 Energy Resources (Core + Supplement)
+#### 1.7.3 Energy Resources
 
-**Core**
 - Describe how useful energy or electrical power is obtained from:
   - **fossil fuels** (chemical energy);
   - **biofuels** (chemical energy);
@@ -276,16 +254,13 @@ Sources:
   - **wind** (ultimately driven by the Sun);
   - refer to the boiler, turbine and generator where used.
 - Compare advantages/disadvantages in terms of **renewability, availability, reliability, scale and environmental impact**.
-- Understand **efficiency** qualitatively.
-
-**Supplement**
+- Understand **efficiency** qualitatively and calculate it:
+  - `% efficiency = useful energy output / total energy input × 100%`;
+  - `% efficiency = useful power output / total power input × 100%`.
 - Radiation from the Sun is the main source of energy for all resources **except geothermal, nuclear and tidal**.
   - Note: **waves** are driven by wind (ultimately the Sun); **tides** are driven by the gravitational pull of the Moon/Sun and the Earth's rotation – they are not the same.
 - Energy is released by **nuclear fusion in the Sun**.
 - Research is being carried out into large-scale electricity generation from fusion.
-- **Efficiency**:
-  - `% efficiency = useful energy output / total energy input × 100%`;
-  - `% efficiency = useful power output / total power input × 100%`.
 
 **Common traps**
 - **Solar cells** generate electricity directly; **solar panels** heat water.
@@ -293,7 +268,7 @@ Sources:
 - Efficiency is always less than 100%; "wasted" energy usually becomes internal energy.
 - Nuclear, geothermal and tidal are **not** from the Sun (according to the syllabus).
 
-#### 1.7.4 Power (Core)
+#### 1.7.4 Power
 
 - **Power**: work done per unit time, or energy transferred per unit time.
 - `P = W / t = E / t`, unit W (J/s).
@@ -304,14 +279,11 @@ Sources:
 
 ---
 
-### 1.8 Pressure (Core + Supplement)
+### 1.8 Pressure
 
-**Core**
 - **Pressure**: force per unit area, `P = F / A`, unit Pa (N/m²).
 - Describe how pressure varies with force and area in everyday examples (e.g. knife edge, pin).
 - Describe qualitatively how pressure beneath the surface of a liquid changes with **depth** and **density**.
-
-**Supplement**
 - Change in pressure beneath a liquid surface: `Δp = ρ g Δh`.
 
 **Common traps**

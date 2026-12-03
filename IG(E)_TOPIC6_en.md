@@ -45,9 +45,8 @@ Sources:
 
 ### 6.1 The Earth and the Solar System
 
-#### 6.1.1 The Earth (Core + Supplement)
+#### 6.1.1 The Earth
 
-**Core**
 - The Earth is a planet that rotates on its **tilted axis** once every **approximately 24 hours**.
   - The Earth is opaque, so only the half facing the Sun is illuminated; rotation carries each place into and out of the illuminated half → **day and night**;
   - Rotation also causes the **apparent daily motion of the Sun** (rising in the east and setting in the west).
@@ -55,8 +54,6 @@ Sources:
   - The tilt of the axis changes the Sun's **altitude** and the **length of the day** during the year → different amounts of solar radiation are received in different seasons.
 - The Moon orbits the Earth once every **approximately one month**; this explains the **periodic cycle of the Moon's phases**.
   - The Moon does not emit light; we see the half illuminated by the Sun. As the Sun–Earth–Moon positions change, the fraction of the illuminated half that we can see changes → moon phases.
-
-**Supplement**
 - **Average orbital speed**: `v = 2πr / t`
   - `r` = average orbital radius (distance from the centre of the central body);
   - `t` = orbital period;
@@ -67,9 +64,8 @@ Sources:
 - Seasons and moon phases are **Core**, not Supplement.
 - In `v = 2πr/t`, r must be the distance from the **centre** of the central body; add the radius of the central body if an altitude is given.
 
-#### 6.1.2 The Solar System (Core + Supplement)
+#### 6.1.2 The Solar System
 
-**Core**
 - The Solar System contains:
   - **one star, the Sun**;
   - **eight named planets**, in order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune;
@@ -84,8 +80,6 @@ Sources:
 - Calculate the time for light to travel a significant distance, e.g. between objects in the Solar System: `t = d / c`, where `c = 3.0 × 10⁸ m/s`.
 - The Sun contains **most of the mass** of the Solar System; this explains why the planets orbit the Sun.
 - The force that keeps an object in orbit around the Sun is the **gravitational attraction of the Sun**.
-
-**Supplement**
 - Planets, minor planets and comets have **elliptical orbits**; the Sun is **not at the centre** of the ellipse (except when the orbit is approximately circular).
 - Analyse and interpret planetary data: orbital distance, orbital duration, density, surface temperature and gravitational field strength at the surface.
 - As distance from the Sun increases: the Sun's gravitational field becomes weaker and the planets' **orbital speeds decrease**.
@@ -101,28 +95,22 @@ Sources:
 
 ### 6.2 Stars and the Universe
 
-#### 6.2.1 The Sun as a Star (Core + Supplement)
+#### 6.2.1 The Sun as a Star
 
-**Core**
 - The Sun is a star of **medium size**, consisting mostly of **hydrogen and helium**.
 - It radiates most of its energy in the **infrared, visible and ultraviolet** regions of the electromagnetic spectrum.
-
-**Supplement**
 - Stars are powered by **nuclear reactions** that release energy; in stable stars the reactions involve the **fusion of hydrogen into helium**.
 
 **Common traps**
 - The Sun is not "burning" chemically; it is powered by **nuclear fusion**.
 - The Sun is a **medium-sized** star, not the largest or smallest.
 
-#### 6.2.2 Stars (Core + Supplement)
+#### 6.2.2 Stars
 
-**Core**
 - Galaxies are each made up of **many billions of stars**.
 - The Sun is a star in the galaxy known as the **Milky Way**.
 - Other stars in the Milky Way are **much further from Earth** than the Sun is.
 - Astronomical distances are measured in **light-years**: one light-year is the distance travelled by light in a vacuum in **one year**.
-
-**Supplement**
 - `1 light-year = 9.5 × 10¹⁵ m`.
 - **Life cycle of a star**:
   1. A star is formed from **interstellar clouds of gas and dust** containing hydrogen.
@@ -139,15 +127,12 @@ Sources:
 - Low-mass star: red giant → planetary nebula + white dwarf. High-mass star: red supergiant → supernova → neutron star/black hole.
 - Supernovae scatter **heavy elements** into space, providing material for the next generation of stars and planets.
 
-#### 6.2.3 The Universe (Core + Supplement)
+#### 6.2.3 The Universe
 
-**Core**
 - The Milky Way is one of **many billions of galaxies** making up the Universe; its diameter is approximately **100 000 light-years**.
 - **Redshift**: an increase in the observed **wavelength** of electromagnetic radiation emitted from **receding** stars and galaxies.
 - Light emitted from distant galaxies appears **redshifted** compared with light emitted on Earth.
 - Redshift is evidence that the **Universe is expanding** and supports the **Big Bang theory**.
-
-**Supplement**
 - **Cosmic microwave background radiation (CMBR)**: microwave radiation of a specific frequency observed at all points in space around us.
 - The CMBR was produced **shortly after the Universe was formed**; as the Universe expanded, this radiation was stretched into the **microwave** region of the electromagnetic spectrum.
 - The **speed** at which a galaxy is moving away from Earth can be found from the **change in wavelength** of its starlight due to redshift.

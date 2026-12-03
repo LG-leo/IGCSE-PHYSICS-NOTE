@@ -51,7 +51,7 @@ Sources:
 
 ### 2.1 Kinetic Particle Model of Matter
 
-#### 2.1.1 States of Matter (Core)
+#### 2.1.1 States of Matter
 
 | State | Arrangement | Separation | Motion | Intermolecular forces | Shape / volume |
 |-------|-------------|------------|--------|-----------------------|----------------|
@@ -75,9 +75,8 @@ Sources:
   2. **no repulsive forces** between molecules / repulsive forces between molecules **smaller**, or pressure on walls smaller / only a small force or pressure required.
 - The answer "larger distance between molecules + repulsive force small" matches these two B1 points exactly.
 
-#### 2.1.2 Particle Model (Core + Supplement)
+#### 2.1.2 Particle Model
 
-**Core**
 - **Temperature** is a measure of the **average kinetic energy** of the particles; the higher the temperature, the faster they move.
 - **Absolute zero**: −273 °C (0 K), the lowest possible temperature; particles have the **least kinetic energy**.
   - **Exam wording (official)**: `particles have the least kinetic energy` (2023/42 mark scheme, B1); the same question also awards a separate B1 for `lowest possible temperature`.
@@ -90,8 +89,6 @@ Sources:
   - Cause: **random, uneven collisions** with the surrounding molecules/atoms.
   - Significance: Brownian motion is **evidence for the kinetic particle model**.
   - Note: what is seen moving is the **microscopic particle**, not a molecule; the particle is much larger than a molecule.
-
-**Supplement**
 - The **forces and distances between particles** (atoms, molecules, ions, electrons) and their motion determine the properties of solids, liquids and gases.
 - Gas pressure can be described as particles colliding with a surface, creating a **force per unit area**.
 - Use the terms precisely: **atoms / molecules** are types of particle; **microscopic particles** are the suspended particles (e.g. smoke).
@@ -101,15 +98,12 @@ Sources:
 - Brownian motion is **not** molecular motion itself – it is **indirect evidence** for it.
 - At 0 K particles have **least** kinetic energy; `not moving` is usually accepted, but do not write "no energy at all" (zero-point energy and potential energy remain).
 
-#### 2.1.3 Gases and the Absolute Temperature Scale (Core + Supplement)
+#### 2.1.3 Gases and the Absolute Temperature Scale
 
-**Core**
 - Temperature conversion: `T(K) = θ(°C) + 273`; a temperature **interval** is the same in K and °C (a rise of 10 °C = a rise of 10 K).
 - Qualitative descriptions (fixed mass of gas):
   - **Constant volume**: temperature increases → pressure increases (particles move faster; collisions more frequent and more forceful).
   - **Constant temperature**: volume decreases → pressure increases (collisions more frequent; particle speed unchanged).
-
-**Supplement**
 - **Boyle's law**: for a fixed mass of gas at constant temperature, `pV = constant`, i.e. `p₁V₁ = p₂V₂`.
 - Graph: `p–V` is a curve; `p–1/V` is a straight line through the origin.
 
@@ -122,7 +116,7 @@ Sources:
 
 ### 2.2 Thermal Properties and Temperature
 
-#### 2.2.1 Thermal Expansion (Core + Supplement)
+#### 2.2.1 Thermal Expansion
 
 - **Core**: describe qualitatively the thermal expansion of solids, liquids and gases **at constant pressure**; describe everyday applications and consequences.
 - Mechanism: heating → particles vibrate with greater amplitude → average separation increases → volume increases.
@@ -135,12 +129,9 @@ Sources:
 - Gases expand most because their particles are farthest apart with the weakest forces.
 - Thermal expansion is a **volume** change; only a qualitative treatment is required.
 
-#### 2.2.2 Specific Heat Capacity (Core + Supplement)
+#### 2.2.2 Specific Heat Capacity
 
-**Core**
 - A rise in the temperature of an object **increases its internal energy**.
-
-**Supplement**
 - A temperature rise means an increase in the **average kinetic energy** of the particles (internal energy also includes potential energy).
 - **Specific heat capacity (c)**: the energy required to raise the temperature of **1 kg** of a substance by **1 °C**.
   - Equation: `c = E / (mΔθ)`, equivalent to `E = m c Δθ`.
@@ -159,17 +150,14 @@ Sources:
 - If the question asks for the final temperature, add the initial temperature after finding Δθ.
 - Core candidates only need "temperature rise → internal energy increases"; the `c` calculation is Supplement.
 
-#### 2.2.3 Melting, Boiling and Evaporation (Core + Supplement)
+#### 2.2.3 Melting, Boiling and Evaporation
 
-**Core**
 - **Melting/boiling**: energy is supplied continuously but the **temperature does not change**; the energy is used to overcome the forces between particles and change their arrangement and separation (increasing potential energy), not their average kinetic energy.
 - Melting point of water **0 °C**, boiling point **100 °C** (at standard atmospheric pressure).
 - **Condensation**: gas particles lose energy, move less freely and come closer together → liquid.
 - **Solidification**: liquid particles lose energy → arrange into fixed positions and **continue to vibrate**.
 - **Evaporation**: the **more energetic particles at the surface** escape to become gas; it occurs at **any temperature**.
 - Evaporation causes **cooling**: the most energetic particles leave first, so the average kinetic energy of the remaining particles decreases → the liquid cools.
-
-**Supplement**
 - **Boiling vs evaporation**:
 
 | Boiling | Evaporation |
@@ -199,12 +187,9 @@ Sources:
 
 ### 2.3 Transfer of Thermal Energy
 
-#### 2.3.1 Conduction (Core + Supplement)
+#### 2.3.1 Conduction
 
-**Core**
 - Describe experiments comparing good and bad thermal conductors/insulators: e.g. wax melting along metal and plastic rods, or comparing cooling rates of hot water wrapped in different materials.
-
-**Supplement**
 - In **all solids**, thermal energy is transferred by **lattice vibrations**: particles at the hot end vibrate more vigorously and pass the vibrations to neighbouring particles.
 - **Metals** also have **free (delocalised) electrons**, which move freely and carry kinetic energy rapidly from the hot end to the cold end → metals are good conductors.
 - **Gases and most liquids** are poor conductors: particles are far apart and collisions transfer energy inefficiently (gases are the worst).
@@ -222,7 +207,7 @@ Sources:
 - In metals, heat and charge are carried by the same free electrons (Wiedemann–Franz: `κ/σ = LT`); but in the superconducting state the electronic thermal conductivity can fall, so "zero resistance = excellent thermal conductor" is not always true.
 - When extreme bulk migration occurs (mantle convection, plasma flow, superfluid helium), the transfer mechanism is **convection/flow**, not conduction.
 
-#### 2.3.2 Convection (Core)
+#### 2.3.2 Convection
 
 - Convection is an important method of thermal energy transfer in **liquids and gases**; at normal temperature and pressure it **cannot occur in solids** (under extreme temperature/pressure, solids can creep slowly – see the extension note in 2.3.1).
 - Mechanism:
@@ -238,16 +223,13 @@ Sources:
 - Convection requires a **fluid** and (normally) gravity; it cannot occur in a vacuum.
 - Convection transfers energy by **bulk movement** of the fluid, not by particle vibration.
 
-#### 2.3.3 Radiation (Core + Supplement)
+#### 2.3.3 Radiation
 
-**Core**
 - Thermal radiation is **infrared radiation**; **all objects** emit it.
 - Radiation **does not require a medium** – it can travel through a vacuum (the Sun's energy reaches the Earth).
 - Effect of surface colour and texture:
   - **Black, dull** surfaces: good absorbers and good emitters.
   - **White/light, shiny** surfaces: poor absorbers and poor emitters, good reflectors.
-
-**Supplement**
 - An object at **constant temperature** transfers energy away at the **same rate** as it receives energy.
 - If the rate of receiving energy is **less** than the rate of transferring it away → temperature falls; if **greater** → temperature rises.
 - The Earth's temperature depends on the balance between **incoming solar radiation** and **radiation emitted from the Earth's surface**, affected by clouds, greenhouse gases, surface reflectivity (colour/albedo) and surface area.
@@ -259,9 +241,8 @@ Sources:
 - The vacuum in a vacuum flask does **not** stop radiation – it stops conduction and convection.
 - The rougher and blacker the surface, the better it both emits and absorbs (good emitters are good absorbers).
 
-#### 2.3.4 Consequences of Thermal Energy Transfer (Core + Supplement)
+#### 2.3.4 Consequences of Thermal Energy Transfer
 
-**Core**
 - Explain everyday applications and consequences, e.g.:
   - **Kitchen pans**: the base is metal (good conductor, transfers energy quickly to the food); the handle is plastic/wood (insulator, prevents burning).
   - **Heating a room with a radiator**: air is heated, rises, and cooler air sinks, forming a **convection current**.
@@ -269,8 +250,6 @@ Sources:
   - **Vacuum** between the double walls: prevents conduction and convection.
   - **Silvered surfaces**: reflect infrared radiation, reducing radiation.
   - **Stopper/lid**: reduces convection and evaporation.
-
-**Supplement**
 - Analyse complex situations where **more than one type of transfer** is significant:
   - **Burning wood or coal**: flames heat surroundings by **radiation**; hot gases rise by **convection**; heat travels along metal by **conduction**.
   - **Radiator in a car**: heat is conducted through the metal to the coolant; the coolant circulates by **convection**; the radiator transfers energy to the air by **radiation** and convection.

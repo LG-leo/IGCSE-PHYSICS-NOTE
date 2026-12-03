@@ -71,9 +71,8 @@ Sources:
 
 ## Part 2: 考点整理（Knowledge Points）
 
-### 1.1 物理量与测量技术（Core + Supplement）（Physical Quantities and Measurement Techniques）
+### 1.1 物理量与测量技术（Physical Quantities and Measurement Techniques）
 
-**Core**
 - Use **rulers** and **measuring cylinders** to find a length or volume.
 - 用**直尺（ruler）**和**量筒（measuring cylinder）**测量长度或体积。
   - Read a measuring cylinder with the eye level with the **bottom of the meniscus**.
@@ -84,8 +83,6 @@ Sources:
 - 通过**多次测量**求小距离/短时间的平均值，包括**单摆的振动周期**：
   - measure the total time t for n complete oscillations; `T = t/n`.
   - 测 n 次全振动的总时间 t，周期 `T = t/n`。
-
-**Supplement**
 - **Scalars** have magnitude only; **vectors** have magnitude and direction.
 - **标量（scalar）**：只有大小；**矢量（vector）**：既有大小又有方向。
 - Scalars: **distance, speed, time, mass, energy, temperature**.
@@ -113,13 +110,14 @@ Sources:
 
 ---
 
-### 1.2 运动（Core + Supplement）（Motion）
+### 1.2 运动（Motion）
 
-**Core**
 - **Speed**: distance travelled per unit time, `v = s / t`.
 - **速率（speed）**：单位时间走过的距离，`v = s / t`。
 - **Velocity**: speed in a given direction.
 - **速度（velocity）**：速率加上方向（speed in a given direction）。
+- **Acceleration**: rate of change of velocity, `a = Δv / Δt`.
+- **加速度**：速度的变化率，`a = Δv / Δt`。
 - **Average speed**: `average speed = total distance travelled / total time taken`.
 - **平均速率**：`average speed = total distance travelled / total time taken`。
 - Sketch, plot and interpret **distance–time** and **speed–time** graphs:
@@ -130,20 +128,16 @@ Sources:
   - v–t 图：水平线 → 匀速；直线 → 匀加速/匀减速；曲线 → 变加速。
 - Calculate speed from the **gradient** of a straight section of a distance–time graph.
 - 从 d–t 图**直线的斜率**求速率。
-- Calculate distance from the **area under** a speed–time graph (for constant speed or constant acceleration).
-- 从 v–t 图**曲线下面积**求距离（限匀速或匀加速的运动）。
-- The acceleration of free fall `g` near the Earth's surface is approximately constant, about **9.8 m/s²**.
-- 近地表**自由落体**的加速度 `g` 近似恒定，约 **9.8 m/s²**。
-
-**Supplement**
-- **Acceleration**: rate of change of velocity, `a = Δv / Δt`.
-- **加速度**：速度的变化率，`a = Δv / Δt`。
-- Determine from data or the shape of a speed–time graph whether acceleration is **constant** or **changing**.
-- 从数据或 v–t 图形状判断：**匀加速**还是**变加速**。
 - Calculate acceleration from the **gradient** of a speed–time graph.
 - 从 v–t 图**斜率**求加速度。
+- Calculate distance from the **area under** a speed–time graph (for constant speed or constant acceleration).
+- 从 v–t 图**曲线下面积**求距离（限匀速或匀加速的运动）。
+- Determine from data or the shape of a speed–time graph whether acceleration is **constant** or **changing**.
+- 从数据或 v–t 图形状判断：**匀加速**还是**变加速**。
 - **Deceleration** is negative acceleration; use it in calculations.
 - **减速（deceleration）**是负加速度，可用于计算。
+- The acceleration of free fall `g` near the Earth's surface is approximately constant, about **9.8 m/s²**.
+- 近地表**自由落体**的加速度 `g` 近似恒定，约 **9.8 m/s²**。
 - Describe motion in a gravitational field **with and without air/liquid resistance**, including **terminal velocity**:
 - 描述物体在重力场中下落（有/无空气或液体阻力）的运动，包括**终端速度（terminal velocity）**：
   - weight > drag → acceleration; drag increases with speed;
@@ -167,21 +161,18 @@ Sources:
 
 ---
 
-### 1.3 质量与重量（Core + Supplement）（Mass and Weight）
+### 1.3 质量与重量（Mass and Weight）
 
-**Core**
 - **Mass**: the quantity of matter in an object at rest relative to the observer; unit kg.
 - **质量（mass）**：物体中物质的多少（相对观察者静止时）；单位 kg。
 - **Weight**: the gravitational force acting on an object with mass; unit N, directed vertically downwards.
 - **重量（weight）**：作用在有质量物体上的**重力**；单位 N，方向竖直向下。
+- Understand weight as the **effect of a gravitational field on a mass**.
+- 把重量理解为**重力场对质量的作用效果**。
 - **Gravitational field strength**: `g = W / m`, unit **N/kg**; it is equivalent to the **acceleration of free fall** (m/s²).
 - **重力场强度**：`g = W / m`，单位 **N/kg**；它等于**自由落体加速度**（m/s²）。
 - Balances can be used to compare masses/weights.
 - 天平（balances）可用来比较质量/重量。
-
-**Supplement**
-- Understand weight as the **effect of a gravitational field on a mass**.
-- 把重量理解为**重力场对质量的作用效果**。
 
 **Common traps / 易错点**
 - Mass is a **scalar** and does not change with position; weight is a **vector** and changes with g.
@@ -193,9 +184,8 @@ Sources:
 
 ---
 
-### 1.4 密度（Core + Supplement）（Density）
+### 1.4 密度（Density）
 
-**Core**
 - **Density**: mass per unit volume, `ρ = m / V`; units kg/m³ or g/cm³.
 - **密度**：单位体积的质量，`ρ = m / V`；单位 kg/m³ 或 g/cm³。
 - Determine density:
@@ -214,8 +204,6 @@ Sources:
   - `ρ_object = ρ_fluid` → 悬浮；
   - `ρ_object > ρ_fluid` → sinks.
   - `ρ_object > ρ_fluid` → 下沉。
-
-**Supplement**
 - Use density data to determine whether **one liquid floats on another** (liquids that do not mix).
 - 根据密度判断**一种液体是否会浮在另一种不混合液体上**。
 
@@ -231,15 +219,12 @@ Sources:
 
 ---
 
-### 1.5 力的作用（Core + Supplement）（Forces）
+### 1.5 力的作用（Forces）
 
-#### 1.5.1 力的效果（Core + Supplement）（Effects of Forces）
+#### 1.5.1 力的效果（Effects of Forces）
 
-**Core**
 - Forces may produce changes in the **size and shape** of an object.
 - 力可能使物体**大小/形状**改变。
-- Sketch, plot and interpret **load–extension graphs** for an elastic solid; describe the experimental procedure.
-- 会画、会解释**弹性固体的载荷–伸长（load–extension）图**，并描述实验步骤。
 - Determine the **resultant** of two or more forces acting along the same straight line.
 - 求**同一直线上**两个或多个力的合力。
 - **Newton's first law**: an object remains at rest or continues at constant speed in a straight line unless acted on by a resultant force.
@@ -250,8 +235,8 @@ Sources:
 - **固体摩擦**：阻碍运动并产生热。
 - **Drag**: friction on an object moving through a liquid or a gas (e.g. air resistance).
 - **阻力（drag）**：物体在液体或气体（如空气阻力）中运动时受到的阻力。
-
-**Supplement**
+- Sketch, plot and interpret **load–extension graphs** for an elastic solid; describe the experimental procedure.
+- 会画、会解释**弹性固体的载荷–伸长（load–extension）图**，并描述实验步骤。
 - **Spring constant**: `k = F / x`, unit N/m.
 - **弹簧常数**：`k = F / x`，单位 N/m。
 - **Limit of proportionality**: the point beyond which the load–extension graph is no longer a straight line; identify it on a graph.
@@ -283,17 +268,14 @@ Sources:
 - For circular motion the force is **towards the centre**, perpendicular to the motion.
 - 圆周运动的力**指向圆心**，与运动方向垂直。
 
-#### 1.5.2 力矩（Core + Supplement）（Turning Effect of Forces）
+#### 1.5.2 力矩（Turning Effect of Forces）
 
-**Core**
 - The **moment** of a force is a measure of its turning effect; `moment = force × perpendicular distance from the pivot`.
 - **力矩**是力使物体绕支点转动效果的量度；`moment = force × perpendicular distance from pivot`。
 - **Principle of moments**: with one force on each side of the pivot, the sum of clockwise moments equals the sum of anticlockwise moments (e.g. a balanced beam).
 - **力矩原理**：支点两侧各有一个力时，顺时针力矩 = 逆时针力矩（可处理横梁平衡）。
 - **Equilibrium**: no resultant force and no resultant moment.
 - **平衡（equilibrium）**：没有合力，也没有合力矩。
-
-**Supplement**
 - Apply the principle of moments with **more than one force on each side** of the pivot.
 - 力矩原理用于**支点两侧有多个力**的情况。
 - Describe an experiment demonstrating that there is **no resultant moment** on an object in equilibrium.
@@ -307,7 +289,7 @@ Sources:
 - Equilibrium requires **both** zero resultant force and zero resultant moment.
 - 平衡必须同时满足：**合力为零 + 合力矩为零**。
 
-#### 1.5.3 重心（Core）（Centre of Gravity）
+#### 1.5.3 重心（Centre of Gravity）
 
 - **Centre of gravity**: the point through which the weight of an object acts.
 - **重心**：物体重力作用的点。
@@ -324,7 +306,7 @@ Sources:
 
 ---
 
-### 1.6 动量（Supplement only）（Momentum）
+### 1.6 动量（Momentum）
 
 > The whole of 1.6 is Supplement; Core candidates do not study it.
 > 整节 1.6 都是 Supplement；Core 考生不考。
@@ -352,9 +334,8 @@ Sources:
 
 ### 1.7 能量、做功与功率（Energy, Work and Power）
 
-#### 1.7.1 能量（Core + Supplement）（Energy）
+#### 1.7.1 能量（Energy）
 
-**Core**
 - Energy may be stored as: **kinetic, gravitational potential, chemical, elastic strain, nuclear, electrostatic and internal (thermal)**.
 - 能量可以储存在：**动能、重力势能、化学能、弹性形变能、核能、静电势能、内能（thermal）**。
 - Describe energy transfers between stores during events/processes, including transfer by:
@@ -369,8 +350,6 @@ Sources:
   - **电磁波、声波等波**。
 - **Conservation of energy**: energy cannot be created or destroyed, only transferred/converted; interpret simple flow diagrams.
 - **能量守恒**：能量不能被创造或消灭，只能转移或转化；能用简单流程图表示。
-
-**Supplement**
 - `KE = ½ m v²`.
 - `KE = ½ m v²`。
 - Change in gravitational potential energy: `ΔGPE = m g Δh`.
@@ -388,7 +367,7 @@ Sources:
 - Use the **change in height Δh** for GPE.
 - GPE 用**高度变化 Δh**，不是绝对高度。
 
-#### 1.7.2 功（Core）（Work）
+#### 1.7.2 功（Work）
 
 - Mechanical or electrical work done = energy transferred.
 - 机械功或电功 = 转移的能量。
@@ -403,9 +382,8 @@ Sources:
 - Work done against friction increases internal energy.
 - 做功可以增加物体内能（摩擦生热）。
 
-#### 1.7.3 能源资源（Core + Supplement）（Energy Resources）
+#### 1.7.3 能源资源（Energy Resources）
 
-**Core**
 - Describe how useful energy or electrical power is obtained from:
 - 描述如何从以下资源获得有用能量/发电：
   - **fossil fuels** (chemical energy);
@@ -428,10 +406,12 @@ Sources:
   - 需要时说明锅炉、涡轮机、发电机的作用。
 - Compare advantages/disadvantages in terms of **renewability, availability, reliability, scale and environmental impact**.
 - 从**可再生性、可用性、可靠性、规模、环境影响**比较各能源的优缺点。
-- Understand **efficiency** qualitatively.
-- 定性理解**效率**。
-
-**Supplement**
+- Understand **efficiency** qualitatively and calculate it:
+- 定性理解**效率**，并会计算：
+  - `% efficiency = useful energy output / total energy input × 100%`;
+  - `% efficiency = useful energy output / total energy input × 100%`；
+  - `% efficiency = useful power output / total power input × 100%`.
+  - `% efficiency = useful power output / total power input × 100%`。
 - Radiation from the Sun is the main source of energy for all resources **except geothermal, nuclear and tidal**.
 - 除**地热、核能、潮汐**外，所有能源最终来自**太阳辐射**。
   - Note: **waves** are driven by wind (ultimately the Sun); **tides** are driven by the gravitational pull of the Moon/Sun and the Earth's rotation – they are not the same.
@@ -440,12 +420,6 @@ Sources:
 - 太阳的能量来自**核聚变**。
 - Research is being carried out into large-scale electricity generation from fusion.
 - 正在研究如何把聚变能量大规模用于发电。
-- **Efficiency**:
-- **效率**：
-  - `% efficiency = useful energy output / total energy input × 100%`;
-  - `% efficiency = useful energy output / total energy input × 100%`；
-  - `% efficiency = useful power output / total power input × 100%`.
-  - `% efficiency = useful power output / total power input × 100%`。
 
 **Common traps / 易错点**
 - **Solar cells** generate electricity directly; **solar panels** heat water.
@@ -457,7 +431,7 @@ Sources:
 - Nuclear, geothermal and tidal are **not** from the Sun (according to the syllabus).
 - 核能、地热、潮汐**不是**来自太阳（按考纲表述）。
 
-#### 1.7.4 功率（Core）（Power）
+#### 1.7.4 功率（Power）
 
 - **Power**: work done per unit time, or energy transferred per unit time.
 - **功率**：单位时间做的功，或单位时间转移的能量。
@@ -472,17 +446,14 @@ Sources:
 
 ---
 
-### 1.8 压力（Core + Supplement）（Pressure）
+### 1.8 压力（Pressure）
 
-**Core**
 - **Pressure**: force per unit area, `P = F / A`, unit Pa (N/m²).
 - **压力（压强）**：单位面积上的力，`P = F / A`，单位 Pa（N/m²）。
 - Describe how pressure varies with force and area in everyday examples (e.g. knife edge, pin).
 - 压力随**力**增大而增大，随**面积**增大而减小；结合刀刃、图钉等例子说明。
 - Describe qualitatively how pressure beneath the surface of a liquid changes with **depth** and **density**.
 - 定性描述液体内部压力随**深度**和**液体密度**的变化。
-
-**Supplement**
 - Change in pressure beneath a liquid surface: `Δp = ρ g Δh`.
 - 液体表面下压力变化：`Δp = ρ g Δh`。
 
