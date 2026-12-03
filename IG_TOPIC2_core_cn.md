@@ -15,17 +15,17 @@
 |-----|---------|---------|------|
 | 2.1 | Kinetic particle model of matter | 物质的粒子模型 | — |
 | 2.1.1 | States of matter | 三态 | Core |
-| 2.1.2 | Particle model | 粒子模型 | Core + Supplement |
-| 2.1.3 | Gases and the absolute scale of temperature | 气体与绝对温标 | Core + Supplement |
+| 2.1.2 | Particle model | 粒子模型 | Core |
+| 2.1.3 | Gases and the absolute scale of temperature | 气体与绝对温标 | Core |
 | 2.2 | Thermal properties and temperature | 热性质与温度 | — |
-| 2.2.1 | Thermal expansion of solids, liquids and gases | 热膨胀 | Core + Supplement |
-| 2.2.2 | Specific heat capacity | 比热容 | Core + Supplement |
-| 2.2.3 | Melting, boiling and evaporation | 熔化、沸腾与蒸发 | Core + Supplement |
+| 2.2.1 | Thermal expansion of solids, liquids and gases | 热膨胀 | Core |
+| 2.2.2 | Specific heat capacity | 比热容 | Core |
+| 2.2.3 | Melting, boiling and evaporation | 熔化、沸腾与蒸发 | Core |
 | 2.3 | Transfer of thermal energy | 热传递 | — |
-| 2.3.1 | Conduction | 传导 | Core + Supplement |
+| 2.3.1 | Conduction | 传导 | Core |
 | 2.3.2 | Convection | 对流 | Core |
-| 2.3.3 | Radiation | 辐射 | Core + Supplement |
-| 2.3.4 | Consequences of thermal energy transfer | 热传递的后果 | Core + Supplement |
+| 2.3.3 | Radiation | 辐射 | Core |
+| 2.3.4 | Consequences of thermal energy transfer | 热传递的后果 | Core |
 
 > Memory hook: **particles in three states (2.1) → expand, absorb energy, change state (2.2) → conduction, convection, radiation and their consequences (2.3)**.
 > 记忆口诀：**三态粒子（2.1）→ 热胀、吸热、变相（2.2）→ 传导、对流、辐射及其后果（2.3）**。
@@ -35,9 +35,7 @@
 ## Part 2: 考点整理（Knowledge Points）
 
 ### 2.1 物质的粒子模型（Kinetic Particle Model of Matter）
-
 #### 2.1.1 三态（Core）（States of Matter）
-
 | State | Arrangement | Separation | Motion | Intermolecular forces | Shape / volume |
 |-------|-------------|------------|--------|-----------------------|----------------|
 | Solid | regular | very small | **vibrate** about fixed positions | very strong | fixed shape, fixed volume |
@@ -57,28 +55,7 @@
 - The three states can be represented using **simple particle diagrams**.
 - 三态可通过**粒子模型图**表示（小圆点 + 排列方式）。
 
-**Common traps / 易错点**
-- Particles in a solid are **still vibrating** – they are not stationary.
-- 固体中的粒子**仍在振动**，不是静止不动。
-- Gases are easy to compress because the particles are **far apart**, not because particles shrink.
-- 气体容易被压缩，是因为粒子**间距大**，不是因为粒子本身变小。
-- Liquids have a fixed volume but no fixed shape; gases have neither.
-- 液体有固定体积、没有固定形状；气体两者都没有。
-
-**Past-paper question (0625/33 May/June 2014 Q4(b)(ii)) / 真题问法（0625/33 May/June 2014 Q4(b)(ii)）**
-- Question: In terms of its molecules, explain why the gas state is the easiest to compress. [2]
-- 题目：In terms of its molecules, explain why the gas state is the easiest to compress. [2]
-- Mark scheme:
-- 得分点：
-  1. more room for molecules / molecules fit into gaps / there are **gaps between molecules**;
-  1. 分子间有较大**空隙/距离**（more room for molecules / gaps between molecules）；
-  2. **no repulsive forces** between molecules / repulsive forces between molecules **smaller**, or pressure on walls smaller / only a small force or pressure required.
-  2. 分子间（排斥）力很**小/可忽略**，或只需很小的力/压强即可压缩。
-- The answer "larger distance between molecules + repulsive force small" matches these two B1 points exactly.
-- 答案 “larger distance between molecules + repulsive force small” 正好对应这两个 B1。
-
 #### 2.1.2 粒子模型（Core）（Particle Model）
-
 - **Temperature** is a measure of the **average kinetic energy** of the particles; the higher the temperature, the faster they move.
 - **温度**是粒子**平均动能**的量度；温度越高，粒子运动越快。
 - **Absolute zero**: −273 °C (0 K), the lowest possible temperature; particles have the **least kinetic energy**.
@@ -104,16 +81,7 @@
   - Note: what is seen moving is the **microscopic particle**, not a molecule; the particle is much larger than a molecule.
   - 注意：看到的是**微粒**，不是分子本身；微粒比分子大得多。
 
-**Common traps / 易错点**
-- Temperature measures **average** kinetic energy, not total internal energy (a cup and a droplet of water at the same temperature have the same average KE, but the cup has more internal energy because it has more particles).
-- 温度只反映**平均**动能，不反映总内能（一杯热水与一滴同温度热水：平均动能相同，一杯水的总内能更大）。
-- Brownian motion is **not** molecular motion itself – it is **indirect evidence** for it.
-- 布朗运动**不是**分子运动本身，而是分子运动的**间接证据**。
-- At 0 K particles have **least** kinetic energy; `not moving` is usually accepted, but do not write "no energy at all" (zero-point energy and potential energy remain).
-- 0 K 时粒子动能**最小**：写 `not moving` 通常也被接受，但别写成“完全没有能量”（零点能和势能仍在）。
-
 #### 2.1.3 气体与绝对温标（Core）（Gases and the Absolute Temperature Scale）
-
 - Temperature conversion: `T(K) = θ(°C) + 273`; a temperature **interval** is the same in K and °C (a rise of 10 °C = a rise of 10 K).
 - 温度换算：`T(K) = θ(°C) + 273`；温度**间隔**在 K 与 °C 下数值相同（升高 10 °C = 升高 10 K）。
 - Qualitative descriptions (fixed mass of gas):
@@ -123,20 +91,8 @@
   - **Constant temperature**: volume decreases → pressure increases (collisions more frequent; particle speed unchanged).
   - **温度不变**：体积减小 → 压强增大（碰撞更频繁，粒子速率不变）。
 
-**Common traps / 易错点**
-- Remember +273 when converting temperature; but `pV = constant` assumes the temperature is unchanged, so no temperature value is substituted.
-- 做**温度换算**时别忘 +273；但使用 `pV = 常数` 时温度本身不变，不需要代入温度。
-- During isothermal compression, the **average speed of the particles is unchanged**; what changes is the **collision frequency**.
-- 等温压缩时，粒子**平均速率不变**，变化的是**碰撞频率**——不能说"粒子变快"。
-- When using `p₁V₁ = p₂V₂`, the pressure units must match each other and the volume units must match each other (e.g. kPa and litres).
-- 使用 `p₁V₁ = p₂V₂` 时，两次状态的压强、体积单位各自统一即可（如都用 kPa、L）。
-
----
-
 ### 2.2 热性质与温度（Thermal Properties and Temperature）
-
 #### 2.2.1 热膨胀（Core）（Thermal Expansion）
-
 - **Core**: describe qualitatively the thermal expansion of solids, liquids and gases **at constant pressure**; describe everyday applications and consequences.
 - **Core**：定性描述固体、液体、气体在**压强不变**时的热膨胀；举例说明日常应用与后果。
 - Mechanism: heating → particles vibrate with greater amplitude → average separation increases → volume increases.
@@ -148,35 +104,11 @@
 - Consequences: **expansion gaps** in bridges, gaps in railway tracks, sagging power lines in summer.
 - 后果：桥梁**伸缩缝**、铁轨留缝、电线夏天松弛等。
 
-**Common traps / 易错点**
-- Expansion is **not** particles getting bigger – it is the **average separation** increasing.
-- 膨胀不等于"粒子变大"——是**粒子间距**变大。
-- Gases expand most because their particles are farthest apart with the weakest forces.
-- 气体膨胀最明显，是因为粒子间作用力最弱、间距最大。
-- Thermal expansion is a **volume** change; only a qualitative treatment is required.
-- 热膨胀是**体积**变化；固体线膨胀在考纲中只做定性要求。
-
 #### 2.2.2 比热容（Core）（Specific Heat Capacity）
-
 - A rise in the temperature of an object **increases its internal energy**.
 - 物体温度升高，**内能增加**。
 
-**Common traps / 易错点**
-- Δθ is the **change** in temperature (final − initial), not a single temperature.
-- Δθ 是**温度变化量**（末温 − 初温），不是某一个温度。
-- Convert mass to **kg** (500 g = 0.50 kg), otherwise the answer is out by a factor of 1000.
-- 质量必须换算成 **kg**（500 g = 0.50 kg），否则差 1000 倍。
-- The unit `J/kg` or `J/°C` is wrong; it must be `J/(kg·°C)`.
-- 单位写成 `J/kg` 或 `J/°C` 都错，必须是 `J/(kg·°C)`。
-- With heat loss, the measured **c is too high** (less energy than calculated actually raised the temperature).
-- 有热量散失时，测得 **c 偏大**（因为实际用于升温的能量小于计算值）。
-- If the question asks for the final temperature, add the initial temperature after finding Δθ.
-- 题目问"末温"时，算出 Δθ 后还要加上初温。
-- Core candidates only need "temperature rise → internal energy increases"; the `c` calculation is Supplement.
-- Core 考生只需知道"升温 → 内能增加"，不要求 `c` 的计算。
-
 #### 2.2.3 熔化、沸腾与蒸发（Core）（Melting, Boiling and Evaporation）
-
 - **Melting/boiling**: energy is supplied continuously but the **temperature does not change**; the energy is used to overcome the forces between particles and change their arrangement and separation (increasing potential energy), not their average kinetic energy.
 - **熔化/沸腾**：持续输入能量，但**温度不变**；能量用于克服粒子间作用力、改变粒子的排列与间距（增加势能），而不是增加平均动能。
 - Melting point of water **0 °C**, boiling point **100 °C** (at standard atmospheric pressure).
@@ -190,39 +122,12 @@
 - Evaporation causes **cooling**: the most energetic particles leave first, so the average kinetic energy of the remaining particles decreases → the liquid cools.
 - 蒸发**致冷**：能量最大的粒子先离开 → 剩余粒子平均动能下降 → 液体温度降低。
 
-**Common traps / 易错点**
-- Energy is still being transferred during a change of state; only the temperature is constant.
-- 状态变化时**仍在吸热/放热**，只是温度不变。
-- Do not say particles in a solid stop moving.
-- 不能说"固体粒子停止运动"。
-- "Water at 100 °C always boils" is wrong – it must be **standard atmospheric pressure**.
-- "100 °C 的水一定沸腾"错——必须强调**标准大气压**。
-- Evaporation does not require the boiling point; evaporation and boiling are different processes.
-- 蒸发不需要达到沸点；蒸发与沸腾不是同一现象。
-- Explaining evaporative cooling must refer to the **decrease in average kinetic energy**, not just "heat is lost".
-- 解释蒸发致冷必须落到"**平均动能下降**"，不能只说"热量跑掉了"。
-
----
-
 ### 2.3 热传递（Transfer of Thermal Energy）
-
 #### 2.3.1 传导（Conduction，Core + Supplement）
-
 - Describe experiments comparing good and bad thermal conductors/insulators: e.g. wax melting along metal and plastic rods, or comparing cooling rates of hot water wrapped in different materials.
 - 通过实验比较良导体与不良导体（热绝缘体）：如金属棒与塑料/木棒上蜡的熔化快慢、不同材料包裹热水降温快慢。
 
-**Common traps / 易错点**
-- Explaining metal conduction must mention **free electrons**; "particles collide" alone is not enough for full marks.
-- 解释金属导热必须提到**自由电子**，只写"粒子碰撞"拿不到满分。
-- An insulator does not stop conduction completely – it conducts slowly.
-- 热绝缘体不是"完全不导热"，只是导热很慢。
-- Conduction transfers energy through **particle vibrations**, with **no net mass flow** (contrast with convection). Note: particles are not stationary – conduction in gases works through the random motion and collisions of molecules; there is simply no bulk flow.
-- 传导是**粒子间传能**，没有**净质量流**（与对流区分）。注意：粒子并非静止——气体导热正是靠分子随机运动与碰撞；只是宏观上没有整体流动。
-  - Under extreme conditions (mantle creep, plasmas, superfluid helium, etc.) **bulk migration** can occur, but the transfer is then **convection/flow**, not conduction; all of this is beyond the 0625 syllabus.
-  - 极端条件下（地幔蠕变、等离子体、超流氦等）可以发生**整体迁移**，但那时传热已属于**对流/流动**，不再是传导；这些超出 0625 考纲。
-
 #### 2.3.2 对流（Convection，Core）
-
 - Convection is an important method of thermal energy transfer in **liquids and gases**; at normal temperature and pressure it **cannot occur in solids** (under extreme temperature/pressure, solids can creep slowly – see the extension note in 2.3.1).
 - 对流是**液体和气体**中重要的传热方式；**常温常压下固体不能对流**（极高温高压下固体可通过蠕变缓慢流动，见 2.3.1 的延伸说明）。
 - Mechanism:
@@ -240,16 +145,7 @@
 - Applications: radiators heating a room, hot water circulation, sea/land breezes.
 - 应用：暖气片加热房间、热水循环、海陆风。
 
-**Common traps / 易错点**
-- "Hot air rises" should be written as "the heated fluid **expands, its density decreases**, and it rises".
-- "热空气上升"要写成"**受热流体密度减小而上升**"。
-- Convection requires a **fluid** and (normally) gravity; it cannot occur in a vacuum.
-- 对流需要**流体**，且通常需要重力（浮力）；真空中不可能发生。
-- Convection transfers energy by **bulk movement** of the fluid, not by particle vibration.
-- 对流是**整体流动**传热，不是粒子振动传递。
-
 #### 2.3.3 辐射（Radiation，Core + Supplement）
-
 - Thermal radiation is **infrared radiation**; **all objects** emit it.
 - 热辐射本质是**红外辐射（infrared radiation）**；**所有物体**都发射红外辐射。
 - Radiation **does not require a medium** – it can travel through a vacuum (the Sun's energy reaches the Earth).
@@ -261,18 +157,7 @@
   - **White/light, shiny** surfaces: poor absorbers and poor emitters, good reflectors.
   - **白色/浅色、光滑/光亮（shiny）**：不良吸收体、不良发射体，良反射体。
 
-**Common traps / 易错点**
-- "Black absorbs heat" should be specific: it absorbs **infrared radiation**; white/silver **reflects** it.
-- "黑色吸热"要具体到**吸收红外辐射**；白色/银色是**反射**。
-- All objects emit radiation, including "cold" ones; the difference is the direction of net exchange.
-- 所有物体都在辐射，包括"冷"物体；区别在净交换方向。
-- The vacuum in a vacuum flask does **not** stop radiation – it stops conduction and convection.
-- 真空瓶的真空层**不能**阻止辐射，只阻止传导和对流。
-- The rougher and blacker the surface, the better it both emits and absorbs (good emitters are good absorbers).
-- 表面越粗糙、越黑，发射与吸收都越强（发射体和吸收体性质一致）。
-
 #### 2.3.4 热传递的后果（Core）（Consequences of Thermal Energy Transfer）
-
 - Explain everyday applications and consequences, e.g.:
 - 解释日常应用与后果，例如：
   - **Kitchen pans**: the base is metal (good conductor, transfers energy quickly to the food); the handle is plastic/wood (insulator, prevents burning).
@@ -287,14 +172,6 @@
   - **镀银表面**：反射红外辐射，减少辐射。
   - **Stopper/lid**: reduces convection and evaporation.
   - **瓶塞/盖子**：减少对流与蒸发。
-
-**Common traps / 易错点**
-- "It is insulated" is not enough – state which structure blocks which method of transfer.
-- 不能只说"保温"——要指出每个结构分别阻断哪种传热方式。
-- Thermal energy always flows from **hot to cold**; do not say "cold flows in".
-- 热传递方向永远是**高温 → 低温**；不能说"冷传进来"。
-- Often **all three methods** occur together; when a question says "more than one type", describe each one.
-- 同一情境往往**三种方式并存**，题目问 "more than one type" 时要写全。
 
 ---
 
@@ -409,13 +286,13 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 4. 绝对零度是多少 °C / K？粒子处于什么状态？
 5. Can you use `T(K) = θ + 273` and explain the interval relationship?
 5. `T(K) = θ + 273` 会不会用？间隔关系清不清楚？
-7. Can you explain thermal expansion with particles and give three applications?
-7. 热膨胀的微观解释与三个应用？
-9. Why is the temperature constant during melting and boiling?
-9. 熔化/沸腾为什么温度不变？
-10. What are the mechanisms, conditions and factors for conduction, convection and radiation?
-10. 传导/对流/辐射的机制、条件、影响因素各是什么？
-11. Can you explain what each part of a vacuum flask blocks?
-11. 真空瓶每个部件分别阻断哪种传热方式？
-12. Can you analyse multiple transfer methods in a kitchen pan, a radiator, burning fuel and a car radiator?
-12. 能否对"厨房锅具、暖气、燃烧、汽车散热器"做多方式分析？
+6. Can you explain thermal expansion with particles and give three applications?
+6. 热膨胀的微观解释与三个应用？
+7. Why is the temperature constant during melting and boiling?
+7. 熔化/沸腾为什么温度不变？
+8. What are the mechanisms, conditions and factors for conduction, convection and radiation?
+8. 传导/对流/辐射的机制、条件、影响因素各是什么？
+9. Can you explain what each part of a vacuum flask blocks?
+9. 真空瓶每个部件分别阻断哪种传热方式？
+10. Can you analyse multiple transfer methods in a kitchen pan, a radiator, burning fuel and a car radiator?
+10. 能否对"厨房锅具、暖气、燃烧、汽车散热器"做多方式分析？

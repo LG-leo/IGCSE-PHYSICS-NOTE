@@ -13,14 +13,14 @@
 
 | No. | Content | Chinese | Tier |
 |-----|---------|---------|------|
-| 3.1 | General properties of waves | 波的基本性质 | Core + Supplement |
+| 3.1 | General properties of waves | 波的基本性质 | Core |
 | 3.2 | Light | 光 | — |
-| 3.2.1 | Reflection of light | 光的反射 | Core + Supplement |
-| 3.2.2 | Refraction of light | 光的折射 | Core + Supplement |
-| 3.2.3 | Thin lenses | 薄透镜 | Core + Supplement |
-| 3.2.4 | Dispersion of light | 光的色散 | Core + Supplement |
-| 3.3 | Electromagnetic spectrum | 电磁波谱 | Core + Supplement |
-| 3.4 | Sound | 声 | Core + Supplement |
+| 3.2.1 | Reflection of light | 光的反射 | Core |
+| 3.2.2 | Refraction of light | 光的折射 | Core |
+| 3.2.3 | Thin lenses | 薄透镜 | Core |
+| 3.2.4 | Dispersion of light | 光的色散 | Core |
+| 3.3 | Electromagnetic spectrum | 电磁波谱 | Core |
+| 3.4 | Sound | 声 | Core |
 
 > Memory hook: **how waves move (3.1) → how light travels (3.2) → the EM spectrum (3.3) → sound (3.4)**.
 
@@ -29,7 +29,6 @@
 ## Part 2: Knowledge Points
 
 ### 3.1 General Properties of Waves
-
 - A **wave transfers energy without transferring matter**: particles of the medium vibrate about their equilibrium positions.
 - **Wave motion** can be illustrated by vibrations in ropes and springs and by experiments using water waves.
 - **Features of a wave**:
@@ -91,19 +90,8 @@
   - 0625/43 May/June 2026 Q5(c)(ii): `decrease size of gap`; `increase wavelength` (guide: `gap size similar to wavelength`; `decrease frequency`).
 - **Note**: shallow-water refraction and reflection are required by 3.1 Core 8 and can be examined, but recent Paper 4 mark schemes focus mainly on drawing wavefronts and measuring speed. The stroboscope is not a direct mark-scheme point.
 
-**Common traps**
-- Waves transfer energy, not matter; particles do not travel with the wave.
-- **Frequency is determined by the source**; when a wave enters a new medium, the frequency stays the same while speed and wavelength change.
-- Refraction is caused by a **change of speed**, not by light "choosing the shortest path".
-- Amplitude determines energy/loudness; frequency determines pitch – do not mix them.
-- Do not confuse the spelling: **reflection** (bouncing) ≠ **refraction** (bending); "refrection" is not a word.
-
----
-
 ### 3.2 Light
-
 #### 3.2.1 Reflection of Light (Core)
-
 - Terms:
   - **normal**: the line perpendicular to the mirror/surface;
   - **angle of incidence**: angle between the incident ray and the normal;
@@ -115,13 +103,7 @@
   - **virtual** (cannot be projected on a screen).
   - Commonly added: upright and laterally inverted.
 
-**Common traps**
-- All angles are measured from the **normal**, not from the mirror surface.
-- A plane mirror forms a **virtual** image that cannot be projected.
-- The image is symmetrical with the object about the mirror.
-
 #### 3.2.2 Refraction of Light (Core)
-
 - Terms: normal, angle of incidence, angle of refraction (all measured from the normal).
 - **Cause**: light travels at **different speeds** in different media.
   - air → water/glass: slower → bends **towards** the normal;
@@ -133,15 +115,7 @@
   - both conditions required: (1) light travels from a **denser** to a **less dense** medium; (2) the angle of incidence is **greater than the critical angle**.
   - Examples: optical fibres, prism periscopes, diamond sparkle.
 
-**Common traps**
-- The **frequency does not change** during refraction; speed and wavelength do.
-- Air → water bends towards the normal; water → air bends away – do not reverse them.
-- For TIR, state **both** conditions, not just "large angle".
-- The larger n is, the slower light travels and the more it bends.
-- Everyday explanations must state the direction of the light: a "broken" pencil and a shallower pool both involve light travelling **from water into air**.
-
 #### 3.2.3 Thin Lenses (Core)
-
 - **Converging lens**: thicker in the middle, brings a parallel beam to a focus; **diverging lens**: thinner in the middle, spreads a parallel beam.
 - Terms:
   - **principal axis**: the line through the centre of the lens, perpendicular to the lens;
@@ -154,27 +128,13 @@
 - A **real image** formed by a converging lens is inverted and can be projected on a screen; describe images using enlarged/same size/diminished, upright/inverted and real/virtual.
 - A **virtual image** is formed where diverging rays are extrapolated backwards; it **cannot be projected on a screen**.
 
-**Common traps**
-- 0625 does **not** require the lens formula or magnification equation – do not waste time on them.
-- Real images are inverted; virtual images are upright.
-- Always draw **at least two special rays** and mark the image position and characteristics.
-- When the object is inside the focal length, the rays diverge and the image is on the same side as the object.
-
 #### 3.2.4 Dispersion of Light (Core)
-
 - **Dispersion**: white light is split into the seven colours when refracted by a glass prism.
 - Order of the seven colours (**left to right: frequency increases, wavelength decreases**): **red, orange, yellow, green, blue, indigo, violet**.
   - That is: **red** has the lowest frequency and longest wavelength; **violet** has the highest frequency and shortest wavelength.
 - In a prism, **violet bends the most** and **red bends the least**.
 
-**Common traps**
-- Do not reverse the order: violet has the highest frequency, shortest wavelength and bends the most.
-- Dispersion is caused by **refraction**, not by the prism "colouring" the light.
-
----
-
 ### 3.3 Electromagnetic Spectrum
-
 - **Common properties**: all are transverse; all travel at the same speed in a vacuum; no medium is required.
 - **Order** (increasing frequency / decreasing wavelength):
   **radio → microwave → infrared → visible → ultraviolet → X-ray → gamma ray**
@@ -198,16 +158,7 @@
   - X-rays and gamma rays: mutation or damage to cells in the body.
 - **Satellite communication** mainly uses **microwaves**: some satellite phones use low-orbit satellites; some satellite phones and direct broadcast satellite television use **geostationary** satellites.
 
-**Common traps**
-- All electromagnetic waves have the **same speed in a vacuum**; higher frequency does not mean faster.
-- Keep the order correct; gamma rays have the highest frequency.
-- Match the hazard to the region: microwaves heat body cells internally; ultraviolet damages surface cells and eyes.
-- The advantage of microwaves for communication is penetration of walls and a short aerial, not "higher speed".
-
----
-
 ### 3.4 Sound
-
 - Sound is produced by **vibrating sources**.
 - Sound waves are **longitudinal**: regions of **compression** and **rarefaction** travel through the medium.
 - A **medium is needed**; sound cannot travel through a vacuum.
@@ -217,13 +168,6 @@
 - **Loudness** depends on **amplitude**; **pitch** depends on **frequency**.
 - An **echo** is the reflection of sound.
 - **Ultrasound**: sound with a frequency **above 20 kHz**, inaudible to humans.
-
-**Common traps**
-- Sound cannot travel through a vacuum, but electromagnetic waves can.
-- For echoes, t is the **round-trip** time, so divide by 2.
-- Ultrasound means frequency > 20 kHz, not "faster than sound" (supersonic).
-- Loudness ↔ amplitude; pitch ↔ frequency – do not swap them.
-- The speed of sound depends on the medium and temperature, not on frequency.
 
 ---
 
@@ -301,8 +245,8 @@
 4. Can you use the ripple tank to explain reflection, refraction and diffraction, and can you measure wave speed and draw the wavefronts after a narrow gap?
 5. Can you state the law of reflection and the image characteristics of a plane mirror?
 6. Can you explain refraction direction, constant frequency, critical angle and the two TIR conditions?
-8. Can you draw the three special rays for a converging lens and distinguish real/virtual images?
-9. Do you know the order of the seven colours and that violet bends the most?
-10. Can you match EM regions to uses and hazards?
-12. Can you explain how to measure the speed of sound and how echoes are used (`d = vt/2`)?
-12. 声速怎么测？回声 `d = vt/2` 怎么用？
+7. Can you draw the three special rays for a converging lens and distinguish real/virtual images?
+8. Do you know the order of the seven colours and that violet bends the most?
+9. Can you match EM regions to uses and hazards?
+10. Can you explain how to measure the speed of sound and how echoes are used (`d = vt/2`)?
+10. 声速怎么测？回声 `d = vt/2` 怎么用？

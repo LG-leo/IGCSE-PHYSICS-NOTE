@@ -14,12 +14,12 @@
 | No. | Content | Chinese | Tier |
 |-----|---------|---------|------|
 | 6.1 | The Earth and the Solar System | 地球与太阳系 | — |
-| 6.1.1 | The Earth | 地球 | Core + Supplement |
-| 6.1.2 | The Solar System | 太阳系 | Core + Supplement |
+| 6.1.1 | The Earth | 地球 | Core |
+| 6.1.2 | The Solar System | 太阳系 | Core |
 | 6.2 | Stars and the Universe | 恒星与宇宙 | — |
-| 6.2.1 | The Sun as a star | 太阳（作为恒星） | Core + Supplement |
-| 6.2.2 | Stars | 恒星 | Core + Supplement |
-| 6.2.3 | The Universe | 宇宙 | Core + Supplement |
+| 6.2.1 | The Sun as a star | 太阳（作为恒星） | Core |
+| 6.2.2 | Stars | 恒星 | Core |
+| 6.2.3 | The Universe | 宇宙 | Core |
 
 > Memory hook: **Earth's motion (6.1.1) → the Solar System (6.1.2) → the Sun (6.2.1) → the life of stars (6.2.2) → cosmology (6.2.3)**.
 
@@ -28,9 +28,7 @@
 ## Part 2: Knowledge Points
 
 ### 6.1 The Earth and the Solar System
-
 #### 6.1.1 The Earth (Core)
-
 - The Earth is a planet that rotates on its **tilted axis** once every **approximately 24 hours**.
   - The Earth is opaque, so only the half facing the Sun is illuminated; rotation carries each place into and out of the illuminated half → **day and night**;
   - Rotation also causes the **apparent daily motion of the Sun** (rising in the east and setting in the west).
@@ -39,13 +37,7 @@
 - The Moon orbits the Earth once every **approximately one month**; this explains the **periodic cycle of the Moon's phases**.
   - The Moon does not emit light; we see the half illuminated by the Sun. As the Sun–Earth–Moon positions change, the fraction of the illuminated half that we can see changes → moon phases.
 
-**Common traps**
-- Day/night is caused by **rotation**; seasons are caused by **revolution + axial tilt**, not by changing distance from the Sun.
-- Seasons and moon phases are **Core**, not Supplement.
-- In `v = 2πr/t`, r must be the distance from the **centre** of the central body; add the radius of the central body if an altitude is given.
-
 #### 6.1.2 The Solar System (Core)
-
 - The Solar System contains:
   - **one star, the Sun**;
   - **eight named planets**, in order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune;
@@ -61,49 +53,22 @@
 - The Sun contains **most of the mass** of the Solar System; this explains why the planets orbit the Sun.
 - The force that keeps an object in orbit around the Sun is the **gravitational attraction of the Sun**.
 
-**Common traps**
-- A light-year is a unit of **distance**, not time.
-- The Sun is at one **focus** of the ellipse, not at the centre; only near-circular orbits are approximately centred.
-- The inner four planets are **rocky**; the outer four are **gaseous giants**.
-- The gravitational force provides the centripetal force; do not call it "centrifugal force".
-
----
-
 ### 6.2 Stars and the Universe
-
 #### 6.2.1 The Sun as a Star (Core)
-
 - The Sun is a star of **medium size**, consisting mostly of **hydrogen and helium**.
 - It radiates most of its energy in the **infrared, visible and ultraviolet** regions of the electromagnetic spectrum.
 
-**Common traps**
-- The Sun is not "burning" chemically; it is powered by **nuclear fusion**.
-- The Sun is a **medium-sized** star, not the largest or smallest.
-
 #### 6.2.2 Stars (Core)
-
 - Galaxies are each made up of **many billions of stars**.
 - The Sun is a star in the galaxy known as the **Milky Way**.
 - Other stars in the Milky Way are **much further from Earth** than the Sun is.
 - Astronomical distances are measured in **light-years**: one light-year is the distance travelled by light in a vacuum in **one year**.
 
-**Common traps**
-- A protostar is not yet a stable star; stability requires gravity to be balanced by thermal pressure.
-- Low-mass star: red giant → planetary nebula + white dwarf. High-mass star: red supergiant → supernova → neutron star/black hole.
-- Supernovae scatter **heavy elements** into space, providing material for the next generation of stars and planets.
-
 #### 6.2.3 The Universe (Core)
-
 - The Milky Way is one of **many billions of galaxies** making up the Universe; its diameter is approximately **100 000 light-years**.
 - **Redshift**: an increase in the observed **wavelength** of electromagnetic radiation emitted from **receding** stars and galaxies.
 - Light emitted from distant galaxies appears **redshifted** compared with light emitted on Earth.
 - Redshift is evidence that the **Universe is expanding** and supports the **Big Bang theory**.
-
-**Common traps**
-- Redshift means the **wavelength increases**; it is not simply "the colour becomes red".
-- The unit of H₀ is **s⁻¹**, not km/s.
-- The age of the Universe is approximately **1/H₀**, not H₀.
-- The CMBR does not come from a particular star; it is the "afterglow" of the early Universe.
 
 ---
 
@@ -160,10 +125,10 @@
 1. What do rotation, revolution and the Moon's orbit explain? How long does each take?
 2. Why are the seasons not caused by changing distance from the Sun?
 3. How do moon phases arise? What is the approximate period?
-5. What bodies make up the Solar System? Can you list the eight planets in order?
-6. What is the difference between the inner and outer planets, and what are the three key points of the accretion model?
-7. How does gravitational field strength at a planet's surface depend on mass and distance?
-8. How do you calculate the time for light to travel a given distance?
-10. What is the Sun made of, what radiation does it emit most, and what powers it?
-12. Can you define redshift and explain why it is evidence that the Universe is expanding?
-12. 红移的定义？为什么红移是宇宙膨胀的证据？
+4. What bodies make up the Solar System? Can you list the eight planets in order?
+5. What is the difference between the inner and outer planets, and what are the three key points of the accretion model?
+6. How does gravitational field strength at a planet's surface depend on mass and distance?
+7. How do you calculate the time for light to travel a given distance?
+8. What is the Sun made of, what radiation does it emit most, and what powers it?
+9. Can you define redshift and explain why it is evidence that the Universe is expanding?
+9. 红移的定义？为什么红移是宇宙膨胀的证据？

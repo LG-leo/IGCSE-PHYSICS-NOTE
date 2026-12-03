@@ -14,12 +14,12 @@
 | No. | Content | Chinese | Tier |
 |-----|---------|---------|------|
 | 6.1 | The Earth and the Solar System | 地球与太阳系 | — |
-| 6.1.1 | The Earth | 地球 | Core + Supplement |
-| 6.1.2 | The Solar System | 太阳系 | Core + Supplement |
+| 6.1.1 | The Earth | 地球 | Core |
+| 6.1.2 | The Solar System | 太阳系 | Core |
 | 6.2 | Stars and the Universe | 恒星与宇宙 | — |
-| 6.2.1 | The Sun as a star | 太阳（作为恒星） | Core + Supplement |
-| 6.2.2 | Stars | 恒星 | Core + Supplement |
-| 6.2.3 | The Universe | 宇宙 | Core + Supplement |
+| 6.2.1 | The Sun as a star | 太阳（作为恒星） | Core |
+| 6.2.2 | Stars | 恒星 | Core |
+| 6.2.3 | The Universe | 宇宙 | Core |
 
 > Memory hook: **Earth's motion (6.1.1) → the Solar System (6.1.2) → the Sun (6.2.1) → the life of stars (6.2.2) → cosmology (6.2.3)**.
 > 记忆框架：**地球运动（6.1.1）→ 太阳系（6.1.2）→ 太阳（6.2.1）→ 恒星一生（6.2.2）→ 宇宙学（6.2.3）**。
@@ -29,9 +29,7 @@
 ## Part 2: 考点整理（Knowledge Points）
 
 ### 6.1 地球与太阳系（The Earth and the Solar System）
-
 #### 6.1.1 地球（Core）（The Earth）
-
 - The Earth is a planet that rotates on its **tilted axis** once every **approximately 24 hours**.
 - 地球是一颗**绕倾斜地轴自转**的行星，自转一周约 **24 小时**。
   - The Earth is opaque, so only the half facing the Sun is illuminated; rotation carries each place into and out of the illuminated half → **day and night**;
@@ -47,16 +45,7 @@
   - The Moon does not emit light; we see the half illuminated by the Sun. As the Sun–Earth–Moon positions change, the fraction of the illuminated half that we can see changes → moon phases.
   - 月球本身不发光，我们看到的是它被太阳照亮的一半；日、地、月相对位置变化 → 看到的亮面比例变化 → 月相。
 
-**Common traps / 易错点**
-- Day/night is caused by **rotation**; seasons are caused by **revolution + axial tilt**, not by changing distance from the Sun.
-- 昼夜由**自转**造成；四季由**公转 + 地轴倾斜**造成，不是“离太阳远近”。
-- Seasons and moon phases are **Core**, not Supplement.
-- 四季是 **Core**，月相也是 **Core**，不要误标为 Supplement。
-- In `v = 2πr/t`, r must be the distance from the **centre** of the central body; add the radius of the central body if an altitude is given.
-- 算轨道速度时，`r` 要用**到中心天体中心**的距离；题目给“高度”时要加中心天体半径。
-
 #### 6.1.2 太阳系（Core）（The Solar System）
-
 - The Solar System contains:
 - 太阳系包含：
   - **one star, the Sun**;
@@ -86,35 +75,14 @@
 - The force that keeps an object in orbit around the Sun is the **gravitational attraction of the Sun**.
 - 维持行星绕太阳运动的力是**太阳对行星的万有引力**。
 
-**Common traps / 易错点**
-- A light-year is a unit of **distance**, not time.
-- 光年是**距离**单位，不是时间单位。
-- The Sun is at one **focus** of the ellipse, not at the centre; only near-circular orbits are approximately centred.
-- 太阳位于椭圆的一个**焦点**，不是“圆心”；只有近似圆轨道时才接近圆心。
-- The inner four planets are **rocky**; the outer four are **gaseous giants**.
-- 内四颗是**岩石行星**，外四颗是**气态巨行星**，顺序不要混。
-- The gravitational force provides the centripetal force; do not call it "centrifugal force".
-- “太阳引力提供向心力”是定性表述；不要写成“离心力”。
-
----
-
 ### 6.2 恒星与宇宙（Stars and the Universe）
-
 #### 6.2.1 太阳（Core）（The Sun as a Star）
-
 - The Sun is a star of **medium size**, consisting mostly of **hydrogen and helium**.
 - 太阳是一颗**中等大小**的恒星，主要由**氢和氦**组成。
 - It radiates most of its energy in the **infrared, visible and ultraviolet** regions of the electromagnetic spectrum.
 - 太阳辐射的能量主要集中在**红外、可见光和紫外**波段。
 
-**Common traps / 易错点**
-- The Sun is not "burning" chemically; it is powered by **nuclear fusion**.
-- 太阳不是“燃烧”的化学火，而是**核聚变**。
-- The Sun is a **medium-sized** star, not the largest or smallest.
-- 太阳是**中等大小**恒星，不是“最大”或“最小”。
-
 #### 6.2.2 恒星（Core）（Stars）
-
 - Galaxies are each made up of **many billions of stars**.
 - 星系由**数十亿颗恒星**组成。
 - The Sun is a star in the galaxy known as the **Milky Way**.
@@ -124,16 +92,7 @@
 - Astronomical distances are measured in **light-years**: one light-year is the distance travelled by light in a vacuum in **one year**.
 - 天文距离用**光年（light-year）** 表示：光在真空中**一年**传播的距离。
 
-**Common traps / 易错点**
-- A protostar is not yet a stable star; stability requires gravity to be balanced by thermal pressure.
-- 原恒星还不是稳定恒星；只有引力与热压力平衡后才成为恒星。
-- Low-mass star: red giant → planetary nebula + white dwarf. High-mass star: red supergiant → supernova → neutron star/black hole.
-- 低质量恒星：红巨星 → 行星状星云 + 白矮星；大质量恒星：红超巨星 → 超新星 → 中子星/黑洞。
-- Supernovae scatter **heavy elements** into space, providing material for the next generation of stars and planets.
-- 超新星把**重元素**撒回太空，为下一代恒星/行星提供原料。
-
 #### 6.2.3 宇宙（Core）（The Universe）
-
 - The Milky Way is one of **many billions of galaxies** making up the Universe; its diameter is approximately **100 000 light-years**.
 - 银河系只是宇宙中**数十亿个星系**之一；银河系直径约 **100 000 光年**。
 - **Redshift**: an increase in the observed **wavelength** of electromagnetic radiation emitted from **receding** stars and galaxies.
@@ -142,16 +101,6 @@
 - 遥远星系的光与地球上光源相比，出现**红移**。
 - Redshift is evidence that the **Universe is expanding** and supports the **Big Bang theory**.
 - 红移是**宇宙膨胀**的证据，并支持**大爆炸理论**。
-
-**Common traps / 易错点**
-- Redshift means the **wavelength increases**; it is not simply "the colour becomes red".
-- 红移是**波长变长**，不是“颜色变红”这么简单；它是宇宙膨胀的证据。
-- The unit of H₀ is **s⁻¹**, not km/s.
-- `H₀` 的单位是 **s⁻¹**，不是 km/s。
-- The age of the Universe is approximately **1/H₀**, not H₀.
-- 宇宙年龄 ≈ `1/H₀`，不是 `H₀` 本身。
-- The CMBR does not come from a particular star; it is the "afterglow" of the early Universe.
-- CMBR 不是来自某颗恒星，而是早期宇宙的“余晖”。
 
 ---
 
@@ -247,15 +196,15 @@
 2. 四季为什么不是“离太阳远近”造成的？
 3. How do moon phases arise? What is the approximate period?
 3. 月相是怎么形成的？周期约多长？
-5. What bodies make up the Solar System? Can you list the eight planets in order?
-5. 太阳系由哪些天体组成？八大行星顺序？
-6. What is the difference between the inner and outer planets, and what are the three key points of the accretion model?
-6. 内四颗与外四颗行星的差异，以及吸积模型三条要点？
-7. How does gravitational field strength at a planet's surface depend on mass and distance?
-7. 行星表面引力场强度与质量、距离的关系？
-8. How do you calculate the time for light to travel a given distance?
-8. 光在太阳系中传播时间怎么算？
-10. What is the Sun made of, what radiation does it emit most, and what powers it?
-10. 太阳的组成、辐射波段、能量来源？
-12. Can you define redshift and explain why it is evidence that the Universe is expanding?
-12. 红移的定义？为什么红移是宇宙膨胀的证据？
+4. What bodies make up the Solar System? Can you list the eight planets in order?
+4. 太阳系由哪些天体组成？八大行星顺序？
+5. What is the difference between the inner and outer planets, and what are the three key points of the accretion model?
+5. 内四颗与外四颗行星的差异，以及吸积模型三条要点？
+6. How does gravitational field strength at a planet's surface depend on mass and distance?
+6. 行星表面引力场强度与质量、距离的关系？
+7. How do you calculate the time for light to travel a given distance?
+7. 光在太阳系中传播时间怎么算？
+8. What is the Sun made of, what radiation does it emit most, and what powers it?
+8. 太阳的组成、辐射波段、能量来源？
+9. Can you define redshift and explain why it is evidence that the Universe is expanding?
+9. 红移的定义？为什么红移是宇宙膨胀的证据？

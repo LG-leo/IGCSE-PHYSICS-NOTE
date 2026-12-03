@@ -14,14 +14,14 @@
 | No. | Content | Chinese | Tier |
 |-----|---------|---------|------|
 | 5.1 | The nuclear model of the atom | 原子的核模型 | — |
-| 5.1.1 | The atom | 原子 | Core + Supplement |
-| 5.1.2 | The nucleus | 原子核 | Core + Supplement |
+| 5.1.1 | The atom | 原子 | Core |
+| 5.1.2 | The nucleus | 原子核 | Core |
 | 5.2 | Radioactivity | 放射性 | — |
-| 5.2.1 | Detection of radioactivity | 放射性的探测 | Core + Supplement |
-| 5.2.2 | The three types of nuclear emission | 三种核辐射 | Core + Supplement |
-| 5.2.3 | Radioactive decay | 放射性衰变 | Core + Supplement |
-| 5.2.4 | Half-life | 半衰期 | Core + Supplement |
-| 5.2.5 | Safety precautions | 安全防护 | Core + Supplement |
+| 5.2.1 | Detection of radioactivity | 放射性的探测 | Core |
+| 5.2.2 | The three types of nuclear emission | 三种核辐射 | Core |
+| 5.2.3 | Radioactive decay | 放射性衰变 | Core |
+| 5.2.4 | Half-life | 半衰期 | Core |
+| 5.2.5 | Safety precautions | 安全防护 | Core |
 
 > Memory hook: **atomic structure (5.1) → radioactivity and decay (5.2) → half-life and applications (5.2.4) → safety (5.2.5)**.
 > 记忆框架：**原子结构（5.1）→ 放射性与衰变（5.2）→ 半衰期与应用（5.2.4）→ 安全（5.2.5）**。
@@ -31,9 +31,7 @@
 ## Part 2: 考点整理（Knowledge Points）
 
 ### 5.1 原子的核模型（The Nuclear Model of the Atom）
-
 #### 5.1.1 原子（Core）（The Atom）
-
 - An atom consists of a **positively charged nucleus** surrounded by **negatively charged electrons** in orbit.
 - 原子由**带正电的原子核（nucleus）** 和**绕核运动的带负电电子（electrons）** 组成。
 - **Ion formation**:
@@ -43,16 +41,7 @@
   - an atom that **gains electrons** becomes a **negative ion**.
   - 原子**得到电子** → 带负电（负离子）。
 
-**Common traps / 易错点**
-- "Most pass straight through" shows the atom is mostly empty space, not that the nucleus is positive.
-- “大多数直穿”证明“原子空旷”，不是证明“核带正电”。
-- "Very few bounce back" shows the nucleus is small, massive and positive – do not just say "a nucleus exists".
-- “极少数反弹”证明“核小而重”，不要只说“核存在”。
-- Alpha scattering is **Supplement**; Core only requires the structure of the atom.
-- α 散射是 **Supplement**；Core 只需知道原子结构。
-
 #### 5.1.2 原子核（Core）（The Nucleus）
-
 - The nucleus contains **protons** and **neutrons**.
 - 原子核由**质子（protons）** 和**中子（neutrons）** 组成。
 - Relative charges: proton **+1**, neutron **0**, electron **−1**.
@@ -70,22 +59,8 @@
 - **Isotopes**: atoms of the same element with the **same number of protons but different numbers of neutrons**; an element may have more than one isotope.
 - **同位素（isotope）**：质子数相同、中子数不同的原子；同一元素可以有多种同位素。
 
-**Common traps / 易错点**
-- Isotopes have the same **proton number** but different **neutron number**, not the same mass number.
-- 同位素：**质子数相同、中子数不同**，不是“质量数相同”。
-- Fission = heavy nucleus splitting; fusion = light nuclei joining.
-- 裂变 = 重核分裂；聚变 = 轻核结合，不要写反。
-- Balance both A and Z in nuclear equations.
-- 写核反应方程时，两侧的 A 与 Z 都要配平。
-- A is the number of nucleons, not the mass in kg.
-- 质量数 A 不是“质量”，只是核子个数。
-
----
-
 ### 5.2 放射性（Radioactivity）
-
 #### 5.2.1 放射性的探测（Core）（Detection of Radioactivity）
-
 - **Background radiation**: ionising radiation that is always present in the environment.
 - **背景辐射（background radiation）**：环境中天然存在的电离辐射。
 - Main sources:
@@ -103,16 +78,7 @@
 - **Count rate**: counts per unit time, in **counts/s** or **counts/min**.
 - **计数率（count rate）**：单位时间内的计数，单位 **counts/s** 或 **counts/min**。
 
-**Common traps / 易错点**
-- Always **subtract the background** when measuring a source.
-- 测样品时必须**扣除背景**，否则结果偏大。
-- Count rate fluctuates randomly; a single reading is not enough.
-- 计数率会随机涨落，不能凭一次读数下结论。
-- Background radiation is natural, not an instrument fault.
-- 背景辐射来自天然来源，不是“仪器故障”。
-
 #### 5.2.2 三种核辐射（Core）（The Three Types of Nuclear Emission）
-
 - Nuclear emission is **spontaneous** and **random** in direction.
 - 放射性发射是**自发的、随机的**，方向也随机。
 - The three emissions:
@@ -133,35 +99,13 @@
 > Syllabus note: **β⁺ is not included**; "β" refers to the β⁻ particle.
 > 考纲说明：**β⁺ 不考**；β 指 β⁻ 粒子。
 
-**Common traps / 易错点**
-- **Ionising power and penetrating power are usually opposite**: α is most ionising but least penetrating; γ is the reverse.
-- **电离能力与穿透能力通常相反**：α 电离最强但穿透最弱，γ 相反。
-- γ is uncharged, so it is **not deflected** by electric or magnetic fields.
-- γ 不带电，所以电场/磁场中**不偏转**。
-- α is easily stopped by paper externally, but is dangerous if **inhaled or swallowed**.
-- α 外照射容易被纸挡住，但**吸入/食入**危害大。
-- β particles are electrons, but they come from the **nucleus**, not from the electron shells.
-- β 是电子，但来自**原子核**，不是核外电子。
-
 #### 5.2.3 放射性衰变（Core）（Radioactive Decay）
-
 - **Radioactive decay**: an unstable nucleus spontaneously emits α particles, β particles and/or γ radiation, becoming more stable; the process is **spontaneous** and **random**.
 - **放射性衰变**：不稳定原子核自发发射 α 粒子、β 粒子或 γ 辐射，变成更稳定的核；过程**自发、随机**。
 - After **α or β decay**, the nucleus changes into that of a **different element**.
 - 发生 **α 衰变或 β 衰变**后，原子核变成**另一种元素**。
 
-**Common traps / 易错点**
-- The β electron comes from a **neutron changing into a proton** in the nucleus, not from an orbiting electron.
-- β 电子来自**核内中子转变**，不是核外电子“掉出来”。
-- Gamma emission alone does **not** change the element (A and Z unchanged).
-- γ 单独发射**不改变**元素种类（A、Z 不变）。
-- In alpha decay, Z decreases by 2, not 4 (A decreases by 4).
-- α 衰变后 Z 减 2，不是减 4（减 4 的是 A）。
-- Balance A first, then Z, when writing equations.
-- 写方程时先配平 A，再配平 Z。
-
 #### 5.2.4 半衰期（Core）（Half-life）
-
 - **Half-life**: the time taken for **half the nuclei** of a particular isotope in any sample to decay.
 - **半衰期（half-life）**：某同位素的**一半原子核**发生衰变所需的时间。
 - After n half-lives:
@@ -173,18 +117,7 @@
 - Half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
 - 可从**表格或衰变曲线**求半衰期；Core 计算**不涉及背景**。
 
-**Common traps / 易错点**
-- Half-life is a **statistical** property of a large number of nuclei; it does not mean every nucleus decays exactly at time T.
-- 半衰期是**统计规律**，只对大量核有意义；不能说“每个核都刚好在 T 时衰变”。
-- After 2 half-lives, **1/4** remains, not 1/2.
-- 2 个半衰期后剩 **1/4**，不是 1/2。
-- Subtract the background **before** calculating with count rates.
-- 有背景时，**先减背景再计算**。
-- Half-life is a property of the nucleus and is **not affected** by temperature, pressure or chemical state.
-- 半衰期由核本身决定，**不受温度、压强、化学状态影响**。
-
 #### 5.2.5 安全防护（Core）（Safety Precautions）
-
 - Effects of ionising radiation on living things:
 - 电离辐射对生物的影响：
   - **cell death**;
@@ -205,16 +138,6 @@
   - 规范**储存与处置**放射性废料；
   - wear a **dosimeter** to monitor the accumulated dose.
   - 佩戴**剂量计**监测累积剂量。
-
-**Common traps / 易错点**
-- α is not very dangerous externally, but is most dangerous if **inhaled or swallowed**.
-- α 外照射危害小，但**吸入/食入**最危险。
-- γ is the most penetrating; thin paper is useless – use **thick lead/concrete**.
-- γ 穿透最强，薄纸无效，必须用**厚铅/混凝土**。
-- The greater the distance, the smaller the dose (for a point source, approximately `∝ 1/r²`, understanding only).
-- 距离越远，剂量越小（点源近似 `∝ 1/r²`，仅作理解）。
-- Match the shielding to the radiation: paper for α, aluminium for β, lead for γ.
-- 屏蔽材料要与辐射类型匹配：α 用纸、β 用铝、γ 用铅。
 
 ---
 
@@ -310,15 +233,15 @@
 
 1. Can you describe the structure of the atom and how ions form?
 1. 原子结构、离子形成能说清？
-3. Do you know the relative charges of protons, neutrons and electrons, and how to calculate Z, A and N?
-3. 质子/中子/电子的相对电荷；Z、A、N 的关系会算？
-4. Can you write nuclide notation and define isotopes?
-4. 核素符号会写？同位素定义能说？
-6. Do you know the four sources of background radiation?
-6. 背景辐射的四个来源？
-7. Can you compare α, β and γ in nature, charge, ionising power and penetrating power?
-7. α/β/γ 的本质、电荷、电离能力、穿透能力能列表？
-10. Can you define half-life, use `(1/2)^n`, and find half-life from a curve?
-10. 半衰期定义、`(1/2)^n` 计算、从曲线求半衰期？
-12. Can you explain the effects of radiation on living things?
-12. 辐射对生物的影响？
+2. Do you know the relative charges of protons, neutrons and electrons, and how to calculate Z, A and N?
+2. 质子/中子/电子的相对电荷；Z、A、N 的关系会算？
+3. Can you write nuclide notation and define isotopes?
+3. 核素符号会写？同位素定义能说？
+4. Do you know the four sources of background radiation?
+4. 背景辐射的四个来源？
+5. Can you compare α, β and γ in nature, charge, ionising power and penetrating power?
+5. α/β/γ 的本质、电荷、电离能力、穿透能力能列表？
+6. Can you define half-life, use `(1/2)^n`, and find half-life from a curve?
+6. 半衰期定义、`(1/2)^n` 计算、从曲线求半衰期？
+7. Can you explain the effects of radiation on living things?
+7. 辐射对生物的影响？

@@ -13,14 +13,14 @@
 
 | No. | Content | Chinese | Tier |
 |-----|---------|---------|------|
-| 3.1 | General properties of waves | 波的基本性质 | Core + Supplement |
+| 3.1 | General properties of waves | 波的基本性质 | Core |
 | 3.2 | Light | 光 | — |
-| 3.2.1 | Reflection of light | 光的反射 | Core + Supplement |
-| 3.2.2 | Refraction of light | 光的折射 | Core + Supplement |
-| 3.2.3 | Thin lenses | 薄透镜 | Core + Supplement |
-| 3.2.4 | Dispersion of light | 光的色散 | Core + Supplement |
-| 3.3 | Electromagnetic spectrum | 电磁波谱 | Core + Supplement |
-| 3.4 | Sound | 声 | Core + Supplement |
+| 3.2.1 | Reflection of light | 光的反射 | Core |
+| 3.2.2 | Refraction of light | 光的折射 | Core |
+| 3.2.3 | Thin lenses | 薄透镜 | Core |
+| 3.2.4 | Dispersion of light | 光的色散 | Core |
+| 3.3 | Electromagnetic spectrum | 电磁波谱 | Core |
+| 3.4 | Sound | 声 | Core |
 
 > Memory hook: **how waves move (3.1) → how light travels (3.2) → the EM spectrum (3.3) → sound (3.4)**.
 > 记忆框架：**波怎么动（3.1）→ 光怎么走（3.2）→ 电磁波谱（3.3）→ 声音（3.4）**。
@@ -30,7 +30,6 @@
 ## Part 2: 考点整理（Knowledge Points）
 
 ### 3.1 波的基本性质（General Properties of Waves）
-
 - A **wave transfers energy without transferring matter**: particles of the medium vibrate about their equilibrium positions.
 - **波传递能量，但不传递物质**：介质中的粒子只在原地振动，能量沿传播方向传递。
 - **Wave motion** can be illustrated by vibrations in ropes and springs and by experiments using water waves.
@@ -139,24 +138,8 @@
 - **Note**: shallow-water refraction and reflection are required by 3.1 Core 8 and can be examined, but recent Paper 4 mark schemes focus mainly on drawing wavefronts and measuring speed. The stroboscope is not a direct mark-scheme point.
 - **注意**：浅水区折射、反射属于 3.1 Core 8，可考；但近十年 P4 原句主要集中在画波前/测波速。频闪不是直接给分点。
 
-**Common traps / 易错点**
-- Waves transfer energy, not matter; particles do not travel with the wave.
-- 波传能量不传物质；介质粒子不随波迁移。
-- **Frequency is determined by the source**; when a wave enters a new medium, the frequency stays the same while speed and wavelength change.
-- **频率由波源决定**；波进入不同介质时**频率不变**，波速与波长改变。
-- Refraction is caused by a **change of speed**, not by light "choosing the shortest path".
-- 折射的根本原因是**波速改变**，不是“光想走最短路径”。
-- Amplitude determines energy/loudness; frequency determines pitch – do not mix them.
-- 振幅决定能量/响度；频率决定音调；两者不要混。
-- Do not confuse the spelling: **reflection** (bouncing) ≠ **refraction** (bending); "refrection" is not a word.
-- 拼写别混：**reflection**（反射）≠ **refraction**（折射）；`refrection` 不是单词。
-
----
-
 ### 3.2 光（Light）
-
 #### 3.2.1 光的反射（Core）（Reflection of Light）
-
 - Terms:
 - 术语：
   - **normal**: the line perpendicular to the mirror/surface;
@@ -178,16 +161,7 @@
   - Commonly added: upright and laterally inverted.
   - 常见补充：正立、左右相反。
 
-**Common traps / 易错点**
-- All angles are measured from the **normal**, not from the mirror surface.
-- 所有角度都相对**法线**，不是相对镜面。
-- A plane mirror forms a **virtual** image that cannot be projected.
-- 平面镜成**虚像**，不能投影到光屏。
-- The image is symmetrical with the object about the mirror.
-- 像与物关于镜面对称，不是“像在镜子里”。
-
 #### 3.2.2 光的折射（Core）（Refraction of Light）
-
 - Terms: normal, angle of incidence, angle of refraction (all measured from the normal).
 - 术语：normal、angle of incidence、angle of refraction（均相对法线）。
 - **Cause**: light travels at **different speeds** in different media.
@@ -209,20 +183,7 @@
   - Examples: optical fibres, prism periscopes, diamond sparkle.
   - 例子：光纤、棱镜潜望镜、钻石闪耀。
 
-**Common traps / 易错点**
-- The **frequency does not change** during refraction; speed and wavelength do.
-- 折射时**频率不变**，变的是波速和波长。
-- Air → water bends towards the normal; water → air bends away – do not reverse them.
-- 光从空气入水向法线偏折；从水入空气偏离法线——方向别反。
-- For TIR, state **both** conditions, not just "large angle".
-- TIR 两个条件要同时写，只说“角度大”不够。
-- The larger n is, the slower light travels and the more it bends.
-- `n` 越大，光在介质中越慢、偏折越明显；不要与密度直接等同（但通常光密介质 n 大）。
-- Everyday explanations must state the direction of the light: a "broken" pencil and a shallower pool both involve light travelling **from water into air**.
-- 常见现象解释要指明光路方向：筷子“折断”、池水变浅都是“水中 → 空气”。
-
 #### 3.2.3 薄透镜（Core）（Thin Lenses）
-
 - **Converging lens**: thicker in the middle, brings a parallel beam to a focus; **diverging lens**: thinner in the middle, spreads a parallel beam.
 - **凸透镜（converging）**：中间厚，使平行光**会聚**；**凹透镜（diverging）**：中间薄，使平行光**发散**。
 - Terms:
@@ -246,18 +207,7 @@
 - A **virtual image** is formed where diverging rays are extrapolated backwards; it **cannot be projected on a screen**.
 - **虚像**：出射光线发散，反向延长线相交而成，**不能投影到光屏**。
 
-**Common traps / 易错点**
-- 0625 does **not** require the lens formula or magnification equation – do not waste time on them.
-- 0625 **不考**透镜公式和放大率公式，不要在这上面浪费时间。
-- Real images are inverted; virtual images are upright.
-- 实像倒立、虚像正立；实像可投影，虚像不能。
-- Always draw **at least two special rays** and mark the image position and characteristics.
-- 作图必须画**至少两条特殊光线**，并标出像的位置与性质。
-- When the object is inside the focal length, the rays diverge and the image is on the same side as the object.
-- 物在焦距内时，出射光发散，像与物同侧。
-
 #### 3.2.4 光的色散（Core）（Dispersion of Light）
-
 - **Dispersion**: white light is split into the seven colours when refracted by a glass prism.
 - **色散**：白光经玻璃棱镜折射后分解成七色光谱。
 - Order of the seven colours (**left to right: frequency increases, wavelength decreases**): **red, orange, yellow, green, blue, indigo, violet**.
@@ -267,16 +217,7 @@
 - In a prism, **violet bends the most** and **red bends the least**.
 - 棱镜中**紫光偏折最大，红光偏折最小**。
 
-**Common traps / 易错点**
-- Do not reverse the order: violet has the highest frequency, shortest wavelength and bends the most.
-- 不要记反：紫光频率最高、波长最短、偏折最大。
-- Dispersion is caused by **refraction**, not by the prism "colouring" the light.
-- 色散是**折射**造成的，不是“棱镜染色”。
-
----
-
 ### 3.3 电磁波谱（Electromagnetic Spectrum）
-
 - **Common properties**: all are transverse; all travel at the same speed in a vacuum; no medium is required.
 - **共同性质**：都是横波；在真空中速度相同；不需要介质。
 - **Order** (increasing frequency / decreasing wavelength):
@@ -322,20 +263,7 @@
 - **Satellite communication** mainly uses **microwaves**: some satellite phones use low-orbit satellites; some satellite phones and direct broadcast satellite television use **geostationary** satellites.
 - **卫星通信**主要用**微波**：部分卫星电话用低轨卫星；部分卫星电话和直播卫星电视用**地球同步卫星**。
 
-**Common traps / 易错点**
-- All electromagnetic waves have the **same speed in a vacuum**; higher frequency does not mean faster.
-- 所有电磁波在真空中速度相同，不是“频率越高越快”。
-- Keep the order correct; gamma rays have the highest frequency.
-- 顺序别记反；γ 射线频率最高。
-- Match the hazard to the region: microwaves heat body cells internally; ultraviolet damages surface cells and eyes.
-- 危害要与波段对应：微波是内部加热，紫外是表层细胞/眼睛。
-- The advantage of microwaves for communication is penetration of walls and a short aerial, not "higher speed".
-- 微波通信优势是“穿透部分墙壁 + 短天线”，不是“速度快”。
-
----
-
 ### 3.4 声（Sound）
-
 - Sound is produced by **vibrating sources**.
 - 声音由**振动源**产生。
 - Sound waves are **longitudinal**: regions of **compression** and **rarefaction** travel through the medium.
@@ -354,18 +282,6 @@
 - **回声**是声波遇到障碍物后的**反射**。
 - **Ultrasound**: sound with a frequency **above 20 kHz**, inaudible to humans.
 - **超声波（ultrasound）**：频率 **高于 20 kHz**，人耳听不到。
-
-**Common traps / 易错点**
-- Sound cannot travel through a vacuum, but electromagnetic waves can.
-- 声音不能在真空传播；但电磁波可以。
-- For echoes, t is the **round-trip** time, so divide by 2.
-- 回声测距的 t 是**往返时间**，必须除以 2。
-- Ultrasound means frequency > 20 kHz, not "faster than sound" (supersonic).
-- 超声波是频率 > 20 kHz，不是“速度超过声速”（supersonic）。
-- Loudness ↔ amplitude; pitch ↔ frequency – do not swap them.
-- 响度对应振幅，音调对应频率，别混。
-- The speed of sound depends on the medium and temperature, not on frequency.
-- 声速由介质和温度决定，与频率无关。
 
 ---
 

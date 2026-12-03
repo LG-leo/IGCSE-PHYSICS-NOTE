@@ -13,27 +13,26 @@
 
 | No. | Content | Chinese | Tier |
 |-----|---------|---------|------|
-| 1.1 | Physical quantities and measurement techniques | 物理量与测量技术 | Core + Supplement |
-| 1.2 | Motion | 运动 | Core + Supplement |
-| 1.3 | Mass and weight | 质量与重量 | Core + Supplement |
-| 1.4 | Density | 密度 | Core + Supplement |
-| 1.5 | Forces | 力的作用 | Core + Supplement |
-| 1.5.1 | Effects of forces | 力的效果 | Core + Supplement |
-| 1.5.2 | Turning effect of forces | 力矩 | Core + Supplement |
+| 1.1 | Physical quantities and measurement techniques | 物理量与测量技术 | Core |
+| 1.2 | Motion | 运动 | Core |
+| 1.3 | Mass and weight | 质量与重量 | Core |
+| 1.4 | Density | 密度 | Core |
+| 1.5 | Forces | 力的作用 | Core |
+| 1.5.1 | Effects of forces | 力的效果 | Core |
+| 1.5.2 | Turning effect of forces | 力矩 | Core |
 | 1.5.3 | Centre of gravity | 重心 | Core |
-| 1.7 | Energy, work and power | 能量、做功与功率 | Core + Supplement |
-| 1.7.1 | Energy | 能量 | Core + Supplement |
+| 1.7 | Energy, work and power | 能量、做功与功率 | Core |
+| 1.7.1 | Energy | 能量 | Core |
 | 1.7.2 | Work | 功 | Core |
-| 1.7.3 | Energy resources | 能源资源 | Core + Supplement |
+| 1.7.3 | Energy resources | 能源资源 | Core |
 | 1.7.4 | Power | 功率 | Core |
-| 1.8 | Pressure | 压力 | Core + Supplement |
+| 1.8 | Pressure | 压力 | Core |
 
 ---
 
 ## Part 2: 考点整理（Knowledge Points）
 
 ### 1.1 物理量与测量技术（Core）（Physical Quantities and Measurement Techniques）
-
 - Use **rulers** and **measuring cylinders** to find a length or volume.
 - 用**直尺（ruler）**和**量筒（measuring cylinder）**测量长度或体积。
   - Read a measuring cylinder with the eye level with the **bottom of the meniscus**.
@@ -45,20 +44,7 @@
   - measure the total time t for n complete oscillations; `T = t/n`.
   - 测 n 次全振动的总时间 t，周期 `T = t/n`。
 
-**Common traps / 易错点**
-- Micrometer screw gauge and vernier caliper are **not part of 0625 2026–2028**; do not memorise their names or precisions.
-- 2026–2028 **不考**螺旋测微器、游标卡尺，也不要求记 0.01 mm/0.1 mm 精度。
-- Temperature is a **scalar**; weight, electric field strength and gravitational field strength are **vectors**.
-- temperature 是**标量**；weight、electric field strength、gravitational field strength 是**矢量**。
-- Average speed = **total distance ÷ total time**, not the average of several speeds.
-- 平均速度用**总距离 ÷ 总时间**，不是“把几个速度平均”。
-- Count **complete oscillations** for a pendulum, not a half-swing.
-- 单摆要数**完整振动**次数，别把半个来回算一次。
-
----
-
 ### 1.2 运动（Core）（Motion）
-
 - **Speed**: distance travelled per unit time, `v = s / t`.
 - **速率（speed）**：单位时间走过的距离，`v = s / t`。
 - **Velocity**: speed in a given direction.
@@ -78,24 +64,7 @@
 - The acceleration of free fall `g` near the Earth's surface is approximately constant, about **9.8 m/s²**.
 - 近地表**自由落体**的加速度 `g` 近似恒定，约 **9.8 m/s²**。
 
-**Common traps / 易错点**
-- **Distance vs displacement**: distance is a scalar; displacement is a vector (straight line from start to finish, with direction).
-- **距离 vs 位移**：距离是标量（总路程）；位移是矢量（起点到终点的直线距离 + 方向）。
-- **Speed vs velocity**: in uniform circular motion the speed is constant but the direction changes, so the velocity changes.
-- **速率 vs 速度**：匀速圆周运动速率不变，但速度方向在变，所以速度在变。
-- Gradient of distance–time = speed; gradient of speed–time = acceleration; area under speed–time = **distance**.
-- d–t 图斜率是速率；v–t 图斜率是加速度、面积是**距离**。
-- 0625 does **not** require `v = u + at`, `s = ut + ½at²` or `v² = u² + 2as`.
-- 0625 **不要求** `v = u + at`、`s = ut + ½at²`、`v² = u² + 2as`；不要在这上面花时间。
-- At terminal velocity the **resultant force is zero** and the velocity is constant, not the acceleration maximum.
-- 终端速度时**合力为零、速度恒定**，不是“加速度最大”。
-- Deceleration means acceleration opposite to velocity; you do not have to write "negative acceleration".
-- 减速的本质是**加速度与速度方向相反**，不一定写成“负加速度”才得分。
-
----
-
 ### 1.3 质量与重量（Core）（Mass and Weight）
-
 - **Mass**: the quantity of matter in an object at rest relative to the observer; unit kg.
 - **质量（mass）**：物体中物质的多少（相对观察者静止时）；单位 kg。
 - **Weight**: the gravitational force acting on an object with mass; unit N, directed vertically downwards.
@@ -105,18 +74,7 @@
 - Balances can be used to compare masses/weights.
 - 天平（balances）可用来比较质量/重量。
 
-**Common traps / 易错点**
-- Mass is a **scalar** and does not change with position; weight is a **vector** and changes with g.
-- 质量是**标量**，不随位置变；重量是**矢量**，随 g 变。
-- `g = 9.8 N/kg = 9.8 m/s²`; the two units are equivalent.
-- `g = 9.8 N/kg = 9.8 m/s²`，两个单位等价。
-- A balance measures mass; a spring balance measures weight.
-- 天平测质量；弹簧测力计测重量。
-
----
-
 ### 1.4 密度（Core）（Density）
-
 - **Density**: mass per unit volume, `ρ = m / V`; units kg/m³ or g/cm³.
 - **密度**：单位体积的质量，`ρ = m / V`；单位 kg/m³ 或 g/cm³。
 - Determine density:
@@ -136,22 +94,8 @@
   - `ρ_object > ρ_fluid` → sinks.
   - `ρ_object > ρ_fluid` → 下沉。
 
-**Common traps / 易错点**
-- `1 g/cm³ = 1000 kg/m³`.
-- `1 g/cm³ = 1000 kg/m³`。
-- Displacement works for an irregular solid that **sinks**; a floating object cannot be measured directly this way.
-- 排水法适用于**会沉下去**的不规则固体；漂浮物不能直接用排水法。
-- Compare density using both mass and volume.
-- 比较密度要同时看质量和体积。
-- For immiscible liquids, the less dense liquid forms the upper layer.
-- 液体分层：密度小的在上层。
-
----
-
 ### 1.5 力的作用（Core）（Forces）
-
 #### 1.5.1 力的效果（Core）（Effects of Forces）
-
 - Forces may produce changes in the **size and shape** of an object.
 - 力可能使物体**大小/形状**改变。
 - Sketch, plot and interpret **load–extension graphs** for an elastic solid; describe the experimental procedure.
@@ -167,20 +111,7 @@
 - **Drag**: friction on an object moving through a liquid or a gas (e.g. air resistance).
 - **阻力（drag）**：物体在液体或气体（如空气阻力）中运动时受到的阻力。
 
-**Common traps / 易错点**
-- Hooke's law uses the **extension x** (current length − original length), not the total length.
-- 胡克定律用**伸长量 x**（现长 − 原长），不是总长度。
-- Limit of proportionality is not the elastic limit; **elastic limit is not examined**.
-- 比例极限 ≠ 弹性极限；考纲只要求比例极限，**elastic limit 不考**。
-- In `F = ma`, F is the **resultant** force; find the resultant first.
-- `F = ma` 中的 F 是**合力**，先求合力再代入。
-- Friction/drag acts opposite to the **relative motion**.
-- 摩擦力/阻力方向与**相对运动方向相反**。
-- For circular motion the force is **towards the centre**, perpendicular to the motion.
-- 圆周运动的力**指向圆心**，与运动方向垂直。
-
 #### 1.5.2 力矩（Core）（Turning Effect of Forces）
-
 - The **moment** of a force is a measure of its turning effect; `moment = force × perpendicular distance from the pivot`.
 - **力矩**是力使物体绕支点转动效果的量度；`moment = force × perpendicular distance from pivot`。
 - **Principle of moments**: with one force on each side of the pivot, the sum of clockwise moments equals the sum of anticlockwise moments (e.g. a balanced beam).
@@ -188,16 +119,7 @@
 - **Equilibrium**: no resultant force and no resultant moment.
 - **平衡（equilibrium）**：没有合力，也没有合力矩。
 
-**Common traps / 易错点**
-- `d` is the **perpendicular** distance from the pivot to the line of action of the force.
-- `d` 是到支点的**垂直距离**，不是沿力的方向的距离。
-- The unit of moment is N·m, not J.
-- 力矩单位 N·m，不是 J。
-- Equilibrium requires **both** zero resultant force and zero resultant moment.
-- 平衡必须同时满足：**合力为零 + 合力矩为零**。
-
 #### 1.5.3 重心（Core）（Centre of Gravity）
-
 - **Centre of gravity**: the point through which the weight of an object acts.
 - **重心**：物体重力作用的点。
 - Experiment: use a **plumb line** to find the centre of gravity of an irregular plane lamina.
@@ -205,18 +127,8 @@
 - **Stability**: a lower centre of gravity and a wider base make an object more stable.
 - **稳定性**：重心越低、底面积越大，物体越稳定。
 
-**Common traps / 易错点**
-- For a uniform regular object, the centre of gravity is at its **geometric centre**.
-- 均匀规则物体的重心在**几何中心**。
-- The centre of gravity can lie outside the object (e.g. a ring).
-- 重心可以不在物体上（如圆环）。
-
----
-
 ### 1.7 能量、做功与功率（Energy, Work and Power）
-
 #### 1.7.1 能量（Core）（Energy）
-
 - Energy may be stored as: **kinetic, gravitational potential, chemical, elastic strain, nuclear, electrostatic and internal (thermal)**.
 - 能量可以储存在：**动能、重力势能、化学能、弹性形变能、核能、静电势能、内能（thermal）**。
 - Describe energy transfers between stores during events/processes, including transfer by:
@@ -232,33 +144,13 @@
 - **Conservation of energy**: energy cannot be created or destroyed, only transferred/converted; interpret simple flow diagrams.
 - **能量守恒**：能量不能被创造或消灭，只能转移或转化；能用简单流程图表示。
 
-**Common traps / 易错点**
-- Distinguish **energy stores** from **energy transfers**; energy is not a force.
-- 区分**能量储存**和**能量转移**：不能说“能量是力”。
-- Energy is not "used up"; it is transferred to the surroundings.
-- 能量不是“用掉了”，而是转化/转移到环境。
-- Doubling speed makes kinetic energy **four times** larger.
-- 速度加倍 → 动能变 **4 倍**。
-- Use the **change in height Δh** for GPE.
-- GPE 用**高度变化 Δh**，不是绝对高度。
-
 #### 1.7.2 功（Core）（Work）
-
 - Mechanical or electrical work done = energy transferred.
 - 机械功或电功 = 转移的能量。
 - `W = F d = ΔE`, where d is the distance moved in the direction of the force.
 - `W = F d = ΔE`（d 是沿力方向的位移）。
 
-**Common traps / 易错点**
-- No work is done when force and displacement are **perpendicular** (e.g. carrying a box horizontally).
-- 力与位移垂直时**不做功**（如水平提箱走）。
-- The unit of work is J, not N or W.
-- 功的单位 J，不是 N 或 W。
-- Work done against friction increases internal energy.
-- 做功可以增加物体内能（摩擦生热）。
-
 #### 1.7.3 能源资源（Core）（Energy Resources）
-
 - Describe how useful energy or electrical power is obtained from:
 - 描述如何从以下资源获得有用能量/发电：
   - **fossil fuels** (chemical energy);
@@ -284,49 +176,19 @@
 - Understand **efficiency** qualitatively.
 - 定性理解**效率**。
 
-**Common traps / 易错点**
-- **Solar cells** generate electricity directly; **solar panels** heat water.
-- **太阳能电池（solar cells）**直接发电；**太阳能热水器（solar panels）**加热水，别混。
-- Renewable does not mean reliable (wind and solar are intermittent).
-- 可再生能源 ≠ 始终可靠（风、太阳是间歇性的）。
-- Efficiency is always less than 100%; "wasted" energy usually becomes internal energy.
-- 效率永远小于 100%；“浪费”的能量通常变成内能。
-- Nuclear, geothermal and tidal are **not** from the Sun (according to the syllabus).
-- 核能、地热、潮汐**不是**来自太阳（按考纲表述）。
-
 #### 1.7.4 功率（Core）（Power）
-
 - **Power**: work done per unit time, or energy transferred per unit time.
 - **功率**：单位时间做的功，或单位时间转移的能量。
 - `P = W / t = E / t`, unit W (J/s).
 - `P = W / t = E / t`，单位 W（J/s）。
 
-**Common traps / 易错点**
-- A larger power means energy is transferred faster, not that more work is done overall.
-- 功率大 = 能量转移快，不是“做功多”（还要看时间）。
-- 1 W = 1 J/s.
-- 1 W = 1 J/s。
-
----
-
 ### 1.8 压力（Core）（Pressure）
-
 - **Pressure**: force per unit area, `P = F / A`, unit Pa (N/m²).
 - **压力（压强）**：单位面积上的力，`P = F / A`，单位 Pa（N/m²）。
 - Describe how pressure varies with force and area in everyday examples (e.g. knife edge, pin).
 - 压力随**力**增大而增大，随**面积**增大而减小；结合刀刃、图钉等例子说明。
 - Describe qualitatively how pressure beneath the surface of a liquid changes with **depth** and **density**.
 - 定性描述液体内部压力随**深度**和**液体密度**的变化。
-
-**Common traps / 易错点**
-- Pressure is not weight; F is the force **perpendicular** to the area.
-- 压力不是重力；`P = F/A` 中 F 是**垂直作用在面积上的力**。
-- Liquid pressure depends only on depth and density, not on the shape of the container or the total volume.
-- 液体压力与容器形状、液体总量无关，只看深度和密度。
-- In `Δp = ρgΔh`, h is the **change in depth**.
-- 用 `Δp = ρgΔh` 时 h 是**深度差**。
-- Atmospheric pressure, barometers and manometers are **not in the current 1.8**.
-- 2026–2028 的 1.8 **不考**大气压、气压计、U 形管压力计。
 
 ---
 
@@ -430,19 +292,19 @@
 
 1. How do you use a ruler, measuring cylinder and timer? How is a pendulum period measured?
 1. 直尺/量筒/计时器怎么用？单摆周期怎么测？
-3. Can you define speed, velocity and average speed, and use `v = s / t`?
-3. 速率、速度、平均速率的定义与 `v = s / t` 会用？
-4. What does the gradient of a distance–time graph give? What does the area under a speed–time graph give?
-4. d–t 图的斜率代表什么？v–t 图下的面积代表什么？
-6. What is the difference between mass and weight? How is `g = W/m` related to 9.8 m/s²?
-6. 质量与重量的区别？`g = W/m` 与 9.8 m/s² 的关系？
-7. How is density measured for a liquid, a regular solid and an irregular solid? What are the floating/sinking conditions?
-7. 密度怎么测（液体/规则固体/不规则固体）？沉浮条件？
-8. What are the effects of forces, resultant force and Newton's first law?
-8. 力的效果、合力、牛顿第一定律？
-10. What are moments, the principle of moments, equilibrium, centre of gravity and stability?
-10. 力矩与力矩原理？平衡条件？重心与稳定性？
-12. What are energy stores and transfers, work and power?
-12. 能量储存/转移、功、功率？
-13. What are the advantages/disadvantages of energy resources? Why is the Sun the main source?
-13. 各种能源的优缺点？为什么太阳是大多数能源的最终来源？
+2. Can you define speed, velocity and average speed, and use `v = s / t`?
+2. 速率、速度、平均速率的定义与 `v = s / t` 会用？
+3. What does the gradient of a distance–time graph give? What does the area under a speed–time graph give?
+3. d–t 图的斜率代表什么？v–t 图下的面积代表什么？
+4. What is the difference between mass and weight? How is `g = W/m` related to 9.8 m/s²?
+4. 质量与重量的区别？`g = W/m` 与 9.8 m/s² 的关系？
+5. How is density measured for a liquid, a regular solid and an irregular solid? What are the floating/sinking conditions?
+5. 密度怎么测（液体/规则固体/不规则固体）？沉浮条件？
+6. What are the effects of forces, resultant force and Newton's first law?
+6. 力的效果、合力、牛顿第一定律？
+7. What are moments, the principle of moments, equilibrium, centre of gravity and stability?
+7. 力矩与力矩原理？平衡条件？重心与稳定性？
+8. What are energy stores and transfers, work and power?
+8. 能量储存/转移、功、功率？
+9. What are the advantages/disadvantages of energy resources? Why is the Sun the main source?
+9. 各种能源的优缺点？为什么太阳是大多数能源的最终来源？
