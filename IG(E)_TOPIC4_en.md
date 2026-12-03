@@ -222,6 +222,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - **Charging by friction**: rub insulators together, e.g. a plastic rod or balloon attracts small pieces of paper; an **electroscope** can detect the charge.
 - **The mechanism**: only **negative charge (electrons)** is transferred; protons do not move.
   - Losing electrons → positive charge; gaining electrons → negative charge.
+  - The two objects receive **equal and opposite** charges.
 - **Conductors vs insulators experiment**: test whether charge can move through different materials.
 - **Electron model**:
   - Conductors (copper, aluminium, graphite) have **free electrons** that can move;
@@ -234,6 +235,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
   - around a charged conducting sphere: radial outside, like a point charge;
   - between two oppositely charged parallel conducting plates: **uniform field**, from the positive plate to the negative plate.
 - The syllabus states that **edge effects are not examined**.
+- Field lines are **imaginary** and **never cross**.
 
 > 🚀 **Skip this on the first pass.** IGCSE only needs the syllabus points above; for the deeper picture see **Appendix A.1**.
 
@@ -292,6 +294,9 @@ cause (because…) → mechanism (so…) → result (therefore…)
 
 **Common traps**
 - Both are "work per unit charge" in volts, but e.m.f. refers to the **source/complete circuit** and p.d. refers to a **component**.
+- e.m.f. is **not** a force; it is energy per unit charge.
+- Terminal p.d. is **less than** e.m.f. when current flows (internal resistance); they are equal only at open circuit.
+- e.m.f. is measured when **no current** flows (open circuit, high-resistance voltmeter).
 - A voltmeter is connected in parallel, never in series.
 
 #### 4.2.4 Resistance
@@ -318,6 +323,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 > 🚀 **Skip this on the first pass.** IGCSE only needs the syllabus points above; for the deeper picture see **Appendix A.5**.
 
 **Common traps**
+- Resistance is not the same as **resistivity**: R depends on the object's dimensions, ρ is a property of the material.
 - `R = V/I` is the **definition** of resistance, but filament lamps and diodes are **non-ohmic**; their I–V graphs are not straight lines.
 - Ohm's law (`V = IR`) applies only at **constant temperature** and only to **ohmic** conductors.
 - A diode is **not** an insulator in reverse: a very small current still flows.
@@ -344,6 +350,8 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - For kWh calculations use power in **kW** and time in **hours**; for joules use W and s.
 - 1 kWh is 3.6 × 10⁶ J, not 1 J.
 - In `P = IV`, V is the p.d. **across that component**.
+- Power and energy are different: W is a rate, J and kWh are amounts.
+- `P = V²/R` assumes V is the p.d. across that resistor; do not use the supply voltage unless it is the same.
 
 ---
 
