@@ -13,7 +13,7 @@
 
 ## Important Notes
 
-This document follows the **CAIE 0625 Syllabus for 2026, 2027 and 2028** (version 2, published December 2025) point by point, and adds exam keywords and common traps based on Paper 2 and Paper 4 questions.
+This document follows the **CAIE 0625 Syllabus for 2026, 2027 and 2028** (Version 2) point by point, and adds exam keywords and common traps based on Paper 2 and Paper 4 questions.
 
 Points to note compared with older resources:
 
@@ -141,6 +141,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 | avoid common mistakes | Part 4 |
 | practise Paper 4 wording | Part 5 |
 | test myself before the exam | Part 7 |
+| read the deeper physics (not examined) | Appendix A (skip on the first pass) |
 
 > ✅ **IGCSE revision rule:** secure all Core content first, then add Supplement. Explain definitions and phenomena clearly before chasing hard calculations.
 
@@ -213,6 +214,10 @@ cause (because…) → mechanism (so…) → result (therefore…)
 
 ### 4.2 Electrical Quantities
 
+- 4.2 answers five questions about charge: **how much** (Q), **how fast it flows** (I), **how much energy each coulomb carries or gives up** (e.m.f. and p.d.), **how hard the flow is** (R), and **how fast energy is transferred** (P).
+- All the equations come from the definitions: `I = Q/t`, `V = W/Q`, `R = V/I`, `P = IV`, `E = IVt`.
+- ⚠️ The **underlying-principles** material in this chapter goes beyond the syllabus and is for understanding only; in the exam, write the syllabus statements. Numbers marked "not required" will not be examined.
+
 #### 4.2.1 Electric Charge and Electric Fields (Core + Supplement)
 
 > 🧠 **One-line idea:** friction transfers **electrons**, not protons; like charges repel and unlike charges attract; electric field direction = force on a **positive charge**.
@@ -223,6 +228,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 **Core**
 - Two types of charge: **positive** and **negative**.
 - **Like charges repel, unlike charges attract**.
+- A **neutral** object contains **equal amounts** of positive and negative charge — it is not "charge-free".
 - **Charging by friction**: rub insulators together, e.g. a plastic rod or balloon attracts small pieces of paper; an **electroscope** can detect the charge.
 - **The mechanism**: only **negative charge (electrons)** is transferred; protons do not move.
   - Losing electrons → positive charge; gaining electrons → negative charge.
@@ -241,6 +247,8 @@ cause (because…) → mechanism (so…) → result (therefore…)
   - between two oppositely charged parallel conducting plates: **uniform field**, from the positive plate to the negative plate.
 - The syllabus states that **edge effects are not examined**.
 
+> 🚀 **Skip this on the first pass.** IGCSE only needs the syllabus points above; for the deeper picture see **Appendix A.1**.
+
 **Common traps**
 - Friction transfers **electrons**, not protons.
 - Electric field direction is defined by the force on a **positive** charge.
@@ -258,6 +266,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges.
 - **Conduction in metals**: due to the movement of **free electrons**.
 - **Direct current (d.c.)**: current flows in one direction; **alternating current (a.c.)**: current repeatedly reverses direction.
+- Current is a **scalar**: it has a direction along the wire, but at a junction the values simply add.
 
 ![a.c.: the current reverses every half cycle](images/topic4_ac_current.png)
 
@@ -267,6 +276,8 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - `I = Q / t`, unit ampere (A), 1 A = 1 C/s.
 - **Conventional current**: from the **positive** terminal of the supply, through the external circuit, to the **negative** terminal.
 - **Free electrons** actually flow in the **opposite** direction (from negative to positive).
+
+> 🚀 **Skip this on the first pass.** IGCSE only needs the syllabus points above; for the deeper picture see **Appendix A.3**.
 
 **Extension (beyond the syllabus – for understanding only)**
 - **Electrons drift very slowly**: in a copper wire carrying about 1 A, the drift velocity is only of the order of **mm/s or even smaller**; the random thermal speed of electrons is about **10⁶ m/s**, but this does not produce a current.
@@ -294,6 +305,10 @@ cause (because…) → mechanism (so…) → result (therefore…)
 **Supplement**
 - `E = W / Q` (e.m.f.)
 - `V = W / Q` (p.d.)
+- In a resistor: `V = I R` (link to 4.2.4).
+- ⚠️ **Symbol alert:** `E` carries three meanings in this chapter — **e.m.f.** (`E = W/Q`), **electrical energy** (`E = IVt`) and **electric field strength** (`E = F/Q`, Appendix A.1). Read the context, and in your answers write the quantity name next to the symbol.
+
+> 🚀 **Skip this on the first pass.** IGCSE only needs the syllabus points above; for the deeper picture see **Appendix A.4**.
 
 **Common traps**
 - Both are "work per unit charge" in volts, but e.m.f. refers to the **source/complete circuit** and p.d. refers to a **component**.
@@ -317,16 +332,22 @@ cause (because…) → mechanism (so…) → result (therefore…)
   - the greater the cross-sectional area, the smaller the resistance.
 
 **Supplement**
+- **Ohm's law**: for a metallic conductor at **constant temperature**, the current is **proportional** to the p.d. (`V = I R`).
 - **I–V graphs**:
   - **fixed resistor**: a straight line through the origin (constant resistance);
   - **filament lamp**: a curve; as current and temperature increase, resistance increases and the curve flattens;
   - **diode**: negligible current in reverse; in forward direction it conducts only after a certain voltage.
-- Quantitative relationships: `R ∝ L` and `R ∝ 1/A`.
+- For understanding only (not examined numerically): for a uniform wire, doubling the length doubles the resistance and doubling the cross-sectional area halves it (`R ∝ L`, `R ∝ 1/A`, and `R = ρL/A`). 0625 asks only for the qualitative direction given above.
+
+> 🚀 **Skip this on the first pass.** IGCSE only needs the syllabus points above; for the deeper picture see **Appendix A.5**.
 
 **Common traps**
 - `R = V/I` is the **definition** of resistance, but filament lamps and diodes are **non-ohmic**; their I–V graphs are not straight lines.
+- Ohm's law (`V = IR`) applies only at **constant temperature** and only to **ohmic** conductors.
+- A diode is **not** an insulator in reverse: a very small current still flows.
 - For a metal, resistance **increases** with temperature.
 - Do not swap the ammeter and voltmeter connections.
+- Axis convention: IGCSE uses the **I–V graph** (I on the vertical axis). On an I–V graph the filament curve **flattens**; on a V–I graph it **steepens**. `R = V/I` is the ratio of the coordinates at one point, not the slope of either graph.
 
 #### 4.2.5 Electrical Energy and Electrical Power (Core)
 
@@ -340,6 +361,8 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - Energy: `E = I V t`, unit **joule (J)**.
 - **Kilowatt-hour (kWh)**: a practical unit of energy; `1 kWh = 3.6 × 10⁶ J`.
 - Cost: `cost = energy used in kWh × price per kWh`.
+
+> 🚀 **Skip this on the first pass.** IGCSE only needs the syllabus points above; for the deeper picture see **Appendix A.6**.
 
 **Common traps**
 - For kWh calculations use power in **kW** and time in **hours**; for joules use W and s.
@@ -403,7 +426,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 **Core**
 - In a series circuit the **current is the same at every point**.
 - Construct and use series and parallel circuits.
-- Sources in series: the combined e.m.f. is the sum of the individual e.m.f.s.
+- Sources in series: the combined e.m.f. is the sum of the individual e.m.f.s **when they are connected in the same direction**; a reversed cell subtracts from the total.
 - Resistors in series: `R = R₁ + R₂ + …`
 - In a parallel circuit, the **current from the source is larger than the current in each branch**.
 - The combined resistance of two resistors in parallel is **less than the resistance of either resistor**.
@@ -431,7 +454,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - For a constant current, the p.d. across a conductor increases as its resistance increases (`V = IR`).
 
 **Supplement**
-- **Variable potential divider**: a variable resistor connected as a three-terminal device provides an adjustable output p.d.
+- **Variable potential divider**: a variable resistor connected as a three-terminal device. The **sliding contact** divides the resistance track into two parts, R₁ (input end to slider) and R₂ (slider to the other end); the output is taken across one part. Moving the slider changes the ratio `R₁/R₂`, so the output p.d. `V_out = V_supply × R₂/(R₁ + R₂)` changes **continuously**.
 - **Potential divider equation**: `R₁ / R₂ = V₁ / V₂`.
 
 **Common traps**
@@ -442,7 +465,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 
 ### 4.4 Electrical Safety (Core)
 
-> 🧠 **One-line idea:** safety has three jobs: **prevent excess current (fuse)**, **prevent electric shock from a fault (earth / double insulation)** and **prevent the appliance staying live when switched off (switch and fuse in the live wire)**.
+> 🧠 **One-line idea:** safety has three jobs: **prevent excess current (fuse)**, **prevent electric shock from a fault (earth / double insulation)** and **make sure the appliance is isolated from the high potential when switched off (switch in the live wire)**.
 > 🏠 **Everyday examples:** three-pin plugs, fuses, residual-current devices, earthed metal cases.
 > 🔗 **Knowledge links:** `I = P/V` for fuse choice (4.2.5); `P = I²R` explains cable heating (4.2.5); transformers and high-voltage transmission (4.5.6).
 
@@ -504,7 +527,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 
 - A simple a.c. generator: a **rotating coil** (or rotating magnet) with **slip rings** and **brushes**.
 - The coil rotates at constant speed → the induced e.m.f. changes in magnitude and direction periodically → **alternating current**.
-- **e.m.f.–time graph** is sinusoidal:
+- **e.m.f.–time graph** is approximately sinusoidal (the ideal case: coil rotating at constant speed in a uniform field):
   - when the **plane of the coil is parallel** to the field, the sides cut field lines at the greatest rate → e.m.f. is **maximum**;
   - when the **plane of the coil is perpendicular** to the field, the flux is maximum but its rate of change is zero → e.m.f. is **zero**.
 
@@ -758,7 +781,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 ---
 
-### Example 6 | 4.2.4 Resistance and V–I graph (Core + Supplement) [6 marks]
+### Example 6 | 4.2.4 Resistance and I–V graph (Core + Supplement) [6 marks]
 
 **Question:** A student obtains these readings for a fixed resistor.
 
@@ -767,8 +790,8 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 | I / A | 0.20 | 0.40 | 0.60 | 0.80 |
 
 (a) Calculate the resistance of the resistor. [2]
-(b) Describe the shape of the V–I graph for this resistor. [2]
-(c) The resistor is replaced by a filament lamp. Explain why the V–I graph for the lamp is curved. [2]
+(b) Describe the shape of the I–V graph for this resistor. [2]
+(c) The resistor is replaced by a filament lamp. Explain why the I–V graph for the lamp is curved. [2]
 
 **Model answer:**
 (a) `R = V/I = 1.0/0.20 = 5.0 Ω` (using any pair gives 5.0 Ω).
@@ -796,13 +819,13 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 (a) Calculate the current in the kettle. [2]
 (b) A fuse is chosen from 3 A, 5 A and 13 A. Which fuse is most suitable? Give a reason. [1]
 (c) Calculate the energy used in joules. [2]
-(d) Calculate the energy used in kWh and the cost at 0.30 per kWh. [2]
+(d) Calculate the energy used in kWh and the cost at $0.30 per kWh. [2]
 
 **Model answer:**
 (a) `I = P/V = 2000/230 = 8.7 A`
 (b) **13 A**, because it is the smallest standard fuse rating **greater than** the normal current of 8.7 A.
 (c) `E = P t = 2000 × (3.0 × 60) = 3.6 × 10^5 J`
-(d) `E = 3.6 × 10^5 / 3.6 × 10^6 = 0.10 kWh`; cost `= 0.10 × 0.30 = 0.030`.
+(d) `E = 3.6 × 10^5 / 3.6 × 10^6 = 0.10 kWh`; cost `= 0.10 × 0.30 = $0.030`.
 
 **Mark scheme:**
 
@@ -814,7 +837,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 | M1 | uses `E = P t` and converts minutes to seconds |
 | A1 | `3.6 × 10^5 J` |
 | B1 | `0.10 kWh` |
-| A1 | `0.030` (with consistent unit/currency) |
+| A1 | `$0.030` (currency required) |
 
 **IGCSE trap:** For kWh, use power in **kW** and time in **hours**. For joules, use power in **W** and time in **seconds**. Never mix them.
 
@@ -1080,7 +1103,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | e.m.f. | `E = W / Q` | V, J, C | Supplement |
 | p.d. | `V = W / Q` | V, J, C | Supplement |
 | Resistance definition | `R = V / I` | Ω, V, A | Core |
-| Ohm's law | `V = I R` | V, A, Ω | Supplement (constant temperature) |
+| Ohm's law (same equation as `R = V/I`) | `V = I R` | V, A, Ω | Core identity; valid for a metallic conductor at constant temperature |
 | Electrical power | `P = I V` | W, A, V | Core |
 | Electrical energy | `E = I V t` | J, A, V, s | Core |
 | Energy from power | `E = P t` | J, W, s | Core |
@@ -1093,6 +1116,8 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | Transformer voltage ratio | `V_p / V_s = N_p / N_s` | V, turns | Core |
 | Ideal transformer | `I_p V_p = I_s V_s` | A, V | Supplement |
 | Cable power loss | `P = I² R` | W, A, Ω | Supplement |
+
+> ⚠️ **Symbol alert:** `E` = e.m.f. (`E = W/Q`), electrical energy (`E = IVt`) or electric field strength (`E = F/Q`, not examined).
 
 ### 3.1 Choosing the right equation
 
@@ -1181,6 +1206,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | **Commutator** | The split-ring commutator **reverses the current in the coil every half-turn**, so the coil continues to rotate in the same direction. | reverses current / every half-turn / same direction |
 | **Transformer** | An **alternating current** in the primary produces a **changing magnetic flux** in the soft-iron core, which **induces an e.m.f.** in the secondary. | alternating / changing flux / induced e.m.f. |
 | **High-voltage transmission** | For the same power, a higher voltage means a **smaller current**, so the heating loss `P = I²R` in the cables is **smaller**. | same power / smaller current / I²R |
+| **Variable potential divider (action)** | The **sliding contact** divides the resistance track into two parts; moving it changes the ratio `R₁/R₂`, so the output p.d. changes continuously. | sliding contact / divides the track / ratio changes / V_out changes |
 
 ### 5.2 Required practical template: resistance of a resistor
 
@@ -1299,3 +1325,334 @@ E = P t
 10. Can you explain live/neutral/earth, switch/fuse positions, double insulation and earthing?
 11. Can you explain electromagnetic induction, Lenz's law and when to use each hand rule?
 12. Do you know the a.c. generator vs d.c. motor structures, transformer equations and high-voltage transmission?
+
+---
+
+## Appendix A: Underlying Principles (4.2.1–4.2.5, not examined)
+
+> ⚠️ **Scope: this appendix only covers 4.2.1–4.2.5.** There is no deep-dive section for 4.3 circuits, 4.4 safety or 4.5 electromagnetic effects; the 4.5 links are collected in **A.2 ⑧**. Everything here is for understanding — in the exam, write the Core / Supplement statements from Part 2.
+>
+> 🚀 **Skip this whole appendix on your first pass.**
+
+### A.1 Charge, electric fields and static electricity (4.2.1)
+
+**① The nature and quantisation of charge**
+
+- Charge is an **intrinsic property** of matter, like mass. The force between charges is the **electromagnetic force**, one of the fundamental interactions.
+- Charge is **quantised**: every charge is a whole-number multiple of the **elementary charge** `e = 1.60 × 10⁻¹⁹ C`, i.e. `Q = ±ne` (n = 1, 2, 3 …). You cannot have half an electron's charge on an object.
+- Charge is **conserved**: it can be transferred, but the total charge of an isolated system never changes. Rubbing **separates** charge; it does not create it.
+- 1 C is a very large charge: about `6.25 × 10¹⁸` electrons. Static charges in the lab are usually µC or smaller, yet their voltages can be thousands of volts.
+
+**② Atomic structure and charging by friction**
+
+- An atom has a small, dense **nucleus** (protons, charge +e; neutrons, neutral) surrounded by **electrons** (charge −e); a neutral atom has equal numbers of protons and electrons.
+- A proton is about **1836 times** heavier than an electron and is bound in the nucleus by the strong force. Rubbing cannot remove protons, so **only electrons move**.
+- Different materials hold their outer electrons with different strengths (**electron affinity**). In the **triboelectric series**, glass tends to lose electrons (become +) and polythene/plastic tends to gain them (become −).
+- Friction does **work**: pressing and rubbing brings surfaces into close contact and supplies energy for electrons to transfer; humidity can conduct the charge away, so dry conditions work best.
+- ⚠️ 0625 only requires "electrons are transferred"; the triboelectric series and numerical values are not examined.
+
+**③ Conductors, insulators and free electrons**
+
+- In a metal, the outermost electrons are **delocalised** and can move through the whole lattice — these **free electrons** carry charge.
+- In an insulator, electrons are **bound** to atoms/molecules; charge stays where it is placed. This is why friction charging uses insulators.
+- Ionic solutions (salt water, acids) conduct with **ions**; gases conduct only when ionised (spark/discharge).
+- Extension: the **band model** — metals have overlapping conduction/valence bands; insulators have a wide band gap (several eV); semiconductors have a small gap (~1 eV), so heat/light can excite electrons into the conduction band (this explains the thermistor and LDR in 4.3).
+- ⚠️ The band model is beyond 0625; only the free-electron model is required.
+
+**④ Induction, polarisation and the electroscope**
+
+- A charged rod near a neutral **conductor** pushes/pulls free electrons: the near side gets the opposite charge, the far side the same charge — **electrostatic induction**.
+- Near a neutral **insulator**, each atom's electron cloud is slightly distorted — **polarisation**; the near side is attracted.
+- This is why a charged balloon attracts neutral paper: **attraction alone does not prove opposite charge**.
+- **Electroscope**: metal disc/rod + thin gold leaf. If rod and leaf carry the **same sign**, they repel and the leaf diverges; more charge → larger angle.
+- Charging by **contact** gives the electroscope the **same** sign as the rod. Charging by **induction** (bring rod near → earth the disc → remove earth → remove rod) gives the **opposite** sign.
+
+**⑤ Electric fields and field lines**
+
+- The electric field transmits the force: a charge affects the space around it, and another charge in that space feels a force without touching.
+- **Field strength** `E = F/Q` (N/C): force per unit positive charge; it is a **vector**, along the force on a **positive** charge.
+- **Field-line rules**:
+  - tangent = field direction; spacing = strength (closer = stronger);
+  - they start on **positive** charge and end on **negative** charge (or infinity);
+  - they **never cross** (the field has only one direction at a point);
+  - they meet a conductor surface at **right angles**, and the field inside a conductor in electrostatic equilibrium is **zero** (this is why a metal box shields its interior — a **Faraday cage**).
+- **Point charge / charged sphere**: radial field; outside a uniformly charged conducting sphere the field is as if all charge were at the centre.
+- **Parallel plates**: **uniform field** from the + plate to the − plate; `E = V/d` (extension; no calculation required in 0625).
+- **Coulomb's law** (extension): `F = kQ₁Q₂/r²`, `k ≈ 9.0 × 10⁹ N·m²/C²`; double one charge → double force; double the distance → force /4. Not required in 0625.
+
+**⑥ Uses and dangers of static charge**
+
+- **Lightning conductor**: a pointed earthed metal rod provides a safe path for charge to flow to the ground.
+- **Earthing tankers/aircraft**: charge from friction is conducted to the ground before it can spark and ignite fuel.
+- **Electrostatic precipitator / paint spraying / photocopier**: charged particles are attracted to an oppositely charged surface.
+- **Dangers**: sparks can ignite flammable vapours and damage electronic components; a charged object can give a shock.
+- **Reducing static**: earthing, higher humidity, antistatic materials.
+
+### A.2 Electricity and magnetism: one interaction
+
+- "Electric field" and "magnetic field" are not two unrelated things: they are two parts of one **electromagnetic field**. Whether a field looks "electric" or "magnetic" depends on **relative motion**.
+
+| Situation | Why only one field shows |
+|---|---|
+| **Current-carrying wire** | Charges moving → E + B should appear; the + and − charges cancel their E fields, the same-direction B fields add up → **net B only**. |
+| **Permanent magnet** | Electrons moving → E + B; neutral atoms cancel E, aligned order adds B → **B only**. |
+| **Electromagnetic wave** | Moving charges radiate E + B; once launched the disturbance travels on its own through empty space. |
+| **Changing E → B** | A changing E acts like moving charge → a magnetic field appears. |
+| **Changing B → E** | E and B are bound: when B changes, an induced E must appear. |
+| **Moving magnet** | The magnet's field moves with it; a conductor in that moving field sees a changing B → induced E. |
+
+| Core rule | Statement |
+|---|---|
+| **Stationary charge → E** | A charge at rest produces an electric field only. |
+| **Moving charge → E + B** | A charge in motion (a current) produces both. |
+| **Binding rule** | A changing B is always accompanied by an induced E. |
+| **Perpendicular and coupled** | E and B are perpendicular; a change in one excites the other. |
+
+**① Why moving charge creates a magnetic field**
+
+- A current **is** moving charge. Oersted (1820) found that a compass needle deflects near a current-carrying wire — current creates a magnetic field (4.5.3).
+- A single moving charge is the smallest "current element", so it too carries a magnetic field; a steady current is simply an enormous number of them drifting the same way.
+- In a **neutral wire**, the stationary positive ions and the drifting electrons produce **equal and opposite electric fields**, so the net E is zero; but only the moving electrons produce B, and their B fields add → **net B only**.
+- Exam link: this is exactly why a current-carrying coil is an electromagnet (4.5.3).
+
+**② Why a permanent magnet shows only a magnetic field**
+
+- Atoms are electrically **neutral**, so the E fields of protons and electrons cancel. But electrons have **orbital motion** and **spin**, which act as tiny current loops and produce B.
+- In a ferromagnetic material (iron, steel, nickel, cobalt) the microscopic "current loops" line up in **domains**; when domains align, their B fields add to give a strong macroscopic field.
+- So a magnet is **ordered microscopic currents**, not a separate kind of "magnetic charge". No magnetic monopole has ever been found.
+- Exam link: this is Ampère's idea — "magnetism is electricity in motion" (4.1, 4.5.3).
+
+**③ EM waves: E and B hand off to each other**
+
+- A **changing** E creates B, and a **changing** B creates E; the two regenerate each other and travel through vacuum — no medium is needed.
+- Like a flicked rope: the **disturbance** travels, not the rope itself; here the "rope" is the electromagnetic field.
+- The wave travels at the speed of light `c ≈ 3.0 × 10⁸ m/s`; light, radio waves, microwaves, infrared, UV, X-rays and gamma rays are all EM waves (3.3).
+- E and B are **perpendicular** to each other and to the direction of travel (transverse wave).
+- Nuance: strictly, it is **accelerating/oscillating** charges that radiate EM waves; a charge moving at constant velocity carries its field along without radiating.
+
+**④ A changing electric field creates a magnetic field**
+
+- Maxwell's addition: a changing E acts like an effective current (the "displacement current"), so it produces B even where no charges are moving.
+- This is the symmetry that makes self-sustaining EM waves possible: E changes → B appears → B changes → E appears → …
+- Exam link: 0625 does not require this; it is the deeper reason behind 4.5.3 and 3.3.
+
+**⑤ A changing magnetic field creates an electric field**
+
+- Faraday: a changing B induces an **e.m.f.**, i.e. an induced E field that can drive a current in a conductor (4.5.1).
+- **Package rule**: E and B are bound together. If B changes in a region, an E field must appear around it; the induced effect always **opposes** the change (Lenz's law, 4.5.1).
+- This is the principle of the generator, transformer, induction cooker and wireless charging (extension).
+
+**⑥ Why a moving magnet induces a current**
+
+- The magnetic field is "attached" to the magnet; moving the magnet moves its field. A conductor sitting in that moving field experiences a **changing** B → induced E → current (if the circuit is closed).
+- What matters is **relative motion**: "magnet moving towards coil" and "coil moving towards magnet" give the same induced current.
+- This is electromagnetic induction (4.5.1), the basis of the a.c. generator and d.c. motor (4.5.2, 4.5.5).
+
+**⑦ Deeper view: E and B are slices of one electromagnetic field**
+
+- Special relativity shows that E and B **transform into each other** when the observer changes frame: a pure E field in one frame appears as E + B in another.
+- A charge at rest in your frame has only E; if it moves relative to you, you also measure B. "Electric" and "magnetic" are not absolute labels.
+- 0625 does not require relativity; the point is conceptual: electricity and magnetism are one interaction — the **electromagnetic interaction**.
+
+**⑧ Links to 4.5**
+
+- 4.2.1 electric field ← **stationary** charge; 4.2.2 current ← **moving** charge.
+- 4.5.1 electromagnetic induction ← changing B → E; 4.5.3 magnetic effect of a current ← moving charge → B.
+- 4.5.4 force on a conductor ← B acting on moving charges; 4.5.5 d.c. motor ← B force on current.
+- 4.5.6 transformer ← changing B → E (mutual induction).
+- Memory line: **static charge gives E; moving charge gives E+B; changing E gives B; changing B gives E; E ⊥ B and they hand off → EM wave.**
+
+### A.3 Current at the microscopic level (4.2.2)
+
+**① Definition and unit**
+
+- `I = ΔQ/Δt`: the charge crossing a section of wire per second. 1 A = 1 C/s.
+- The **ampere is an SI base unit**; the coulomb is derived from it (1 C = 1 A·s).
+- Current is **not used up**: in a series circuit the same current passes every point, because charge is conserved and cannot pile up.
+
+**② Charge carriers**
+
+- Metals: **free electrons** (about 10²⁹ per m³).
+- Electrolytes: **positive and negative ions**.
+- Semiconductors: **electrons and holes**.
+- Gases/plasmas: **ions and electrons** (only when ionised).
+- ⚠️ 0625 only requires conduction in metals; the others are for understanding.
+
+**③ Drift velocity**
+
+- Electrons move randomly at about **10⁶ m/s**, but in random directions → no net current.
+- When a p.d. is applied, the field gives all electrons a small **drift** along the wire; collisions with the lattice limit this drift to about **mm/s or less**.
+- Derivation (extension): in time `Δt`, the electrons in a volume `A v Δt` pass a section, so `Q = n A v Δt e` and `I = n A v e`, where n = free-electron density, A = area, v = drift speed, e = electron charge.
+- Typical numbers (not required): copper `n ≈ 8.5 × 10²⁸ m⁻³`, 1 mm² wire at 1 A → `v ≈ 0.07 mm/s`.
+- **Why the lamp lights instantly**: the **electric field** (and the energy it carries) is set up at nearly the speed of light, so electrons everywhere start drifting almost together; the slow electrons do not have to travel from the switch to the lamp.
+- **In a.c.** the drift reverses each half-cycle: at 50 Hz the electron displacement amplitude is only about a **micrometre**, and the net displacement over a cycle is almost zero.
+
+**④ The ammeter**
+
+- Must be **in series**, because the current to be measured must pass through it.
+- Its resistance should be **low** so it does not change the current; a real ammeter is a galvanometer with a small **shunt** resistor in parallel (extension).
+- Connected **in parallel**, it provides a low-resistance path across the supply → very large current → blown fuse or damaged meter.
+- Choose a range larger than the expected current; read analogue meters to half a division.
+
+**⑤ Direct and alternating current**
+
+- d.c.: direction constant (cells, batteries, d.c. generators); a.c.: direction reverses periodically (mains supply).
+- Mains in the UK is about **230 V, 50 Hz**; the current reverses 100 times per second (twice per cycle).
+- `T = 1/f`: at 50 Hz the period is 0.02 s.
+- Extension: the quoted a.c. voltage is an **r.m.s.** value; the peak voltage is about 1.41 times larger (`V_peak = √2 V_rms`). Not required.
+
+### A.4 Voltage, e.m.f. and internal resistance (4.2.3)
+
+**① Voltage as energy per unit charge**
+
+- 1 V = 1 J/C: a p.d. of 1 V means **1 J of energy is transferred per coulomb** of charge.
+- e.m.f. `= W_source/Q`: energy **given to** the charge by the source (chemical → electrical).
+- p.d. `V = W_component/Q`: energy **taken from** the charge by a component (electrical → other forms).
+- Both have the same unit; the difference is **where** the energy transfer happens (source vs component).
+
+**② How a source produces e.m.f.**
+
+- **Chemical cell**: two different electrodes in an electrolyte; chemical reactions do work separating charge, so the terminals acquire a potential difference; ions migrate inside the cell to complete the circuit.
+- **Generator**: electromagnetic induction (4.5) converts mechanical work into electrical energy.
+- **Solar cell**: light energy → electrical energy; **thermocouple**: a temperature difference produces an e.m.f.
+- Common idea: a **non-electrical** process does work per unit charge to **separate positive and negative charge**.
+
+**③ Why "e.m.f." is not a force**
+
+- The name is historical. e.m.f. is **energy per unit charge** (unit V), not a force (unit N).
+- Correct exam wording: "work done per unit charge", not "force on charge".
+
+**④ Internal resistance, terminal p.d. and short circuit**
+
+- A real cell has its own **internal resistance r**; current through it causes a p.d. drop `I r` inside the cell.
+- **Terminal p.d.**: `V = e.m.f. − I r` — the p.d. available to the external circuit is **less** than the e.m.f. when current flows (extension; 0625 does not require the equation).
+- Open circuit (I = 0): `V = e.m.f.`; this is why e.m.f. is measured with a **high-resistance voltmeter** and no other load.
+- Larger current → larger `I r` → lower terminal p.d. Short circuit (R = 0): `I = e.m.f./r` may be very large, `V = 0`.
+- Energy view: `e.m.f. × I = I²R + I²r` — the source's power is shared between the external circuit and the internal resistance.
+
+**⑤ Energy conservation in a complete circuit**
+
+- Around a complete circuit, the energy **gained per coulomb** from the source equals the energy **lost per coulomb** in all components (including the internal resistance).
+- Therefore: sum of e.m.f.s = sum of p.d.s. This is the idea behind Kirchhoff's voltage law (extension).
+- This also explains why p.d.s across series components add up to the supply p.d.
+
+**⑥ Why a voltmeter is connected in parallel**
+
+- It measures the **p.d. across** a component, so it must be connected across that component.
+- An **ideal** voltmeter has **infinite resistance**; a real one has very high resistance, so it draws almost no current and does not disturb the circuit.
+- A real voltmeter is a galvanometer in series with a high **multiplier** resistor (extension).
+- If connected **in series**, its high resistance nearly stops the current and it reads almost the whole supply p.d. — the circuit does not work.
+
+**⑦ Cells in series and parallel (extension)**
+
+- Series (same direction): e.m.f.s **add**; internal resistances add; the same current passes through each cell.
+- Parallel: the e.m.f. stays the **same**; the current is shared, so the battery lasts longer.
+- A reversed cell **subtracts** from the total e.m.f.
+
+### A.5 Resistance and I–V graphs (4.2.4)
+
+**① Resistance is a definition**
+
+- Resistance is **defined** as the ratio of p.d. to current; it is **not** a force.
+- Unit: 1 Ω = 1 V/A.
+- For an **ohmic** conductor at constant temperature, R is constant, so `V ∝ I`.
+- R depends on the **material, length, cross-sectional area and temperature**; for a given component at constant temperature it does not depend on V or I.
+- Not all conductors obey Ohm's law: filament lamps and diodes are **non-ohmic**.
+
+**② Microscopic origin: collisions**
+
+- In a metal, free electrons are accelerated by the field but constantly **collide** with lattice ions, impurities and lattice vibrations (phonons).
+- Each collision randomises the electron's direction, so the **drift** speed stays small and the directed kinetic energy is converted into **internal energy** (the conductor heats up).
+- The steady drift is a balance: field acceleration vs collision "drag" — like an object falling at terminal velocity.
+- Without collisions (e.g. in a **superconductor**), electrons would accelerate without resistance; resistance comes from the collisions.
+- Extension: `R = ρ L / A`, where ρ is the **resistivity** of the material (unit Ω·m). A longer wire has more collisions; a thicker wire has more parallel paths, so R is smaller.
+- Extension: Drude model gives `ρ = m / (n e² τ)` (m electron mass, n carrier density, τ mean time between collisions). Not required.
+
+**③ Temperature dependence**
+
+- **Metals**: temperature ↑ → lattice vibrates more strongly → more collisions → resistivity and resistance **increase**.
+- **NTC thermistor** (semiconductor): temperature ↑ → many more charge carriers are released → resistance **decreases** (see 4.3).
+- **Superconductors**: below a critical temperature, resistance suddenly becomes **zero**; used in MRI magnets and maglev trains (extension, beyond 0625).
+
+**④ I–V graphs: resistor, filament lamp and diode**
+
+- **Ohmic resistor**: straight line through the origin; `R = V/I` is constant (the gradient of a V–I graph, or 1/gradient of an I–V graph).
+- **Filament lamp**: as the current rises the filament gets hotter, R rises, so the I–V curve **bends** and is not a straight line — the lamp is **non-ohmic**.
+- A hot tungsten filament can have a resistance about **10 times** its cold value. That is why a lamp may fail at the instant it is switched on (a large current surge while cold) (extension).
+- **Diode**: conducts in **forward** bias only after the p.d. exceeds a threshold (about 0.6–0.7 V for silicon; not required); in **reverse** bias the current is negligible; the I–V graph is far from a straight line.
+- Extension (p–n junction): the junction has a **depletion region** with a built-in barrier. Forward bias lowers the barrier and lets current flow; reverse bias widens it and blocks current. 0625 only requires the I–V shape, not the mechanism.
+- For non-ohmic components, `R = V/I` at a point is the **static resistance**; the gradient of the V–I graph is **not** the resistance (extension).
+
+**⑤ Resistance experiment: the details**
+
+- Connect the **ammeter in series** with the resistor and the **voltmeter in parallel** across it; the variable resistor changes the current so several pairs of readings can be taken.
+- Plot a graph of V against I: for an ohmic resistor it is a straight line through the origin, and its gradient is R. Alternatively calculate `R = V/I` for each pair and average.
+- **Why several readings**: to reduce random error, check whether the component is ohmic, and detect heating effects.
+- **Avoid heating**: keep the current small and switch off between readings; a hot resistor has a different resistance, especially a filament lamp.
+- Other errors: contact resistance at connections, meter resistance (the voltmeter draws a little current; the ammeter adds a little resistance), and reading errors (parallax).
+- The voltmeter must be **high resistance** and the ammeter **low resistance** so the meters disturb the circuit as little as possible.
+
+**⑥ Series and parallel preview**
+
+- **Series**: the same current passes both resistors and the p.d.s add → `R_total = R₁ + R₂ + …`.
+- **Parallel**: the same p.d. is across both and the currents add → `1/R_total = 1/R₁ + 1/R₂ + …`; more paths make the total resistance **smaller** than either branch.
+- These rules follow from charge conservation and energy conservation, and are treated fully in 4.3.
+
+### A.6 Power, energy and transmission (4.2.5)
+
+**① Where `P = IV` comes from**
+
+- Power is the **rate of energy transfer**: `P = W / t`.
+- Since `V = W / Q` and `I = Q / t`: `P = W/t = (W/Q)(Q/t) = V I`.
+- Units: `1 W = 1 J/s = 1 V·A`.
+- `P = IV` is the definition of electrical power and is always valid; the other forms below need `V = IR`.
+
+**② Other forms of electrical power**
+
+- Using `V = I R`: `P = I² R`.
+- Using `I = V / R`: `P = V² / R`.
+- All three are equivalent for a resistor; choose the one whose quantities you know. For a fixed supply p.d. (e.g. mains), `P = V²/R` is convenient; for a fixed current (e.g. a series circuit), `P = I²R` is convenient.
+
+**③ Joule heating**
+
+- Every component with resistance converts some electrical energy into **internal energy** (heat): `E = I² R t`.
+- In a **heater** or lamp filament this is the intended transfer; in cables and transmission lines it is **wasted** energy.
+- This is why cables warm up, why a fuse melts, and why high-voltage transmission is used (4.5.6).
+
+**④ The kilowatt-hour and cost**
+
+- `E = P t`; if P is in **kW** and t in **hours**, E is in **kWh**.
+- `1 kWh = 1 kW × 1 h = 1000 W × 3600 s = 3.6 × 10⁶ J`.
+- A kWh meter measures the **energy used**, not the power; cost = number of kWh × price per kWh.
+- Example: a 2 kW heater used for 3 h uses 6 kWh; at $0.50 per kWh the cost is $3.00.
+
+**⑤ Power vs energy, ratings and fuses**
+
+- **Power** is a rate (W); **energy** is a total (J or kWh). They are not interchangeable.
+- A device's **power rating** is power at the stated supply p.d.; actual power depends on the supply (`P = V²/R` for a resistor).
+- Fuse rating: `I = P / V`; choose the next standard fuse rating **above** the normal current (see 4.4).
+- Efficiency: `efficiency = useful energy output / total energy input × 100%`.
+
+**⑥ High-voltage transmission preview**
+
+- For the same transmitted power, a higher voltage means a **smaller current** (`P = IV`).
+- Lower current means much less heating loss in the cables, because `P_loss = I² R`.
+- This is why transformers step the voltage up for transmission and down again for domestic use.
+
+**⑦ Measuring energy**
+
+- A **joulemeter** measures energy in joules directly; a **kWh meter** measures energy in kWh.
+- Energy transferred can also be calculated from power and time: `E = P t` (or `E = I V t`).
+
+### A.7 What is covered, and what comes next
+
+| Section | Covered in this appendix? |
+|---|---|
+| 4.2.1 charge / electric fields | ✅ A.1 |
+| 4.2.2 current | ✅ A.3 |
+| 4.2.3 e.m.f. / p.d. | ✅ A.4 |
+| 4.2.4 resistance / I–V graphs | ✅ A.5 |
+| 4.2.5 power / energy | ✅ A.6 |
+| 4.3 circuits, 4.4 safety, 4.5 electromagnetic effects | ❌ not written — use Part 2 for the exam content, and A.2 ⑧ for the links into 4.5 |
+
+> The forward references to 4.5 inside A.2 are **cross-links to Part 2**, not promises of another appendix section.

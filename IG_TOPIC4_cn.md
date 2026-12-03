@@ -13,9 +13,9 @@
 
 ## 重要说明（Important Notes）
 
-This document follows the **CAIE 0625 Syllabus for 2026, 2027 and 2028** (version 2, published December 2025) point by point, and adds exam keywords and common traps based on Paper 2 and Paper 4 questions.
+This document follows the **CAIE 0625 Syllabus for 2026, 2027 and 2028** (Version 2) point by point, and adds exam keywords and common traps based on Paper 2 and Paper 4 questions.
 
-本文档依据 **CAIE 0625 Syllabus for 2026, 2027 and 2028**（version 2，2025 年 12 月发布）逐条整理，并参考 Paper 2 / Paper 4 常见考法补充答题关键词与易错点。
+本文档依据 **CAIE 0625 Syllabus for 2026, 2027 and 2028**（Version 2）逐条整理，并参考 Paper 2 / Paper 4 常见考法补充答题关键词与易错点。
 
 Points to note compared with older resources:
 
@@ -321,7 +321,7 @@ Sources:
 - The syllabus states that **edge effects are not examined**.
 - 考纲说明：**边缘效应（edge effects）不考**。
 
-> 🚀 **第一遍请跳过这里。** IGCSE 只需要记住上面列出的考纲内容。想深入理解，见文末 **附录 A**。
+> 🚀 **第一遍请跳过这里。** IGCSE 只需要记住上面列出的考纲内容。想深入理解，见文末 **附录 A.1**。
 
 **Common traps / 易错点**
 - Friction transfers **electrons**, not protons; charge is separated, not created.
@@ -369,7 +369,7 @@ Sources:
 - Current is a **scalar**: it has a direction along the wire, but at a junction currents add as ordinary numbers.
 - 电流是**标量**：沿导线有方向，但在节点处按普通数值相加。
 
-> 🚀 **第一遍请跳过这里。** IGCSE 只需要记住上面列出的考纲内容。想深入理解，见文末 **附录 A**。
+> 🚀 **第一遍请跳过这里。** IGCSE 只需要记住上面列出的考纲内容。想深入理解，见文末 **附录 A.3**。
 
 **Common traps / 易错点**
 - Conventional current is + → −; electrons drift − → +.
@@ -407,10 +407,12 @@ Sources:
 - `E = W / Q`（e.m.f.）
 - `V = W / Q` (p.d.)
 - `V = W / Q`（p.d.）
+- ⚠️ **Symbol alert:** `E` carries three meanings in this chapter — **e.m.f.** (`E = W/Q`), **electrical energy** (`E = IVt`) and **electric field strength** (`E = F/Q`, Appendix A.1). Write the quantity name beside the symbol.
+- ⚠️ **符号提醒**：本章 `E` 有三种含义——**电动势**（`E = W/Q`）、**电能**（`E = IVt`）、**电场强度**（`E = F/Q`，见附录 A.1）。答题时把物理量名称写在符号旁边。
 - In a resistor: `V = I R` (link to 4.2.4).
 - 在电阻上：`V = I R`（与 4.2.4 联系）。
 
-> 🚀 **第一遍请跳过这里。** IGCSE 只需要记住上面列出的考纲内容。想深入理解，见文末 **附录 A**。
+> 🚀 **第一遍请跳过这里。** IGCSE 只需要记住上面列出的考纲内容。想深入理解，见文末 **附录 A.4**。
 
 **Common traps / 易错点**
 - Both are "work per unit charge" in volts, but e.m.f. refers to the **source/complete circuit** and p.d. refers to a **component**.
@@ -464,10 +466,10 @@ Sources:
   - **灯丝（filament lamp）**：曲线；电流增大、温度升高 → 电阻增大 → 曲线变平；
   - **diode**: negligible current in reverse; in forward direction it conducts only after a certain voltage.
   - **二极管（diode）**：正向电压超过一定值才明显导通；反向几乎不导电。
-- Quantitative relationships: `R ∝ L` and `R ∝ 1/A`.
-- 定量关系：`R ∝ L`；`R ∝ 1 / A`。
+- For understanding only (not examined numerically): for a uniform wire, doubling the length doubles the resistance and doubling the cross-sectional area halves it (`R ∝ L`, `R ∝ 1/A`, `R = ρL/A`). 0625 asks only for the qualitative direction above.
+- 仅供理解（不考数值）：均匀导线长度加倍 → 电阻加倍；横截面积加倍 → 电阻减半（`R ∝ L`、`R ∝ 1/A`、`R = ρL/A`）。0625 只要求上面的定性关系。
 
-> 🚀 **第一遍请跳过这里。** IGCSE 只需要记住上面列出的考纲内容。想深入理解，见文末 **附录 A**。
+> 🚀 **第一遍请跳过这里。** IGCSE 只需要记住上面列出的考纲内容。想深入理解，见文末 **附录 A.5**。
 
 **Common traps / 易错点**
 - `R = V/I` is the **definition** of resistance, but filament lamps and diodes are **non-ohmic**; their I–V graphs are not straight lines.
@@ -478,6 +480,8 @@ Sources:
 - 金属电阻随温度**增大**；NTC 热敏电阻随温度**减小**。
 - Resistance is not the same as **resistivity**: R depends on the object's dimensions, ρ is a property of the material.
 - 电阻不等于**电阻率**：R 与物体尺寸有关，ρ 是材料属性。
+- Axis convention: IGCSE uses the **I–V graph** (I on the vertical axis). On an I–V graph the filament curve **flattens**; on a V–I graph it **steepens**. `R = V/I` is the ratio of the coordinates at one point, not the slope of either graph.
+- 坐标约定：IGCSE 用 **I–V 图**（I 在纵轴）；I–V 图上灯丝曲线**变平**，V–I 图上则**变陡**。`R = V/I` 是某点两坐标之比，不是图的斜率。
 - Do not swap the ammeter and voltmeter connections.
 - 测电阻时电压表并联、电流表串联，接反会出错。
 - A diode is **not** an insulator in reverse: a very small current still flows.
@@ -505,7 +509,7 @@ Sources:
 - Cost: `cost = energy used in kWh × price per kWh`.
 - 电费：`费用 = 能耗(kWh) × 单价`。
 
-> 🚀 **第一遍请跳过这里。** IGCSE 只需要记住上面列出的考纲内容。想深入理解，见文末 **附录 A**。
+> 🚀 **第一遍请跳过这里。** IGCSE 只需要记住上面列出的考纲内容。想深入理解，见文末 **附录 A.6**。
 
 **Common traps / 易错点**
 - For kWh calculations use power in **kW** and time in **hours**; for joules use W and s.
@@ -615,8 +619,8 @@ Sources:
 - 串联电路：**电流处处相同**。
 - Construct and use series and parallel circuits.
 - 会连接并使用串联、并联电路。
-- Sources in series: the combined e.m.f. is the sum of the individual e.m.f.s.
-- 多个电源**串联**：总 e.m.f. = 各电源 e.m.f. 之和。
+- Sources in series: the combined e.m.f. is the sum of the individual e.m.f.s **when they are connected in the same direction**; a reversed cell subtracts from the total.
+- 多个电源**串联**：**同向**连接时，总 e.m.f. = 各电源 e.m.f. 之和；接反的电源要**减去**。
 - Resistors in series: `R = R₁ + R₂ + …`
 - 串联电阻：`R = R₁ + R₂ + …`
 - In a parallel circuit, the **current from the source is larger than the current in each branch**.
@@ -660,8 +664,8 @@ Sources:
 - 对**恒定电流**，导体两端 p.d. 随电阻增大而增大（`V = IR`）。
 
 **Supplement**
-- **Variable potential divider**: a variable resistor connected as a three-terminal device provides an adjustable output p.d.
-- **可变分压器**：滑动变阻器接成三端，滑动端输出可调电压。
+- **Variable potential divider**: a variable resistor connected as a three-terminal device. The **sliding contact** divides the resistance track into two parts, R₁ (input end to slider) and R₂ (slider to the other end); the output is taken across one part. Moving the slider changes the ratio `R₁/R₂`, so `V_out = V_supply × R₂/(R₁ + R₂)` changes **continuously**.
+- **可变分压器**：滑动变阻器接成三端。**滑动触点**把电阻轨道分成两段：R₁（输入端到触点）和 R₂（触点到另一端），输出取自其中一段。移动触点就改变 `R₁/R₂` 的比值，所以 `V_out = V_supply × R₂/(R₁ + R₂)` **连续变化**。
 - **Potential divider equation**: `R₁ / R₂ = V₁ / V₂`.
 - **分压公式**：`R₁ / R₂ = V₁ / V₂`。
 
@@ -675,11 +679,11 @@ Sources:
 
 ### 4.4 用电安全（Core）（Electrical Safety）
 
-> 🧠 **一句话理解：** 用电安全抓三件事：**防过流（fuse）**、**防漏电（earth / double insulation）**、**防误触（switch 和 fuse 接在 live wire）**。
+> 🧠 **一句话理解：** 用电安全抓三件事：**防过流（fuse）**、**防漏电（earth / double insulation）**、**断电后不带电（switch 接在 live wire）**。
 > 🏠 **生活例子：** 三脚插头、保险丝、漏电保护器、金属外壳接地。
 > 🔗 **知识连接：** 4.2.5 用 `I = P/V` 选保险丝；4.2.4 解释为什么电流过大、导线会发热；4.5.6 解释高压输电和变压器。
 
-> 🇬🇧 **One-line idea:** safety has three jobs: **prevent excess current (fuse)**, **prevent electric shock from a fault (earth / double insulation)** and **prevent the appliance staying live when switched off (switch and fuse in the live wire)**.
+> 🇬🇧 **One-line idea:** safety has three jobs: **prevent excess current (fuse)**, **prevent electric shock from a fault (earth / double insulation)** and **make sure the appliance is isolated from the high potential when switched off (switch in the live wire)**.
 > 🏠 **Everyday examples:** three-pin plugs, fuses, residual-current devices, earthed metal cases.
 > 🔗 **Knowledge links:** `I = P/V` for fuse choice (4.2.5); `P = I²R` explains cable heating (4.2.5); transformers and high-voltage transmission (4.5.6).
 
@@ -779,8 +783,8 @@ Sources:
 - 简单交流发电机：**转动线圈**（或转动磁铁）+ **滑环（slip rings）** + **电刷（brushes）**。
 - The coil rotates at constant speed → the induced e.m.f. changes in magnitude and direction periodically → **alternating current**.
 - 线圈匀速转动 → 感应 e.m.f. 的大小和方向周期性变化 → **交流电**。
-- **e.m.f.–time graph** is sinusoidal:
-- **e.m.f.–时间图像**为正弦曲线：
+- **e.m.f.–time graph** is **approximately** sinusoidal (ideal case: constant speed, uniform field):
+- **e.m.f.–时间图像**为**近似**正弦曲线（理想情况：匀速转动、匀强磁场）：
   - when the **plane of the coil is parallel** to the field, the sides cut field lines at the greatest rate → e.m.f. is **maximum**;
   - 线圈平面**平行**磁场时，边切割磁感线最快 → e.m.f. **最大**；
   - when the **plane of the coil is perpendicular** to the field, the flux is maximum but its rate of change is zero → e.m.f. is **zero**.
@@ -1145,12 +1149,12 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 | I / A | 0.20 | 0.40 | 0.60 | 0.80 |
 
 (a) Calculate the resistance of the resistor. [2]
-(b) Describe the shape of the V–I graph for this resistor. [2]
-(c) The resistor is replaced by a filament lamp. Explain why the V–I graph for the lamp is curved. [2]
+(b) Describe the shape of the I–V graph for this resistor. [2]
+(c) The resistor is replaced by a filament lamp. Explain why the I–V graph for the lamp is curved. [2]
 
 **中文对照 / Chinese：**
-- 题意：由 V–I 数据求电阻；描述电阻的 V–I 图形；解释灯丝 V–I 曲线为什么弯曲。
-- 答案要点：R = V/I = 5.0 Ω；固定电阻的 V–I 图为过原点直线，体现欧姆行为；灯丝温度升高使电阻增大，所以曲线弯曲。
+- 题意：由 I–V 数据求电阻；描述电阻的 I–V 图形；解释灯丝 I–V 曲线为什么弯曲。
+- 答案要点：R = V/I = 5.0 Ω；固定电阻的 I–V 图为过原点直线，体现欧姆行为；灯丝温度升高使电阻增大，所以曲线弯曲。
 
 **参考答案 / Model answer：**
 (a) `R = V/I = 1.0/0.20 = 5.0 Ω` (using any pair gives 5.0 Ω).
@@ -1181,17 +1185,17 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 (a) Calculate the current in the kettle. [2]
 (b) A fuse is chosen from 3 A, 5 A and 13 A. Which fuse is most suitable? Give a reason. [1]
 (c) Calculate the energy used in joules. [2]
-(d) Calculate the energy used in kWh and the cost at 0.30 per kWh. [2]
+(d) Calculate the energy used in kWh and the cost at $0.30 per kWh. [2]
 
 **中文对照 / Chinese：**
 - 题意：2.0 kW、230 V 电水壶工作 3.0 min，求电流、合适保险丝、电能和电费。
-- 答案要点：I = P/V = 8.7 A；选 13 A 保险丝；E = Pt = 3.6 × 10^5 J；即 0.10 kWh，费用 0.030。
+- 答案要点：I = P/V = 8.7 A；选 13 A 保险丝；E = Pt = 3.6 × 10^5 J；即 0.10 kWh，费用 $0.030。
 
 **参考答案 / Model answer：**
 (a) `I = P/V = 2000/230 = 8.7 A`
 (b) **13 A**, because it is the smallest standard fuse rating **greater than** the normal current of 8.7 A.
 (c) `E = P t = 2000 × (3.0 × 60) = 3.6 × 10^5 J`
-(d) `E = 3.6 × 10^5 / 3.6 × 10^6 = 0.10 kWh`; cost `= 0.10 × 0.30 = 0.030`.
+(d) `E = 3.6 × 10^5 / 3.6 × 10^6 = 0.10 kWh`; cost `= 0.10 × 0.30 = $0.030`.
 
 **Mark scheme / 评分标准：**
 
@@ -1203,7 +1207,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 | M1 | uses `E = P t` and converts minutes to seconds |
 | A1 | `3.6 × 10^5 J` |
 | B1 | `0.10 kWh` |
-| A1 | `0.030` (with consistent unit/currency) |
+| A1 | `$0.030`（必须带币种）|
 
 **IGCSE 易错提醒 / Trap：** kWh 计算中功率用 **kW**、时间用 **h**；焦耳计算中功率用 **W**、时间用 **s**。不要混用。
 
@@ -1549,7 +1553,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | e.m.f. | `E = W / Q` | V、J、C | Supplement |
 | p.d. | `V = W / Q` | V、J、C | Supplement |
 | 电阻定义 | `R = V / I` | Ω、V、A | Core |
-| 欧姆定律 | `V = I R` | V、A、Ω | Supplement（温度不变） |
+| 欧姆定律（`R = V/I` 的移项） | `V = I R` | V、A、Ω | Core 恒等式；只对**恒温**金属导体成立 |
 | 电功率 | `P = I V` | W、A、V | Core |
 | 电能 | `E = I V t` | J、A、V、s | Core |
 | 由功率算电能 | `E = P t` | J、W、s | Core |
@@ -1562,6 +1566,8 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | 变压器电压比 | `V_p / V_s = N_p / N_s` | V、匝 | Core |
 | 理想变压器 | `I_p V_p = I_s V_s` | A、V | Supplement |
 | 线路损耗 | `P = I² R` | W、A、Ω | Supplement |
+
+> ⚠️ **符号提醒：** `E` = e.m.f.（`E = W/Q`）、电能（`E = IVt`）或电场强度（`E = F/Q`，不考）。
 
 ### 3.1 公式怎么选（先看题目给了什么）
 
@@ -1815,41 +1821,30 @@ E = P t
 
 ## Part 7: 考前自检（Final Self-check）
 
-1. Can you explain pole forces, induced magnetism, and the difference between soft iron and steel?
-1. 磁极间作用、诱导磁性、软铁/钢的区别能说清？
-2. Do you know the direction of field lines, what their spacing means, and how to plot them?
-2. 磁感线方向、疏密含义、如何用小磁针/铁屑描绘？
-3. Can you explain charging by friction (electron transfer) and the electron model of conductors/insulators?
-3. 摩擦起电的电子转移、导体/绝缘体的电子模型？
-4. Can you describe electric field direction and the three field patterns?
-4. 电场方向与三种电场图样（点电荷、导体球、平行板）？
-5. Do you know conventional current vs electron flow and the correct meter connections?
-5. 电流方向与电子流向、电流表/电压表接法？
-6. Can you define e.m.f. and p.d. and use `E = W/Q` and `V = W/Q`?
-6. e.m.f. 与 p.d. 的定义和 `E=W/Q`、`V=W/Q`？
-7. Can you use `R = V/I`, describe the resistance experiment, and sketch I–V graphs for a resistor, filament lamp and diode?
-7. `R=V/I`、测电阻实验、I–V 图像（电阻/灯丝/二极管）？
-8. Do you know the series/parallel rules and how to calculate a parallel resistance?
-8. 串联/并联的电流、电压、电阻规律及并联电阻计算？
-9. Can you use the potential divider equation `R₁/R₂ = V₁/V₂`?
-9. 分压器公式 `R₁/R₂=V₁/V₂` 会用？
-10. Can you explain live/neutral/earth, switch/fuse positions, double insulation and earthing?
-10. 市电三线、开关/保险丝位置、双重绝缘与接地？
-11. Can you explain electromagnetic induction, Lenz's law and when to use each hand rule?
-11. 电磁感应条件、楞次定律、左右手定则分别用于什么？
-12. Do you know the a.c. generator vs d.c. motor structures, transformer equations and high-voltage transmission?
-12. 交流发电机与直流电动机的结构区别、变压器公式与高压输电原理？
-
-> 🇬🇧 **Trap:** A transformer changes an **alternating voltage**, not the frequency. Step-up increases voltage and decreases current; ideal power is constant. The core is **soft iron**, not steel.
-
+| # | Can you…（英文自测句） | 中文 |
+|---|---|---|
+| 1 | explain pole forces, induced magnetism, and the difference between soft iron and steel? | 磁极间作用、诱导磁性、软铁/钢的区别能说清？ |
+| 2 | state the direction of field lines, what their spacing means, and how to plot them? | 磁感线方向、疏密含义、如何用小磁针/铁屑描绘？ |
+| 3 | explain charging by friction (electron transfer) and the electron model of conductors/insulators? | 摩擦起电的电子转移、导体/绝缘体的电子模型？ |
+| 4 | describe electric field direction and the three field patterns? | 电场方向与三种电场图样（点电荷、导体球、平行板）？ |
+| 5 | distinguish conventional current from electron flow, and connect the meters correctly? | 电流方向与电子流向、电流表/电压表接法？ |
+| 6 | define e.m.f. and p.d. and use `E = W/Q` and `V = W/Q`? | e.m.f. 与 p.d. 的定义和 `E=W/Q`、`V=W/Q`？ |
+| 7 | use `R = V/I`, describe the resistance experiment, and sketch I–V graphs for a resistor, filament lamp and diode? | `R=V/I`、测电阻实验、I–V 图像（电阻/灯丝/二极管）？ |
+| 8 | apply the series/parallel rules and calculate a parallel resistance? | 串联/并联的电流、电压、电阻规律及并联电阻计算？ |
+| 9 | describe the action of a variable potential divider and use `R₁/R₂ = V₁/V₂`? | 分压器的**作用**（滑动触点改变 R₁/R₂）与公式 `R₁/R₂=V₁/V₂`？ |
+| 10 | explain live/neutral/earth, switch/fuse positions, double insulation and earthing? | 市电三线、开关/保险丝位置、双重绝缘与接地？ |
+| 11 | explain electromagnetic induction, Lenz's law and when to use each hand rule? | 电磁感应条件、楞次定律、左右手定则分别用于什么？ |
+| 12 | compare the a.c. generator with the d.c. motor, and use the transformer equations? | 交流发电机与直流电动机的结构区别、变压器公式与高压输电原理？ |
 
 ---
 
-## 附录 A：底层原理（不考；第一遍跳过，第二遍再看）
+## 附录 A：4.2 电学量的底层原理（不考；第一遍跳过，第二遍再看）
 
 > ⚠️ **再次强调：这里是帮助理解的拓展内容，不是 IGCSE 0625 的必答内容。** 考试请优先使用每节 Core / Supplement 的表述。
 
-### A.1 拓展原理 1
+> 📌 **覆盖范围：本附录只覆盖 4.2.1–4.2.5。** 4.3 电路、4.4 安全、4.5 电磁效应**没有**对应的底层原理小节；与 4.5 的关联集中列在 **A.2 ⑧**，那是指向 Part 2 的交叉引用，不是另一节附录。
+
+### A.1 电荷、电场与静电（4.2.1）（Charge, electric fields and static electricity）
 
 **底层原理（Underlying principles — 理解用，不直接考）**
 
@@ -1933,7 +1928,7 @@ E = P t
 - **Reducing static**: earthing, higher humidity, antistatic materials.
 - **减少静电**：接地、提高湿度、防静电材料。
 
-**⑦ 电与磁的统一：同一个东西的两面 / Electricity and magnetism: two faces of one thing（底层原理，超出考纲，理解用）**
+### A.2 电与磁的统一：同一个电磁场（Electricity and magnetism: one interaction）
 
 - "Electric field" and "magnetic field" are not two unrelated things: they are two parts of one **electromagnetic field**. Whether a field looks "electric" or "magnetic" depends on **relative motion**.
 - "电场"和"磁场"不是两个无关的东西，而是同一个**电磁场**的两个部分。一个场看起来是"电"还是"磁"，取决于**相对运动**。
@@ -2030,7 +2025,7 @@ E = P t
 - Memory line: **static charge gives E; moving charge gives E+B; changing E gives B; changing B gives E; E ⊥ B and they hand off → EM wave.**
 - 记忆口诀：**静电荷给 E；动电荷给 E+B；E 变生 B；B 变生 E；E⊥B、互相接力 → 电磁波。**
 
-### A.2 拓展原理 2
+### A.3 电流的微观图像（4.2.2）（Current at the microscopic level）
 
 **底层原理（Underlying principles — 理解用，不直接考）**
 
@@ -2088,15 +2083,15 @@ E = P t
 - Extension: the quoted a.c. voltage is an **r.m.s.** value; the peak voltage is about 1.41 times larger (`V_peak = √2 V_rms`). Not required.
 - 扩展：交流标称电压是**有效值（r.m.s.）**；峰值约为其 1.41 倍（`V_peak = √2 V_rms`）。不要求。
 
-### A.3 拓展原理 3
+### A.4 电压、e.m.f. 与内阻（4.2.3）（Voltage, e.m.f. and internal resistance）
 
 **底层原理（Underlying principles — 理解用，不直接考）**
 
 **① 电压就是"每库仑的能量" / Voltage as energy per unit charge**
 - 1 V = 1 J/C: a p.d. of 1 V means **1 J of energy is transferred per coulomb** of charge.
 - 1 V = 1 J/C：电势差 1 V 表示**每库仑电荷转移 1 J 能量**。
-- e.m.f. `E = W_source/Q`: energy **given to** the charge by the source (chemical → electrical).
-- e.m.f. `E = W_source/Q`：电源**交给**电荷的能量（化学能 → 电能）。
+- e.m.f. `= W_source/Q`: energy **given to** the charge by the source (chemical → electrical).
+- e.m.f. `= W_source/Q`：电源**交给**电荷的能量（化学能 → 电能）。
 - p.d. `V = W_component/Q`: energy **taken from** the charge by a component (electrical → other forms).
 - p.d. `V = W_component/Q`：元件**从**电荷**取走**的能量（电能 → 其他形式）。
 - Both have the same unit; the difference is **where** the energy transfer happens (source vs component).
@@ -2121,14 +2116,14 @@ E = P t
 **④ 内阻、端电压与短路 / Internal resistance, terminal p.d. and short circuit**
 - A real cell has its own **internal resistance r**; current through it causes a p.d. drop `I r` inside the cell.
 - 实际电源有**内阻 r**；电流通过时在电源内部产生电压降 `I r`。
-- **Terminal p.d.**: `V = E − I r` — the p.d. available to the external circuit is **less** than the e.m.f. when current flows (extension; 0625 does not require the equation).
-- **端电压**：`V = E − I r`——有电流时外电路得到的电压**小于** e.m.f.（扩展；0625 不要求该式）。
-- Open circuit (I = 0): `V = E`; this is why e.m.f. is measured with a **high-resistance voltmeter** and no other load.
-- 开路（I = 0）：`V = E`；所以测 e.m.f. 要用**高阻电压表**且不接其他负载。
-- Larger current → larger `I r` → lower terminal p.d. Short circuit (R = 0): `I = E/r` may be very large, `V = 0`.
-- 电流越大 → `I r` 越大 → 端电压越低。短路（R = 0）时 `I = E/r` 可能很大，`V = 0`。
-- Energy view: `E I = I²R + I²r` — the source's power is shared between the external circuit and the internal resistance.
-- 能量观点：`E I = I²R + I²r`——电源功率分配给外电路和内阻。
+- **Terminal p.d.**: `V = e.m.f. − I r` — the p.d. available to the external circuit is **less** than the e.m.f. when current flows (extension; 0625 does not require the equation).
+- **端电压**：`V = e.m.f. − I r`——有电流时外电路得到的电压**小于** e.m.f.（扩展；0625 不要求该式）。
+- Open circuit (I = 0): `V = e.m.f.`; this is why e.m.f. is measured with a **high-resistance voltmeter** and no other load.
+- 开路（I = 0）：`V = e.m.f.`；所以测 e.m.f. 要用**高阻电压表**且不接其他负载。
+- Larger current → larger `I r` → lower terminal p.d. Short circuit (R = 0): `I = e.m.f./r` may be very large, `V = 0`.
+- 电流越大 → `I r` 越大 → 端电压越低。短路（R = 0）时 `I = e.m.f./r` 可能很大，`V = 0`。
+- Energy view: `e.m.f. × I = I²R + I²r` — the source's power is shared between the external circuit and the internal resistance.
+- 能量观点：`e.m.f. × I = I²R + I²r`——电源功率分配给外电路和内阻。
 
 **⑤ 闭合回路中的能量守恒 / Energy conservation in a complete circuit**
 - Around a complete circuit, the energy **gained per coulomb** from the source equals the energy **lost per coulomb** in all components (including the internal resistance).
@@ -2156,7 +2151,7 @@ E = P t
 - A reversed cell **subtracts** from the total e.m.f.
 - 接反的电池会从总 e.m.f. 中**减去**。
 
-### A.4 拓展原理 4
+### A.5 电阻与 I–V 图像（4.2.4）（Resistance and I–V graphs）
 
 **底层原理（Underlying principles — 理解用，不直接考）**
 
@@ -2230,7 +2225,7 @@ E = P t
 - These rules follow from charge conservation and energy conservation, and are treated fully in 4.3.
 - 这些规律来自电荷守恒与能量守恒，4.3 将完整讨论。
 
-### A.5 拓展原理 5
+### A.6 电功率、电能与输电（4.2.5）（Power, energy and transmission）
 
 **底层原理（Underlying principles — 理解用，不直接考）**
 
@@ -2267,8 +2262,8 @@ E = P t
 - `1 kWh = 1 kW × 1 h = 1000 W × 3600 s = 3.6 × 10⁶ J`。
 - A kWh meter measures the **energy used**, not the power; cost = number of kWh × price per kWh.
 - 电表（kWh meter）测的是**电能**，不是功率；电费 = kWh 数 × 每 kWh 单价。
-- Example: a 2 kW heater used for 3 h uses `2 × 3 = 6 kWh`; at 0.5 元/kWh the cost is 3 元.
-- 例：2 kW 加热器用 3 h，消耗 `2 × 3 = 6 kWh`；若 0.5 元/kWh，费用为 3 元。
+- Example: a 2 kW heater used for 3 h uses `2 × 3 = 6 kWh`; at $0.50 per kWh the cost is $3.00.
+- 例：2 kW 加热器用 3 h，消耗 `2 × 3 = 6 kWh`；若 $0.50/kWh，费用为 $3.00。
 
 **⑤ 功率与能量、额定值与保险丝 / Power vs energy, ratings and fuses**
 - **Power** is a rate (W); **energy** is a total (J or kWh). They are not interchangeable.
@@ -2294,3 +2289,16 @@ E = P t
 - Energy transferred can also be calculated from power and time: `E = P t` (or `E = I V t`).
 - 也可由功率和时间计算电能：`E = P t`（或 `E = I V t`）。
 
+
+### A.7 覆盖范围与后续（What is covered）
+
+| 小节 | 本附录是否覆盖 |
+|---|---|
+| 4.2.1 电荷 / 电场 | ✅ **A.1** |
+| 4.2.2 电流 | ✅ **A.3** |
+| 4.2.3 e.m.f. / p.d. | ✅ **A.4** |
+| 4.2.4 电阻 / I–V 图像 | ✅ **A.5** |
+| 4.2.5 功率 / 电能 | ✅ **A.6** |
+| 4.3 电路、4.4 安全、4.5 电磁效应 | ❌ 未写——考试内容看 Part 2；与 4.5 的关联看 **A.2 ⑧** |
+
+> 附录只做“为什么”，不做“怎么答”。考试答题仍然只用 Part 2 的 Core / Supplement 表述。
