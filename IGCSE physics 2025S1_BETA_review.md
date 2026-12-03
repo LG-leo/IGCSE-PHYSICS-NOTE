@@ -21,8 +21,8 @@
 
 #### Vector Addition
 - For two vectors at right angles:
-  - Magnitude: Pythagoras theorem \( \sqrt{x^2 + y^2} \)
-  - Direction: trigonometry \( \tan \theta = \frac{\text{opposite}}{\text{adjacent}} \)
+  - Magnitude: Pythagoras theorem $\sqrt{x^2 + y^2}$
+  - Direction: trigonometry $\tan \theta = \frac{\text{opposite}}{\text{adjacent}}$
 - Methods: calculation or graphical scale drawing (parallelogram law).
 
 ---
@@ -30,7 +30,7 @@
 ## 1.2 Motion
 
 ### Speed and Velocity
-- Speed = distance / time, \( v = s/t \)
+- Speed = distance / time, $v = s/t$
 - Velocity = speed in a given direction (vector)
 - Average speed = total distance / total time
 
@@ -48,11 +48,11 @@
 - Area under graph = distance travelled
 
 ### Free Fall
-- Acceleration of free fall \( g \approx 9.8 \, \text{m/s}^2 \) near Earth’s surface
+- Acceleration of free fall $g \approx 9.8 \, \text{m/s}^2$ near Earth’s surface
 - Constant for all objects (ignoring air resistance)
 
 ### Acceleration
-- \( a = \frac{\Delta v}{\Delta t} \) (change in velocity / time taken)
+- $a = \frac{\Delta v}{\Delta t}$ (change in velocity / time taken)
 - Vector quantity
 - Deceleration = negative acceleration
 
@@ -70,14 +70,14 @@
 
 - **Mass**: quantity of matter, measured in kg, scalar, constant everywhere.
 - **Weight**: gravitational force on an object, measured in N, vector, varies with location.
-- Gravitational field strength \( g = W/m \), numerically equal to acceleration of free fall (9.8 N/kg on Earth).
+- Gravitational field strength $g = W/m$, numerically equal to acceleration of free fall (9.8 N/kg on Earth).
 - Use a balance to compare masses or weights.
 
 ---
 
 ## 1.4 Density
 
-- Definition: \( \rho = m / v \) (density = mass / volume)
+- Definition: $\rho = m / v$ (density = mass / volume)
 - Units: g/cm³ or kg/m³
 
 ### Measuring Density
@@ -103,7 +103,7 @@
 
 #### Hooke’s Law – Load‑Extension Graphs
 - Initial straight line: extension ∝ load (obeys Hooke’s law)
-- Spring constant \( k = F / x \) (force per unit extension)
+- Spring constant $k = F / x$ (force per unit extension)
 
 #### Resultant Force
 - Forces in same direction: add
@@ -123,7 +123,7 @@
 - The point on a load‑extension graph beyond which extension is no longer proportional to load (not the same as elastic limit).
 
 #### Newton’s Second Law
-- \( F = m a \) (F is resultant force)
+- $F = m a$ (F is resultant force)
 - Force and acceleration are in the same direction.
 
 #### Circular Motion
@@ -135,7 +135,7 @@
 ### 1.5.2 Turning Effect of Forces
 
 #### Moment of a Force
-- \( \text{Moment} = F \times d \) where \( d \) is the perpendicular distance from pivot to line of action of force.
+- $\text{Moment} = F \times d$ where $d$ is the perpendicular distance from pivot to line of action of force.
 
 #### Principle of Moments
 - For an object in equilibrium: sum of clockwise moments = sum of anticlockwise moments.
@@ -165,18 +165,18 @@
 ## 1.6 Momentum
 
 ### Definition
-- \( p = m \times v \) (momentum = mass × velocity)
+- $p = m \times v$ (momentum = mass × velocity)
 - Vector quantity (direction same as velocity)
 - Unit: kg·m/s
 
 ### Impulse
-- Impulse = \( F \times \Delta t \) (force × time)
-- Impulse = change in momentum \( \Delta (mv) \)
-- Force = rate of change of momentum: \( F = \frac{\Delta p}{\Delta t} \)
+- Impulse = $F \times \Delta t$ (force × time)
+- Impulse = change in momentum $\Delta (mv)$
+- Force = rate of change of momentum: $F = \frac{\Delta p}{\Delta t}$
 
 ### Conservation of Momentum
 - In a closed system (no external forces): total momentum before = total momentum after.
-- For collisions in one dimension: \( m_1 u_1 + m_2 u_2 = m_1 v_1 + m_2 v_2 \).
+- For collisions in one dimension: $m_1 u_1 + m_2 u_2 = m_1 v_1 + m_2 v_2$.
 
 ---
 
@@ -204,15 +204,15 @@
 - Total energy in any process is constant.
 
 #### Kinetic Energy
-- \( E_k = \frac{1}{2} m v^2 \)
+- $E_k = \frac{1}{2} m v^2$
 
 #### Gravitational Potential Energy
-- \( \Delta E_p = m g \Delta h \)
+- $\Delta E_p = m g \Delta h$
 
 ### 1.7.2 Work
 
 - Work done = energy transferred.
-- Mechanical work: \( W = F \times d \)
+- Mechanical work: $W = F \times d$
 - Unit: joule (J)
 
 ### 1.7.3 Energy Resources
@@ -249,14 +249,14 @@
 
 - Power = work done / time
 - Power = energy transferred / time
-- \( P = W / t \) and \( P = \Delta E / t \)
+- $P = W / t$ and $P = \Delta E / t$
 - Unit: watt (W)
 
 ---
 
 ## 1.8 Pressure
 
-- \( P = F / A \) (pressure = force / area)
+- $P = F / A$ (pressure = force / area)
 - Unit: Pa (N/m²)
 
 ### Applications
@@ -266,7 +266,7 @@
 ### Liquid Pressure
 - Increases with depth.
 - Increases with density of liquid.
-- Change in pressure: \( \Delta p = \rho g \Delta h \)
+- Change in pressure: $\Delta p = \rho g \Delta h$
 
 ---
 
@@ -377,16 +377,16 @@ During changes of state, temperature remains constant while energy is used to br
 
 ### 2.3.2 Temperature Conversion
 
-- \( T (\text{K}) = \theta (\text{°C}) + 273 \)
+- $T (\text{K}) = \theta (\text{°C}) + 273$
 - Kelvin scale starts at absolute zero.
 - Examples: 0 °C = 273 K, 100 °C = 373 K, –273 °C = 0 K.
 
 ### 2.3.3 Boyle's Law (Supplement)
 
-- For a fixed mass of gas at constant temperature: \( p \times V = \text{constant} \).
+- For a fixed mass of gas at constant temperature: $p \times V = \text{constant}$.
 - Graphical representations:
-  - \( p \) against \( V \): inverse curve.
-  - \( p \) against \( 1/V \): straight line through origin.
+  - $p$ against $V$: inverse curve.
+  - $p$ against $1/V$: straight line through origin.
 
 ---
 
@@ -427,12 +427,12 @@ Order of expansion: Gases ≫ Liquids ≫ Solids.
 - Not all particles have same energy – distribution changes.
 
 #### Specific Heat Capacity Definition
-- Specific heat capacity \( c \) = energy required to raise the temperature of 1 kg of a substance by 1 °C.
-- Formula: \( c = \frac{\Delta E}{m \times \Delta \theta} \)
+- Specific heat capacity $c$ = energy required to raise the temperature of 1 kg of a substance by 1 °C.
+- Formula: $c = \frac{\Delta E}{m \times \Delta \theta}$
 - Units: J/(kg·°C) or J/(g·°C).
 
 #### Measuring Specific Heat Capacity (Experimental setup – no numbers)
-- For a solid: measure mass, insulate, use electric heater to supply known energy, measure temperature rise, calculate \( c \).
+- For a solid: measure mass, insulate, use electric heater to supply known energy, measure temperature rise, calculate $c$.
 - For a liquid: similar but use an insulated container (calorimeter).
 - Key precautions: insulation to reduce heat loss, stirring to ensure even temperature, use digital thermometer for accuracy.
 
@@ -659,7 +659,7 @@ Order of expansion: Gases ≫ Liquids ≫ Solids.
 | Wave speed    | v      | Speed at which wave energy travels                        | 波速        |
 
 ### 3.1.4 Wave Equation
-- \( v = f \times \lambda \)
+- $v = f \times \lambda$
 - Wave speed = frequency × wavelength
 - Units: v in m/s, f in Hz, λ in m
 
@@ -719,7 +719,7 @@ All waves can undergo:
 | Angle of reflection (r) | Angle between reflected ray and normal                        | 反射角  |
 
 #### Law of Reflection
-- Angle of incidence = Angle of reflection (\( i = r \))
+- Angle of incidence = Angle of reflection ($i = r$)
 - Incident ray, reflected ray and normal all lie in the same plane.
 
 #### Image Formation by Plane Mirror
@@ -733,7 +733,7 @@ Characteristics of the image:
 #### Ray Diagrams for Plane Mirrors (Supplement)
 1. Draw object in front of mirror.
 2. Draw at least two rays from object to mirror.
-3. Apply law of reflection \( i = r \).
+3. Apply law of reflection $i = r$.
 4. Extend reflected rays behind mirror (dashed lines).
 5. Where dashed lines meet = position of virtual image.
 
@@ -776,10 +776,10 @@ Characteristics of the image:
 #### Refractive Index (Supplement)
 
 ##### Definition
-- \( n = \frac{\text{speed of light in vacuum}}{\text{speed of light in medium}} \)
-- \( n = \frac{\sin i}{\sin r} \) (for light entering denser medium from air/vacuum)
-  - \( i \) = angle in air/vacuum, \( r \) = angle in medium.
-- \( n = \frac{1}{\sin c} \) where \( c \) = critical angle.
+- $n = \frac{\text{speed of light in vacuum}}{\text{speed of light in medium}}$
+- $n = \frac{\sin i}{\sin r}$ (for light entering denser medium from air/vacuum)
+  - $i$ = angle in air/vacuum, $r$ = angle in medium.
+- $n = \frac{1}{\sin c}$ where $c$ = critical angle.
 
 #### Optical Fibres
 
@@ -829,7 +829,7 @@ Characteristics of the image:
 | Virtual     | Cannot be projected; rays appear to come from behind lens | 虚像 |
 
 #### Virtual Image Formation by Converging Lens (Supplement)
-- Occurs when object is inside focal point (\( u < f \)).
+- Occurs when object is inside focal point ($u < f$).
 - Rays diverge after lens.
 - Extrapolate rays backwards to find virtual image.
 - Image is: upright, enlarged, virtual.
@@ -890,7 +890,7 @@ Characteristics of the image:
 
 ### 3.3.2 Key Properties
 - All EM waves are transverse.
-- All travel at same speed in vacuum (\(3.0 \times 10^8\) m/s).
+- All travel at same speed in vacuum ($3.0 \times 10^8$ m/s).
 - They differ in wavelength and frequency.
 
 ### 3.3.3 Uses of EM Waves
@@ -924,7 +924,7 @@ Characteristics of the image:
 - Low orbit satellites: used for some satellite phones.
 
 ### 3.3.6 Speed of EM Waves (Supplement)
-- In vacuum: \( c = 3.0 \times 10^8 \) m/s.
+- In vacuum: $c = 3.0 \times 10^8$ m/s.
 - Approximately same in air.
 
 ### 3.3.7 Communication Systems
@@ -982,8 +982,8 @@ Characteristics of the image:
 ### 3.4.6 Determining Speed of Sound – Echo Method
 1. Make a loud sound facing a distant wall.
 2. Start timer, stop when echo heard.
-3. Distance to wall = \( d \), total distance travelled = \( 2d \).
-4. Speed = \( 2d / \text{time} \).
+3. Distance to wall = $d$, total distance travelled = $2d$.
+4. Speed = $2d / \text{time}$.
 
 ### 3.4.7 Loudness and Pitch
 
@@ -1215,10 +1215,10 @@ These are called ferrous materials.
 
 #### Current Definition and Formula (Supplement)
 - Current = charge passing a point per unit time.
-- \( I = Q / t \)
-  - \( I \) = current (A)
-  - \( Q \) = charge (C)
-  - \( t \) = time (s)
+- $I = Q / t$
+  - $I$ = current (A)
+  - $Q$ = charge (C)
+  - $t$ = time (s)
 
 #### Conventional Current (Supplement)
 - Direction: from positive to negative (+ to –).
@@ -1245,12 +1245,12 @@ These are called ferrous materials.
 #### Definition (Core)
 - Resistance = opposition to current flow.
 - Unit: ohm (Ω).
-- \( R = V / I \)
+- $R = V / I$
 
 #### Experiment to Determine Resistance (no numbers)
 1. Set up circuit with cell, ammeter (in series), resistor, voltmeter (in parallel).
 2. Measure current (I) and voltage (V).
-3. Calculate \( R = V / I \).
+3. Calculate $R = V / I$.
 4. Repeat with different voltages (using variable resistor) to check consistency.
 
 #### Factors Affecting Resistance of a Wire
@@ -1277,9 +1277,9 @@ These are called ferrous materials.
 - Only conducts when p.d. exceeds threshold (≈0.6 V for silicon).
 
 #### Relationships for Metallic Conductor
-- Resistance ∝ length: \( R \propto L \)
-- Resistance ∝ 1 / cross‑sectional area: \( R \propto 1/A \)
-- Combined: \( R = \rho L / A \) (ρ = resistivity – depends on material)
+- Resistance ∝ length: $R \propto L$
+- Resistance ∝ 1 / cross‑sectional area: $R \propto 1/A$
+- Combined: $R = \rho L / A$ (ρ = resistivity – depends on material)
 
 ---
 
@@ -1291,12 +1291,12 @@ These are called ferrous materials.
 - Components transfer energy to surroundings (heat, light, motion, sound).
 
 #### Electrical Power
-- \( P = I \times V \)
+- $P = I \times V$
 - Power = current × voltage.
 - Unit: watt (W).
 
 #### Electrical Energy
-- \( E = I \times V \times t \)
+- $E = I \times V \times t$
 - Energy = current × voltage × time.
 - Unit: joule (J).
 
@@ -1357,9 +1357,9 @@ These are called ferrous materials.
 - Total resistance = sum of individual resistances.
 
 **Formulas**
-- \( I_{\text{total}} = I_1 = I_2 = I_3 \)
-- \( V_{\text{total}} = V_1 + V_2 + V_3 \)
-- \( R_{\text{total}} = R_1 + R_2 + R_3 \)
+- $I_{\text{total}} = I_1 = I_2 = I_3$
+- $V_{\text{total}} = V_1 + V_2 + V_3$
+- $R_{\text{total}} = R_1 + R_2 + R_3$
 
 #### Parallel Circuit
 
@@ -1370,8 +1370,8 @@ These are called ferrous materials.
 - Total resistance is less than smallest individual resistance.
 
 **Formulas**
-- \( I_{\text{total}} = I_1 + I_2 + I_3 \)
-- \( V_{\text{total}} = V_1 = V_2 = V_3 \)
+- $I_{\text{total}} = I_1 + I_2 + I_3$
+- $V_{\text{total}} = V_1 = V_2 = V_3$
 
 #### Combined e.m.f. of Sources in Series
 - Same direction: add e.m.f.s.
@@ -1393,8 +1393,8 @@ These are called ferrous materials.
 - p.d. across parallel branches is the same.
 
 #### Parallel Resistance Formula (Supplement)
-- For two resistors in parallel: \( \frac{1}{R_{\text{total}}} = \frac{1}{R_1} + \frac{1}{R_2} \)
-- For multiple resistors: \( \frac{1}{R_{\text{total}}} = \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} + \ldots \)
+- For two resistors in parallel: $\frac{1}{R_{\text{total}}} = \frac{1}{R_1} + \frac{1}{R_2}$
+- For multiple resistors: $\frac{1}{R_{\text{total}}} = \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} + \ldots$
 
 ---
 
@@ -1402,21 +1402,21 @@ These are called ferrous materials.
 
 #### Relationship for Constant Current (Core)
 - For constant current, p.d. across a conductor increases as its resistance increases.
-- \( V = I R \) (if I constant, V ∝ R).
+- $V = I R$ (if I constant, V ∝ R).
 
 #### Variable Potential Divider (Supplement)
 
 **Using a rheostat**
 - Connect as shown.
-- Moving slider gives variable output voltage from 0 to \( V_{\text{supply}} \).
+- Moving slider gives variable output voltage from 0 to $V_{\text{supply}}$.
 
 **Using two fixed resistors**
 - Output voltage depends on ratio of resistances.
 
 #### Potential Divider Equation
-- \( \frac{R_1}{R_2} = \frac{V_1}{V_2} \)
-  - \( V_1 \) is p.d. across \( R_1 \), \( V_2 \) is p.d. across \( R_2 \).
-- Output voltage \( V_{\text{out}} = \frac{R_2}{R_1 + R_2} \times V_{\text{supply}} \).
+- $\frac{R_1}{R_2} = \frac{V_1}{V_2}$
+  - $V_1$ is p.d. across $R_1$, $V_2$ is p.d. across $R_2$.
+- Output voltage $V_{\text{out}} = \frac{R_2}{R_1 + R_2} \times V_{\text{supply}}$.
 
 #### Applications
 - Volume control.
@@ -1644,12 +1644,12 @@ These are called ferrous materials.
 
 | Type               | Turns ratio       | Effect                               |
 |--------------------|-------------------|--------------------------------------|
-| Step‑up transformer| \( N_s > N_p \)   | Increases voltage (\( V_s > V_p \))   |
-| Step‑down transformer | \( N_s < N_p \) | Decreases voltage (\( V_s < V_p \))   |
+| Step‑up transformer| $N_s > N_p$   | Increases voltage ($V_s > V_p$)   |
+| Step‑down transformer | $N_s < N_p$ | Decreases voltage ($V_s < V_p$)   |
 
 #### Transformer Equation
-- \( \frac{V_p}{V_s} = \frac{N_p}{N_s} \)
-  - \( V \) = voltage, \( N \) = number of turns.
+- $\frac{V_p}{V_s} = \frac{N_p}{N_s}$
+  - $V$ = voltage, $N$ = number of turns.
   - p = primary, s = secondary.
 
 #### Use in Power Transmission (Core)
@@ -1660,7 +1660,7 @@ These are called ferrous materials.
 #### Advantages of High‑Voltage Transmission
 - For same power transmitted, higher voltage means lower current.
 - Lower current means less energy loss in cables (as heat).
-- Power loss \( = I^2 R \).
+- Power loss $= I^2 R$.
 
 #### Principle of Operation (Supplement)
 1. a.c. in primary creates changing magnetic field in core.
@@ -1670,13 +1670,13 @@ These are called ferrous materials.
 
 #### Ideal Transformer (100% Efficiency) (Supplement)
 - Power in = Power out.
-- \( I_p \times V_p = I_s \times V_s \).
-- So \( \frac{I_p}{I_s} = \frac{V_s}{V_p} = \frac{N_s}{N_p} \).
+- $I_p \times V_p = I_s \times V_s$.
+- So $\frac{I_p}{I_s} = \frac{V_s}{V_p} = \frac{N_s}{N_p}$.
 
 #### Power Loss in Cables (Supplement)
-- \( P_{\text{loss}} = I^2 \times R \)
-  - \( I \) = current in cable, \( R \) = resistance of cable.
-- High voltage → low current → much lower power loss (since \( I^2 \)).
+- $P_{\text{loss}} = I^2 \times R$
+  - $I$ = current in cable, $R$ = resistance of cable.
+- High voltage → low current → much lower power loss (since $I^2$).
 
 ---
 
@@ -1777,8 +1777,8 @@ These are called ferrous materials.
 - Number of neutrons = A – Z.
 
 #### Nuclei Notation (Core)
-- Written as: \( {}^{A}_{Z}\mathrm{X} \)
-- Example: \( {}^{14}_{6}\mathrm{C} \) (Carbon‑14)
+- Written as: ${}^{A}_{Z}\mathrm{X}$
+- Example: ${}^{14}_{6}\mathrm{C}$ (Carbon‑14)
   - Proton number = 6
   - Nucleon number = 14
   - Neutrons = 14 – 6 = 8
@@ -1859,7 +1859,7 @@ These are called ferrous materials.
 | Property        | Alpha (α)                     | Beta (β)                     | Gamma (γ)                    |
 |-----------------|-------------------------------|------------------------------|------------------------------|
 | Nature          | Helium nucleus (2p + 2n)      | Fast‑moving electron         | Electromagnetic wave         |
-| Symbol          | α or \( {}^{4}_{2}\mathrm{He} \) | β or \( {}^{0}_{-1}\mathrm{e} \) | γ                            |
+| Symbol          | α or ${}^{4}_{2}\mathrm{He}$ | β or ${}^{0}_{-1}\mathrm{e}$ | γ                            |
 | Charge          | +2                            | –1                           | 0                            |
 | Mass            | 4 u                           | ~0 (1/1840 u)                | 0                            |
 
@@ -1925,8 +1925,8 @@ These are called ferrous materials.
 - Proton number decreases by 2.
 - Nucleon number decreases by 4.
 - New element is two places left in periodic table.
-- General equation: \( {}^{A}_{Z}\mathrm{X} \rightarrow {}^{A-4}_{Z-2}\mathrm{Y} + \alpha \)
-- Example: \( {}^{238}_{92}\mathrm{U} \rightarrow {}^{234}_{90}\mathrm{Th} + \alpha \)
+- General equation: ${}^{A}_{Z}\mathrm{X} \rightarrow {}^{A-4}_{Z-2}\mathrm{Y} + \alpha$
+- Example: ${}^{238}_{92}\mathrm{U} \rightarrow {}^{234}_{90}\mathrm{Th} + \alpha$
 
 ##### Beta Decay
 - A neutron changes into a proton and an electron.
@@ -1934,8 +1934,8 @@ These are called ferrous materials.
 - Proton number increases by 1.
 - Nucleon number unchanged.
 - New element is one place right in periodic table.
-- General equation: \( {}^{A}_{Z}\mathrm{X} \rightarrow {}^{A}_{Z+1}\mathrm{Y} + \beta \)
-- Example: \( {}^{14}_{6}\mathrm{C} \rightarrow {}^{14}_{7}\mathrm{N} + \beta \)
+- General equation: ${}^{A}_{Z}\mathrm{X} \rightarrow {}^{A}_{Z+1}\mathrm{Y} + \beta$
+- Example: ${}^{14}_{6}\mathrm{C} \rightarrow {}^{14}_{7}\mathrm{N} + \beta$
 
 ##### Gamma Emission
 - Nucleus loses energy only.
@@ -1953,7 +1953,7 @@ These are called ferrous materials.
 - α decay: mass number ↓4, proton number ↓2.
 - β decay: mass number unchanged, proton number ↑1.
 - β particle symbol: β or β⁻.
-- In equations, β can be written as \( {}^{0}_{-1}\mathrm{e} \).
+- In equations, β can be written as ${}^{0}_{-1}\mathrm{e}$.
 
 ---
 
@@ -1962,7 +1962,7 @@ These are called ferrous materials.
 ### 5.3.1 Half‑Life
 
 #### Definition
-- Half‑life (\( T_{1/2} \)) is the time taken for half the radioactive nuclei in a sample to decay.
+- Half‑life ($T_{1/2}$) is the time taken for half the radioactive nuclei in a sample to decay.
 - Also the time taken for the count rate to fall to half its initial value.
 
 #### Random Nature
@@ -1973,20 +1973,20 @@ These are called ferrous materials.
 - Read the time for count rate to halve from any starting point.
 
 #### Calculation of Remaining Nuclei
-- \( N = N_0 \times \left(\frac{1}{2}\right)^{n} \)
-  - \( N_0 \) = initial number of nuclei.
-  - \( n \) = number of half‑lives elapsed.
-  - \( N \) = remaining number of nuclei.
+- $N = N_0 \times \left(\frac{1}{2}\right)^{n}$
+  - $N_0$ = initial number of nuclei.
+  - $n$ = number of half‑lives elapsed.
+  - $N$ = remaining number of nuclei.
 
 #### Calculation of Count Rate
-- \( A = A_0 \times \left(\frac{1}{2}\right)^{n} \)
-  - \( A_0 \) = initial activity (count rate).
-  - \( A \) = activity after \( n \) half‑lives.
+- $A = A_0 \times \left(\frac{1}{2}\right)^{n}$
+  - $A_0$ = initial activity (count rate).
+  - $A$ = activity after $n$ half‑lives.
 
 #### Finding Number of Half‑Lives
-- \( n = \frac{t}{T_{1/2}} \)
-  - \( t \) = total time elapsed.
-  - \( T_{1/2} \) = half‑life.
+- $n = \frac{t}{T_{1/2}}$
+  - $t$ = total time elapsed.
+  - $T_{1/2}$ = half‑life.
 
 #### Example (conceptual, no numbers)
 - A radioactive sample has half‑life 1 hour.
@@ -2090,7 +2090,10 @@ These are called ferrous materials.
 
 #### Example
 - Deuterium + Tritium → Helium + neutron + energy.
-- \( {}^{2}_{1}\mathrm{H} + {}^{3}_{1}\mathrm{H} \rightarrow {}^{4}_{2}\mathrm{He} + {}^{1}_{0}\mathrm{n} + \text{energy} \)
+
+$$
+{}^{2}_{1}\mathrm{H} + {}^{3}_{1}\mathrm{H} \rightarrow {}^{4}_{2}\mathrm{He} + {}^{1}_{0}\mathrm{n} + \text{energy}
+$$
 
 #### Challenges for Controlled Fusion on Earth
 - Requires extremely high temperatures (~100 million K) to overcome electrostatic repulsion.
@@ -2169,9 +2172,9 @@ These are called ferrous materials.
 - This causes the phases of the Moon: new moon, crescent, half, gibbous, full moon, etc.
 
 #### Average Orbital Speed (Supplement)
-- For an object in circular orbit: \( v = \frac{2\pi r}{T} \)
-  - \( r \) = average radius of orbit.
-  - \( T \) = orbital period.
+- For an object in circular orbit: $v = \frac{2\pi r}{T}$
+  - $r$ = average radius of orbit.
+  - $T$ = orbital period.
 
 ---
 
@@ -2192,7 +2195,7 @@ These are called ferrous materials.
 
 #### Light Travel Time (Core)
 - Time = distance / speed of light.
-- Speed of light \( c = 3.0 \times 10^8 \) m/s.
+- Speed of light $c = 3.0 \times 10^8$ m/s.
 
 #### Elliptical Orbits (Supplement)
 - Planets, minor planets, and comets have elliptical orbits, not perfectly circular.
@@ -2250,7 +2253,7 @@ These are called ferrous materials.
 - A unit of astronomical distance.
 - One light-year = distance travelled by light in vacuum in one year.
 - Used because distances in space are enormous.
-- 1 light-year ≈ \( 9.5 \times 10^{15} \) m (about 9.5 trillion km).
+- 1 light-year ≈ $9.5 \times 10^{15}$ m (about 9.5 trillion km).
 
 #### Life Cycle of a Star (Supplement)
 
@@ -2327,25 +2330,25 @@ These are called ferrous materials.
 - CMBR is strong evidence for the Big Bang.
 
 #### Measuring Recession Speed (Supplement)
-- The speed \( v \) of a galaxy moving away can be found from its redshift.
+- The speed $v$ of a galaxy moving away can be found from its redshift.
 - Change in wavelength is proportional to speed.
 
 #### Measuring Distance to Far Galaxies (Supplement)
-- The distance \( d \) to a far galaxy can be determined using the brightness of a Type Ia supernova in that galaxy.
+- The distance $d$ to a far galaxy can be determined using the brightness of a Type Ia supernova in that galaxy.
 - Type Ia supernovae have a known peak luminosity → comparing apparent brightness gives distance.
 
 #### Hubble Constant (Supplement)
-- Definition: \( H_0 = \frac{v}{d} \)
-  - \( v \) = recession speed of galaxy.
-  - \( d \) = distance to galaxy.
+- Definition: $H_0 = \frac{v}{d}$
+  - $v$ = recession speed of galaxy.
+  - $d$ = distance to galaxy.
 - Units: s⁻¹ (or km/s per Mpc, but in exam use per second).
-- Current estimate: \( H_0 \approx 2.2 \times 10^{-18} \) s⁻¹.
+- Current estimate: $H_0 \approx 2.2 \times 10^{-18}$ s⁻¹.
 
 #### Age of the Universe (Supplement)
-- From \( v = H_0 \times d \), we get \( \frac{d}{v} = \frac{1}{H_0} \).
-- \( \frac{d}{v} \) is the time since the galaxy started moving (assuming constant speed).
+- From $v = H_0 \times d$, we get $\frac{d}{v} = \frac{1}{H_0}$.
+- $\frac{d}{v}$ is the time since the galaxy started moving (assuming constant speed).
 - This gives an estimate of the Universe's age.
-- Age ≈ \( 1 / H_0 \approx 14 \) billion years.
+- Age ≈ $1 / H_0 \approx 14$ billion years.
 - Supports the idea that all matter was once at a single point.
 
 #### Dark Matter and Dark Energy (Extension – not in Core, but useful)
