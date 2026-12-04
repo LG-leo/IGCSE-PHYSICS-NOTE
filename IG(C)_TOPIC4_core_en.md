@@ -108,6 +108,7 @@
 - Power: `P = I V`, unit **watt (W)**.
 - Energy: `E = I V t`, unit **joule (J)**.
 - **Kilowatt-hour (kWh)**: a practical unit of energy; `1 kWh = 3.6 × 10⁶ J`.
+- **Definition**: the energy transferred by a 1 kW appliance operating for 1 hour (`1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J`).
 - Cost: `cost = energy used in kWh × price per kWh`.
 
 ### 4.3 Electric Circuits

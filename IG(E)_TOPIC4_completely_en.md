@@ -1,6 +1,10 @@
 # IGCSE Physics 0625 – Topic 4: Electricity and Magnetism
 > 🌐 **Bilingual companion:** this English edition matches `IG(E)_TOPIC4_completely_cn.md`; both editions are updated together. The Chinese edition includes Chinese/English comparisons for the key ideas, examples and answer templates.
-> 📘 **Learning-order edition:** the **Part 2 section content** is the same as `IG(E)_TOPIC4_en.md`; only the order differs (plus a short Part 2 preamble and 4.5 opener). Part 0's route map is redrawn for the learning order (4.2 → 4.3 → 4.4 → 4.1 → 4.5.3 → …).
+> 📘 **Learning-order edition:** the **Part 2 section content** is the same as `IG(E)_TOPIC4_en.md`; only the order differs. The differences are:
+>
+> ① Part 2 reordered into learning order (numbers stay as syllabus numbers); ② one preamble added to Part 2; ③ two openers added to 4.5 (causal order + “how the generator/transformer works”); ④ *Study order* / *Hard prerequisites* columns added to Part 1; ⑤ the Part 1 memory hook removed — 0.1 now carries it; ⑥ 0.2's route map redrawn in learning order, with a new cross-link note; ⑦ the Contents line for Part 2 changed to the learning order; ⑧ 0.1 now ends with “the study order is in 0.2”; ⑨ Part 2.6 now states that examples follow syllabus numbering.
+>
+> Both editions come from the same commit (`e7f1bbf`). That commit also corrected the syllabus-order edition itself (`end effects`, `brushes`, example numbering, the `¥0.50` kettle cost), so it is not “unchanged”.
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
@@ -95,7 +99,7 @@ Sources:
 - 4.2.5 `P = IV` → 4.5.6 high-voltage transmission
 - 4.2.2 current (moving charge) → 4.5.4 charged-particle beam (a magnetic force acts only on a moving charge)
 
-**Four stages:** ①②③ electrical basics → ④ magnetism → ⑤⑥⑦ current → field → force → motor → ⑧⑨⑩ changing field → induction → generator / transformer.
+**Four stages (in learning order):** ①②③ electrical basics → ④ magnetism → ⑤⑥⑦ current → field → force → motor → ⑧⑨⑩ changing field → induction → generator / transformer. (0.1's “five stages” follows the syllabus numbering 4.1–4.5; the two groupings do not conflict.)
 
 **Three main threads:**
 
@@ -223,7 +227,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - All the equations come from the definitions: `I = Q/t`, `V = W/Q`, `R = V/I`, `P = IV`, `E = IVt`.
 - ⚠️ The **underlying-principles** material in this chapter goes beyond the syllabus and is for understanding only; in the exam, write the syllabus statements. Numbers marked "not required" will not be examined.
 
-#### 4.2.1 Electric Charge and Electric Fields
+#### 4.2.1 Electric Charge
 
 > 🧠 **One-line idea:** friction transfers **electrons**, not protons; like charges repel and unlike charges attract; electric field direction = force on a **positive charge**.
 > 🏠 **Everyday examples:** a spark when taking off a jumper, a rubbed balloon sticking to a wall, an electroscope.
@@ -344,7 +348,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - In reverse, a diode has **negligible (almost zero) current**; do not call it a perfect insulator.
 - For a metal, resistance **increases** with temperature.
 - Do not swap the ammeter and voltmeter connections.
-- Axis convention: exam questions may plot either **I against V** or **V against I**. If I is on the vertical axis (I–V graph), the filament curve **flattens**; on a V–I graph it **steepens**. `R = V/I` is the ratio of the coordinates at one point, not the slope of either graph.
+- Axis convention: exam questions may plot either **I against V** or **V against I**. If I is on the vertical axis (I–V graph), the filament curve **flattens**; on a V–I graph it **steepens**. `R = V/I` is the ratio of the coordinates at one point, not the slope — this matters for curved (non-ohmic) graphs; for an ohmic straight line through the origin, the V–I gradient does equal R.
 
 #### 4.2.5 Electrical Energy and Electrical Power
 
@@ -357,6 +361,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - Power: `P = I V`, unit **watt (W)**.
 - Energy: `E = I V t`, unit **joule (J)**.
 - **Kilowatt-hour (kWh)**: a practical unit of energy; `1 kWh = 3.6 × 10⁶ J`.
+- **Definition**: the energy transferred by a 1 kW appliance operating for 1 hour (`1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J`).
 - Cost: `cost = energy used in kWh × price per kWh`.
 
 > 🚀 **Skip this on the first pass.** IGCSE only needs the syllabus points above; for the deeper picture see **Appendix A.6**.
@@ -687,7 +692,7 @@ This section is arranged in cause-and-effect order: a current creates a magnetic
 | Topic | Example |
 |---|---|
 | 4.1 Magnetic materials | Example 1 |
-| 4.2.1 Charge and electric fields | Examples 2, 3 |
+| 4.2.1 Electric charge | Examples 2, 3 |
 | 4.2.2 Current | Example 4 |
 | 4.2.3 e.m.f. and p.d. | Example 5 |
 | 4.2.4 Resistance and I–V graphs | Example 6 |

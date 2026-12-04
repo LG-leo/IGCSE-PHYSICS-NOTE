@@ -1,7 +1,11 @@
 # IGCSE Physics 0625 – Topic 4: Electricity and Magnetism（电与磁）（Core 专用版）
 
-> **Core 专用版**：只保留考纲 **Core** 层级内容，由完整版 `(E)` 文件抽取生成。
-> 📘 **学习顺序版：** Part 2 的 Core 内容与 `IG(C)_TOPIC4_core_cn.md` 相同，只有顺序不同（另加 Part 2 的一句声明、4.5 的导语，以及 Part 1 的“学习序 / 硬前置”两列）；考纲顺序版未改。
+> **Core 专用版**：只保留 0625 考纲 **Core** 层级条目，与 `(E)` 版同源（Core / Extended 是同一份考纲的两档，不是“完整版 → 删减版”的关系）。
+> 📘 **学习顺序版（Learning-order edition）：** Part 2 的 Core 内容与 `IG(C)_TOPIC4_core_cn.md` 相同，只是顺序不同。相对考纲顺序版的**主要**改动见下：
+>
+> ① Part 2 按学习顺序重排，小节编号仍是考纲编号；② Part 2 增一句导语；③ 4.5 增一句导语；④ Part 1 增「学习序 / 硬前置」两列；⑤ 原 Part 1 的 Memory hook 移到 Part 1 表下；⑥ Part 3 的公式速查改为 **Core-only**（原版含 Supplement 公式）；⑦ Part 4 中英双表加了一句对照说明。
+>
+> 两个版本由同一次提交（`e7f1bbf`）产出、内容同步。同一次提交也**修正了考纲顺序版本身**（`end effects`、`brushes`、例题编号、电费 `¥0.50` 等），所以考纲顺序版并非“未改”。
 > 小节内的 *Common traps* 已省略；Core 易错点汇总见 Part 4。
 > **Core-only edition.** Supplement, Extension and not-examined content has been removed.
 
@@ -37,6 +41,8 @@
 > **怎么看这张表：** 行序仍是**考纲顺序**，方便按编号查点；*学习序* 列才是 Part 2 的阅读顺序。学习序为 `—` 的是标题行，不是教学单元。同一编号的小节属于同一阶段；4.2 内部仍按 4.2.1 → 4.2.5 的顺序读。学习序 ⑨ 对应 4.5.2 交流发电机（Supplement，本 Core 版省略），所以编号从 ⑧ 直接跳到 ⑩。
 
 > 说明：本文件只收录 Core 内容，不含 Supplement。
+
+> 🧠 **记忆框架（按考纲顺序）：** 磁（4.1）→ 电学量（4.2）→ 电路（4.3）→ 安全（4.4）→ 电磁效应（4.5）。考前用这条线回忆；日常学习按上表的*学习序*读。
 
 ---
 
@@ -128,6 +134,7 @@
 - 电能：`E = I V t`，单位**焦耳（J）**。
 - **Kilowatt-hour (kWh)**: a practical unit of energy; `1 kWh = 3.6 × 10⁶ J`.
 - **千瓦时（kWh）**：能量单位；`1 kWh = 3.6 × 10⁶ J`。
+- **定义**：1 kW 的用电器工作 1 小时所消耗的能量（`1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J`）。
 - Cost: `cost = energy used in kWh × price per kWh`.
 - 电费：`费用 = 能耗(kWh) × 单价`。
 
@@ -340,7 +347,7 @@
 | Resistors in series | `R = R₁ + R₂ + …` | Ω |
 | Transformer voltage ratio | `V_p / V_s = N_p / N_s` | V, turns |
 
-| 名称 (层级/说明) | 公式 | 单位 |
+| 名称 | 公式 | 单位 |
 |---|---|---|
 | 电阻定义 (移项即 `V = IR`（仅对**恒温**金属导体成立）) | `R = V / I` | Ω、V、A |
 | 电功率 | `P = I V` | W、A、V |
@@ -366,7 +373,9 @@
 | 串联电路 | `I` 相同；`V` 相加；`R` 相加 | 先求总电阻通常最方便 |
 | 变压器 | `Vp/Vs = Np/Ns` | 只适用于交流 |
 
-> 🇬🇧 **Quick formula chooser:** given `I` and `t` → `Q = It`; given `V` and `Q` → `W = QV`; given `V` and `I` → `R = V/I`; given `P` and `t` → `E = Pt`; cable heating → `P = I²R`; series → same `I`, add `V` and `R`; parallel → same `V`, add `I` and use `1/R`; transformer → `Vp/Vs = Np/Ns`.
+> 🇬🇧 **Quick formula chooser (Core only):** given `V` and `I` → `R = V/I`; given `V`, `I` and `t` → `E = IVt`; given `P` and `t` → `E = Pt`; cable heating → `P = I²R`; given `V` and `R` → `P = V²/R`; series → same `I`, add `V` and `R`; parallel → same `V`, add `I`; transformer → `Vp/Vs = Np/Ns`.
+>
+> ⚠️ `Q = It`、`W = QV`、并联 `1/R = 1/R₁ + 1/R₂` 属 **Supplement**，本 Core 版不涉及（原版这行把它们也列了进来，已删）。
 
 ### 3.2 单位换算速查
 
@@ -386,6 +395,8 @@
 ---
 
 ## Part 4: 高频易错点速查（Common Traps）
+
+> 下面两张表内容相同：第一张是英文原表，第二张是中文对照。
 
 | Wrong statement | Correct understanding |
 |---|---|

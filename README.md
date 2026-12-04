@@ -79,7 +79,7 @@
 >
 > **Topic 4（电与磁）** 结构更细：全考纲版另有 Part 0 学习路线、Part 2.6 例题 + Mark Scheme、Part 2.7 知识网络、附录 A 底层原理（不考），这些属 Extended 专属，`(C)` 版不含。
 >
-> **Topic 4 每个层级都有两个版本，正文内容相同，学习版多一句 Part 2 声明和 4.5 导语：**
+> **Topic 4 每个层级都有两个版本，Part 2 正文相同、顺序不同；学习版的重排与主要改动见各文件文首：**
 > - `(E)` 考纲顺序：`IG(E)_TOPIC4_en.md` / `_cn.md`
 > - `(E)` 学习顺序：`IG(E)_TOPIC4_completely_en.md` / `_cn.md`
 > - `(C)` 考纲顺序：`IG(C)_TOPIC4_core_en.md` / `_cn.md`

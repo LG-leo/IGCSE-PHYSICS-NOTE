@@ -1,6 +1,10 @@
 # IGCSE Physics 0625 – Topic 4: Electricity and Magnetism（电与磁）
 > 双语对照：每个考点、例题和答题模板都给出 **English / 中文对照**；`IG(E)_TOPIC4_completely_en.md` 与中文版同步更新。
-> 📘 **学习顺序版（Learning-order edition）：** 本文件 **Part 2 各小节的内容** 与 `IG(E)_TOPIC4_cn.md` 相同，只有顺序不同（另加 Part 2 的一句声明和 4.5 的两句导语）；Part 0 的路径图按学习顺序重画。按 4.2 → 4.3 → 4.4 → 4.1 → 4.5.3 → … 的顺序读。
+> 📘 **学习顺序版（Learning-order edition）：** 本文件 **Part 2 各小节的内容** 与 `IG(E)_TOPIC4_cn.md` 相同，只是顺序不同。相对考纲顺序版的**主要**改动见下：
+>
+> ① Part 2 按学习顺序重排（小节编号仍是考纲编号）；② Part 2 增一句导语；③ 4.5 增两句导语（因果顺序 + “工作原理”）；④ Part 1 增「学习序 / 硬前置」两列；⑤ Part 1 的 Memory hook 删除，其内容改由 0.1 承接；⑥ 0.2 路径图按学习顺序重画，并新增跨线说明；⑦ 目录中 Part 2 一行改为学习顺序；⑧ 0.1 末句增“阅读顺序见 0.2”；⑨ Part 2.6 增“例题按考纲编号排列”声明。
+>
+> 两个版本由同一次提交（`e7f1bbf`）产出。该提交同时修正了考纲顺序版本身（`end effects`、`brushes`、例题编号、电费 `¥0.50` 等），所以考纲顺序版并非“未改”。
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
@@ -108,7 +112,7 @@ Sources:
 - 4.2.5 `P = IV` → 4.5.6 高压输电
 - 4.2.2 电流（运动的电荷）→ 4.5.4 带电粒子束（磁场只对运动的电荷施力）
 
-**四段：** ①②③ 电学基础 → ④ 磁学 → ⑤⑥⑦ 电生磁 → 力 → 电动机 → ⑧⑨⑩ 磁生电 → 发电机 / 变压器。
+**按学习顺序分四段：** ①②③ 电学基础 → ④ 磁学 → ⑤⑥⑦ 电生磁 → 力 → 电动机 → ⑧⑨⑩ 磁生电 → 发电机 / 变压器。（0.1 的“五段”是按考纲编号 4.1–4.5 分的，两套分组不冲突。）
 
 **记住三条主线：**
 
@@ -243,7 +247,7 @@ Sources:
 - ⚠️ The **底层原理（Underlying principles）** blocks go beyond the syllabus and are for understanding only; in the exam, write the syllabus statements. Numbers marked "不要求记忆 / not required" will not be examined.
 - ⚠️ 标有**底层原理（Underlying principles）**的段落超出考纲，仅供理解；考试写考纲表述即可。标注"不要求记忆"的数值不会考。
 
-#### 4.2.1 电荷与电场（Electric Charge and Electric Fields）
+#### 4.2.1 电荷（Electric Charge）
 
 > 🧠 **一句话理解：** 摩擦起电只转移**电子**；同种电荷相斥、异种相吸；电场方向 = **正电荷**受力方向。
 > 🏠 **生活例子：** 冬天脱毛衣有火花、气球摩擦后贴墙、验电器检测电荷。
@@ -426,7 +430,7 @@ Sources:
 - Resistance is not the same as **resistivity** (extension): R depends on the object's dimensions, ρ is a material property.
 - 电阻不等于**电阻率**（拓展）：R 与物体尺寸有关，ρ 是材料属性。
 - Axis convention: exam questions may plot either **I against V** or **V against I**. If I is on the vertical axis (I–V graph), the filament curve **flattens**; on a V–I graph it **steepens**. `R = V/I` is the ratio of the coordinates at one point, not the slope of either graph.
-- 坐标约定：题目可能画 **I–V** 或 **V–I** 图；若 I 在纵轴（I–V 图），灯丝曲线**变平**，V–I 图上则**变陡**。`R = V/I` 是某点两坐标之比，不是图的斜率。
+- 坐标约定：题目可能画 **I–V** 或 **V–I** 图；若 I 在纵轴（I–V 图），灯丝曲线**变平**，V–I 图上则**变陡**。`R = V/I` 是某点两坐标之比，不是图的斜率——这只对**曲线（非欧姆）图**重要；过原点的直线（欧姆）V–I 图斜率才等于 R。
 - Do not swap the ammeter and voltmeter connections.
 - 测电阻时电压表并联、电流表串联，接反会出错。
 - In reverse, a diode has **negligible (almost zero) current**; do not call it a perfect insulator.
@@ -447,6 +451,7 @@ Sources:
 - 电能：`E = I V t`，单位**焦耳（J）**。
 - **Kilowatt-hour (kWh)**: a practical unit of energy; `1 kWh = 3.6 × 10⁶ J`.
 - **千瓦时（kWh）**：能量单位；`1 kWh = 3.6 × 10⁶ J`。
+- **定义**：1 kW 的用电器工作 1 小时所消耗的能量（`1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J`）。
 - Cost: `cost = energy used in kWh × price per kWh`.
 - 电费：`费用 = 能耗(kWh) × 单价`。
 
@@ -939,7 +944,7 @@ Sources:
 | 考点 | 对应例题 |
 |---|---|
 | 4.1 磁性材料 | 例题 1 |
-| 4.2.1 电荷与电场 | 例题 2、3 |
+| 4.2.1 电荷 | 例题 2、3 |
 | 4.2.2 电流 | 例题 4 |
 | 4.2.3 e.m.f. 与 p.d. | 例题 5 |
 | 4.2.4 电阻与 I–V 图 | 例题 6 |
@@ -1657,6 +1662,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | **Commutator** | The split-ring commutator **reverses the current in the coil every half-turn**, so the coil continues to rotate in the same direction. | 换向器每半圈改变线圈电流方向，使线圈持续同向转 | reverses current / every half-turn / same direction |
 | **Transformer** | An **alternating current** in the primary produces a **changing magnetic flux** in the soft-iron core, which **induces an e.m.f.** in the secondary. | 原线圈交流 → 铁芯交变磁通 → 副线圈感应 e.m.f. | alternating / changing flux / induced e.m.f. |
 | **High-voltage transmission** | For the same power, a higher voltage means a **smaller current**, so the heating loss `P = I²R` in the cables is **smaller**. | 同功率下高压小电流，电缆发热损耗小 | same power / smaller current / I²R |
+| **Variable potential divider (action)** | The **sliding contact** divides the resistance track into two parts; moving it changes the ratio `R₁/R₂`, so the output p.d. changes continuously. | 滑动触点把滑轨分成两部分，移动触点改变 `R₁/R₂`，输出电压（p.d.）连续变化 | sliding contact / divides the track / ratio changes / V_out changes |
 
 ### 5.2 实验题模板（以测电阻为例）
 
@@ -2252,7 +2258,7 @@ E = P t
 - `E = P t`; if P is in **kW** and t in **hours**, E is in **kWh**.
 - `E = P t`；P 用 **kW**、t 用 **h**，E 的单位就是 **kWh**。
 - `1 kWh = 1 kW × 1 h = 1000 W × 3600 s = 3.6 × 10⁶ J`.
-- `1 kWh = 1 kW × 1 h = 1000 W × 3600 s = 3.6 × 10⁶ J`。
+- 1 kWh = 1 千瓦的电器工作 1 小时所消耗的电能 = 3.6 × 10⁶ J。
 - A kWh meter measures the **energy used**, not the power; cost = number of kWh × price per kWh.
 - 电表（kWh meter）测的是**电能**，不是功率；电费 = kWh 数 × 每 kWh 单价。
 - Example: a 2 kW heater used for 3 h uses `2 × 3 = 6 kWh`; at ¥0.50 per kWh the cost is ¥3.00.

@@ -155,6 +155,7 @@
 - 电能：`E = I V t`，单位**焦耳（J）**。
 - **Kilowatt-hour (kWh)**: a practical unit of energy; `1 kWh = 3.6 × 10⁶ J`.
 - **千瓦时（kWh）**：能量单位；`1 kWh = 3.6 × 10⁶ J`。
+- **定义**：1 kW 的用电器工作 1 小时所消耗的能量（`1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J`）。
 - Cost: `cost = energy used in kWh × price per kWh`.
 - 电费：`费用 = 能耗(kWh) × 单价`。
 

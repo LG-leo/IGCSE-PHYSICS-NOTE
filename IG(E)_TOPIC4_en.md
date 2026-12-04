@@ -228,7 +228,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - All the equations come from the definitions: `I = Q/t`, `V = W/Q`, `R = V/I`, `P = IV`, `E = IVt`.
 - ⚠️ The **underlying-principles** material in this chapter goes beyond the syllabus and is for understanding only; in the exam, write the syllabus statements. Numbers marked "not required" will not be examined.
 
-#### 4.2.1 Electric Charge and Electric Fields
+#### 4.2.1 Electric Charge
 
 > 🧠 **One-line idea:** friction transfers **electrons**, not protons; like charges repel and unlike charges attract; electric field direction = force on a **positive charge**.
 > 🏠 **Everyday examples:** a spark when taking off a jumper, a rubbed balloon sticking to a wall, an electroscope.
@@ -349,7 +349,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - In reverse, a diode has **negligible (almost zero) current**; do not call it a perfect insulator.
 - For a metal, resistance **increases** with temperature.
 - Do not swap the ammeter and voltmeter connections.
-- Axis convention: exam questions may plot either **I against V** or **V against I**. If I is on the vertical axis (I–V graph), the filament curve **flattens**; on a V–I graph it **steepens**. `R = V/I` is the ratio of the coordinates at one point, not the slope of either graph.
+- Axis convention: exam questions may plot either **I against V** or **V against I**. If I is on the vertical axis (I–V graph), the filament curve **flattens**; on a V–I graph it **steepens**. `R = V/I` is the ratio of the coordinates at one point, not the slope — this matters for curved (non-ohmic) graphs; for an ohmic straight line through the origin, the V–I gradient does equal R.
 
 #### 4.2.5 Electrical Energy and Electrical Power
 
@@ -362,6 +362,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - Power: `P = I V`, unit **watt (W)**.
 - Energy: `E = I V t`, unit **joule (J)**.
 - **Kilowatt-hour (kWh)**: a practical unit of energy; `1 kWh = 3.6 × 10⁶ J`.
+- **Definition**: the energy transferred by a 1 kW appliance operating for 1 hour (`1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J`).
 - Cost: `cost = energy used in kWh × price per kWh`.
 
 > 🚀 **Skip this on the first pass.** IGCSE only needs the syllabus points above; for the deeper picture see **Appendix A.6**.
@@ -658,7 +659,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 | Topic | Example |
 |---|---|
 | 4.1 Magnetic materials | Example 1 |
-| 4.2.1 Charge and electric fields | Examples 2, 3 |
+| 4.2.1 Electric charge | Examples 2, 3 |
 | 4.2.2 Current | Example 4 |
 | 4.2.3 e.m.f. and p.d. | Example 5 |
 | 4.2.4 Resistance and I–V graphs | Example 6 |

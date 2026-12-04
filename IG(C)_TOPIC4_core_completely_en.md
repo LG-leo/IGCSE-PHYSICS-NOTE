@@ -1,9 +1,12 @@
 # IGCSE Physics 0625 – Topic 4: Electricity and Magnetism — Core Only Edition
 
-> **Core-only edition.** Extracted from the full `(E)` topic file; Supplement, Extension and not-examined content has been removed.
-> 📘 **Learning-order edition:** Part 2 uses the same Core content as `IG(C)_TOPIC4_core_en.md`; only the order differs (plus a short Part 2 preamble, a 4.5 opener and the Part 1 study-order columns). The syllabus-order edition is unchanged.
+> **Core-only edition.** Same source as the `(E)` edition: only the Core-tier statements of the 0625 syllabus are kept (Core and Extended are two tiers of one syllabus, not a “full → abridged” pair); Supplement, Extension and not-examined content has been removed.
+> 📘 **Learning-order edition:** Part 2 uses the same Core content as `IG(C)_TOPIC4_core_en.md`; only the order differs. The differences from the syllabus-order edition are:
+>
+> ① Part 2 reordered into learning order (section numbers stay as syllabus numbers); ② one preamble added to Part 2; ③ one opener added to 4.5; ④ *Study order* / *Hard prerequisites* columns added to Part 1; ⑤ the Part 1 memory hook moved below the table, now phrased in syllabus order; ⑥ a **Core-only** quick formula chooser added to Part 3 (this file had none before; the Chinese original listed Supplement equations too); ⑦ two Core statements restored that the original English file had lost (charges are **equal and opposite**, current is the **rate of flow** of charge); ⑧ the duplicated Chinese line at the top of this file deleted.
+>
+> Both editions were produced by the same commit (`e7f1bbf`) and are kept in sync. That same commit also **corrected the syllabus-order edition** (`end effects`, `brushes`, example numbering, the `¥0.50` kettle cost), so it was not “unchanged”.
 > Section-level *Common traps* are omitted; the chapter's Core trap list is in Part 4.
-> 本文件只保留考纲 **Core** 层级内容，由完整版 `(E)` 文件抽取生成；考纲顺序版未改。
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
@@ -38,6 +41,8 @@
 
 > Note: this edition contains only Core content; Supplement material is not included.
 
+> 🧠 **Memory hook (syllabus order):** magnetism (4.1) → electrical quantities (4.2) → circuits (4.3) → safety (4.4) → electromagnetic effects (4.5). Use it the night before the exam; for day-to-day study follow the *Study order* column above.
+
 ---
 
 ## Part 2: Knowledge Points
@@ -56,6 +61,7 @@
 - **Charging by friction**: rub insulators together, e.g. a plastic rod or balloon attracts small pieces of paper; an **electroscope** can detect the charge.
 - **The mechanism**: only **negative charge (electrons)** is transferred; protons do not move.
   - Losing electrons → positive charge; gaining electrons → negative charge.
+  - The two objects receive **equal and opposite** charges.
 - **Conductors vs insulators experiment**: test whether charge can move through different materials.
 - **Electron model**:
   - Conductors (copper, aluminium, graphite) have **free electrons** that can move;
@@ -63,7 +69,7 @@
 
 #### 4.2.2 Electric Current
 
-- Electric current is related to the **flow of charge**.
+- Electric current is the **rate of flow of charge**.
 - **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges.
 - **Conduction in metals**: due to the movement of **free electrons**.
 - **Direct current (d.c.)**: current flows in one direction; **alternating current (a.c.)**: current repeatedly reverses direction.
@@ -95,6 +101,7 @@
 - Power: `P = I V`, unit **watt (W)**.
 - Energy: `E = I V t`, unit **joule (J)**.
 - **Kilowatt-hour (kWh)**: a practical unit of energy; `1 kWh = 3.6 × 10⁶ J`.
+- **Definition**: the energy transferred by a 1 kW appliance operating for 1 hour (`1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J`).
 - Cost: `cost = energy used in kWh × price per kWh`.
 
 ### 4.3 Electric Circuits
@@ -243,6 +250,10 @@ This section is arranged in cause-and-effect order: a current creates a magnetic
 | a series circuit | same I; V adds; R adds | finding total resistance first is often easiest |
 | a transformer | `Vp/Vs = Np/Ns` | a.c. only |
 
+> 🇬🇧 **Quick formula chooser (Core only):** given `V` and `I` → `R = V/I`; given `V`, `I` and `t` → `E = IVt`; given `P` and `t` → `E = Pt`; cable heating → `P = I²R`; given `V` and `R` → `P = V²/R`; series → same `I`, add `V` and `R`; parallel → same `V`, add `I`; transformer → `Vp/Vs = Np/Ns`.
+>
+> ⚠️ `Q = It`, `W = QV` and the parallel formula `1/R = 1/R₁ + 1/R₂` are **Supplement** only — not part of this Core edition.
+
 ### 3.2 Unit conversions
 
 | Conversion | Relationship |
@@ -259,6 +270,8 @@ This section is arranged in cause-and-effect order: a current creates a magnetic
 ---
 
 ## Part 4: Common Traps
+
+> The Chinese edition prints this table twice (English original, then Chinese); this file keeps the English table only.
 
 | Wrong statement | Correct understanding |
 |---|---|
