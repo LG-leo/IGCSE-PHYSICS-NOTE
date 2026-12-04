@@ -226,7 +226,7 @@ Sources:
 - Reasons for communication choices:
   - mobile phones / wireless internet use **microwaves** because they can penetrate some walls and require only a short aerial;
   - Bluetooth uses **radio waves** because they pass through walls but are weakened;
-  - optical fibres use **visible light or infrared** because glass is transparent to them and they can carry high data rates.
+  - optical fibres use **visible light or infrared** because glass is transparent to them and they can carry high data rates; they are used for **cable television and high-speed broadband**.
 - **Digital vs analogue signals**: an analogue signal varies continuously; a digital signal has only two states (0 and 1).
 - Sound can be transmitted as a digital or an analogue signal.
 - **Benefits of digital signalling**: a higher rate of data transmission and a greater range because the signal can be regenerated accurately.

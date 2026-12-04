@@ -233,7 +233,7 @@ Sources:
   - water/glass → air: faster → bends **away** from the normal.
   - 水/玻璃 → 空气：速度**变快** → 偏离法线。
 - **Experiment**: use transparent blocks of different shapes (rectangular, semicircular) with a ray box and protractor; measure i and r.
-- **实验**：用不同形状的透明块（矩形、半圆形）和光具座/激光，测量入射角与折射角。
+- **实验**：用不同形状的透明块（矩形、半圆形）配合光具箱（ray box）和量角器（protractor），测量入射角与折射角。
 - Only consider refraction at the **boundary between two media** (no repeated internal reflections).
 - 只考虑**两种介质边界**上的折射（不涉及多次内部反射）。
 - **Critical angle**: the angle of incidence in the denser medium for which the angle of refraction is 90°.
@@ -382,7 +382,7 @@ Sources:
   - Bluetooth uses **radio waves** because they pass through walls but are weakened;
   - 蓝牙用**无线电**：能穿墙但会减弱；
   - optical fibres use **visible light or infrared** because glass is transparent to them and they can carry high data rates.
-  - 光纤用**可见光/红外**：玻璃透明，可高速传输数据。
+  - 光纤用**可见光/红外**：玻璃透明，可高速传输数据；用于有线电视与高速宽带。
 - **Digital vs analogue signals**: an analogue signal varies continuously; a digital signal has only two states (0 and 1).
 - **数字 vs 模拟信号（analogue / digital）**：模拟信号连续变化；数字信号只有 0/1 两种状态。
 - Sound can be transmitted as a digital or an analogue signal.

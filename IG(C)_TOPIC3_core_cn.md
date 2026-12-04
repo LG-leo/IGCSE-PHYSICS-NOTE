@@ -138,7 +138,7 @@
   - water/glass → air: faster → bends **away** from the normal.
   - 水/玻璃 → 空气：速度**变快** → 偏离法线。
 - **Experiment**: use transparent blocks of different shapes (rectangular, semicircular) with a ray box and protractor; measure i and r.
-- **实验**：用不同形状的透明块（矩形、半圆形）和光具座/激光，测量入射角与折射角。
+- **实验**：用不同形状的透明块（矩形、半圆形）配合光具箱（ray box）和量角器（protractor），测量入射角与折射角。
 - Only consider refraction at the **boundary between two media** (no repeated internal reflections).
 - 只考虑**两种介质边界**上的折射（不涉及多次内部反射）。
 - **Critical angle**: the angle of incidence in the denser medium for which the angle of refraction is 90°.
@@ -148,7 +148,7 @@
   - both conditions required: (1) light travels from a **denser** to a **less dense** medium; (2) the angle of incidence is **greater than the critical angle**.
   - 条件（缺一不可）：① 从**光密**介质射向**光疏**介质；② 入射角 **大于临界角**。
   - Examples: prism periscopes, diamond sparkle.
-  - 例子：光纤、棱镜潜望镜、钻石闪耀。
+  - 例子：棱镜潜望镜、钻石闪耀。
 
 #### 3.2.3 薄透镜（Thin Lenses）
 
