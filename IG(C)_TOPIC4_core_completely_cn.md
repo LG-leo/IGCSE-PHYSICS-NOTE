@@ -1,0 +1,485 @@
+# IGCSE Physics 0625 – Topic 4: Electricity and Magnetism（电与磁）（Core 专用版）
+
+> **Core 专用版**：只保留考纲 **Core** 层级内容，由完整版 `(E)` 文件抽取生成。
+> 📘 **学习顺序版：** Part 2 的 Core 内容与 `IG(C)_TOPIC4_core_cn.md` 相同，只有顺序不同（另加 Part 2 的一句声明、4.5 的导语，以及 Part 1 的“学习序 / 硬前置”两列）；考纲顺序版未改。
+> 小节内的 *Common traps* 已省略；Core 易错点汇总见 Part 4。
+> **Core-only edition.** Supplement, Extension and not-examined content has been removed.
+
+- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
+- 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
+- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
+
+---
+
+## Part 1: 考纲结构（Syllabus Structure）
+
+| No. | Content | Chinese | 学习序 | 硬前置 |
+|-----|---------|---------|:------:|--------|
+| 4.1 | Simple phenomena of magnetism | 简单磁现象 | ④ | — |
+| 4.2 | Electrical quantities | 电学量 | ① | — |
+| 4.2.1 | Electric charge | 电荷 | ① | — |
+| 4.2.2 | Electric current | 电流 | ① | 4.2.1 |
+| 4.2.3 | Electromotive force and potential difference | 电动势与电势差 | ① | 4.2.2 |
+| 4.2.4 | Resistance | 电阻 | ① | 4.2.2, 4.2.3 |
+| 4.2.5 | Electrical energy and electrical power | 电能与电功率 | ① | 4.2.2, 4.2.3 |
+| 4.3 | Electric circuits | 电路 | ② | 4.2.4 |
+| 4.3.1 | Circuit diagrams and circuit components | 电路图与元件 | ② | — |
+| 4.3.2 | Series and parallel circuits | 串联与并联 | ② | 4.2.4 |
+| 4.3.3 | Action and use of circuit components | 元件的作用 | ② | 4.2.4, 4.3.1 |
+| 4.4 | Electrical safety | 用电安全 | ③ | 4.2.5, 4.3.2 |
+| 4.5 | Electromagnetic effects | 电磁效应 | — | 4.1 |
+| 4.5.1 | Electromagnetic induction | 电磁感应 | ⑧ | 4.1 |
+| 4.5.3 | Magnetic effect of a current | 电流的磁效应 | ⑤ | 4.1, 4.2.2 |
+| 4.5.4 | Force on a current-carrying conductor | 磁场对通电导体的力 | ⑥ | 4.5.3 |
+| 4.5.5 | The d.c. motor | 直流电动机 | ⑦ | 4.5.4 |
+| 4.5.6 | The transformer | 变压器 | ⑩ | 4.5.1, 4.2.5, 4.1 |
+
+> **怎么看这张表：** 行序仍是**考纲顺序**，方便按编号查点；*学习序* 列才是 Part 2 的阅读顺序。学习序为 `—` 的是标题行，不是教学单元。同一编号的小节属于同一阶段；4.2 内部仍按 4.2.1 → 4.2.5 的顺序读。学习序 ⑨ 对应 4.5.2 交流发电机（Supplement，本 Core 版省略），所以编号从 ⑧ 直接跳到 ⑩。
+
+> 说明：本文件只收录 Core 内容，不含 Supplement。
+
+---
+
+## Part 2: 考点整理（Knowledge Points）
+
+> **本部分按学习顺序排列，不按考纲顺序。** 小节编号仍是考纲编号，所以 `4.5.3` 会出现在 `4.5.1` 之前。要按考纲查点，看 Part 1 的表。
+
+### 4.2 电学量（Electrical Quantities）
+
+- 4.2 answers five questions about charge: **how much** (Q), **how fast it flows** (I), **how much energy each unit charge carries or gives up** (e.m.f. and p.d.), **how hard the flow is** (R), and **how fast energy is transferred** (P).
+- 4.2 围绕电荷回答五个问题：**有多少电荷**（Q）、**流得多快**（I）、**每单位电荷携带或交出多少能量**（e.m.f. 与 p.d.）、**流动有多难**（R）、**能量转移多快**（P）。
+
+#### 4.2.1 电荷（Electric Charge）
+
+- Two types of charge: **positive** and **negative**.
+- 两种电荷：**正电荷（positive）** 与 **负电荷（negative）**。
+- **Like charges repel, unlike charges attract**.
+- **同种电荷相斥，异种电荷相吸**。
+- A **neutral** object contains **equal amounts** of positive and negative charge — it is not "charge-free".
+- **中性（neutral）** 物体内正、负电荷**等量**，并不是"没有电荷"。
+- **Charging by friction**: rub two insulators together (e.g. a plastic rod or balloon on a cloth); the rubbed object attracts small pieces of paper; an **electroscope** can detect the charge.
+- **摩擦起电**：把两个绝缘体相互摩擦（如塑料尺/气球与毛布）；摩擦后的物体能吸引纸屑；用**验电器（electroscope）** 检测电荷。
+- **The mechanism**: only **negative charge (electrons)** is transferred; protons do not move.
+- **摩擦起电的实质**：只有**负电荷（电子）** 发生转移，质子不移动。
+  - Losing electrons → positive charge; gaining electrons → negative charge.
+  - 失去电子 → 带正电；得到电子 → 带负电。
+  - The two objects receive **equal and opposite** charges.
+  - 两个物体带**等量异种**电荷。
+- **Conductors vs insulators experiment**: test whether charge can move through different materials.
+- **导体与绝缘体实验**：用不同材料连接/接触验电器，观察电荷能否转移。
+- **Electron model**:
+- **电子模型**：
+  - Conductors (copper, aluminium, graphite) have **free electrons** that can move;
+  - 导体（铜、铝、石墨）：有**自由电子**，电荷容易移动；
+  - Insulators (plastic, glass, dry wood) have electrons that are not free to move.
+  - 绝缘体（塑料、玻璃、干木头）：电子被束缚，电荷不易移动。
+
+#### 4.2.2 电流（Electric Current）
+
+- Electric current is the **rate of flow of charge**.
+- 电流是**电荷的流动率**。
+- **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges.
+- **电流表（ammeter）**：**串联**接入电路；模拟/数字电流表有不同量程。
+- **Conduction in metals**: due to the movement of **free electrons**.
+- **金属导电**：靠**自由电子的定向移动**。
+- **Direct current (d.c.)**: current flows in one direction; **alternating current (a.c.)**: current repeatedly reverses direction.
+- **直流（d.c.）**：电流方向不变；**交流（a.c.）**：电流方向周期性改变。
+
+![交流电：电流方向每半个周期反转](images/topic4_ac_current.png)
+
+> Figure: the current reverses direction every half cycle; red and blue show the two opposite directions.
+> 图：a.c. 的电流方向每半个周期反转一次；红色/蓝色分别表示两个相反的电流方向。
+
+#### 4.2.3 电动势与电势差（Electromotive Force and Potential Difference）
+
+- **e.m.f.**: the electrical work done by a source in moving **unit charge** around a **complete circuit**; measured in **volts (V)**.
+- **电动势（e.m.f.）**：电源把**单位电荷**沿**完整回路**移动所做的电功；单位**伏特（V）**。
+- **p.d.**: the work done by **unit charge** as it passes through a **component**; measured in **volts (V)**.
+- **电势差（p.d.）**：**单位电荷通过某个元件**时所做的功；单位**伏特（V）**。
+- **Voltmeter**: connected **in parallel** across the component or supply; analogue and digital voltmeters have different ranges.
+- **电压表（voltmeter）**：**并联**接在被测元件/电源两端；模拟/数字电压表有不同量程。
+
+#### 4.2.4 电阻（Resistance）
+
+- `R = V / I`, unit **ohm (Ω)**.
+- 电阻定义式：`R = V / I`，单位**欧姆（Ω）**。
+- **Experiment to determine resistance**:
+- **测电阻实验**：
+  - ammeter in series with the resistor; voltmeter in parallel across it;
+  - 电流表**串联**、电压表**并联**在待测电阻两端；
+  - use a variable resistor to obtain several pairs of V and I;
+  - 用可变电阻改变电流，记录多组 V、I；
+  - calculate `R = V / I` for each pair.
+  - 计算 `R = V / I`。
+- **Qualitative relationship for a metallic wire**:
+- **金属导线电阻的定性关系**：
+  - the longer the wire, the greater the resistance;
+  - 导线**越长**，电阻越大；
+  - the greater the cross-sectional area, the smaller the resistance.
+  - **横截面积越大**，电阻越小。
+
+#### 4.2.5 电能与电功率（Electrical Energy and Electrical Power）
+
+- Circuits transfer energy from a source (cell or mains supply) to components and then to the surroundings.
+- 电路把电能从电源（电池/市电）传给元件，再转化为其他形式散失到环境。
+- Power: `P = I V`, unit **watt (W)**.
+- 电功率：`P = I V`，单位**瓦特（W）**。
+- Energy: `E = I V t`, unit **joule (J)**.
+- 电能：`E = I V t`，单位**焦耳（J）**。
+- **Kilowatt-hour (kWh)**: a practical unit of energy; `1 kWh = 3.6 × 10⁶ J`.
+- **千瓦时（kWh）**：能量单位；`1 kWh = 3.6 × 10⁶ J`。
+- Cost: `cost = energy used in kWh × price per kWh`.
+- 电费：`费用 = 能耗(kWh) × 单价`。
+
+### 4.3 电路（Electric Circuits）
+
+#### 4.3.1 电路图与元件（Circuit Diagrams and Circuit Components）
+
+**Core: recognise the symbols and know how the components behave / Core：需要认识符号并知道其在电路中的行为**
+
+| Component | Behaviour |
+|---|---|
+| cell / battery / power supply / generator | source of e.m.f. |
+| switch | opens or closes the circuit |
+| fixed resistor | fixed resistance |
+| variable resistor | resistance can be varied |
+| potential divider | two resistors in series; tapped output voltage |
+| heater | electrical energy → internal energy |
+| thermistor (NTC only) | resistance **decreases** as temperature increases |
+| LDR (light-dependent resistor) | resistance **decreases** as light intensity increases |
+| lamp | electrical energy → light/heat |
+| motor | electrical energy → kinetic energy |
+| bell | electrical energy → sound |
+| ammeter | measures current; connected **in series** |
+| voltmeter | measures p.d.; connected **in parallel** |
+| magnetising coil | produces a magnetic field when current flows |
+| transformer | changes an alternating voltage |
+| fuse | melts when current is too large |
+| relay | electromagnetic switch |
+
+- **Draw and interpret circuit diagrams** containing the components listed above.
+
+| 元件 | 作用/行为 |
+|---|---|
+| cell / battery / power supply / generator | 提供 e.m.f. |
+| switch | 接通/断开电路 |
+| fixed resistor | 固定电阻 |
+| variable resistor | 电阻可调 |
+| potential divider | 分压（两电阻串联，取中间电压） |
+| heater | 电能 → 内能 |
+| thermistor（NTC only） | 温度升高 → 电阻**减小** |
+| LDR（light-dependent resistor） | 光照增强 → 电阻**减小** |
+| lamp | 电能 → 光/热 |
+| motor | 电能 → 动能 |
+| bell | 电能 → 声 |
+| ammeter | 测电流，**串联** |
+| voltmeter | 测电压，**并联** |
+| magnetising coil | 通电产生磁场（电磁铁） |
+| transformer | 改变交流电压 |
+| fuse | 电流过大时熔断 |
+| relay | 电磁开关 |
+
+- **要会画、会读电路图**：包含上表列出的元件。
+
+#### 4.3.2 串联与并联（Series and Parallel Circuits）
+
+- In a series circuit the **current is the same at every point**.
+- 串联电路：**电流处处相同**。
+- Construct and use series and parallel circuits.
+- 会连接并使用串联、并联电路。
+- Sources in series: the combined e.m.f. is the sum of the individual e.m.f.s **when they are connected in the same direction**; a reversed cell subtracts from the total.
+- 多个电源**串联**：**同向**连接时，总 e.m.f. = 各电源 e.m.f. 之和；接反的电源要**减去**。
+- Resistors in series: `R = R₁ + R₂ + …`
+- 串联电阻：`R = R₁ + R₂ + …`
+- In a parallel circuit, the **current from the source is larger than the current in each branch**.
+- 并联电路：**电源电流大于任一支路电流**。
+- The combined resistance of two resistors in parallel is **less than the resistance of either resistor**.
+- 两个电阻并联：**总电阻小于任一支路电阻**。
+- **Advantages of connecting lamps in parallel**: each lamp receives the full supply p.d.; if one lamp fails, the others continue to work; lamps can be switched independently.
+- **灯泡并联的优点**：每个灯泡都有完整电压；一个坏了其他仍工作；可独立开关。
+
+#### 4.3.3 元件的作用与分压器（Action and Use of Circuit Components）
+
+- For a constant current, the p.d. across a conductor increases as its resistance increases (`V = IR`).
+- 对**恒定电流**，导体两端 p.d. 随电阻增大而增大（`V = IR`）。
+
+### 4.4 用电安全（Electrical Safety）
+
+- **Hazards**:
+- **危险来源**：
+  - damaged insulation;
+  - 绝缘损坏（damaged insulation）；
+  - overheating cables;
+  - 电缆过热（overheating cables）；
+  - damp conditions;
+  - 潮湿环境（damp conditions）；
+  - excess current from overloading plugs, extension leads, single and multiple sockets on a mains supply.
+  - 插头、延长线、单/多插座**过载**导致过大电流。
+- **Mains circuit**:
+- **市电三线**：
+  - **live (line)** wire: at a high potential;
+  - **live 火线（line）**：高电势；
+  - **neutral** wire: near earth potential;
+  - **neutral 中性线**：接近地电势；
+  - **earth** wire: safety connection.
+  - **earth 地线**：安全保护。
+- A **switch must be connected to the live wire** so that the appliance is isolated when switched off.
+- **开关必须接在火线**上，断开开关时用电器才不带电。
+- **Fuse**: melts when the current is too large; its rating should be **slightly greater** than the normal operating current.
+- **保险丝（fuse）**：电流过大时熔断；额定电流应**略大于**正常工作电流。
+- **Trip switch**: switches off the circuit when there is excess current or a fault; it can be reset.
+- **跳闸开关（trip switch）**：过流/漏电时切断电路，可复位。
+- **Casing safety**:
+- **外壳安全**：
+  - a metal casing must be **earthed**;
+  - 金属外壳必须**接地（earthed）**；
+  - or the appliance is **double-insulated**, with an insulating casing, so no earth connection is needed.
+  - 或采用**双重绝缘（double insulation）**，外壳为绝缘材料，不需要接地。
+- A fuse without an earth wire still protects the circuit and cabling of a double-insulated appliance.
+- 双重绝缘电器即使**没有地线**，保险丝仍能保护电路和电缆。
+
+### 4.1 简单磁现象（Simple Phenomena of Magnetism）
+
+- Magnetic poles: **north (N)** and **south (S)**; **like poles repel, unlike poles attract**.
+- 磁极：**N 极（north pole）** 与 **S 极（south pole）**；**同名磁极相斥，异名磁极相吸**（repulsion / attraction）。
+- Magnets attract **magnetic materials** (iron, steel, nickel, cobalt); they do not attract non-magnetic materials such as copper, aluminium, plastic, glass and wood.
+- 磁铁能吸引**磁性材料**（magnetic materials）：铁、钢、镍、钴；不能吸引**非磁性材料**：铜、铝、塑料、玻璃、木材。
+- **Induced magnetism**: a magnetic material placed near a magnet becomes magnetised; the end nearest the magnet acquires the **opposite polarity**.
+- **诱导磁性（induced magnetism）**：磁性材料靠近磁铁后被磁化；靠近磁极的一端出现**相反磁极**，远离的一端出现同名磁极。
+- **Temporary vs permanent magnets**:
+- **暂时磁铁 vs 永久磁铁**：
+  - **Soft iron**: easily magnetised and easily demagnetised → used for **electromagnet cores**.
+  - **软铁（soft iron）**：易磁化、易退磁 → 用作**电磁铁芯**（暂时磁铁）。
+  - **Steel**: harder to magnetise but retains magnetism → used for **permanent magnets**.
+  - **钢（steel）**：较难磁化、能保持磁性 → 用作**永久磁铁**。
+- **Magnetic field**: a region in which a magnetic pole experiences a force.
+- **磁场**：磁极受到磁力的区域。
+- **Direction of a magnetic field** at a point: the direction of the force on the **N pole** placed at that point.
+- **磁场方向**：放在该点的小磁针 **N 极受力方向**。
+- **Field lines around a bar magnet**: outside the magnet they go from **N to S**; inside they go from S to N; field lines **never cross**.
+- **条形磁铁的磁感线**：外部从 **N 极到 S 极**，内部从 S 极到 N 极；磁感线**不相交**。
+- **Plotting**: iron filings show the pattern; a **plotting compass** shows the direction.
+- 用**铁屑**显示磁感线形状，用**小磁针（plotting compass）** 确定方向。
+- **Uses**:
+- **用途**：
+  - Permanent magnets: compasses, permanent magnets in loudspeakers, door catches, fridge magnets.
+  - 永久磁铁：指南针、扬声器中的永磁体、门吸、冰箱贴；
+  - Electromagnets: cranes, relays, motors, generators, loudspeaker coils.
+  - 电磁铁：起重机、继电器、电动机、发电机、扬声器线圈。
+
+### 4.5 电磁效应（Electromagnetic Effects）
+
+本节按因果顺序排列：电流产生磁场（4.5.3）；磁场中的电流受到力（4.5.4）；这个力使电动机转动（4.5.5）。然后把箭头反过来：变化的磁场产生感应 e.m.f.（4.5.1），这是变压器（4.5.6）的工作原理。
+
+> 说明：**4.5.2 交流发电机（The a.c. Generator）** 属于 Supplement，本 Core 版已省略。
+
+#### 4.5.3 电流的磁效应（Magnetic Effect of a Current）
+
+- **Straight wire**: the field lines are **concentric circles**; direction given by the **right-hand grip rule** (thumb = current, fingers = field).
+- **直导线**：周围磁感线是**同心圆**；方向用**右手螺旋定则**（拇指指电流，四指指磁场）。
+- **Solenoid**: the field outside is like that of a bar magnet; inside it is strong and fairly uniform; polarity found with the right-hand grip rule (fingers = current, thumb = N pole).
+- **螺线管（solenoid）**：外部像条形磁铁；内部磁场较强且较均匀；极性用右手握法（四指沿电流，拇指指 N 极）。
+- Experiments: iron filings and plotting compasses to show the pattern and direction.
+- 实验：用铁屑/小磁针显示直导线和螺线管的磁场图样与方向。
+- **Uses**: **relays** and **loudspeakers**.
+- 应用：**继电器（relay）** 和 **扬声器（loudspeaker）**。
+  - Relay: an electromagnet attracts an armature to make or break another circuit.
+  - 继电器：电磁铁吸引衔铁，接通/断开另一电路；
+  - Loudspeaker: the current-carrying coil experiences a force in the permanent magnet's field, making the cone vibrate.
+  - 扬声器：通电线圈在永磁体磁场中受力，带动纸盆振动发声。
+
+#### 4.5.4 磁场对通电导体的力（Force on a Current-Carrying Conductor）
+
+- A current-carrying conductor in a magnetic field experiences a **force** (motor effect).
+- 通电导体在磁场中会受到**力**（motor effect）。
+- Experiment: a wire between magnet poles moves when current flows; reversing either the current or the field reverses the force.
+- 实验：导体夹在两磁极之间，通电后运动；**改变电流方向**或**改变磁场方向**，受力方向反向。
+
+#### 4.5.5 直流电动机（The d.c. Motor）
+
+- A current-carrying coil in a magnetic field may experience a **turning effect**.
+- 通电线圈在磁场中可能受到**转动力矩**。
+- The turning effect is increased by: **more turns on the coil, a larger current, a stronger magnetic field**.
+- 增强转动效果：**增加线圈匝数、增大电流、增强磁场**。
+
+#### 4.5.1 电磁感应（Electromagnetic Induction）
+
+- An e.m.f. is induced in a conductor when it **moves across a magnetic field** (cuts field lines) or when the **magnetic field linking it changes**.
+- **导体切割磁感线**，或**穿过导体的磁场发生变化**时，导体中会产生**感应 e.m.f.**。
+- Experiment: moving a magnet into or out of a coil causes a galvanometer to deflect.
+- 实验：磁铁插入/拔出线圈，电流计偏转；导体在磁场中运动。
+- **Factors affecting the magnitude of the induced e.m.f.**: speed of movement, strength of the magnetic field, number of turns on the coil.
+- **影响感应 e.m.f. 大小的因素**：运动速度、磁场强弱、线圈匝数（切割方式/角度也有影响）。
+
+#### 4.5.6 变压器（The Transformer）
+
+- Construction: **soft-iron core** + primary coil + secondary coil.
+- 构造：**软铁芯（soft-iron core）** + 原线圈（primary）+ 副线圈（secondary）。
+- Terms: **step-up** (`N_s > N_p`) and **step-down** (`N_s < N_p`).
+- 术语：**升压 step-up**（`N_s > N_p`）、**降压 step-down**（`N_s < N_p`）。
+- `V_p / V_s = N_p / N_s`.
+- 电压比：`V_p / V_s = N_p / N_s`。
+- Used in **high-voltage transmission** of electricity.
+- 用途：**高压输电**。
+- **Advantage of high-voltage transmission**: for the same power, a higher voltage means a smaller current, so less energy is wasted as heat in the cables.
+- **高压输电的优点**：在输送功率一定时，电压越高电流越小，电缆发热损耗越小。
+
+---
+
+## Part 3: 必背公式（Equations and Constants）
+
+| Quantity | Equation | Unit |
+|---|---|---|
+| Resistance definition (rearranged as `V = IR`, valid for a metallic conductor at constant temperature) | `R = V / I` | Ω, V, A |
+| Electrical power | `P = I V` | W, A, V |
+| Electrical energy | `E = I V t` | J, A, V, s |
+| Energy from power | `E = P t` | J, W, s |
+| Power in a resistor (Derived from `P = IV` and `V = IR`) | `P = I² R` | W, A, Ω |
+| Power in a resistor (p.d. form) (Derived from `P = IV` and `I = V/R`) | `P = V² / R` | W, V, Ω |
+| Kilowatt-hour | `1 kWh = 3.6 × 10⁶ J` | kWh, J |
+| Resistors in series | `R = R₁ + R₂ + …` | Ω |
+| Transformer voltage ratio | `V_p / V_s = N_p / N_s` | V, turns |
+
+| 名称 (层级/说明) | 公式 | 单位 |
+|---|---|---|
+| 电阻定义 (移项即 `V = IR`（仅对**恒温**金属导体成立）) | `R = V / I` | Ω、V、A |
+| 电功率 | `P = I V` | W、A、V |
+| 电能 | `E = I V t` | J、A、V、s |
+| 由功率算电能 | `E = P t` | J、W、s |
+| 电阻功率 (由 `P=IV`、`V=IR` 推出) | `P = I² R` | W、A、Ω |
+| 电阻功率（电压形式） (由 `P=IV`、`I=V/R` 推出) | `P = V² / R` | W、V、Ω |
+| 千瓦时 | `1 kWh = 3.6 × 10⁶ J` | kWh、J |
+| 串联电阻 | `R = R₁ + R₂ + …` | Ω |
+| 变压器电压比 | `V_p / V_s = N_p / N_s` | V、匝 |
+
+> ⚠️ **符号提醒：** `E` 可能表示 e.m.f. 或电能；答题时在符号旁写清物理量名称。
+
+### 3.1 公式怎么选（先看题目给了什么）
+
+| 题目给你…… | 先想这个公式 | 注意 |
+|---|---|---|
+| 电压 V 和电流 I | `R = V/I` | 只对题目给出的那个元件 |
+| 电压 V、电流 I、时间 t | `E = I V t` | 也可以先算 `P = IV` 再乘 t |
+| 功率 P 和时间 t | `E = P t` | kWh 用 kW 和 h；J 用 W 和 s |
+| 电流 I 和电阻 R | `P = I²R` | 常考“电缆发热损耗” |
+| 电压 V 和电阻 R | `P = V²/R` | V 必须是该电阻两端的电压 |
+| 串联电路 | `I` 相同；`V` 相加；`R` 相加 | 先求总电阻通常最方便 |
+| 变压器 | `Vp/Vs = Np/Ns` | 只适用于交流 |
+
+> 🇬🇧 **Quick formula chooser:** given `I` and `t` → `Q = It`; given `V` and `Q` → `W = QV`; given `V` and `I` → `R = V/I`; given `P` and `t` → `E = Pt`; cable heating → `P = I²R`; series → same `I`, add `V` and `R`; parallel → same `V`, add `I` and use `1/R`; transformer → `Vp/Vs = Np/Ns`.
+
+### 3.2 单位换算速查
+
+| 换算 | 关系 |
+|---|---|
+| 时间 | `1 min = 60 s`；`1 h = 3600 s` |
+| 功率 | `1 kW = 1000 W` |
+| 电能 | `1 kWh = 3.6 × 10⁶ J` |
+| 电流 | `1 mA = 1 × 10⁻³ A` |
+| 电荷 | `1 μC = 1 × 10⁻⁶ C` |
+| 电压 | `1 mV = 1 × 10⁻³ V` |
+
+> 🇬🇧 **Unit conversions:** `1 min = 60 s`, `1 h = 3600 s`, `1 kW = 1000 W`, `1 kWh = 3.6 × 10⁶ J`, `1 mA = 10⁻³ A`, `1 μC = 10⁻⁶ C`.
+
+> ⚠️ IGCSE 计算题最常见的丢分原因不是不会公式，而是：**min 没换成 s、kW 没换成 W、答案没写单位**。
+
+---
+
+## Part 4: 高频易错点速查（Common Traps）
+
+| Wrong statement | Correct understanding |
+|---|---|
+| Protons are transferred during friction | Only **electrons** are transferred |
+| Ammeter in parallel, voltmeter in series | Ammeter in series, voltmeter in parallel |
+| e.m.f. and p.d. are identical | Both are defined in terms of work per unit charge, but e.m.f. is for the source/circuit and p.d. for a component |
+| Voltage is the same across series components | Current is the same; p.d. is shared |
+| Parallel resistance is larger than each branch | It is **smaller** than either resistor |
+| Thermistor resistance increases with temperature | NTC: temperature ↑ → resistance ↓ |
+| LDR resistance increases in bright light | Bright light → resistance ↓ |
+| Fuse/switch on the neutral wire | They must be on the **live** wire |
+| The earth wire carries current normally | It is a safety wire; it carries current only in a fault |
+| Transformers work with d.c. | They work only with a.c. |
+| A steady magnetic field induces an e.m.f. | The conductor must cut field lines or the flux must change |
+
+| 错误说法 | 正确理解 |
+|---|---|
+| 摩擦起电是质子转移 | 只有**电子**转移 |
+| 电流表并联、电压表串联 | 电流表串联，电压表并联 |
+| e.m.f. 和 p.d. 完全一样 | 都用“每单位电荷做功”定义，但 e.m.f. 对应电源/整个回路，p.d. 对应元件 |
+| 串联电压处处相等 | 串联电流相等，电压按电阻分配 |
+| 并联总电阻大于支路 | 并联总电阻**小于任一支路** |
+| 热敏电阻温度升电阻升 | NTC：温度升 → 电阻降 |
+| LDR 光照强电阻大 | 光照强 → 电阻降 |
+| 保险丝/开关接中性线 | 必须接**火线** |
+| 地线平时有工作电流 | 地线是保护线，正常无电流 |
+| 变压器可接直流 | 只能用于交流 |
+| 磁场不变也能感应 | 必须切割磁感线或磁通量变化 |
+
+---
+
+## Part 5: 关键词词汇表（Keyword Glossary）
+
+| Keyword | Definition |
+|---|---|
+| **Magnetic pole** | region of a magnet where the magnetic force is strongest (N or S) |
+| **Induced magnetism** | magnetisation of a magnetic material placed near a magnet |
+| **Temporary magnet** | soft iron; easily magnetised and demagnetised |
+| **Permanent magnet** | steel; retains its magnetism |
+| **Magnetic field** | region in which a magnetic pole experiences a force |
+| **Magnetic field line** | imaginary line showing the direction and strength of a magnetic field |
+| **Electric charge** | positive or negative charge |
+| **Electric current** | rate of flow of charge |
+| **e.m.f.** | work done by a source per unit charge around a complete circuit |
+| **p.d.** | work done per unit charge through a component |
+| **Resistance** | `R = V/I`; unit ohm (Ω) |
+| **Series circuit** | single path; current is the same everywhere |
+| **Parallel circuit** | branches; p.d. is the same across each branch |
+| **Thermistor** | NTC resistor: resistance decreases as temperature increases |
+| **LDR** | light-dependent resistor: resistance decreases as light intensity increases |
+| **Relay** | switch operated by an electromagnet |
+| **Live / neutral / earth** | the three wires of a mains circuit; earth is for safety |
+| **Fuse** | safety device that melts when the current is too large |
+| **Double insulation** | insulating casing; no earth connection needed |
+| **Electromagnetic induction** | induced e.m.f. when a conductor cuts field lines or flux changes |
+| **Transformer** | changes an alternating voltage; `V_p/V_s = N_p/N_s` |
+
+| 关键词 | 定义 |
+|---|---|
+| **Magnetic pole**（磁极） | 磁铁上磁性最强的区域（N 极/S 极） |
+| **Induced magnetism**（诱导磁性） | 磁性材料靠近磁铁后被磁化 |
+| **Temporary magnet**（暂时磁铁） | 软铁制成，易磁化易退磁 |
+| **Permanent magnet**（永久磁铁） | 钢制成，能长期保持磁性 |
+| **Magnetic field**（磁场） | 磁极受到磁力的区域 |
+| **Magnetic field line**（磁感线） | 表示磁场方向与强弱的假想线 |
+| **Electric charge**（电荷） | 正电荷或负电荷 |
+| **Electric current**（电流） | 电荷的流动率 |
+| **e.m.f.**（电动势） | 电源对单位电荷沿完整回路所做的功 |
+| **p.d.**（电势差） | 单位电荷通过元件时所做的功 |
+| **Resistance**（电阻） | `R = V/I`，单位 Ω |
+| **Series circuit**（串联） | 只有一条路径，电流处处相同 |
+| **Parallel circuit**（并联） | 多条支路，各支路电压相同 |
+| **Thermistor**（热敏电阻） | NTC：温度升，电阻降 |
+| **LDR**（光敏电阻） | 光照增强，电阻减小 |
+| **Relay**（继电器） | 用电磁铁控制的开关 |
+| **Live / neutral / earth**（火线/中性线/地线） | 市电三根线，地线用于保护 |
+| **Fuse**（保险丝） | 电流过大时熔断的保护元件 |
+| **Double insulation**（双重绝缘） | 外壳绝缘，不需要接地 |
+| **Electromagnetic induction**（电磁感应） | 导体切割磁感线或磁通变化产生 e.m.f. |
+| **Transformer**（变压器） | 改变交流电压，`V_p/V_s = N_p/N_s` |
+
+---
+
+## Part 6: 考前自检（Final Self-check）
+
+| # | Can you…（英文自测句） | 中文 |
+|---|---|---|
+| 1 | explain pole forces, induced magnetism, and the difference between soft iron and steel? | 磁极间作用、诱导磁性、软铁/钢的区别能说清？ |
+| 2 | state the direction of field lines and how to plot them? | 磁感线方向、如何用小磁针/铁屑描绘？ |
+| 3 | explain charging by friction (electron transfer) and the electron model of conductors/insulators? | 摩擦起电的电子转移、导体/绝缘体的电子模型？ |
+| 4 | Do you know the correct meter connections (ammeter in series, voltmeter in parallel)? | 电流表串联、电压表并联的接法？ |
+| 5 | Can you define e.m.f. and p.d.? | e.m.f. 与 p.d. 的定义？ |
+| 6 | Can you use `R = V/I` and describe the resistance experiment? | `R = V/I` 与测电阻实验？ |
+| 7 | Do you know the series and parallel current and p.d. rules? | 串联/并联的电流、电压规律？ |
+| 8 | explain live/neutral/earth, switch/fuse positions, double insulation and earthing? | 市电三线、开关/保险丝位置、双重绝缘与接地？ |
+| 9 | Can you explain electromagnetic induction and when an e.m.f. is induced? | 电磁感应的条件？什么时候会产生感应电动势？ |
+| 10 | Do you know the turning effect on a current-carrying coil, the d.c. motor, and the transformer voltage ratio? | 通电线圈的转动效果、直流电动机、变压器电压比？ |

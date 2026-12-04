@@ -40,6 +40,23 @@ Sources:
 
 ---
 
+## 目录（Contents）
+
+- Part 0 先读这一页：学习路线、答题入门、边界
+- Part 1 考纲结构（4.1–4.5.6）
+- Part 2 考点整理（考纲顺序：4.1 → 4.5.6）
+- Part 2.5 直观理解
+- Part 2.6 例题 + Mark Scheme（16 题）
+- Part 2.7 知识连接
+- Part 3 必背公式
+- Part 4 高频易错点
+- Part 5 Paper 4 答题模板
+- Part 6 关键词词汇表
+- Part 7 考前自检
+- 附录 A 底层原理（4.2.1–4.2.5，不考）
+
+---
+
 ## Part 0: 先读这一页（IGCSE 学习路线）
 
 ### 0.1 用一句话看懂 Topic 4
@@ -291,8 +308,8 @@ Sources:
   - 带电导体球外部：类似点电荷的放射状；
   - between two oppositely charged parallel conducting plates: **uniform field**, from the positive plate to the negative plate.
   - 两块带异种电荷的平行金属板之间：**匀强电场**，方向从正极板指向负极板。
-- The syllabus states that **edge effects are not examined**.
-- 考纲说明：**边缘效应（edge effects）不考**。
+- The syllabus states that **end effects are not examined**.
+- 考纲说明：**端部效应（end effects）不考**。
 - Field lines are **imaginary** and **never cross**.
 - 电场线是**假想线**，**永不相交**。
 
@@ -528,7 +545,7 @@ Sources:
 
 ![标准电路符号](images/topic4_circuit_symbols_cn.svg)
 
-> 图：标准电路符号；电池长线为正极。
+> 图：标准电路符号（上）与补充符号（下）；电池长线为正极。
 
 **For understanding only — not examined: why an LDR's resistance falls in light / 理解参考（不考）：LDR 为什么见光电阻变小**
 - An LDR is a semiconductor device (e.g. cadmium sulfide). In darkness there are few free charge carriers, so the resistance is high. When light falls on it, photons give energy to bound electrons, exciting them into the conduction band; this increases the number of charge carriers, so the resistance decreases.
@@ -667,7 +684,7 @@ Sources:
 
 > 🧠 **一句话理解：** **导体切割磁感线**或**穿过线圈的磁场发生变化**时，才会产生感应 e.m.f.；感应电流的方向总是**阻碍**这个变化（Lenz’s law）。
 > 🏠 **生活例子：** 手摇发电机、自行车发电机、无线充电（拓展）。
-> 🔗 **知识连接：** 4.1 的磁场 + 4.5.3 的电流生磁；4.5.1 的“磁生电”是 4.5.2 发电机和 4.5.6 变压器的基础。
+> 🔗 **知识连接：** 4.1 的磁场（关键是磁场变化）；感应是 4.5.2 发电机和 4.5.6 变压器的基础。
 
 - An e.m.f. is induced in a conductor when it **moves across a magnetic field** (cuts field lines) or when the **magnetic field linking it changes**.
 - **导体切割磁感线**，或**穿过导体的磁场发生变化**时，导体中会产生**感应 e.m.f.**。
@@ -799,6 +816,8 @@ Sources:
 - 构造：线圈 + 磁铁 + **换向器（split-ring commutator）** + 电刷。
 - The commutator reverses the current in the coil every half-turn, so the coil continues to rotate in the same direction.
 - 换向器每半圈改变线圈中的电流方向，使线圈持续同向转动。
+- The **brushes** press against the commutator and make sliding contact, so the rotating coil is connected to the external circuit.
+- **电刷（brushes）** 压在换向器上滑动接触，把旋转线圈接到外电路。
 
 **Common traps / 易错点**
 - The commutator reverses the **current in the coil**, not the magnetic field.
@@ -841,7 +860,7 @@ Sources:
 
 ---
 
-## Part 2.5: 直观理解（帮助记忆，不考）（Part 2.5: Intuitive Understanding (for memory, not examined)）
+## Part 2.5: 直观理解（类比不考，结论要记）（Part 2.5: Intuitive Understanding (analogies not examined; conclusions are examinable)）
 
 - **Current = water flow**: I is "how much charge flows per second"; voltage is like "water pressure"; resistance is like "pipe width and length".
 - **电流 = 水流**：I 是“每秒流多少电荷”；电压像“水压”，电阻像“水管粗细/长度”。
@@ -903,8 +922,9 @@ Sources:
 | 4.5.1 电磁感应 | 例题 11 |
 | 4.5.2 交流发电机 | 例题 12 |
 | 4.5.3 电流的磁场 | 例题 13 |
-| 4.5.5 直流电动机 | 例题 14 |
-| 4.5.6 变压器与高压输电 | 例题 15 |
+| 4.5.4 磁场对通电导体的力 | 例题 14 |
+| 4.5.5 直流电动机 | 例题 15 |
+| 4.5.6 变压器与高压输电 | 例题 16 |
 
 ### 例题 1｜4.1 磁性材料 [3 marks]
 
@@ -1090,17 +1110,17 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 (a) Calculate the current in the kettle. [2]
 (b) A fuse is chosen from 3 A, 5 A and 13 A. Which fuse is most suitable? Give a reason. [2]
 (c) Calculate the energy used in joules. [2]
-(d) Calculate the energy used in kWh and the cost at ¥0.30 per kWh. [2]
+(d) Calculate the energy used in kWh and the cost at ¥0.50 per kWh. [2]
 
 **中文对照 / Chinese：**
 - 题意：2.0 kW、230 V 电水壶工作 3.0 min，求电流、合适保险丝、电能和电费。
-- 答案要点：I = P/V = 8.7 A；选 13 A 保险丝；E = Pt = 3.6 × 10^5 J；即 0.10 kWh，费用 ¥0.030。
+- 答案要点：I = P/V = 8.7 A；选 13 A 保险丝；E = Pt = 3.6 × 10^5 J；即 0.10 kWh，费用 ¥0.050。
 
 **参考答案 / Model answer：**
 (a) `I = P/V = 2000/230 = 8.7 A`
 (b) **13 A**, because it is the smallest standard fuse rating **greater than** the normal current of 8.7 A.
 (c) `E = P t = 2000 × (3.0 × 60) = 3.6 × 10^5 J`
-(d) `E = 3.6 × 10^5 / 3.6 × 10^6 = 0.10 kWh`; cost `= 0.10 × 0.30 = ¥0.030`.
+(d) `E = 3.6 × 10^5 / 3.6 × 10^6 = 0.10 kWh`; cost `= 0.10 × 0.50 = ¥0.050`.
 
 **Mark scheme / 评分标准：**
 
@@ -1113,7 +1133,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 | M1 | uses `E = P t` and converts minutes to seconds |
 | A1 | `3.6 × 10^5 J` |
 | B1 | `0.10 kWh` |
-| A1 | `¥0.030`（必须带币种）|
+| A1 | `¥0.050`（必须带币种）|
 
 **IGCSE 易错提醒 / Trap：** kWh 计算中功率用 **kW**、时间用 **h**；焦耳计算中功率用 **W**、时间用 **s**。不要混用。
 
@@ -1300,7 +1320,38 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 ---
 
-### 例题 14｜4.5.5 直流电动机 [4 marks]
+### 例题 14｜4.5.4 磁场对通电导体的力 [4 marks]
+
+**题目 / Question：** A straight wire is placed between the poles of a magnet. The magnetic field is uniform and points **into the page**. The conventional current in the wire is **to the right**.
+(a) State the direction of the force on the wire. [1]
+(b) The current is reversed. State the new direction of the force. [1]
+(c) The magnetic field is reversed instead, while the current stays to the right. State the new direction of the force. [1]
+(d) The wire is turned so that it is parallel to the magnetic field. State the magnitude of the force now. [1]
+
+**中文对照 / Chinese：**
+- 题意：直导线置于磁极之间，磁场垂直纸面向里，常规电流向右。判断受力方向；分别反转电流、反转磁场后的方向；导线与磁场平行时的受力大小。
+- 答案要点：受力向上；反转电流后向下；反转磁场后向下；平行时为零。
+
+**参考答案 / Model answer：**
+(a) **Upwards** (towards the top of the page).
+(b) **Downwards**.
+(c) **Downwards**.
+(d) **Zero**.
+
+**Mark scheme / 评分标准：**
+
+| Mark | 得分点 / Mark-scheme point |
+|---|---|
+| B1 | force upwards / 受力向上 |
+| B1 | force downwards after reversing the current / 反转电流后向下 |
+| B1 | force downwards after reversing the field / 反转磁场后向下 |
+| B1 | zero when parallel / 平行时为零 |
+
+**IGCSE 易错提醒 / Trap：** 电流和磁场**同时**反转，受力方向不变；导线与磁场**平行**时受力为零，不是最大。
+
+---
+
+### 例题 15｜4.5.5 直流电动机 [4 marks]
 
 **题目 / Question：** A simple d.c. motor has a coil in a magnetic field.
 (a) State two ways to increase the turning effect on the coil. [2]
@@ -1329,7 +1380,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 ---
 
-### 例题 15｜4.5.6 变压器与高压输电 [8 marks]
+### 例题 16｜4.5.6 变压器与高压输电 [8 marks]
 
 **题目 / Question：** A transformer has 1000 turns on the primary coil and 50 turns on the secondary coil. The primary is connected to a 240 V a.c. supply.
 (a) Calculate the secondary voltage. [2]
@@ -1375,7 +1426,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | 4.1 磁铁 / 磁场 | 电流产生磁场 | 4.5.3 电磁铁 | 电磁铁 = 4.1 的磁场 + 4.2.2 的电流 | electromagnet = 4.1 field + 4.2.2 current |
 | 4.2.1 电荷 | 电荷定向移动 | 4.2.2 电流 | 电流就是电荷的流动率 | current is the rate of flow of charge |
 | 4.2.2 电流 | `I = Q/t` | 4.2.5 电能 | 电荷量 × 电压 = 能量；再除以时间 = 功率 | charge × voltage = energy; energy / time = power |
-| 4.2.3 电压 | `V = IR` | 4.2.4 电阻 | 电压推动电流，电阻阻碍电流 | voltage drives current; resistance opposes it |
+| 4.2.2 电流 + 4.2.3 电压 | `R = V/I` | 4.2.4 电阻 | 电压与电流之比定义电阻 | voltage and current together define resistance |
 | 4.2.4 电阻 | 串联/并联组合 | 4.3.2 电路 | 电阻规则决定电流和电压分配 | resistance rules determine current and p.d. sharing |
 | 4.2.4 电阻 | 温度/光强改变电阻 | 4.3.3 分压器 | 热敏电阻/LDR 把环境变化变成电压信号 | thermistor/LDR converts an environmental change into a voltage change |
 | 4.2.5 功率 | `P = IV` | 4.4 保险丝 | 由功率和电压算电流，再选保险丝 | find current from power and voltage, then choose a fuse |
@@ -1390,9 +1441,9 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 |---|---|---|---|
 | 4.2.5 电功率 / 电能 | **Topic 2 热学** | 电流通过电阻 → 电能转内能 → 温度升高（焦耳热） | current through resistance → electrical to internal energy → temperature rise |
 | 4.2.4 电阻与温度 | **Topic 2 热学** | 金属电阻随温度升高而增大；NTC 热敏电阻相反 | metal resistance increases with temperature; an NTC thermistor is the opposite |
-| 3.3 电磁波谱 | **Topic 3 波** | 变化的电场和磁场互相激发，形成电磁波；光也是电磁波 | changing E and B fields regenerate each other to form EM waves; light is an EM wave |
-| 4.3 电路 | **Topic 4 / Paper 4 实验** | 电学实验要求画电路图、选量程、读表、处理数据 | draw circuit diagrams, choose ranges, read meters and process data |
-| 4.4 用电安全 | **Topic 4 + 生活** | 保险丝、地线、双重绝缘都是“电学量 + 材料 + 安全设计”的综合应用 | fuses, earth wires and double insulation combine electrical quantities, materials and safe design |
+| 4.5 电磁效应（A.2 电磁场） | **Topic 3 3.3 电磁波谱** | 变化的电场和磁场互相激发，形成电磁波；光也是电磁波 | changing E and B fields regenerate each other to form EM waves; light is an EM wave |
+| 4.3 电路（电表使用） | **Topic 1 物理量与测量** | 选量程、读表、处理数据 | choose meter ranges, read meters and process data |
+| 4.4 用电安全（保险丝选型） | **Topic 1 能量、功与功率** | 由 `P = IV` 算电流，再选保险丝 | find current from `P = IV`, then choose a fuse |
 
 ### 2.7.3 用一个电水壶串完整章
 
@@ -1487,7 +1538,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 ### 3.2 单位换算速查
 
 | 换算 | 关系 |
-|---|---|---|
+|---|---|
 | 时间 | `1 min = 60 s`；`1 h = 3600 s` |
 | 功率 | `1 kW = 1000 W` |
 | 电能 | `1 kWh = 3.6 × 10⁶ J` |
@@ -1506,7 +1557,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 |---|---|
 | Protons are transferred during friction | Only **electrons** are transferred |
 | Current direction is the electron flow | Conventional current is + → −; electrons flow − → + |
-| Electrons travel from the power station at nearly light speed | Electrons drift at only mm/s; the energy is carried by the electromagnetic field |
+| Electrons travel from the power station at nearly light speed | Electrons drift at only about **0.1 mm/s or less**; the energy is carried by the electromagnetic field |
 | Ammeter in parallel, voltmeter in series | Ammeter in series, voltmeter in parallel |
 | e.m.f. and p.d. are identical | Both are W/Q, but e.m.f. is for the source/circuit and p.d. for a component |
 | Filament lamps and diodes obey I ∝ V | They are non-ohmic; their I–V graphs are not straight lines |
@@ -1526,7 +1577,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 |---|---|
 | 摩擦起电是质子转移 | 只有**电子**转移 |
 | 电流方向就是电子流向 | 规定电流 +→−；电子 −→+ |
-| 电子以接近光速从电厂跑到家里 | 电子定向漂移只有 mm/s 量级；能量由电磁场传递 |
+| 电子以接近光速从电厂跑到家里 | 电子定向漂移只有约 **0.1 mm/s 或更小**；能量由电磁场传递 |
 | 电流表并联、电压表串联 | 电流表串联，电压表并联 |
 | e.m.f. 和 p.d. 完全一样 | 都是 W/Q，但 e.m.f. 对应电源/整个回路，p.d. 对应元件 |
 | 灯丝和二极管满足 I∝V | 它们是非欧姆元件，I–V 不是直线 |
@@ -1558,6 +1609,9 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 |---|---|---|---|
 | **Define e.m.f.** | The e.m.f. is the **work done by the source per unit charge** in moving charge around a **complete circuit**. | 电源对单位电荷沿完整回路所做的功 | work done / per unit charge / complete circuit |
 | **Define p.d.** | The p.d. is the **work done per unit charge** as charge passes through a **component**. | 单位电荷通过元件时所做的功 | work done / per unit charge / component |
+| **Define electric current** | The electric current is the **charge passing a point per unit time** (`I = Q/t`). | 单位时间内通过某一点的电荷量 | charge / per unit time |
+| **Define electric field** | An electric field is a **region in which an electric charge experiences a force**. | 电荷受到力的区域 | region / charge / force |
+| **Define magnetic field** | A magnetic field is a **region in which a magnetic pole experiences a force**. | 磁极受到力的区域 | region / magnetic pole / force |
 | **Charging by friction** | When two insulators are rubbed, **electrons are transferred** from one to the other. The object that **loses electrons** becomes **positive**; the one that **gains electrons** becomes **negative**. | 摩擦使电子转移；失电子带正电，得电子带负电 | electrons transferred / lose → positive / gain → negative |
 | **Electric field direction** | The direction of the electric field is the direction of the **force on a positive charge** placed at that point. | 电场方向 = 正电荷受力方向 | force / positive charge |
 | **Soft iron vs steel** | **Soft iron** is easily magnetised and demagnetised, so it is used for **electromagnet cores**. **Steel** retains its magnetism, so it is used for **permanent magnets**. | 软铁易磁化易退磁，做电磁铁芯；钢保磁，做永磁体 | easily magnetised/demagnetised / retains magnetism |
@@ -1677,6 +1731,12 @@ E = P t
 | **a.c. generator** | generator using slip rings to produce alternating current |
 | **d.c. motor** | motor using a split-ring commutator to keep rotating |
 | **Transformer** | changes an alternating voltage; `V_p/V_s = N_p/N_s` |
+| **Electromagnet** | coil with a soft-iron core; magnetic when current flows, demagnetised when the current stops |
+| **Trip switch** | switch that opens the circuit when the current is too large; can be reset |
+| **Brushes** | sliding contacts that connect the rotating coil/commutator to the external circuit |
+| **Slip rings** | continuous rings that connect a rotating coil to the external circuit, producing a.c. |
+| **Motor effect** | the force on a current-carrying conductor in a magnetic field |
+| **Generator effect** | the induction of an e.m.f. when a conductor cuts field lines or flux changes |
 
 | 关键词 | 定义 |
 |---|---|
@@ -1710,6 +1770,12 @@ E = P t
 | **a.c. generator**（交流发电机） | 用滑环输出交流电 |
 | **d.c. motor**（直流电动机） | 用换向器保持转向 |
 | **Transformer**（变压器） | 改变交流电压，`V_p/V_s = N_p/N_s` |
+| **Electromagnet**（电磁铁） | 通电线圈 + 软铁芯；通电时有磁性，断电后失去磁性 |
+| **Trip switch**（跳闸开关） | 电流过大时自动断开、可复位的保护开关 |
+| **Brushes**（电刷） | 压在换向器/滑环上滑动接触，把旋转线圈接到外电路 |
+| **Slip rings**（滑环） | 随线圈转动的连续圆环，把交流输出接到外电路 |
+| **Motor effect**（电动机效应） | 通电导体在磁场中受力 |
+| **Generator effect**（发电机效应） | 导体切割磁感线或磁通变化产生感应 e.m.f. |
 
 ---
 
@@ -1732,6 +1798,9 @@ E = P t
 | 13 | calculate electrical power, energy in kWh and cost? | 电功率、kWh 电能与电费计算？ |
 | 14 | describe the field around a straight wire and a solenoid, and use the right-hand grip rule? | 直导线/螺线管磁场与右手螺旋定则？ |
 | 15 | use Fleming's left-hand rule to find the force on a current-carrying conductor? | 用左手定则判断通电导体受力方向？ |
+| 16 | describe how the magnetic effect of a current is used in a relay and a loudspeaker? | 继电器、扬声器如何利用电流的磁效应？ |
+| 17 | describe the action of the brushes and the split-ring commutator in a d.c. motor? | 直流电动机中电刷和换向器的作用？ |
+| 18 | determine the direction of the force on a beam of charged particles in a magnetic field? | 判断磁场中带电粒子束的受力方向？ |
 
 ---
 
@@ -1850,8 +1919,8 @@ E = P t
 - 电流**就是**运动的电荷。奥斯特（1820）发现通电导线附近小磁针会偏转——电流产生磁场（4.5.3）。
 - A single moving charge is the smallest "current element", so it too carries a magnetic field; a steady current is simply an enormous number of them drifting the same way.
 - 单个运动电荷就是最小的"电流元"，所以它也伴随磁场；稳恒电流只是大量电荷同向漂移。
-- In a **neutral wire**, the stationary positive ions and the drifting electrons produce **equal and opposite electric fields**, so the net E is zero; but only the moving electrons produce B, and their B fields add → **net B only**.
-- 在**中性导线**中，静止的正离子与漂移的电子产生**等大反向的电场**，净 E 为零；但只有运动的电子产生 B，且各电子的 B 叠加 → **只剩净 B**。
+- In a **neutral wire**, the stationary positive ions and the drifting electrons produce **equal and opposite electric fields**, so the net **transverse** E is zero; a small **longitudinal** E field (`E = V/L`) remains to drive the current. The moving electrons produce B, and their B fields add → **net B only**.
+- 在**中性导线**中，静止的正离子与漂移的电子产生**等大反向的电场**，净**横向** E 为零；但导线内部仍有纵向 E 场（`E = V/L`）驱动电流。只有运动的电子产生 B，且各电子的 B 叠加 → **只剩净 B**。
 - Exam link: this is exactly why a current-carrying coil is an electromagnet (4.5.3).
 - 考试联系：这正是通电线圈成为电磁铁的原因（4.5.3）。
 

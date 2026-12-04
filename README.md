@@ -14,7 +14,7 @@
 
 本仓库提供 **IGCSE Physics 0625** 的完整学习笔记，覆盖全部 6 个 Topic（从 **Topic 1 运动、力与能量** 到 **Topic 6 空间物理**）。所有知识点均按 CAIE 2026–2028 考纲逐条核对，并参考历年 Paper 1–4 真题，剔除了不考的超纲内容，补充了考试中频繁出现的答题关键词和易错陷阱。
 
-同一套内容按 **考纲层级 × 语言** 拆成 24 个独立文件，按自己的考试层级取用即可：
+同一套内容按 **考纲层级 × 语言** 拆成 28 个独立文件（Topic 4 每个层级各多一个学习顺序版），按自己的考试层级取用即可：
 
 | 文件名前缀 | 覆盖范围 | 适合谁 | 示例 |
 |---|---|---|---|
@@ -49,11 +49,12 @@
 | **1** | 运动、力与能量 | 物理量与测量、运动、质量与重量、密度、力的作用、动量（S）、能量/功/功率、压力 | [EN](IG%28E%29_TOPIC1_en.md) · [中文](IG%28E%29_TOPIC1_cn.md) | [EN](IG%28C%29_TOPIC1_core_en.md) · [中文](IG%28C%29_TOPIC1_core_cn.md) |
 | **2** | 热物理 | 粒子模型、热性质与温度、热传递 | [EN](IG%28E%29_TOPIC2_en.md) · [中文](IG%28E%29_TOPIC2_cn.md) | [EN](IG%28C%29_TOPIC2_core_en.md) · [中文](IG%28C%29_TOPIC2_core_cn.md) |
 | **3** | 波 | 波的基本性质、光、电磁波谱、声 | [EN](IG%28E%29_TOPIC3_en.md) · [中文](IG%28E%29_TOPIC3_cn.md) | [EN](IG%28C%29_TOPIC3_core_en.md) · [中文](IG%28C%29_TOPIC3_core_cn.md) |
-| **4** | 电与磁 | 简单磁现象、电学量、电路、用电安全、电磁效应 | [EN](IG%28E%29_TOPIC4_en.md) · [中文](IG%28E%29_TOPIC4_cn.md) | [EN](IG%28C%29_TOPIC4_core_en.md) · [中文](IG%28C%29_TOPIC4_core_cn.md) |
+| **4** | 电与磁 | 简单磁现象、电学量、电路、用电安全、电磁效应 | [EN](IG%28E%29_TOPIC4_en.md) · [中文](IG%28E%29_TOPIC4_cn.md) · [学习版 EN](IG%28E%29_TOPIC4_completely_en.md) · [学习版 中文](IG%28E%29_TOPIC4_completely_cn.md) | [EN](IG%28C%29_TOPIC4_core_en.md) · [中文](IG%28C%29_TOPIC4_core_cn.md) · [学习版 EN](IG%28C%29_TOPIC4_core_completely_en.md) · [学习版 中文](IG%28C%29_TOPIC4_core_completely_cn.md) |
 | **5** | 核物理 | 原子的核模型、放射性（衰变、半衰期、安全防护） | [EN](IG%28E%29_TOPIC5_en.md) · [中文](IG%28E%29_TOPIC5_cn.md) | [EN](IG%28C%29_TOPIC5_core_en.md) · [中文](IG%28C%29_TOPIC5_core_cn.md) |
 | **6** | 空间物理 | 地球与太阳系、恒星与宇宙（含宇宙学） | [EN](IG%28E%29_TOPIC6_en.md) · [中文](IG%28E%29_TOPIC6_cn.md) | [EN](IG%28C%29_TOPIC6_core_en.md) · [中文](IG%28C%29_TOPIC6_core_cn.md) |
 
 > 表中（S）表示该小节仅属 Supplement，只在 `(E)` 版中出现。
+> **Topic 4 的「学习版」**按理解顺序排列（4.2 → 4.3 → 4.4 → 4.1 → 4.5.3 → …），编号仍是考纲编号；不想按考纲顺序从头读时用它。
 > 另有 **AO2 专项笔记**（信息处理与问题解决题型）：[EN](AO2_EN_physics.md) · [中文](AO2_CN_physics.md)。
 > 文件名里的括号在链接中已编码为 `%28` / `%29`；在命令行里引用时记得加引号，例如 `"IG(E)_TOPIC1_en.md"`。
 
@@ -77,12 +78,20 @@
 > `(E)` 版全文已不再出现 `Core` / `Supplement` 字样：Part 1 / Part 3 的 Tier 列已删除，Part 2 两部分内容合并为一条连续列表（Supplement 考生两样都要学）；`(C)` 版同样去掉了 Tier 列和标题里的 `(Core)` 后缀，只保留 Core 内容。
 >
 > **Topic 4（电与磁）** 结构更细：全考纲版另有 Part 0 学习路线、Part 2.6 例题 + Mark Scheme、Part 2.7 知识网络、附录 A 底层原理（不考），这些属 Extended 专属，`(C)` 版不含。
+>
+> **Topic 4 每个层级都有两个版本，正文内容相同，学习版多一句 Part 2 声明和 4.5 导语：**
+> - `(E)` 考纲顺序：`IG(E)_TOPIC4_en.md` / `_cn.md`
+> - `(E)` 学习顺序：`IG(E)_TOPIC4_completely_en.md` / `_cn.md`
+> - `(C)` 考纲顺序：`IG(C)_TOPIC4_core_en.md` / `_cn.md`
+> - `(C)` 学习顺序：`IG(C)_TOPIC4_core_completely_en.md` / `_cn.md`
+>
+> 学习版正文按 4.2 → 4.3 → 4.4 → 4.1 → 4.5.3 → … 排列，编号仍是考纲编号；`(E)` 学习版另有 0.2 路径图，两个学习版的 Part 1 都多了“学习序 / 硬前置”两列。其余 Topic 目前只有考纲顺序版。
 
 ---
 
 ## 🚀 如何使用这些笔记
 
-1. **先选层级**：考 Core 用 `(C)`；考 Supplement / Extended 用 `(E)`。不确定时先看 Part 1 的考纲表，带 Tier 标注。
+1. **先选层级**：考 Core 用 `(C)`；考 Supplement / Extended 用 `(E)`。不确定时先看 Part 1 的考纲表，按编号对照。
 2. **初次学习**：通读 Part 2 的“答案要点”，再配合关键词词汇表（`(E)` 版 Part 6、`(C)` 版 Part 5）建立知识框架。
 3. **考前冲刺**：背诵 Part 2 中加粗的关键词；`(E)` 版配合 Part 5 的答题模板和 Part 7 自检题，`(C)` 版配合 Part 4 易错点和 Part 6 自检题。
 4. **查漏补缺**：利用 **Part 4 高频易错点**，快速检验自己是否理解易错点。

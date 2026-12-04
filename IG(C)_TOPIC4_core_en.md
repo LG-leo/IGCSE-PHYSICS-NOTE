@@ -241,7 +241,7 @@
 ### 3.2 Unit conversions
 
 | Conversion | Relationship |
-|---|---|---|
+|---|---|
 | time | `1 min = 60 s`; `1 h = 3600 s` |
 | power | `1 kW = 1000 W` |
 | energy | `1 kWh = 3.6 × 10⁶ J` |

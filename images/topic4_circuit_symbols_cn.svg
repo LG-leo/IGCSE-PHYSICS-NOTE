@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="780" viewBox="0 0 1100 780">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1100" viewBox="0 0 1100 1100">
 <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#111827"/></marker></defs>
-<rect width="1100" height="780" fill="#ffffff"/>
+<rect width="1100" height="1100" fill="#ffffff"/>
 <text x="550" y="42" text-anchor="middle" font-size="28" font-family="Arial" fill="#111827" font-weight="bold">电路符号 Circuit symbols</text>
 <g transform="translate(165,135)" stroke="#111827" stroke-width="4" fill="none" stroke-linecap="round">
 
@@ -124,4 +124,50 @@
 </g>
 <text x="915" y="735" text-anchor="middle" font-size="18" font-family="Arial" fill="#1d4ed8">电动机 motor</text>
 <text x="550" y="762" text-anchor="middle" font-size="16" font-family="Arial" fill="#4b5563">电池：长线为正极，短线为负极。</text>
+<line x1="70" y1="786" x2="1030" y2="786" stroke="#d1d5db" stroke-width="2"/>
+<text x="550" y="818" text-anchor="middle" font-size="22" font-family="Arial" fill="#111827" font-weight="bold">补充符号 More symbols</text>
+<g transform="translate(250,880)" stroke="#111827" stroke-width="4" fill="none" stroke-linecap="round">
+  <line x1="-65" y1="0" x2="-25" y2="0"/>
+  <circle cx="0" cy="0" r="25"/>
+  <path d="M -14,0 Q -7,-12 0,0 T 14,0"/>
+  <line x1="25" y1="0" x2="65" y2="0"/>
+</g>
+<text x="250" y="940" text-anchor="middle" font-size="18" font-family="Arial" fill="#1d4ed8">电源 power supply</text>
+<g transform="translate(550,880)" stroke="#111827" stroke-width="4" fill="none" stroke-linecap="round">
+  <line x1="-65" y1="0" x2="-25" y2="0"/>
+  <circle cx="0" cy="0" r="25"/>
+  <text x="0" y="9" text-anchor="middle" font-size="25" font-family="Arial" fill="#111827">G</text>
+  <line x1="25" y1="0" x2="65" y2="0"/>
+</g>
+<text x="550" y="940" text-anchor="middle" font-size="18" font-family="Arial" fill="#1d4ed8">发电机 generator</text>
+<g transform="translate(850,875)" stroke="#111827" stroke-width="4" fill="none" stroke-linecap="round">
+  <line x1="0" y1="-60" x2="0" y2="-30"/>
+  <rect x="-15" y="-30" width="30" height="60" rx="2"/>
+  <line x1="0" y1="30" x2="0" y2="42"/>
+  <line x1="65" y1="0" x2="20" y2="0" marker-end="url(#arrow)"/>
+</g>
+<text x="850" y="940" text-anchor="middle" font-size="18" font-family="Arial" fill="#1d4ed8">分压器 potential divider</text>
+<g transform="translate(250,1000)" stroke="#111827" stroke-width="4" fill="none" stroke-linecap="round">
+  <line x1="-70" y1="0" x2="-50" y2="0"/>
+  <rect x="-50" y="-18" width="100" height="36" rx="2"/>
+  <path d="M -38,0 L -25,-12 L -12,12 L 1,-12 L 14,12 L 27,-12 L 38,0"/>
+  <line x1="50" y1="0" x2="70" y2="0"/>
+</g>
+<text x="250" y="1060" text-anchor="middle" font-size="18" font-family="Arial" fill="#1d4ed8">加热器 heater</text>
+<g transform="translate(550,1000)" stroke="#111827" stroke-width="4" fill="none" stroke-linecap="round">
+  <line x1="-65" y1="0" x2="-25" y2="0"/>
+  <circle cx="0" cy="0" r="25"/>
+  <path d="M -14,9 L -10,-5 Q 0,-16 10,-5 L 14,9 Z"/>
+  <line x1="0" y1="9" x2="0" y2="14"/>
+  <circle cx="0" cy="16" r="2" fill="#111827"/>
+  <line x1="25" y1="0" x2="65" y2="0"/>
+</g>
+<text x="550" y="1060" text-anchor="middle" font-size="18" font-family="Arial" fill="#1d4ed8">电铃 bell</text>
+<g transform="translate(850,1000)" stroke="#111827" stroke-width="4" fill="none" stroke-linecap="round">
+  <line x1="-70" y1="0" x2="-55" y2="0"/>
+  <path d="M -55,0 q 10,-20 20,0 q 10,-20 20,0 q 10,-20 20,0 q 10,-20 20,0"/>
+  <line x1="25" y1="0" x2="70" y2="0"/>
+</g>
+<text x="850" y="1060" text-anchor="middle" font-size="18" font-family="Arial" fill="#1d4ed8">磁化线圈 magnetising coil</text>
+<text x="550" y="1085" text-anchor="middle" font-size="16" font-family="Arial" fill="#4b5563">补充符号：电源、发电机、分压器、加热器、电铃、磁化线圈。</text>
 </svg>

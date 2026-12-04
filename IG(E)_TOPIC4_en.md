@@ -28,6 +28,23 @@ Sources:
 
 ---
 
+## Contents
+
+- Part 0 Read This First: study route, command words, boundaries
+- Part 1 Syllabus Structure (4.1–4.5.6)
+- Part 2 Knowledge Points (syllabus order: 4.1 → 4.5.6)
+- Part 2.5 Intuitive Understanding
+- Part 2.6 Worked Examples + Mark Schemes (16 questions)
+- Part 2.7 Knowledge Connections
+- Part 3 Equations and Constants
+- Part 4 Common Traps
+- Part 5 Paper 4 Answer Templates
+- Part 6 Keyword Glossary
+- Part 7 Final Self-check
+- Appendix A Underlying Principles (4.2.1–4.2.5, not examined)
+
+---
+
 ## Part 0: Read This First (IGCSE Study Route)
 
 ### 0.1 Topic 4 in one sentence
@@ -236,7 +253,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
   - around a point charge: radial;
   - around a charged conducting sphere: radial outside, like a point charge;
   - between two oppositely charged parallel conducting plates: **uniform field**, from the positive plate to the negative plate.
-- The syllabus states that **edge effects are not examined**.
+- The syllabus states that **end effects are not examined**.
 - Field lines are **imaginary** and **never cross**.
 
 > 🚀 **Skip this on the first pass.** IGCSE only needs the syllabus points above; for the deeper picture see **Appendix A.1**.
@@ -392,7 +409,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 
 ![Standard circuit symbols](images/topic4_circuit_symbols_en.svg)
 
-> Figure: standard circuit symbols; the long line of a cell is the positive terminal.
+> Figure: standard circuit symbols (top) and additional symbols (bottom); the long line of a cell is the positive terminal.
 
 **For understanding only — not examined: why an LDR's resistance falls in light**
 - An LDR is a semiconductor device (e.g. cadmium sulfide). In darkness there are few free charge carriers, so the resistance is high. When light falls on it, photons give energy to bound electrons, exciting them into the conduction band; this increases the number of charge carriers, so the resistance decreases.
@@ -486,7 +503,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 
 > 🧠 **One-line idea:** an e.m.f. is induced only when a conductor **cuts magnetic field lines** or when the **magnetic flux through a coil changes**; the induced current **opposes the change** (Lenz’s law).
 > 🏠 **Everyday examples:** hand generators, bicycle dynamos, wireless charging (extension).
-> 🔗 **Knowledge links:** 4.1 magnetic fields + 4.5.3 current creates a field; induction is the basis of the 4.5.2 generator and the 4.5.6 transformer.
+> 🔗 **Knowledge links:** 4.1 magnetic fields (a changing field is what induces the e.m.f.); induction is the basis of the 4.5.2 generator and the 4.5.6 transformer.
 
 - An e.m.f. is induced in a conductor when it **moves across a magnetic field** (cuts field lines) or when the **magnetic field linking it changes**.
 - Experiment: moving a magnet into or out of a coil causes a galvanometer to deflect; alternatively, move a wire between the poles of a magnet.
@@ -572,6 +589,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - The turning effect is increased by: **more turns on the coil, a larger current, a stronger magnetic field**.
 - Construction: coil + magnets + **split-ring commutator** + brushes.
 - The commutator reverses the current in the coil every half-turn, so the coil continues to rotate in the same direction.
+- The **brushes** press against the commutator and make sliding contact, so the rotating coil is connected to the external circuit.
 
 **Common traps**
 - The commutator reverses the **current in the coil**, not the magnetic field.
@@ -600,7 +618,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 
 ---
 
-## Part 2.5: Intuitive Understanding (for memory, not examined)
+## Part 2.5: Intuitive Understanding (analogies not examined; conclusions are examinable)
 
 - **Current = water flow**: I is "how much charge flows per second"; voltage is like "water pressure"; resistance is like "pipe width and length".
 - **Conventional current vs electrons**: conventional current is the "positive-charge direction"; in a metal the electrons move the opposite way. Both describe the same current.
@@ -651,8 +669,9 @@ cause (because…) → mechanism (so…) → result (therefore…)
 | 4.5.1 Electromagnetic induction | Example 11 |
 | 4.5.2 a.c. generator | Example 12 |
 | 4.5.3 Magnetic field of a current | Example 13 |
-| 4.5.5 The d.c. motor | Example 14 |
-| 4.5.6 Transformer and high-voltage transmission | Example 15 |
+| 4.5.4 Force on a current-carrying conductor | Example 14 |
+| 4.5.5 The d.c. motor | Example 15 |
+| 4.5.6 Transformer and high-voltage transmission | Example 16 |
 
 ### Example 1 | 4.1 Magnetic materials [3 marks]
 
@@ -802,13 +821,13 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 (a) Calculate the current in the kettle. [2]
 (b) A fuse is chosen from 3 A, 5 A and 13 A. Which fuse is most suitable? Give a reason. [2]
 (c) Calculate the energy used in joules. [2]
-(d) Calculate the energy used in kWh and the cost at ¥0.30 per kWh. [2]
+(d) Calculate the energy used in kWh and the cost at ¥0.50 per kWh. [2]
 
 **Model answer:**
 (a) `I = P/V = 2000/230 = 8.7 A`
 (b) **13 A**, because it is the smallest standard fuse rating **greater than** the normal current of 8.7 A.
 (c) `E = P t = 2000 × (3.0 × 60) = 3.6 × 10^5 J`
-(d) `E = 3.6 × 10^5 / 3.6 × 10^6 = 0.10 kWh`; cost `= 0.10 × 0.30 = ¥0.030`.
+(d) `E = 3.6 × 10^5 / 3.6 × 10^6 = 0.10 kWh`; cost `= 0.10 × 0.50 = ¥0.050`.
 
 **Mark scheme:**
 
@@ -821,7 +840,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 | M1 | uses `E = P t` and converts minutes to seconds |
 | A1 | `3.6 × 10^5 J` |
 | B1 | `0.10 kWh` |
-| A1 | `¥0.030` (currency required) |
+| A1 | `¥0.050` (currency required) |
 
 **IGCSE trap:** For kWh, use power in **kW** and time in **hours**. For joules, use power in **W** and time in **seconds**. Never mix them.
 
@@ -970,7 +989,34 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 ---
 
-### Example 14 | 4.5.5 The d.c. motor [4 marks]
+### Example 14 | 4.5.4 Force on a current-carrying conductor [4 marks]
+
+**Question:** A straight wire is placed between the poles of a magnet. The magnetic field is uniform and points **into the page**. The conventional current in the wire is **to the right**.
+(a) State the direction of the force on the wire. [1]
+(b) The current is reversed. State the new direction of the force. [1]
+(c) The magnetic field is reversed instead, while the current stays to the right. State the new direction of the force. [1]
+(d) The wire is turned so that it is parallel to the magnetic field. State the magnitude of the force now. [1]
+
+**Model answer:**
+(a) **Upwards** (towards the top of the page).
+(b) **Downwards**.
+(c) **Downwards**.
+(d) **Zero**.
+
+**Mark scheme:**
+
+| Mark | Mark-scheme point |
+|---|---|
+| B1 | force upwards |
+| B1 | force downwards after reversing the current |
+| B1 | force downwards after reversing the field |
+| B1 | zero when the wire is parallel to the field |
+
+**IGCSE trap:** Reversing **both** the current and the field restores the original direction. The force is **zero** when the wire is parallel to the field, not maximum.
+
+---
+
+### Example 15 | 4.5.5 The d.c. motor [4 marks]
 
 **Question:** A simple d.c. motor has a coil in a magnetic field.
 (a) State two ways to increase the turning effect on the coil. [2]
@@ -993,7 +1039,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 ---
 
-### Example 15 | 4.5.6 Transformer and high-voltage transmission [8 marks]
+### Example 16 | 4.5.6 Transformer and high-voltage transmission [8 marks]
 
 **Question:** A transformer has 1000 turns on the primary coil and 50 turns on the secondary coil. The primary is connected to a 240 V a.c. supply.
 (a) Calculate the secondary voltage. [2]
@@ -1035,7 +1081,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | 4.1 magnets / fields | current creates a field | 4.5.3 electromagnet | electromagnet = 4.1 field + 4.2.2 current |
 | 4.2.1 charge | directed movement of charge | 4.2.2 current | current is the rate of flow of charge |
 | 4.2.2 current | `I = Q/t` | 4.2.5 energy | charge × voltage = energy; energy / time = power |
-| 4.2.3 voltage | `V = IR` | 4.2.4 resistance | voltage drives current; resistance opposes it |
+| 4.2.2 current + 4.2.3 voltage | `R = V/I` | 4.2.4 resistance | voltage and current together define resistance |
 | 4.2.4 resistance | series/parallel combination | 4.3.2 circuits | resistance rules determine current and p.d. sharing |
 | 4.2.4 resistance | temperature/light changes resistance | 4.3.3 potential divider | thermistor/LDR converts an environmental change into a voltage change |
 | 4.2.5 power | `P = IV` | 4.4 fuse | calculate current from power and voltage, then choose a fuse |
@@ -1050,9 +1096,9 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 |---|---|---|
 | 4.2.5 power / energy | **Topic 2 Thermal physics** | current through resistance → electrical energy to internal energy → temperature rise (Joule heating) |
 | 4.2.4 resistance and temperature | **Topic 2 Thermal physics** | metal resistance increases with temperature; an NTC thermistor is the opposite |
-| 3.3 Electromagnetic spectrum | **Topic 3 Waves** | changing electric and magnetic fields regenerate each other and form electromagnetic waves; light is an electromagnetic wave |
-| 4.3 circuits | **Paper 4 practical skills** | draw circuit diagrams, choose meter ranges, read meters and process data |
-| 4.4 electrical safety | **Topic 4 + everyday life** | fuses, earth wires and double insulation combine electrical quantities, materials and safe design |
+| 4.5 electromagnetic effects (A.2 fields) | **Topic 3 3.3 Electromagnetic spectrum** | changing electric and magnetic fields regenerate each other and form electromagnetic waves; light is an electromagnetic wave |
+| 4.3 circuits (meter use) | **Topic 1 Physical quantities and measurement** | choose meter ranges, read meters and process data |
+| 4.4 electrical safety (fuse choice) | **Topic 1 Energy, work and power** | find current from `P = IV`, then choose a fuse |
 
 ### 2.7.3 One kettle tells the whole chapter
 
@@ -1123,7 +1169,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 ### 3.2 Unit conversions
 
 | Conversion | Relationship |
-|---|---|---|
+|---|---|
 | time | `1 min = 60 s`; `1 h = 3600 s` |
 | power | `1 kW = 1000 W` |
 | energy | `1 kWh = 3.6 × 10⁶ J` |
@@ -1141,7 +1187,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 |---|---|
 | Protons are transferred during friction | Only **electrons** are transferred |
 | Current direction is the electron flow | Conventional current is + → −; electrons flow − → + |
-| Electrons travel from the power station at nearly light speed | Electrons drift at only mm/s; the energy is carried by the electromagnetic field |
+| Electrons travel from the power station at nearly light speed | Electrons drift at only about **0.1 mm/s or less**; the energy is carried by the electromagnetic field |
 | Ammeter in parallel, voltmeter in series | Ammeter in series, voltmeter in parallel |
 | e.m.f. and p.d. are identical | Both are W/Q, but e.m.f. is for the source/circuit and p.d. for a component |
 | Filament lamps and diodes obey I ∝ V | They are non-ohmic; their I–V graphs are not straight lines |
@@ -1173,6 +1219,9 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 |---|---|---|
 | **Define e.m.f.** | The e.m.f. is the **work done by the source per unit charge** in moving charge around a **complete circuit**. | work done / per unit charge / complete circuit |
 | **Define p.d.** | The p.d. is the **work done per unit charge** as charge passes through a **component**. | work done / per unit charge / component |
+| **Define electric current** | The electric current is the **charge passing a point per unit time** (`I = Q/t`). | charge / per unit time |
+| **Define electric field** | An electric field is a **region in which an electric charge experiences a force**. | region / charge / force |
+| **Define magnetic field** | A magnetic field is a **region in which a magnetic pole experiences a force**. | region / magnetic pole / force |
 | **Charging by friction** | When two insulators are rubbed, **electrons are transferred** from one to the other. The object that **loses electrons** becomes **positive**; the one that **gains electrons** becomes **negative**. | electrons transferred / lose → positive / gain → negative |
 | **Electric field direction** | The direction of the electric field is the direction of the **force on a positive charge** placed at that point. | force / positive charge |
 | **Soft iron vs steel** | **Soft iron** is easily magnetised and demagnetised, so it is used for **electromagnet cores**. **Steel** retains its magnetism, so it is used for **permanent magnets**. | easily magnetised/demagnetised / retains magnetism |
@@ -1291,6 +1340,12 @@ E = P t
 | **a.c. generator** | generator using slip rings to produce alternating current |
 | **d.c. motor** | motor using a split-ring commutator to keep rotating |
 | **Transformer** | changes an alternating voltage; `V_p/V_s = N_p/N_s` |
+| **Electromagnet** | coil with a soft-iron core; magnetic when current flows, demagnetised when the current stops |
+| **Trip switch** | switch that opens the circuit when the current is too large; can be reset |
+| **Brushes** | sliding contacts that connect the rotating coil/commutator to the external circuit |
+| **Slip rings** | continuous rings that connect a rotating coil to the external circuit, producing a.c. |
+| **Motor effect** | the force on a current-carrying conductor in a magnetic field |
+| **Generator effect** | the induction of an e.m.f. when a conductor cuts field lines or flux changes |
 
 ---
 
@@ -1311,6 +1366,9 @@ E = P t
 13. Can you calculate electrical power, energy in kWh and cost?
 14. Can you describe the field around a straight wire and a solenoid, and use the right-hand grip rule?
 15. Can you use Fleming's left-hand rule to find the force on a current-carrying conductor?
+16. Can you describe how the magnetic effect of a current is used in a relay and a loudspeaker?
+17. Can you describe the action of the brushes and the split-ring commutator in a d.c. motor?
+18. Can you determine the direction of the force on a beam of charged particles in a magnetic field?
 
 ---
 
@@ -1398,7 +1456,7 @@ E = P t
 
 - A current **is** moving charge. Oersted (1820) found that a compass needle deflects near a current-carrying wire — current creates a magnetic field (4.5.3).
 - A single moving charge is the smallest "current element", so it too carries a magnetic field; a steady current is simply an enormous number of them drifting the same way.
-- In a **neutral wire**, the stationary positive ions and the drifting electrons produce **equal and opposite electric fields**, so the net E is zero; but only the moving electrons produce B, and their B fields add → **net B only**.
+- In a **neutral wire**, the stationary positive ions and the drifting electrons produce **equal and opposite electric fields**, so the net **transverse** E is zero; a small **longitudinal** E field (`E = V/L`) remains to drive the current. The moving electrons produce B, and their B fields add → **net B only**.
 - Exam link: this is exactly why a current-carrying coil is an electromagnet (4.5.3).
 
 **② Why a permanent magnet shows only a magnetic field**
