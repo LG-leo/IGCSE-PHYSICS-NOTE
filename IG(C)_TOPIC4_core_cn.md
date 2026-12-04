@@ -104,7 +104,7 @@
 #### 4.2.2 电流（Electric Current）
 
 - Electric current is the **rate of flow of charge**.
-- 电流是**电荷的流动率**。
+- 电流是**每秒通过某点的电荷量**。
 - **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges.
 - **电流表（ammeter）**：**串联**接入电路；模拟/数字电流表有不同量程。
 - **Conduction in metals**: due to the movement of **free electrons**.
@@ -193,7 +193,7 @@
 | switch | 接通/断开电路 |
 | fixed resistor | 固定电阻 |
 | variable resistor | 电阻可调 |
-| potential divider | 分压（两电阻串联，取中间电压） |
+| potential divider | 分压（两电阻串联，从分压点取出电压） |
 | heater | 电能 → 内能 |
 | thermistor（NTC only） | 温度升高 → 电阻**减小** |
 | LDR（light-dependent resistor） | 光照增强 → 电阻**减小** |
@@ -449,7 +449,7 @@
 | **Magnetic field**（磁场） | 磁极受到磁力的区域 |
 | **Magnetic field line**（磁感线） | 表示磁场方向与强弱的假想线 |
 | **Electric charge**（电荷） | 正电荷或负电荷 |
-| **Electric current**（电流） | 电荷的流动率 |
+| **Electric current**（电流） | 每秒通过某点的电荷量 |
 | **e.m.f.**（电动势） | 电源对单位电荷沿完整回路所做的功 |
 | **p.d.**（电势差） | 单位电荷通过元件时所做的功 |
 | **Resistance**（电阻） | `R = V/I`，单位 Ω |

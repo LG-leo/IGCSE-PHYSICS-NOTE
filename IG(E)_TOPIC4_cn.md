@@ -288,8 +288,8 @@ Sources:
   - 两个物体带**等量异种**电荷。
 - **Conductor/insulator test**: connect a cell, a lamp and two leads with a gap; place the material across the gap. The lamp lights if the material is a conductor; it does not light if it is an insulator.
 - **导体/绝缘体实验**：把电池、灯泡和两根带缺口的导线连成电路；把材料接在缺口两端。灯亮 → 导体；灯不亮 → 绝缘体。
-- **Electroscope**: bring a charged object near or touch it to the cap. Charge spreads to the stem and leaf; like charges repel, so the leaf diverges. More charge → larger angle. Charging by contact gives the same sign; charging by induction gives the opposite sign.
-- **验电器**：带电体靠近或接触金属盘，电荷传到金属杆和金箔；同种电荷相斥，金箔张开。电荷越多，张角越大。接触起电带同种电荷；感应起电带异种电荷。
+- **Electroscope**: bring a charged object near or touch it to the cap. If touched, charge is **transferred** and spreads to the stem and leaf; if only brought near, the electroscope's charge is **redistributed** (cap: opposite charge to the object; stem and leaf: same charge as the object). Like charges on the leaf repel, so it diverges. More charge → larger angle. Charging by contact gives the same sign; charging by induction gives the opposite sign.
+- **验电器**：带电体**接触**金属盘时，电荷传到金属杆和金箔；仅**靠近**时，验电器内电荷**重新分布**（盘带异种电荷，杆与金箔带同种电荷）；金箔同种电荷相斥而张开。电荷越多，张角越大。接触起电带同种电荷；感应起电带异种电荷。
 - **Electron model / 电子模型**:
   - Conductors (copper, aluminium, graphite) have **free electrons** that can move;
   - 导体（铜、铝、石墨）：有**自由电子**，电荷容易移动；
@@ -330,7 +330,7 @@ Sources:
 > 🔗 **知识连接：** 电流由 4.2.1 的电荷运动形成；电流越大，4.5.3 的磁场越强；4.4 的保险丝按电流大小选择。
 
 - Electric current is the **rate of flow of charge**.
-- 电流是**电荷的流动率**。
+- 电流是**每秒通过某点的电荷量**。
 - `I = Q / t`, unit ampere (A), 1 A = 1 C/s.
 - `I = Q / t`，单位安培（A），1 A = 1 C/s。
 - **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges. Choose a range larger than the expected current, as close to it as possible; read an analogue meter to half a division.
@@ -361,8 +361,8 @@ Sources:
 - 电子**不**以光速运动；以近光速传播的是**电场/能量**。
 - An ammeter must be in series; connecting it in parallel can short-circuit the supply.
 - 电流表必须串联；并联可能造成短路。
-- Current is the rate of charge flow, not the amount of charge; it is not "used up".
-- 电流是电荷流动率，不是电荷量；电流不会被"用完"。
+- Current is the **rate of flow of charge**, not the amount of charge; it is not "used up".
+- 电流是**每秒通过的电荷量**（不是电荷总量）；电流不会被"用完"。
 
 #### 4.2.3 电动势与电势差（Electromotive Force and Potential Difference）
 
@@ -382,7 +382,7 @@ Sources:
 - `E = W / Q`（e.m.f.）
 - `V = W / Q` (p.d.)
 - `V = W / Q`（p.d.）
-- ⚠️ **Symbol alert:** `E` carries three meanings in this chapter — **e.m.f.** (`E = W/Q`), **electrical energy** (`E = IVt`) and **electric field strength** (`E = F/Q`, Appendix A.1). Write the quantity name beside the symbol.
+- ⚠️ **Symbol alert:** `E` carries three meanings in this chapter — **e.m.f.** (`E = W/Q`), **electrical energy** (`E = IVt`) and **electric field strength** (`E = F/Q`, Appendix A.1). Read the context, and in your answers write the quantity name next to the symbol.
 - ⚠️ **符号提醒**：本章 `E` 有三种含义——**电动势**（`E = W/Q`）、**电能**（`E = IVt`）、**电场强度**（`E = F/Q`，见附录 A.1）。答题时把物理量名称写在符号旁边。
 - In a resistor: `V = I R` (link to 4.2.4).
 - 在电阻上：`V = I R`（与 4.2.4 联系）。
@@ -526,7 +526,7 @@ Sources:
 | switch | 接通/断开电路 |
 | fixed resistor | 固定电阻 |
 | variable resistor | 电阻可调 |
-| potential divider | 分压（两电阻串联，取中间电压） |
+| potential divider | 分压（两电阻串联，从分压点取出电压） |
 | heater | 电能 → 内能 |
 | thermistor（NTC only） | 温度升高 → 电阻**减小** |
 | LDR（light-dependent resistor） | 光照增强 → 电阻**减小** |
@@ -613,8 +613,8 @@ Sources:
 
 - For a constant current, the p.d. across a conductor increases as its resistance increases (`V = IR`).
 - 对**恒定电流**，导体两端 p.d. 随电阻增大而增大（`V = IR`）。
-- **Variable potential divider**: a variable resistor connected as a three-terminal device. The **sliding contact** divides the resistance track into two parts, R₁ (input end to slider) and R₂ (slider to the other end); the output is taken across one part. Moving the slider changes the ratio `R₁/R₂`, so `V_out = V_supply × R₂/(R₁ + R₂)` changes **continuously**.
-- **可变分压器**：滑动变阻器接成三端。**滑动触点**把电阻轨道分成两段：R₁（输入端到触点）和 R₂（触点到另一端），输出取自其中一段。移动触点就改变 `R₁/R₂` 的比值，所以 `V_out = V_supply × R₂/(R₁ + R₂)` **连续变化**。
+- **Variable potential divider**: a variable resistor connected as a three-terminal device. The **sliding contact** divides the resistance track into two parts, R₁ (input end to slider) and R₂ (slider to the other end); the output is taken across one part. Moving the slider changes the ratio `R₁/R₂`, so the output p.d. `V_out = V_supply × R₂/(R₁ + R₂)` changes **continuously** (shown for output across R₂; if the output is across R₁, swap R₁ and R₂).
+- **可变分压器**：滑动变阻器接成三端。**滑动触点**把电阻轨道分成两段：R₁（输入端到触点）和 R₂（触点到另一端），输出取自其中一段。移动触点就改变 `R₁/R₂` 的比值，所以 `V_out = V_supply × R₂/(R₁ + R₂)` **连续变化**（以 R₂ 端输出为例；若取 R₁ 端输出，把 R₁、R₂ 对调）。
 - **Potential divider equation**: `R₁ / R₂ = V₁ / V₂`.
 - **分压公式**：`R₁ / R₂ = V₁ / V₂`。
 - **Sensor divider**: if the thermistor is `R₂`, temperature ↑ → `R₂` ↓ → `V_out` ↓. If the LDR is `R₂`, light ↑ → `R₂` ↓ → `V_out` ↓. Swapping the positions reverses the response.
@@ -689,8 +689,8 @@ Sources:
 
 - An e.m.f. is induced in a conductor when it **moves across a magnetic field** (cuts field lines) or when the **magnetic field linking it changes**.
 - **导体切割磁感线**，或**穿过导体的磁场发生变化**时，导体中会产生**感应 e.m.f.**。
-- Experiment: moving a magnet into or out of a coil causes a galvanometer to deflect.
-- 实验：磁铁插入/拔出线圈，检流计偏转；导体在磁场中运动。
+- Experiment: moving a magnet into or out of a coil causes a galvanometer to deflect; alternatively, move a wire between the poles of a magnet.
+- 实验：磁铁插入/拔出线圈，检流计偏转；也可让导线在磁极之间运动。
 - **Factors affecting the magnitude of the induced e.m.f.**: speed of movement, strength of the magnetic field, number of turns on the coil, area of the coil.
 - **影响感应 e.m.f. 大小的因素**：运动速度、磁场强弱、线圈匝数、线圈面积（切割方式/角度也有影响）。
 - **Lenz's law**: the direction of the induced e.m.f./current **opposes the change** that causes it.
@@ -719,7 +719,7 @@ Sources:
 - **旋转磁铁式**：磁铁在固定线圈旁转动；磁场变化在线圈中感应 e.m.f.，**不需要滑环**。
 - The coil rotates at constant speed → the induced e.m.f. changes in magnitude and direction periodically → **alternating current**.
 - 线圈匀速转动 → 感应 e.m.f. 的大小和方向周期性变化 → **交流电**。
-- **e.m.f.–time graph** is **approximately** sinusoidal (ideal case: constant speed, uniform field):
+- **e.m.f.–time graph** is approximately sinusoidal (the ideal case: coil rotating at constant speed in a uniform field):
 - **e.m.f.–时间图像**为**近似**正弦曲线（理想情况：匀速转动、匀强磁场）：
   - when the **plane of the coil is parallel** to the field, the sides cut field lines at the greatest rate → e.m.f. is **maximum**;
   - 线圈平面**平行**磁场时，边切割磁感线最快 → e.m.f. **最大**；
@@ -917,6 +917,7 @@ Sources:
 | 4.2.3 e.m.f. 与 p.d. | 例题 5 |
 | 4.2.4 电阻与 I–V 图 | 例题 6 |
 | 4.2.5 电功率与电能 | 例题 7 |
+| 4.3.1 电路图与元件 | —（本版暂无对应例题）|
 | 4.3.2 串联与并联 | 例题 8 |
 | 4.3.3 分压器与传感器 | 例题 9 |
 | 4.4 用电安全 | 例题 10 |
@@ -1031,7 +1032,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 ---
 
-### 例题 5｜4.2.3 e.m.f. 与 p.d.[4 marks]
+### 例题 5｜4.2.3 e.m.f. 与 p.d. [4 marks]
 
 **题目 / Question：**
 (a) Define electromotive force (e.m.f.).
@@ -1083,7 +1084,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 (a) `R = V/I = 1.0/0.20 = 5.0 Ω` (using any pair gives 5.0 Ω).
 (b) A **straight line through the origin**; the resistance is constant, so the resistor is **ohmic**.
 (c) As the current increases, the filament’s **temperature increases**, so its **resistance increases**. Therefore `V/I` is not constant and the graph curves.
-(d) Folding halves the length, so each half has `R = 8.0/2 = 4.0 Ω` (`R ∝ L`). The two halves in parallel: `1/R = 1/4.0 + 1/4.0 = 1/2`, so `R = 2.0 Ω`. (Equivalent route: folding doubles the cross-sectional area, and `R ∝ 1/A`.)
+(d) Folding halves the length, so each half has `R = 8.0/2 = 4.0 Ω` (`R ∝ L`). The two halves in parallel: `1/R = 1/4.0 + 1/4.0 = 1/2`, so `R = 2.0 Ω`. (Equivalent route: folding doubles the cross-sectional area, so `R ∝ 1/A` gives the same answer.)
 
 **Mark scheme / 评分标准：**
 
@@ -1115,13 +1116,13 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 **中文对照 / Chinese：**
 - 题意：2.0 kW、230 V 电水壶工作 3.0 min，求电流、合适保险丝、电能和电费。
-- 答案要点：I = P/V = 8.7 A；选 13 A 保险丝；E = Pt = 3.6 × 10^5 J；即 0.10 kWh，费用 ¥0.050。
+- 答案要点：I = P/V = 8.7 A；选 13 A 保险丝；E = Pt = 3.6 × 10^5 J；即 0.10 kWh，费用 ¥0.05。
 
 **参考答案 / Model answer：**
 (a) `I = P/V = 2000/230 = 8.7 A`
 (b) **13 A**, because it is the smallest standard fuse rating **greater than** the normal current of 8.7 A.
 (c) `E = P t = 2000 × (3.0 × 60) = 3.6 × 10^5 J`
-(d) `E = 3.6 × 10^5 / 3.6 × 10^6 = 0.10 kWh`; cost `= 0.10 × 0.50 = ¥0.050`.
+(d) `E = 3.6 × 10^5 / 3.6 × 10^6 = 0.10 kWh`; cost `= 0.10 × 0.50 = ¥0.05`.
 
 **Mark scheme / 评分标准：**
 
@@ -1130,11 +1131,11 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 | M1 | uses `I = P/V` |
 | A1 | `8.7 A` (accept 8.70 A) |
 | B1 | 13 A (the smallest standard rating above 8.7 A) |
-| B1 | because it is the smallest standard rating above 8.7 A, so it will not melt in normal use |
+| B1 | the 3 A and 5 A fuses **would melt** in normal use, so they are unsuitable |
 | M1 | uses `E = P t` and converts minutes to seconds |
 | A1 | `3.6 × 10^5 J` |
 | B1 | `0.10 kWh` |
-| A1 | `¥0.050`（必须带币种）|
+| A1 | `¥0.05`（必须带币种）|
 
 **IGCSE 易错提醒 / Trap：** kWh 计算中功率用 **kW**、时间用 **h**；焦耳计算中功率用 **W**、时间用 **s**。不要混用。
 
@@ -1173,7 +1174,7 @@ branch currents: `I₁ = 6.0/4.0 = 1.5 A`, `I₂ = 6.0/6.0 = 1.0 A`.
 | A1 | parallel `R_total = 2.4 Ω` |
 | M1 | parallel `I_total = V/R_total` |
 | A1 | `I_total = 2.5 A` |
-| B1 | branch currents `1.5 A` and `1.0 A` (or equal p.d. 6.0 V across each branch) |
+| B1 | branch currents `1.5 A` and `1.0 A` (accept working via the 6.0 V p.d. across each branch) |
 
 **IGCSE 易错提醒 / Trap：** 串联**电流相同、电压分配**；并联**电压相同、电流分配**。并联总电阻必须**小于任一支路电阻**。
 
@@ -1383,7 +1384,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 ### 例题 16｜4.5.6 变压器与高压输电 [8 marks]
 
-**题目 / Question：** A transformer has 1000 turns on the primary coil and 50 turns on the secondary coil. The primary is connected to a 240 V a.c. supply.
+**题目 / Question：** A transformer has 1000 turns on the primary coil and 50 turns on the secondary coil. The primary is connected to a 240 V a.c. supply. (UK mains may be quoted as 230 V or 240 V in Cambridge questions; use the value given.)
 (a) Calculate the secondary voltage. [2]
 (b) The current in the secondary coil is 2.0 A. Calculate the current in the primary coil, assuming an ideal transformer. [2]
 (c) Explain why the transformer does not work with a d.c. supply. [2]
@@ -1391,6 +1392,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 **中文对照 / Chinese：**
 - 题意：1000 匝原线圈、50 匝副线圈、240 V 交流输入，求副电压；副电流 2.0 A 求原电流；解释直流不工作和高压输电优点。
+- 注：剑桥真题中市电有 230 V 与 240 V 两种，按题目给的数值计算。
 - 答案要点：Vs = 240 × 50/1000 = 12 V；理想时 Ip = 0.10 A；直流磁通不变，无感应 e.m.f.；高压同功率下电流更小，减少 I²R 线路损耗。
 
 **参考答案 / Model answer：**
@@ -1425,7 +1427,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | From 起点 | Through 经过 | To 终点 | 中文连接 | English connection |
 |---|---|---|---|---|
 | 4.1 磁铁 / 磁场 | 电流产生磁场 | 4.5.3 电磁铁 | 电磁铁 = 4.1 的磁场 + 4.2.2 的电流 | electromagnet = 4.1 field + 4.2.2 current |
-| 4.2.1 电荷 | 电荷定向移动 | 4.2.2 电流 | 电流就是电荷的流动率 | current is the rate of flow of charge |
+| 4.2.1 电荷 | 电荷定向移动 | 4.2.2 电流 | 电流就是每秒通过某点的电荷量 | current is the rate of flow of charge |
 | 4.2.2 电流 | `I = Q/t` | 4.2.5 电能 | 电荷量 × 电压 = 能量；再除以时间 = 功率 | charge × voltage = energy; energy / time = power |
 | 4.2.2 电流 + 4.2.3 电压 | `R = V/I` | 4.2.4 电阻 | 电压与电流之比定义电阻 | voltage and current together define resistance |
 | 4.2.4 电阻 | 串联/并联组合 | 4.3.2 电路 | 电阻规则决定电流和电压分配 | resistance rules determine current and p.d. sharing |
@@ -1750,7 +1752,7 @@ E = P t
 | **Magnetic field line**（磁感线） | 表示磁场方向与强弱的假想线 |
 | **Electric charge**（电荷） | 正电荷或负电荷；单位库仑（C） |
 | **Electric field**（电场） | 电荷受到力的区域 |
-| **Electric current**（电流） | 电荷的流动率，`I = Q/t` |
+| **Electric current**（电流） | 每秒通过某点的电荷量，`I = Q/t` |
 | **Conventional current**（规定电流） | 从正极到负极的方向 |
 | **e.m.f.**（电动势） | 电源对单位电荷沿完整回路所做的功 |
 | **p.d.**（电势差） | 单位电荷通过元件时所做的功 |
@@ -2261,11 +2263,11 @@ E = P t
 
 | 小节 | 本附录是否覆盖 |
 |---|---|
-| 4.2.1 电荷 / 电场 | ✅ **A.1** |
-| 4.2.2 电流 | ✅ **A.3** |
-| 4.2.3 e.m.f. / p.d. | ✅ **A.4** |
-| 4.2.4 电阻 / I–V 图像 | ✅ **A.5** |
-| 4.2.5 功率 / 电能 | ✅ **A.6** |
+| 4.2.1 电荷 / 电场 | ✅ A.1** |
+| 4.2.2 电流 | ✅ A.3** |
+| 4.2.3 e.m.f. / p.d. | ✅ A.4** |
+| 4.2.4 电阻 / I–V 图像 | ✅ A.5** |
+| 4.2.5 功率 / 电能 | ✅ A.6** |
 | 4.3 电路、4.4 安全、4.5 电磁效应 | ❌ 未写——考试内容看 Part 2；与 4.5 的关联看 **A.2 ⑧** |
 
 > 附录只做“为什么”，不做“怎么答”。考试答题仍然只用 Part 2 的 考纲表述。

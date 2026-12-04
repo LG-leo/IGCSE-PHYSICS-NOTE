@@ -237,12 +237,12 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - Two types of charge: **positive** and **negative**.
 - **Like charges repel, unlike charges attract**.
 - A **neutral** object contains **equal amounts** of positive and negative charge — it is not "charge-free".
-- **Charging by friction**: rub insulators together, e.g. a plastic rod or balloon attracts small pieces of paper; an **electroscope** can detect the charge.
+- **Charging by friction**: rub two insulators together (e.g. a plastic rod or balloon on a cloth); the rubbed object attracts small pieces of paper; an **electroscope** can detect the charge.
 - **The mechanism**: only **negative charge (electrons)** is transferred; protons do not move.
   - Losing electrons → positive charge; gaining electrons → negative charge.
   - The two objects receive **equal and opposite** charges.
 - **Conductor/insulator test**: connect a cell, a lamp and two leads with a gap; place the material across the gap. The lamp lights if the material is a conductor; it does not light if it is an insulator.
-- **Electroscope**: bring a charged object near or touch it to the cap. Charge spreads to the stem and leaf; like charges repel, so the leaf diverges. More charge → larger angle. Charging by contact gives the same sign; charging by induction gives the opposite sign.
+- **Electroscope**: bring a charged object near or touch it to the cap. If touched, charge is **transferred** and spreads to the stem and leaf; if only brought near, the electroscope's charge is **redistributed** (cap: opposite charge to the object; stem and leaf: same charge as the object). Like charges on the leaf repel, so it diverges. More charge → larger angle. Charging by contact gives the same sign; charging by induction gives the opposite sign.
 - **Electron model**:
   - Conductors (copper, aluminium, graphite) have **free electrons** that can move;
   - Insulators (plastic, glass, dry wood) have electrons that are not free to move.
@@ -290,7 +290,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - Conventional current and electron flow are in opposite directions.
 - Electrons do not travel at the speed of light; the **field/energy** does.
 - An ammeter must be in series; connecting it in parallel can short-circuit the supply.
-- Current is the **rate of flow of charge**, not the amount of charge.
+- Current is the **rate of flow of charge**, not the amount of charge; it is not "used up".
 
 #### 4.2.3 Electromotive Force and Potential Difference
 
@@ -347,7 +347,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - Ohm's law is: for a metallic conductor at **constant temperature**, the current is **proportional** to the p.d. (`I ∝ V`, so `R` is constant).
 - **Why the old wording is wrong:** a filament lamp still satisfies `V = IR` at any instant (with its instantaneous `R`); what fails is Ohm's law, because `R` is not constant.
 - In reverse, a diode has **negligible (almost zero) current**; do not call it a perfect insulator.
-- For a metal, resistance **increases** with temperature.
+- For a metal, resistance **increases** with temperature; for an NTC thermistor it **decreases**.
 - Do not swap the ammeter and voltmeter connections.
 - Axis convention: exam questions may plot either **I against V** or **V against I**. If I is on the vertical axis (I–V graph), the filament curve **flattens**; on a V–I graph it **steepens**. `R = V/I` is the ratio of the coordinates at one point, not the slope — this matters for curved (non-ohmic) graphs; for an ohmic straight line through the origin, the V–I gradient does equal R.
 
@@ -455,7 +455,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 > 🔗 **Knowledge links:** potential divider = series p.d. sharing (4.3.2) + sensors (4.3.1); safety circuits also use current limiting and voltage division.
 
 - For a constant current, the p.d. across a conductor increases as its resistance increases (`V = IR`).
-- **Variable potential divider**: a variable resistor connected as a three-terminal device. The **sliding contact** divides the resistance track into two parts, R₁ (input end to slider) and R₂ (slider to the other end); the output is taken across one part. Moving the slider changes the ratio `R₁/R₂`, so the output p.d. `V_out = V_supply × R₂/(R₁ + R₂)` changes **continuously**.
+- **Variable potential divider**: a variable resistor connected as a three-terminal device. The **sliding contact** divides the resistance track into two parts, R₁ (input end to slider) and R₂ (slider to the other end); the output is taken across one part. Moving the slider changes the ratio `R₁/R₂`, so the output p.d. `V_out = V_supply × R₂/(R₁ + R₂)` changes **continuously** (shown for output across R₂; if the output is across R₁, swap R₁ and R₂).
 - **Potential divider equation**: `R₁ / R₂ = V₁ / V₂`.
 - **Sensor divider**: if the thermistor is `R₂`, temperature ↑ → `R₂` ↓ → `V_out` ↓. If the LDR is `R₂`, light ↑ → `R₂` ↓ → `V_out` ↓. Swapping the positions reverses the response.
 
@@ -664,6 +664,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 | 4.2.3 e.m.f. and p.d. | Example 5 |
 | 4.2.4 Resistance and I–V graphs | Example 6 |
 | 4.2.5 Power and energy | Example 7 |
+| 4.3.1 Circuit diagrams and circuit components | — (no example in this edition) |
 | 4.3.2 Series and parallel | Example 8 |
 | 4.3.3 Potential divider and sensors | Example 9 |
 | 4.4 Electrical safety | Example 10 |
@@ -828,7 +829,7 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 (a) `I = P/V = 2000/230 = 8.7 A`
 (b) **13 A**, because it is the smallest standard fuse rating **greater than** the normal current of 8.7 A.
 (c) `E = P t = 2000 × (3.0 × 60) = 3.6 × 10^5 J`
-(d) `E = 3.6 × 10^5 / 3.6 × 10^6 = 0.10 kWh`; cost `= 0.10 × 0.50 = ¥0.050`.
+(d) `E = 3.6 × 10^5 / 3.6 × 10^6 = 0.10 kWh`; cost `= 0.10 × 0.50 = ¥0.05`.
 
 **Mark scheme:**
 
@@ -837,11 +838,11 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 | M1 | uses `I = P/V` |
 | A1 | `8.7 A` (accept 8.70 A) |
 | B1 | 13 A (the smallest standard rating above 8.7 A) |
-| B1 | because it is the smallest standard rating above 8.7 A, so it will not melt in normal use |
+| B1 | the 3 A and 5 A fuses **would melt** in normal use, so they are unsuitable |
 | M1 | uses `E = P t` and converts minutes to seconds |
 | A1 | `3.6 × 10^5 J` |
 | B1 | `0.10 kWh` |
-| A1 | `¥0.050` (currency required) |
+| A1 | `¥0.05` (currency required) |
 
 **IGCSE trap:** For kWh, use power in **kW** and time in **hours**. For joules, use power in **W** and time in **seconds**. Never mix them.
 
@@ -874,7 +875,7 @@ branch currents: `I₁ = 6.0/4.0 = 1.5 A`, `I₂ = 6.0/6.0 = 1.0 A`.
 | A1 | parallel `R_total = 2.4 Ω` |
 | M1 | parallel `I_total = V/R_total` |
 | A1 | `I_total = 2.5 A` |
-| B1 | branch currents `1.5 A` and `1.0 A` (or equal p.d. 6.0 V across each branch) |
+| B1 | branch currents `1.5 A` and `1.0 A` (accept working via the 6.0 V p.d. across each branch) |
 
 **IGCSE trap:** Series: **same current, p.d.s add**. Parallel: **same p.d., currents add**. Parallel resistance must be **smaller than either branch**.
 
@@ -1042,7 +1043,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 ### Example 16 | 4.5.6 Transformer and high-voltage transmission [8 marks]
 
-**Question:** A transformer has 1000 turns on the primary coil and 50 turns on the secondary coil. The primary is connected to a 240 V a.c. supply.
+**Question:** A transformer has 1000 turns on the primary coil and 50 turns on the secondary coil. The primary is connected to a 240 V a.c. supply. (UK mains may be quoted as 230 V or 240 V in Cambridge questions; use the value given.)
 (a) Calculate the secondary voltage. [2]
 (b) The current in the secondary coil is 2.0 A. Calculate the current in the primary coil, assuming an ideal transformer. [2]
 (c) Explain why the transformer does not work with a d.c. supply. [2]
