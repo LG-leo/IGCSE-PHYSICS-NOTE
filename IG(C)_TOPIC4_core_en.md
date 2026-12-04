@@ -69,6 +69,7 @@
 - **Charging by friction**: rub insulators together, e.g. a plastic rod or balloon attracts small pieces of paper; an **electroscope** can detect the charge.
 - **The mechanism**: only **negative charge (electrons)** is transferred; protons do not move.
   - Losing electrons → positive charge; gaining electrons → negative charge.
+  - The two objects receive **equal and opposite** charges.
 - **Electroscope**: touch the cap → charge **transferred** (same sign); bring near → charge **redistributed** (cap opposite, leaf same) → leaf diverges.
 - **Conductors vs insulators experiment**: test whether charge can move through different materials.
 - **Electron model**:
@@ -77,7 +78,7 @@
 
 #### 4.2.2 Electric Current
 
-- Electric current is related to the **flow of charge**.
+- Electric current is the **rate of flow** of charge.
 - **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges.
 - **Conduction in metals**: due to the movement of **free electrons**.
 - **Direct current (d.c.)**: current flows in one direction; **alternating current (a.c.)**: current repeatedly reverses direction.
