@@ -10,6 +10,17 @@
 
 ---
 
+## Before You Start
+
+This topic assumes you already know the four things below. If not, spend ten minutes on them first — otherwise you will recognise every word later but still not be able to string them into a sentence.
+
+1. **Atomic structure**: atom = a positive **nucleus** (protons + neutrons) plus orbiting **electrons**; the atom is neutral because proton number = electron number.
+2. **Charge and ions**: relative charge proton +1, neutron 0, electron −1; an atom that **loses electrons** becomes a positive ion, one that **gains electrons** becomes a negative ion.
+3. **Kinetic energy**: moving particles carry **kinetic energy**; the more kinetic energy and the more charge, the more likely they are to knock electrons out of atoms.
+4. **Electromagnetic waves**: gamma rays are **electromagnetic waves** — no charge, no mass, travel at the speed of light, high energy.
+
+> 🧠 **In one sentence:** an unstable nucleus → emits particles or EM waves → they ionise other atoms using their kinetic energy and charge → we tell α, β, γ apart by ionising and penetrating power, and describe how fast they decay by half-life.
+
 ## Part 1: Syllabus Structure
 
 | No. | Content | Chinese |

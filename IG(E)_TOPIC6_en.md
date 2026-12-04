@@ -22,6 +22,17 @@ Sources:
 
 ---
 
+## Before You Start
+
+This topic assumes you already know the four things below. If not, spend ten minutes on them first.
+
+1. **Wave quantities**: wavelength λ = distance between neighbouring crests; frequency f = vibrations per second; `v = f λ`; `c = 3.0 × 10⁸ m/s`.
+2. **The EM spectrum** (longest to shortest wavelength): radio → microwave → infrared → **visible** → ultraviolet → X-ray → gamma. Mnemonic: **R**adio **M**en **I**nvade **V**enus **U**sing **X**-ray **G**uns.
+3. **Light-year**: the distance light travels in **one year**, `1 ly ≈ 9.5 × 10¹⁵ m`. It is a unit of **distance**, not time.
+4. **Gravity**: any two masses attract; at the Earth's surface `g ≈ 9.8 N/kg`; the further from the centre, the weaker the field. Planets orbit the Sun because the Sun's gravity provides the centripetal force.
+
+> 🧠 **In one sentence:** Earth's rotation and orbit → day/night and seasons; the Sun holds the planets by gravity and shines by nuclear fusion; starlight reaching us is stretched by the expanding Universe → redshift → the Universe is expanding.
+
 ## Part 1: Syllabus Structure
 
 | No. | Content | Chinese |
@@ -73,11 +84,13 @@ Sources:
   - the presence of many elements in interstellar clouds of gas and dust;
   - the **rotation** of material in the cloud and the formation of an **accretion disc**.
 - The strength of the gravitational field at a planet's surface depends on the planet's **mass**; it decreases as the distance from the planet increases.
+  - **Why:** the field is produced by mass, and it weakens with distance (inverse-square). A more massive planet, or a point closer to its centre, therefore has a stronger field.
 - Calculate the time for light to travel a significant distance, e.g. between objects in the Solar System: `t = d / c`, where `c = 3.0 × 10⁸ m/s`.
 - The Sun contains **most of the mass** of the Solar System; this explains why the planets orbit the Sun.
 - The force that keeps an object in orbit around the Sun is the **gravitational attraction of the Sun**.
 - Planets, minor planets and comets have **elliptical orbits**; the Sun is **not at the centre** of the ellipse (except when the orbit is approximately circular).
 - Analyse and interpret planetary data: orbital distance, orbital duration, density, surface temperature and gravitational field strength at the surface.
+- **Light-year**: the **distance** light travels in a vacuum in one year, `1 ly ≈ 9.5 × 10¹⁵ m`; a unit of distance, not time.
 - As distance from the Sun increases: the Sun's gravitational field becomes weaker and the planets' **orbital speeds decrease**.
 - An object in an elliptical orbit travels **faster when it is closer to the Sun**; this can be explained by **conservation of energy** (lower potential energy, higher kinetic energy near the Sun).
 

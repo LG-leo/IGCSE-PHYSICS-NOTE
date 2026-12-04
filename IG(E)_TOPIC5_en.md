@@ -24,6 +24,17 @@ Sources:
 
 ---
 
+## Before You Start
+
+This topic assumes you already know the four things below. If not, spend ten minutes on them first — otherwise you will recognise every word later but still not be able to string them into a sentence.
+
+1. **Atomic structure**: atom = a positive **nucleus** (protons + neutrons) plus orbiting **electrons**; the atom is neutral because proton number = electron number.
+2. **Charge and ions**: relative charge proton +1, neutron 0, electron −1; an atom that **loses electrons** becomes a positive ion, one that **gains electrons** becomes a negative ion.
+3. **Kinetic energy**: moving particles carry **kinetic energy**; the more kinetic energy and the more charge, the more likely they are to knock electrons out of atoms.
+4. **Electromagnetic waves**: gamma rays are **electromagnetic waves** — no charge, no mass, travel at the speed of light, high energy.
+
+> 🧠 **In one sentence:** an unstable nucleus → emits particles or EM waves → they ionise other atoms using their kinetic energy and charge → we tell α, β, γ apart by ionising and penetrating power, and describe how fast they decay by half-life.
+
 ## Part 1: Syllabus Structure
 
 | No. | Content | Chinese |
@@ -174,6 +185,7 @@ Sources:
 - After n half-lives:
   - fraction remaining = **(1/2)^n**;
   - the count rate falls by the same factor (**if** the data include background, subtract it first).
+  - **Why the same factor?** In each half-life every nucleus that has not yet decayed has the same probability of decaying, so the count rate is halved each time. This is a statistical law: it only works for a very large number of nuclei.
 - **Core:** half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
 - **Supplement:** calculate half-life from data or decay curves **from which background has not been subtracted** (subtract it first).
 - The **type of radiation** and the **half-life** determine which isotope is used:

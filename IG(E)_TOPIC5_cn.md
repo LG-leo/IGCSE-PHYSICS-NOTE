@@ -40,6 +40,21 @@ Sources:
 
 ---
 
+## 开始之前（Before You Start）
+
+本主题默认你已经掌握下面四件事。没学过就先花十分钟补上，否则后面的每个词都认识、却串不成一句话。
+
+1. **原子结构**：原子 = 带正电的**原子核**（质子 + 中子）+ 绕核运动的**电子**；原子整体中性，因为质子数 = 电子数。
+   - Atom = a positive nucleus (protons + neutrons) plus orbiting electrons; neutral because proton number = electron number.
+2. **电荷与离子**：相对电荷 质子 +1、中子 0、电子 −1；原子**失去电子**变正离子，**得到电子**变负离子。
+   - Relative charge: proton +1, neutron 0, electron −1; lose electrons → positive ion, gain electrons → negative ion.
+3. **动能**：运动的粒子带**动能**；动能越大、电荷越大，撞上原子时越容易把电子打出去。
+   - Moving particles carry kinetic energy; more kinetic energy and more charge → more likely to knock electrons out of atoms.
+4. **电磁波**：γ 射线是**电磁波**，不带电、无质量、以光速传播，能量高。
+   - Gamma rays are electromagnetic waves: no charge, no mass, travel at the speed of light.
+
+> 🧠 **一句话串起来**：原子核不稳定 → 放出粒子或电磁波 → 粒子靠动能和电荷去**电离**别的原子 → 我们用"电离能力 / 穿透能力"区分 α、β、γ，用"半衰期"描述它们衰减多快。
+
 ## Part 1: 考纲结构（Syllabus Structure）
 
 | No. | Content | Chinese |
@@ -282,6 +297,8 @@ Sources:
   - 剩余未衰变比例 = **(1/2)^n**；
   - the count rate falls by the same factor (**if** the data include background, subtract it first).
   - 计数率也按同样比例下降（**若**数据含背景，先扣）。
+  - **Why the same factor?** In each half-life every nucleus that has not yet decayed has the same probability of decaying, so the count rate is halved each time. This is a statistical law: it only works for a very large number of nuclei.
+  - **为什么是同一个比例？** 每个半衰期内，尚未衰变的核都有相同的衰变概率，所以计数率每次都减半。这是统计规律，只对大量核成立。
 - **Core:** half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
 - **Core：** 可从**表格或衰变曲线**求半衰期；Core 计算**不含背景**。
 - **Supplement:** calculate half-life from data or decay curves **from which background has not been subtracted** (subtract it first).

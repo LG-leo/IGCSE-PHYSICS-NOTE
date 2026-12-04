@@ -36,6 +36,21 @@ Sources:
 
 ---
 
+## 开始之前（Before You Start）
+
+本主题默认你已经掌握下面四件事。没学过就先花十分钟补上。
+
+1. **波的基本量**：波长 λ = 相邻两个波峰之间的距离；频率 f = 每秒振动次数；`v = f λ`；光速 `c = 3.0 × 10⁸ m/s`。
+   - Wavelength λ = distance between neighbouring crests; frequency f = vibrations per second; `v = f λ`; `c = 3.0 × 10⁸ m/s`.
+2. **电磁波谱**（波长从长到短）：无线电波 → 微波 → 红外 → **可见光** → 紫外 → X 射线 → γ 射线。记忆口诀：**R**adio **M**en **I**nvade **V**enus **U**sing **X**-ray **G**uns。
+   - EM spectrum (longest to shortest wavelength): radio → microwave → infrared → **visible** → ultraviolet → X-ray → gamma. Mnemonic: Radio Men Invade Venus Using X-ray Guns.
+3. **光年**：光在**一年**里走过的距离，`1 ly ≈ 9.5 × 10¹⁵ m`。它是**距离**单位，不是时间单位。
+   - A light-year is the distance light travels in one year, `1 ly ≈ 9.5 × 10¹⁵ m`. It is a unit of **distance**, not time.
+4. **引力**：任何有质量的物体互相吸引；地球表面 `g ≈ 9.8 N/kg`；离中心越远，引力场越弱。行星绕太阳转，是因为太阳的引力提供向心力。
+   - Any two masses attract; at the Earth's surface `g ≈ 9.8 N/kg`; the further from the centre, the weaker the field. Planets orbit the Sun because the Sun's gravity provides the centripetal force.
+
+> 🧠 **一句话串起来**：地球自转公转 → 昼夜与季节；太阳靠引力拉住行星、靠核聚变发光；恒星的光传到地球 → 波长被宇宙膨胀拉长 → 红移 → 宇宙在膨胀。
+
 ## Part 1: 考纲结构（Syllabus Structure）
 
 | No. | Content | Chinese |
@@ -112,6 +127,8 @@ Sources:
   - 云的**旋转**形成**吸积盘**。
 - The strength of the gravitational field at a planet's surface depends on the planet's **mass**; it decreases as the distance from the planet increases.
 - 行星表面的**引力场强度**取决于行星的**质量**；离行星越远，引力场越弱。
+  - **Why:** the field is produced by mass, and it weakens with distance (inverse-square). A more massive planet, or a point closer to its centre, therefore has a stronger field.
+  - **为什么：** 引力场由质量产生，并随距离按平方减弱；所以行星质量越大、离中心越近，场越强。
 - Calculate the time for light to travel a significant distance, e.g. between objects in the Solar System: `t = d / c`, where `c = 3.0 × 10⁸ m/s`.
 - 计算光在太阳系中传播一段显著距离所需的时间：`t = d / c`，`c = 3.0 × 10⁸ m/s`。
 - The Sun contains **most of the mass** of the Solar System; this explains why the planets orbit the Sun.
@@ -122,6 +139,8 @@ Sources:
 - 行星、矮行星、彗星的轨道是**椭圆**；**太阳不在椭圆中心**（除非轨道近似圆形）。
 - Analyse and interpret planetary data: orbital distance, orbital duration, density, surface temperature and gravitational field strength at the surface.
 - 能分析行星数据：轨道距离、轨道周期、密度、表面温度、表面引力场强度。
+- **Light-year**: the **distance** light travels in a vacuum in one year, `1 ly ≈ 9.5 × 10¹⁵ m`; a unit of distance, not time.
+- **光年（light-year）**：光在真空中一年走过的**距离**，`1 ly ≈ 9.5 × 10¹⁵ m`；它是距离单位，不是时间单位。
 - As distance from the Sun increases: the Sun's gravitational field becomes weaker and the planets' **orbital speeds decrease**.
 - 离太阳越远：太阳引力场越弱，行星**轨道速度越小**。
 - An object in an elliptical orbit travels **faster when it is closer to the Sun**; this can be explained by **conservation of energy** (lower potential energy, higher kinetic energy near the Sun).

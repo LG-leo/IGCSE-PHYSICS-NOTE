@@ -10,6 +10,17 @@
 
 ---
 
+## Before You Start
+
+This topic assumes you already know the four things below. If not, spend ten minutes on them first.
+
+1. **Wave quantities**: wavelength λ = distance between neighbouring crests; frequency f = vibrations per second; `v = f λ`; `c = 3.0 × 10⁸ m/s`.
+2. **The EM spectrum** (longest to shortest wavelength): radio → microwave → infrared → **visible** → ultraviolet → X-ray → gamma. Mnemonic: **R**adio **M**en **I**nvade **V**enus **U**sing **X**-ray **G**uns.
+3. **Light-year**: the distance light travels in **one year**, `1 ly ≈ 9.5 × 10¹⁵ m`. It is a unit of **distance**, not time.
+4. **Gravity**: any two masses attract; at the Earth's surface `g ≈ 9.8 N/kg`; the further from the centre, the weaker the field. Planets orbit the Sun because the Sun's gravity provides the centripetal force.
+
+> 🧠 **In one sentence:** Earth's rotation and orbit → day/night and seasons; the Sun holds the planets by gravity and shines by nuclear fusion; starlight reaching us is stretched by the expanding Universe → redshift → the Universe is expanding.
+
 ## Part 1: Syllabus Structure
 
 | No. | Content | Chinese |
@@ -104,7 +115,7 @@
 | Seasons/moon phases are Supplement | Both are **Core** |
 | A light-year is a unit of time | It is a unit of **distance** |
 | Light travel time is Supplement | It is **6.1.2 Core** |
-| Redshift is Supplement content | Redshift is **Core**; CMBR/Hubble's law are Supplement |
+| Redshift is Supplement content | Redshift is **Core**; CMBR/Hubble's law are **Supplement** (not covered in this edition: CMBR = the microwave afterglow of the early Universe; Hubble's law = galaxies recede faster the further they are) |
 
 ---
 

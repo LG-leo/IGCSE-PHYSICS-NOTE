@@ -10,6 +10,21 @@
 
 ---
 
+## 开始之前（Before You Start）
+
+本主题默认你已经掌握下面四件事。没学过就先花十分钟补上。
+
+1. **波的基本量**：波长 λ = 相邻两个波峰之间的距离；频率 f = 每秒振动次数；`v = f λ`；光速 `c = 3.0 × 10⁸ m/s`。
+   - Wavelength λ = distance between neighbouring crests; frequency f = vibrations per second; `v = f λ`; `c = 3.0 × 10⁸ m/s`.
+2. **电磁波谱**（波长从长到短）：无线电波 → 微波 → 红外 → **可见光** → 紫外 → X 射线 → γ 射线。记忆口诀：**R**adio **M**en **I**nvade **V**enus **U**sing **X**-ray **G**uns。
+   - EM spectrum (longest to shortest wavelength): radio → microwave → infrared → **visible** → ultraviolet → X-ray → gamma. Mnemonic: Radio Men Invade Venus Using X-ray Guns.
+3. **光年**：光在**一年**里走过的距离，`1 ly ≈ 9.5 × 10¹⁵ m`。它是**距离**单位，不是时间单位。
+   - A light-year is the distance light travels in one year, `1 ly ≈ 9.5 × 10¹⁵ m`. It is a unit of **distance**, not time.
+4. **引力**：任何有质量的物体互相吸引；地球表面 `g ≈ 9.8 N/kg`；离中心越远，引力场越弱。行星绕太阳转，是因为太阳的引力提供向心力。
+   - Any two masses attract; at the Earth's surface `g ≈ 9.8 N/kg`; the further from the centre, the weaker the field. Planets orbit the Sun because the Sun's gravity provides the centripetal force.
+
+> 🧠 **一句话串起来**：地球自转公转 → 昼夜与季节；太阳靠引力拉住行星、靠核聚变发光；恒星的光传到地球 → 波长被宇宙膨胀拉长 → 红移 → 宇宙在膨胀。
+
 ## Part 1: 考纲结构（Syllabus Structure）
 
 | No. | Content | Chinese |
@@ -145,7 +160,7 @@
 | Seasons/moon phases are Supplement | Both are **Core** |
 | A light-year is a unit of time | It is a unit of **distance** |
 | Light travel time is Supplement | It is **6.1.2 Core** |
-| Redshift is Supplement content | Redshift is **Core**; CMBR/Hubble's law are Supplement |
+| Redshift is Supplement content | Redshift is **Core**; CMBR/Hubble's law are **Supplement** (not covered in this edition: CMBR = the microwave afterglow of the early Universe; Hubble's law = galaxies recede faster the further they are) |
 
 | 错误说法 | 正确理解 |
 |---|---|
@@ -154,7 +169,7 @@
 | 四季/月相是 Supplement | 都是 **Core** |
 | 光年是时间单位 | 是**距离**单位 |
 | 光传播时间属于 Supplement | 属于 **6.1.2 Core** |
-| 红移是整个 6.2.3 的 Supplement | 红移是 **Core**；CMBR/哈勃定律才是 Supplement |
+| 红移是整个 6.2.3 的 Supplement | 红移是 **Core**；CMBR/哈勃定律属 **Supplement**（本版不展开：CMBR = 早期宇宙的微波余晖；哈勃定律 = 星系越远退行越快）|
 
 ---
 
