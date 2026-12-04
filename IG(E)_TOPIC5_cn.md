@@ -225,7 +225,7 @@ Sources:
   - γ：不带电、穿透强 → 电离最弱。
 
 **Common traps / 易错点**
-- **Ionising power and penetrating power are usually opposite**: α is most ionising but least penetrating; γ is the reverse.
+- **Ionising power and penetrating power are opposite**: α is most ionising but least penetrating; γ is the reverse.
 - **电离能力与穿透能力通常相反**：α 电离最强但穿透最弱，γ 相反。
 - γ is uncharged, so it is **not deflected** by electric or magnetic fields.
 - γ 不带电，所以电场/磁场中**不偏转**。
@@ -275,7 +275,7 @@ Sources:
 #### 5.2.4 半衰期（Half-life）
 
 - **Half-life**: the time taken for **half the nuclei** of a particular isotope in any sample to decay.
-- **半衰期（half-life）**：某同位素的**一半原子核**发生衰变所需的时间。
+- **半衰期（half-life）**：某同位素在**任意样品**中**一半原子核**发生衰变所需的时间。
 - After n half-lives:
 - 经过 n 个半衰期：
   - fraction remaining = **(1/2)^n**;
@@ -329,7 +329,7 @@ Sources:
   - 使用**远程工具**（长柄钳、机械手）；
   - store and dispose of radioactive waste safely;
   - 规范**储存与处置**放射性废料；
-  - wear a **dosimeter** to monitor the accumulated dose.
+  - wear a **dosimeter** to monitor the accumulated dose (beyond the syllabus; 了解即可).
   - 佩戴**剂量计**监测累积剂量。
 - Three principles of radiation protection:
 - 防护三原则：

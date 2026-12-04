@@ -1,6 +1,6 @@
 # IGCSE Physics 0625 – Topic 5: Nuclear Physics（核物理）（Core 专用版）
 
-> **Core 专用版**：只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
+> **Core 专用版**：只保留 0625 考纲 **Core** 层级条目，与 `(E)` 版同源（Core / Extended 是同一份考纲的两档，不是“完整版 → 删减版”的关系）。
 > 小节内的 *Common traps* 已省略；Core 易错点汇总见 Part 4。
 > **Core-only edition.** Supplement, Extension and not-examined content has been removed.
 
@@ -108,6 +108,8 @@
 > Syllabus note: **β⁺ is not included**; "β" refers to the β⁻ particle.
 > 考纲说明：**β⁺ 不考**；β 指 β⁻ 粒子。
 
+> ⚠️ **电荷列属 Supplement 语境**：Core 只要求比较电离能力与穿透能力的相对强弱。
+
 #### 5.2.3 放射性衰变（Radioactive Decay）
 
 - **Radioactive decay**: an unstable nucleus spontaneously emits α particles, β particles and/or γ radiation, becoming more stable; the process is **spontaneous** and **random**.
@@ -118,7 +120,7 @@
 #### 5.2.4 半衰期（Half-life）
 
 - **Half-life**: the time taken for **half the nuclei** of a particular isotope in any sample to decay.
-- **半衰期（half-life）**：某同位素的**一半原子核**发生衰变所需的时间。
+- **半衰期（half-life）**：某同位素在**任意样品**中**一半原子核**发生衰变所需的时间。
 - After n half-lives:
 - 经过 n 个半衰期：
   - fraction remaining = **(1/2)^n**;
@@ -127,6 +129,8 @@
   - 计数率也按同样比例下降。
 - Half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
 - 可从**表格或衰变曲线**求半衰期；Core 计算**不涉及背景**。
+
+> 🧪 **算例：** 初始 800 counts/min，30 天后 200 counts/min。800 → 400 → 200 是 2 个半衰期 → 半衰期 = 30 ÷ 2 = 15 天。
 
 #### 5.2.5 安全防护（Safety Precautions）
 
@@ -146,7 +150,7 @@
   - 使用**远程工具**（长柄钳、机械手）；
   - store and dispose of radioactive waste safely;
   - 规范**储存与处置**放射性废料；
-  - wear a **dosimeter** to monitor the accumulated dose.
+  - wear a **dosimeter** to monitor the accumulated dose (beyond the syllabus; 了解即可).
   - 佩戴**剂量计**监测累积剂量。
 
 ---

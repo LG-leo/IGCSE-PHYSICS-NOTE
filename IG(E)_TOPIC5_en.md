@@ -140,7 +140,7 @@ Sources:
   - γ: uncharged and highly penetrating → **weakest** ionisation.
 
 **Common traps**
-- **Ionising power and penetrating power are usually opposite**: α is most ionising but least penetrating; γ is the reverse.
+- **Ionising power and penetrating power are opposite**: α is most ionising but least penetrating; γ is the reverse.
 - γ is uncharged, so it is **not deflected** by electric or magnetic fields.
 - α is easily stopped by paper externally, but is dangerous if **inhaled or swallowed**.
 - β particles are electrons, but they come from the **nucleus**, not from the electron shells.
@@ -200,7 +200,7 @@ Sources:
   - store and transport in **shielded containers** (e.g. lead);
   - use **remote handling tools** (long tongs, manipulators);
   - store and dispose of radioactive waste safely;
-  - wear a **dosimeter** to monitor the accumulated dose.
+  - wear a **dosimeter** to monitor the accumulated dose (beyond the syllabus; 了解即可).
 - Three principles of radiation protection:
   1. **reduce exposure time**;
   2. **increase distance** from the source;

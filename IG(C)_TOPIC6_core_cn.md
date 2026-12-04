@@ -1,6 +1,6 @@
 # IGCSE Physics 0625 – Topic 6: Space Physics（空间物理）（Core 专用版）
 
-> **Core 专用版**：只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
+> **Core 专用版**：只保留 0625 考纲 **Core** 层级条目，与 `(E)` 版同源（Core / Extended 是同一份考纲的两档，不是“完整版 → 删减版”的关系）。
 > 小节内的 *Common traps* 已省略；Core 易错点汇总见 Part 4。
 > **Core-only edition.** Supplement, Extension and not-examined content has been removed.
 
@@ -59,7 +59,7 @@
   - **eight named planets**, in order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune;
   - **八颗行星**，按离太阳由近到远：水星、金星、地球、火星、木星、土星、天王星、海王星；
   - **minor planets**, including **dwarf planets** such as Pluto and **asteroids** in the asteroid belt;
-  - **小行星**（主要在火星与木星之间的**小行星带**）和**矮行星**（如冥王星）；
+  - **矮行星与小天体（minor planets）**：包括**矮行星**（如冥王星）与**小行星**（主要在火星与木星之间的**小行星带**）；
   - **moons** that orbit the planets;
   - 绕行星运动的**卫星（moons）**；
   - smaller bodies, including **comets** and natural satellites.
@@ -71,6 +71,8 @@
   - the presence of many elements in interstellar clouds of gas and dust;
   - 星际云中含有大量**气体和尘埃元素**；
   - the **rotation** of material in the cloud and the formation of an **accretion disc**.
+  - inner disc hot → only rock and metal condense; outer disc cold → ices and gases accumulate.
+  - **内圈热** → 只有岩石、金属能凝结；**外圈冷** → 冰与气体才能积聚。
   - 云的**旋转**形成**吸积盘**。
 - The strength of the gravitational field at a planet's surface depends on the planet's **mass**; it decreases as the distance from the planet increases.
 - 行星表面的**引力场强度**取决于行星的**质量**；离行星越远，引力场越弱。
@@ -166,8 +168,8 @@
 | **Season** | periodic change caused by revolution and axial tilt |
 | **Moon phase** | the fraction of the Moon's illuminated half seen from Earth |
 | **Asteroid belt** | region of asteroids between Mars and Jupiter |
-| **Dwarf planet** | body orbiting the Sun that has not cleared its neighbourhood |
-| **Comet** | icy, dusty body with a highly elliptical orbit |
+| **Dwarf planet** | small round body orbiting the Sun, smaller than a planet |
+| **Comet** | icy, dusty body orbiting the Sun on a long orbit |
 | **Accretion model** | formation of the Solar System from a cloud of gas and dust |
 | **Accretion disc** | flattened rotating disc of material around a forming star |
 | **Gravitational field strength** | gravitational force per unit mass; decreases with distance |

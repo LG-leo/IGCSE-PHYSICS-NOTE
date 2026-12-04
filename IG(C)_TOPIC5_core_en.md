@@ -1,6 +1,6 @@
 # IGCSE Physics 0625 – Topic 5: Nuclear Physics — Core Only Edition
 
-> **Core-only edition.** Extracted from the original topic file; Supplement, Extension and not-examined content has been removed. The original file is unchanged.
+> **Core-only edition.** Same source as the `(E)` edition: only the Core-tier statements of the 0625 syllabus are kept; Supplement, Extension and not-examined content has been removed.
 > Section-level *Common traps* are omitted; the chapter's Core trap list is in Part 4.
 > 本文件只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
 
@@ -78,6 +78,8 @@
 
 > Syllabus note: **β⁺ is not included**; "β" refers to the β⁻ particle.
 
+> ⚠️ **Charge column is Supplement context**: Core only requires comparing relative ionising and penetrating power.
+
 #### 5.2.3 Radioactive Decay
 
 - **Radioactive decay**: an unstable nucleus spontaneously emits α particles, β particles and/or γ radiation, becoming more stable; the process is **spontaneous** and **random**.
@@ -91,6 +93,8 @@
   - the count rate falls by the same factor.
 - Half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
 
+> 🧪 **Worked example:** 800 counts/min → 400 → 200 is 2 half-lives, so half-life = 30 ÷ 2 = 15 days.
+
 #### 5.2.5 Safety Precautions
 
 - Effects of ionising radiation on living things:
@@ -101,7 +105,7 @@
   - store and transport in **shielded containers** (e.g. lead);
   - use **remote handling tools** (long tongs, manipulators);
   - store and dispose of radioactive waste safely;
-  - wear a **dosimeter** to monitor the accumulated dose.
+  - wear a **dosimeter** to monitor the accumulated dose (beyond the syllabus; 了解即可).
 
 ---
 

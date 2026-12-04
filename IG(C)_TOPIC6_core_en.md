@@ -1,6 +1,6 @@
 # IGCSE Physics 0625 – Topic 6: Space Physics — Core Only Edition
 
-> **Core-only edition.** Extracted from the original topic file; Supplement, Extension and not-examined content has been removed. The original file is unchanged.
+> **Core-only edition.** Same source as the `(E)` edition: only the Core-tier statements of the 0625 syllabus are kept; Supplement, Extension and not-examined content has been removed.
 > Section-level *Common traps* are omitted; the chapter's Core trap list is in Part 4.
 > 本文件只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
 
@@ -54,6 +54,7 @@
   - the model's dependence on **gravity**;
   - the presence of many elements in interstellar clouds of gas and dust;
   - the **rotation** of material in the cloud and the formation of an **accretion disc**.
+  - inner disc hot → only rock and metal condense; outer disc cold → ices and gases accumulate.
 - The strength of the gravitational field at a planet's surface depends on the planet's **mass**; it decreases as the distance from the planet increases.
 - Calculate the time for light to travel a significant distance, e.g. between objects in the Solar System: `t = d / c`, where `c = 3.0 × 10⁸ m/s`.
 - The Sun contains **most of the mass** of the Solar System; this explains why the planets orbit the Sun.
@@ -117,8 +118,8 @@
 | **Season** | periodic change caused by revolution and axial tilt |
 | **Moon phase** | the fraction of the Moon's illuminated half seen from Earth |
 | **Asteroid belt** | region of asteroids between Mars and Jupiter |
-| **Dwarf planet** | body orbiting the Sun that has not cleared its neighbourhood |
-| **Comet** | icy, dusty body with a highly elliptical orbit |
+| **Dwarf planet** | small round body orbiting the Sun, smaller than a planet |
+| **Comet** | icy, dusty body orbiting the Sun on a long orbit |
 | **Accretion model** | formation of the Solar System from a cloud of gas and dust |
 | **Accretion disc** | flattened rotating disc of material around a forming star |
 | **Gravitational field strength** | gravitational force per unit mass; decreases with distance |

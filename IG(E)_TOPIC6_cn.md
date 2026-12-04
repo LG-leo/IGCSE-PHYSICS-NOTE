@@ -97,7 +97,7 @@ Sources:
   - **eight named planets**, in order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune;
   - **八颗行星**，按离太阳由近到远：水星、金星、地球、火星、木星、土星、天王星、海王星；
   - **minor planets**, including **dwarf planets** such as Pluto and **asteroids** in the asteroid belt;
-  - **小行星**（主要在火星与木星之间的**小行星带**）和**矮行星**（如冥王星）；
+  - **矮行星与小天体（minor planets）**：包括**矮行星**（如冥王星）与**小行星**（主要在火星与木星之间的**小行星带**）；
   - **moons** that orbit the planets;
   - 绕行星运动的**卫星（moons）**；
   - smaller bodies, including **comets** and natural satellites.
