@@ -375,6 +375,10 @@ Sources:
 - 地球温度取决于**入射太阳辐射**与**地球表面向外辐射**之间的平衡，受云层、温室气体、地表反射率（颜色/反照率）、表面积等因素影响。
 - The rate of emission also depends on the **surface temperature** (higher → faster) and the **surface area** (larger → faster).
 - 辐射速率还取决于物体的**表面温度**（温度越高越快）和**表面积**（面积越大越快）。
+- **Experiment (good vs bad emitters)**: two identical containers, one **dull black**, one **silver/shiny**, filled with equal volumes of hot water at the same starting temperature in identical surroundings; the dull black one cools faster → dull black surfaces are better emitters.
+- **实验（区分良/不良发射体）**：两只相同容器，一**黑色粗糙**、一**银色光亮**，装等量热水、相同起始温度、放在相同环境中；黑色粗糙的降温更快 → 黑色粗糙表面是更好的发射体。
+- **Experiment (good vs bad absorbers)**: two identical cold containers, one **dull black**, one **silver/shiny**, placed at equal distances from the same heater; the water in the dull black one warms faster → dull black surfaces are better absorbers.
+- **实验（区分良/不良吸收体）**：两只相同冷水容器，一**黑色粗糙**、一**银色光亮**，与同一加热器距离相等；黑色粗糙容器内的水升温更快 → 黑色粗糙表面是更好的吸收体。
 
 **Common traps / 易错点**
 - "Black absorbs heat" should be specific: it absorbs **infrared radiation**; white/silver **reflects** it.

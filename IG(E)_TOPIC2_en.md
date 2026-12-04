@@ -233,6 +233,8 @@ Sources:
 - If the rate of receiving energy is **less** than the rate of transferring it away → temperature falls; if **greater** → temperature rises.
 - The Earth's temperature depends on the balance between **incoming solar radiation** and **radiation emitted from the Earth's surface**, affected by clouds, greenhouse gases, surface reflectivity (colour/albedo) and surface area.
 - The rate of emission also depends on the **surface temperature** (higher → faster) and the **surface area** (larger → faster).
+- **Experiment (good vs bad emitters)**: two identical containers, one **dull black**, one **silver/shiny**, filled with equal volumes of hot water at the same starting temperature in identical surroundings; the dull black one cools faster → dull black surfaces are better emitters.
+- **Experiment (good vs bad absorbers)**: two identical cold containers, one **dull black**, one **silver/shiny**, placed at equal distances from the same heater; the water in the dull black one warms faster → dull black surfaces are better absorbers.
 
 **Common traps**
 - "Black absorbs heat" should be specific: it absorbs **infrared radiation**; white/silver **reflects** it.

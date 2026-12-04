@@ -72,10 +72,6 @@
   - 2023 examiner report 指出：答对的考生常写 `particles not moving / do not move`，**这不影响得分**；最稳妥仍用 mark scheme 原话。
   - **Gas pressure** explained with particles: gas particles move randomly and **collide with the container walls**; each collision exerts a small force. Many collisions produce a total force, and pressure = force / area.
 - **气体压强**的微观解释：气体粒子不断随机运动，**碰撞容器壁**，每次碰撞施加一个很小的力；大量碰撞产生总力，`p = F/A`。
-  - Temperature increases at constant volume → particles move faster → collisions are **more frequent and more forceful** → pressure increases.
-  - 温度升高（体积不变）→ 粒子更快 → 碰撞**更频繁、更有力** → 压强增大。
-  - Volume decreases at constant temperature → collisions are **more frequent** (speed unchanged) → pressure increases.
-  - 体积减小（温度不变）→ 碰撞**更频繁**（粒子速率不变）→ 压强增大。
 - **Brownian motion**: microscopic particles suspended in a liquid or gas (e.g. smoke particles, pollen grains) move randomly.
 - **布朗运动（Brownian motion）**：悬浮在液体/气体中的**微小粒子**（如烟粒、花粉）做无规则运动。
   - Cause: **random, uneven collisions** with the surrounding molecules/atoms.
@@ -165,10 +161,6 @@
   - **黑色、粗糙（dull）**：良吸收体、良发射体。
   - **White/light, shiny** surfaces: poor absorbers and poor emitters, good reflectors.
   - **白色/浅色、光滑/光亮（shiny）**：不良吸收体、不良发射体，良反射体。
-- Experiments: compare good and bad emitters/absorbers of infrared radiation using black dull and white shiny surfaces.
-- 实验：用黑色粗糙表面与白色光亮表面比较红外辐射的发射/吸收能力。
-- The rate of emission depends on the object's **surface temperature** and **surface area**.
-- 发射速率取决于物体的**表面温度**和**表面积**。
 
 #### 2.3.4 热传递的后果（Consequences of Thermal Energy Transfer）
 

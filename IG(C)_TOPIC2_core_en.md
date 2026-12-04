@@ -57,8 +57,6 @@
   - **Exam wording (official)**: `particles have the least kinetic energy` (2023/42 mark scheme, B1); the same question also awards a separate B1 for `lowest possible temperature`.
   - The 2023 examiner report notes that correct candidates often wrote `particles not moving / do not move`, and this **did not cost marks**; the safest wording is still the mark-scheme phrase.
 - **Gas pressure** explained with particles: gas particles move randomly and **collide with the container walls**; each collision exerts a small force. Many collisions produce a total force, and pressure = force / area.
-  - Temperature increases at constant volume → particles move faster → collisions are **more frequent and more forceful** → pressure increases.
-  - Volume decreases at constant temperature → collisions are **more frequent** (speed unchanged) → pressure increases.
 - **Brownian motion**: microscopic particles suspended in a liquid or gas (e.g. smoke particles, pollen grains) move randomly.
   - Cause: **random, uneven collisions** with the surrounding molecules/atoms.
   - Significance: Brownian motion is **evidence for the kinetic particle model**.
@@ -116,8 +114,6 @@
 - Effect of surface colour and texture:
   - **Black, dull** surfaces: good absorbers and good emitters.
   - **White/light, shiny** surfaces: poor absorbers and poor emitters, good reflectors.
-- Experiments: compare good and bad emitters/absorbers of infrared radiation using black dull and white shiny surfaces.
-- The rate of emission depends on the object's **surface temperature** and **surface area**.
 
 #### 2.3.4 Consequences of Thermal Energy Transfer
 
