@@ -39,6 +39,8 @@
 
 > **How to read this table:** rows stay in **syllabus order**, so any syllabus point can be looked up directly. The *Study order* column gives the reading sequence used in Part 2. A `—` in that column marks a heading, not a teaching unit. Rows that share a number are studied as one stage; inside 4.2, keep the 4.2.1 → 4.2.5 order. Study order ⑨ is 4.5.2 (Supplement only, omitted here), which is why the numbering jumps from ⑧ to ⑩.
 
+> 🗺️ **Study path:** ①4.2 → ②4.3 → ③4.4 → ④4.1 → ⑤4.5.3 → ⑥4.5.4 → ⑦4.5.5 → ⑧4.5.1 → ⑩4.5.6 (⑨ = 4.5.2, Supplement only, omitted here).
+
 > Note: this edition contains only Core content; Supplement material is not included.
 
 > 🧠 **Memory hook (syllabus order):** magnetism (4.1) → electrical quantities (4.2) → circuits (4.3) → safety (4.4) → electromagnetic effects (4.5). Use it the night before the exam; for day-to-day study follow the *Study order* column above.
@@ -62,6 +64,7 @@
 - **The mechanism**: only **negative charge (electrons)** is transferred; protons do not move.
   - Losing electrons → positive charge; gaining electrons → negative charge.
   - The two objects receive **equal and opposite** charges.
+- **Electroscope**: touch the cap → charge **transferred** (same sign); bring near → charge **redistributed** (cap opposite, leaf same) → leaf diverges.
 - **Conductors vs insulators experiment**: test whether charge can move through different materials.
 - **Electron model**:
   - Conductors (copper, aluminium, graphite) have **free electrons** that can move;
@@ -271,7 +274,6 @@ This section is arranged in cause-and-effect order: a current creates a magnetic
 
 ## Part 4: Common Traps
 
-> The Chinese edition prints this table twice (English original, then Chinese); this file keeps the English table only.
 
 | Wrong statement | Correct understanding |
 |---|---|

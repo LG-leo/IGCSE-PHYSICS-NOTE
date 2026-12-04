@@ -1588,45 +1588,25 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 ## Part 4: 高频易错点速查（Common Traps）
 
-| Wrong statement | Correct understanding |
+| Wrong statement / 错误说法 | Correct understanding / 正确理解 |
 |---|---|
-| Protons are transferred during friction | Only **electrons** are transferred |
-| Current direction is the electron flow | Conventional current is + → −; electrons flow − → + |
-| Electrons travel from the power station at nearly light speed | Electrons drift at only about **0.1 mm/s or less**; the energy is carried by the electromagnetic field |
-| Ammeter in parallel, voltmeter in series | Ammeter in series, voltmeter in parallel |
-| e.m.f. and p.d. are identical | Both are W/Q, but e.m.f. is for the source/circuit and p.d. for a component |
-| Filament lamps and diodes obey I ∝ V | They are non-ohmic; their I–V graphs are not straight lines |
-| Voltage is the same across series components | Current is the same; p.d. is shared |
-| Parallel resistance is larger than each branch | It is **smaller** than either resistor |
-| Thermistor resistance increases with temperature | NTC: temperature ↑ → resistance ↓ |
-| LDR resistance increases in bright light | Bright light → resistance ↓ |
-| Fuse/switch on the neutral wire | They must be on the **live** wire |
-| The earth wire carries current normally | It is a safety wire; it carries current only in a fault |
-| Transformers work with d.c. | They work only with a.c. |
-| Step-up increases both voltage and current | Voltage ↑, current ↓ (ideal) |
-| Generators use a commutator | **a.c. generators** use **slip rings**; motors use a commutator |
-| Left-hand rule gives induced current | Left-hand rule is for force; induced current uses the **right-hand rule** |
-| A steady magnetic field induces an e.m.f. | The conductor must cut field lines or the flux must change |
-
-| 错误说法 | 正确理解 |
-|---|---|
-| 摩擦起电是质子转移 | 只有**电子**转移 |
-| 电流方向就是电子流向 | 规定电流 +→−；电子 −→+ |
-| 电子以接近光速从电厂跑到家里 | 电子定向漂移只有约 **0.1 mm/s 或更小**；能量由电磁场传递 |
-| 电流表并联、电压表串联 | 电流表串联，电压表并联 |
-| e.m.f. 和 p.d. 完全一样 | 都是 W/Q，但 e.m.f. 对应电源/整个回路，p.d. 对应元件 |
-| 灯丝和二极管满足 I∝V | 它们是非欧姆元件，I–V 不是直线 |
-| 串联电压处处相等 | 串联电流相等，电压按电阻分配 |
-| 并联总电阻大于支路 | 并联总电阻**小于任一支路** |
-| 热敏电阻温度升电阻升 | NTC：温度升 → 电阻降 |
-| LDR 光照强电阻大 | 光照强 → 电阻降 |
-| 保险丝/开关接中性线 | 必须接**火线** |
-| 地线平时有工作电流 | 地线是保护线，正常无电流 |
-| 变压器可接直流 | 只能用于交流 |
-| 升压时电流也升 | 理想情况下电压升、电流降 |
-| 发电机用换向器 | **交流发电机**用**滑环**；电动机用换向器 |
-| 左手定则判断感应电流 | 左手定则用于受力；感应电流用**右手定则** |
-| 磁场不变也能感应 | 必须切割磁感线或磁通量变化 |
+| Protons are transferred during friction<br>摩擦起电是质子转移 | Only **electrons** are transferred<br>只有**电子**转移 |
+| Current direction is the electron flow<br>电流方向就是电子流向 | Conventional current is + → −; electrons flow − → +<br>规定电流 +→−；电子 −→+ |
+| Electrons travel from the power station at nearly light speed<br>电子以接近光速从电厂跑到家里 | Electrons drift at only about **0.1 mm/s or less**; the energy is carried by the electromagnetic field<br>电子定向漂移只有约 **0.1 mm/s 或更小**；能量由电磁场传递 |
+| Ammeter in parallel, voltmeter in series<br>电流表并联、电压表串联 | Ammeter in series, voltmeter in parallel<br>电流表串联，电压表并联 |
+| e.m.f. and p.d. are identical<br>e.m.f. 和 p.d. 完全一样 | Both are W/Q, but e.m.f. is for the source/circuit and p.d. for a component<br>都是 W/Q，但 e.m.f. 对应电源/整个回路，p.d. 对应元件 |
+| Filament lamps and diodes obey I ∝ V<br>灯丝和二极管满足 I∝V | They are non-ohmic; their I–V graphs are not straight lines<br>它们是非欧姆元件，I–V 不是直线 |
+| Voltage is the same across series components<br>串联电压处处相等 | Current is the same; p.d. is shared<br>串联电流相等，电压按电阻分配 |
+| Parallel resistance is larger than each branch<br>并联总电阻大于支路 | It is **smaller** than either resistor<br>并联总电阻**小于任一支路** |
+| Thermistor resistance increases with temperature<br>热敏电阻温度升电阻升 | NTC: temperature ↑ → resistance ↓<br>NTC：温度升 → 电阻降 |
+| LDR resistance increases in bright light<br>LDR 光照强电阻大 | Bright light → resistance ↓<br>光照强 → 电阻降 |
+| Fuse/switch on the neutral wire<br>保险丝/开关接中性线 | They must be on the **live** wire<br>必须接**火线** |
+| The earth wire carries current normally<br>地线平时有工作电流 | It is a safety wire; it carries current only in a fault<br>地线是保护线，正常无电流 |
+| Transformers work with d.c.<br>变压器可接直流 | They work only with a.c.<br>只能用于交流 |
+| Step-up increases both voltage and current<br>升压时电流也升 | Voltage ↑, current ↓ (ideal)<br>理想情况下电压升、电流降 |
+| Generators use a commutator<br>发电机用换向器 | **a.c. generators** use **slip rings**; motors use a commutator<br>**交流发电机**用**滑环**；电动机用换向器 |
+| Left-hand rule gives induced current<br>左手定则判断感应电流 | Left-hand rule is for force; induced current uses the **right-hand rule**<br>左手定则用于受力；感应电流用**右手定则** |
+| A steady magnetic field induces an e.m.f.<br>磁场不变也能感应 | The conductor must cut field lines or the flux must change<br>必须切割磁感线或磁通量变化 |
 
 ---
 
@@ -2295,11 +2275,11 @@ E = P t
 
 | 小节 | 本附录是否覆盖 |
 |---|---|
-| 4.2.1 电荷 / 电场 | ✅ A.1** |
-| 4.2.2 电流 | ✅ A.3** |
-| 4.2.3 e.m.f. / p.d. | ✅ A.4** |
-| 4.2.4 电阻 / I–V 图像 | ✅ A.5** |
-| 4.2.5 功率 / 电能 | ✅ A.6** |
+| 4.2.1 电荷 / 电场 | ✅ **A.1** |
+| 4.2.2 电流 | ✅ **A.3** |
+| 4.2.3 e.m.f. / p.d. | ✅ **A.4** |
+| 4.2.4 电阻 / I–V 图像 | ✅ **A.5** |
+| 4.2.5 功率 / 电能 | ✅ **A.6** |
 | 4.3 电路、4.4 安全、4.5 电磁效应 | ❌ 未写——考试内容看 Part 2；与 4.5 的关联看 **A.2 ⑧** |
 
 > 附录只做“为什么”，不做“怎么答”。考试答题仍然只用 Part 2 的 考纲表述。

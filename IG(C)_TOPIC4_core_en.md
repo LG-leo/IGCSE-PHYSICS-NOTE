@@ -69,6 +69,7 @@
 - **Charging by friction**: rub insulators together, e.g. a plastic rod or balloon attracts small pieces of paper; an **electroscope** can detect the charge.
 - **The mechanism**: only **negative charge (electrons)** is transferred; protons do not move.
   - Losing electrons → positive charge; gaining electrons → negative charge.
+- **Electroscope**: touch the cap → charge **transferred** (same sign); bring near → charge **redistributed** (cap opposite, leaf same) → leaf diverges.
 - **Conductors vs insulators experiment**: test whether charge can move through different materials.
 - **Electron model**:
   - Conductors (copper, aluminium, graphite) have **free electrons** that can move;

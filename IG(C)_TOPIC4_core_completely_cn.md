@@ -3,7 +3,7 @@
 > **Core 专用版**：只保留 0625 考纲 **Core** 层级条目，与 `(E)` 版同源（Core / Extended 是同一份考纲的两档，不是“完整版 → 删减版”的关系）。
 > 📘 **学习顺序版（Learning-order edition）：** Part 2 的 Core 内容与 `IG(C)_TOPIC4_core_cn.md` 相同，只是顺序不同。相对考纲顺序版的**主要**改动见下：
 >
-> ① Part 2 按学习顺序重排，小节编号仍是考纲编号；② Part 2 增一句导语；③ 4.5 增一句导语；④ Part 1 增「学习序 / 硬前置」两列；⑤ 原 Part 1 的 Memory hook 移到 Part 1 表下；⑥ Part 3 的公式速查改为 **Core-only**（原版含 Supplement 公式）；⑦ Part 4 中英双表加了一句对照说明。
+> ① Part 2 按学习顺序重排，小节编号仍是考纲编号；② Part 2 增一句导语；③ 4.5 增一句导语；④ Part 1 增「学习序 / 硬前置」两列；⑤ 原 Part 1 的 Memory hook 移到 Part 1 表下；⑥ Part 3 的公式速查改为 **Core-only**（原版含 Supplement 公式）；
 >
 > 两个版本由同一次提交（`e7f1bbf`）产出、内容同步。同一次提交也**修正了考纲顺序版本身**（`end effects`、`brushes`、例题编号、电费 `¥0.50` 等），所以考纲顺序版并非“未改”。
 > 小节内的 *Common traps* 已省略；Core 易错点汇总见 Part 4。
@@ -40,6 +40,8 @@
 
 > **怎么看这张表：** 行序仍是**考纲顺序**，方便按编号查点；*学习序* 列才是 Part 2 的阅读顺序。学习序为 `—` 的是标题行，不是教学单元。同一编号的小节属于同一阶段；4.2 内部仍按 4.2.1 → 4.2.5 的顺序读。学习序 ⑨ 对应 4.5.2 交流发电机（Supplement，本 Core 版省略），所以编号从 ⑧ 直接跳到 ⑩。
 
+> 🗺️ **学习路径：** ①4.2 → ②4.3 → ③4.4 → ④4.1 → ⑤4.5.3 → ⑥4.5.4 → ⑦4.5.5 → ⑧4.5.1 → ⑩4.5.6（⑨=4.5.2 属 Supplement，本版省略）。
+
 > 说明：本文件只收录 Core 内容，不含 Supplement。
 
 > 🧠 **记忆框架（按考纲顺序）：** 磁（4.1）→ 电学量（4.2）→ 电路（4.3）→ 安全（4.4）→ 电磁效应（4.5）。考前用这条线回忆；日常学习按上表的*学习序*读。
@@ -71,6 +73,8 @@
   - 失去电子 → 带正电；得到电子 → 带负电。
   - The two objects receive **equal and opposite** charges.
   - 两个物体带**等量异种**电荷。
+- **Electroscope**: touch the cap → charge **transferred** (same sign); bring near → charge **redistributed** (cap opposite, leaf same) → leaf diverges.
+- **验电器**：接触→**转移**（同号）；靠近→**重新分布**（盘异号、金箔同号）→金箔张开。
 - **Conductors vs insulators experiment**: test whether charge can move through different materials.
 - **导体与绝缘体实验**：用不同材料连接/接触验电器，观察电荷能否转移。
 - **Electron model**:
@@ -396,35 +400,20 @@
 
 ## Part 4: 高频易错点速查（Common Traps）
 
-> 下面两张表内容相同：第一张是英文原表，第二张是中文对照。
 
-| Wrong statement | Correct understanding |
+| Wrong statement / 错误说法 | Correct understanding / 正确理解 |
 |---|---|
-| Protons are transferred during friction | Only **electrons** are transferred |
-| Ammeter in parallel, voltmeter in series | Ammeter in series, voltmeter in parallel |
-| e.m.f. and p.d. are identical | Both are defined in terms of work per unit charge, but e.m.f. is for the source/circuit and p.d. for a component |
-| Voltage is the same across series components | Current is the same; p.d. is shared |
-| Parallel resistance is larger than each branch | It is **smaller** than either resistor |
-| Thermistor resistance increases with temperature | NTC: temperature ↑ → resistance ↓ |
-| LDR resistance increases in bright light | Bright light → resistance ↓ |
-| Fuse/switch on the neutral wire | They must be on the **live** wire |
-| The earth wire carries current normally | It is a safety wire; it carries current only in a fault |
-| Transformers work with d.c. | They work only with a.c. |
-| A steady magnetic field induces an e.m.f. | The conductor must cut field lines or the flux must change |
-
-| 错误说法 | 正确理解 |
-|---|---|
-| 摩擦起电是质子转移 | 只有**电子**转移 |
-| 电流表并联、电压表串联 | 电流表串联，电压表并联 |
-| e.m.f. 和 p.d. 完全一样 | 都用“每单位电荷做功”定义，但 e.m.f. 对应电源/整个回路，p.d. 对应元件 |
-| 串联电压处处相等 | 串联电流相等，电压按电阻分配 |
-| 并联总电阻大于支路 | 并联总电阻**小于任一支路** |
-| 热敏电阻温度升电阻升 | NTC：温度升 → 电阻降 |
-| LDR 光照强电阻大 | 光照强 → 电阻降 |
-| 保险丝/开关接中性线 | 必须接**火线** |
-| 地线平时有工作电流 | 地线是保护线，正常无电流 |
-| 变压器可接直流 | 只能用于交流 |
-| 磁场不变也能感应 | 必须切割磁感线或磁通量变化 |
+| Protons are transferred during friction<br>摩擦起电是质子转移 | Only **electrons** are transferred<br>只有**电子**转移 |
+| Ammeter in parallel, voltmeter in series<br>电流表并联、电压表串联 | Ammeter in series, voltmeter in parallel<br>电流表串联，电压表并联 |
+| e.m.f. and p.d. are identical<br>e.m.f. 和 p.d. 完全一样 | Both are defined in terms of work per unit charge, but e.m.f. is for the source/circuit and p.d. for a component<br>都用“每单位电荷做功”定义，但 e.m.f. 对应电源/整个回路，p.d. 对应元件 |
+| Voltage is the same across series components<br>串联电压处处相等 | Current is the same; p.d. is shared<br>串联电流相等，电压按电阻分配 |
+| Parallel resistance is larger than each branch<br>并联总电阻大于支路 | It is **smaller** than either resistor<br>并联总电阻**小于任一支路** |
+| Thermistor resistance increases with temperature<br>热敏电阻温度升电阻升 | NTC: temperature ↑ → resistance ↓<br>NTC：温度升 → 电阻降 |
+| LDR resistance increases in bright light<br>LDR 光照强电阻大 | Bright light → resistance ↓<br>光照强 → 电阻降 |
+| Fuse/switch on the neutral wire<br>保险丝/开关接中性线 | They must be on the **live** wire<br>必须接**火线** |
+| The earth wire carries current normally<br>地线平时有工作电流 | It is a safety wire; it carries current only in a fault<br>地线是保护线，正常无电流 |
+| Transformers work with d.c.<br>变压器可接直流 | They work only with a.c.<br>只能用于交流 |
+| A steady magnetic field induces an e.m.f.<br>磁场不变也能感应 | The conductor must cut field lines or the flux must change<br>必须切割磁感线或磁通量变化 |
 
 ---
 

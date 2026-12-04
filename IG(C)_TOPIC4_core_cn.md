@@ -92,6 +92,8 @@
   - 失去电子 → 带正电；得到电子 → 带负电。
   - The two objects receive **equal and opposite** charges.
   - 两个物体带**等量异种**电荷。
+- **Electroscope**: touch the cap → charge **transferred** (same sign); bring near → charge **redistributed** (cap opposite, leaf same) → leaf diverges.
+- **验电器**：接触→**转移**（同号）；靠近→**重新分布**（盘异号、金箔同号）→金箔张开。
 - **Conductors vs insulators experiment**: test whether charge can move through different materials.
 - **导体与绝缘体实验**：用不同材料连接/接触验电器，观察电荷能否转移。
 - **Electron model**:
@@ -363,7 +365,7 @@
 | 串联电路 | `I` 相同；`V` 相加；`R` 相加 | 先求总电阻通常最方便 |
 | 变压器 | `Vp/Vs = Np/Ns` | 只适用于交流 |
 
-> 🇬🇧 **Quick formula chooser:** given `I` and `t` → `Q = It`; given `V` and `Q` → `W = QV`; given `V` and `I` → `R = V/I`; given `P` and `t` → `E = Pt`; cable heating → `P = I²R`; series → same `I`, add `V` and `R`; parallel → same `V`, add `I` and use `1/R`; transformer → `Vp/Vs = Np/Ns`.
+> 🇬🇧 **Quick formula chooser (Core only):** given `V` and `I` → `R = V/I`; given `P` and `t` → `E = Pt`; cable heating → `P = I²R`; series → same `I`, add `V` and `R`; parallel → same `V`, add `I`; transformer → `Vp/Vs = Np/Ns`.
 
 ### 3.2 单位换算速查
 
@@ -384,33 +386,19 @@
 
 ## Part 4: 高频易错点速查（Common Traps）
 
-| Wrong statement | Correct understanding |
+| Wrong statement / 错误说法 | Correct understanding / 正确理解 |
 |---|---|
-| Protons are transferred during friction | Only **electrons** are transferred |
-| Ammeter in parallel, voltmeter in series | Ammeter in series, voltmeter in parallel |
-| e.m.f. and p.d. are identical | Both are defined in terms of work per unit charge, but e.m.f. is for the source/circuit and p.d. for a component |
-| Voltage is the same across series components | Current is the same; p.d. is shared |
-| Parallel resistance is larger than each branch | It is **smaller** than either resistor |
-| Thermistor resistance increases with temperature | NTC: temperature ↑ → resistance ↓ |
-| LDR resistance increases in bright light | Bright light → resistance ↓ |
-| Fuse/switch on the neutral wire | They must be on the **live** wire |
-| The earth wire carries current normally | It is a safety wire; it carries current only in a fault |
-| Transformers work with d.c. | They work only with a.c. |
-| A steady magnetic field induces an e.m.f. | The conductor must cut field lines or the flux must change |
-
-| 错误说法 | 正确理解 |
-|---|---|
-| 摩擦起电是质子转移 | 只有**电子**转移 |
-| 电流表并联、电压表串联 | 电流表串联，电压表并联 |
-| e.m.f. 和 p.d. 完全一样 | 都用“每单位电荷做功”定义，但 e.m.f. 对应电源/整个回路，p.d. 对应元件 |
-| 串联电压处处相等 | 串联电流相等，电压按电阻分配 |
-| 并联总电阻大于支路 | 并联总电阻**小于任一支路** |
-| 热敏电阻温度升电阻升 | NTC：温度升 → 电阻降 |
-| LDR 光照强电阻大 | 光照强 → 电阻降 |
-| 保险丝/开关接中性线 | 必须接**火线** |
-| 地线平时有工作电流 | 地线是保护线，正常无电流 |
-| 变压器可接直流 | 只能用于交流 |
-| 磁场不变也能感应 | 必须切割磁感线或磁通量变化 |
+| Protons are transferred during friction<br>摩擦起电是质子转移 | Only **electrons** are transferred<br>只有**电子**转移 |
+| Ammeter in parallel, voltmeter in series<br>电流表并联、电压表串联 | Ammeter in series, voltmeter in parallel<br>电流表串联，电压表并联 |
+| e.m.f. and p.d. are identical<br>e.m.f. 和 p.d. 完全一样 | Both are defined in terms of work per unit charge, but e.m.f. is for the source/circuit and p.d. for a component<br>都用“每单位电荷做功”定义，但 e.m.f. 对应电源/整个回路，p.d. 对应元件 |
+| Voltage is the same across series components<br>串联电压处处相等 | Current is the same; p.d. is shared<br>串联电流相等，电压按电阻分配 |
+| Parallel resistance is larger than each branch<br>并联总电阻大于支路 | It is **smaller** than either resistor<br>并联总电阻**小于任一支路** |
+| Thermistor resistance increases with temperature<br>热敏电阻温度升电阻升 | NTC: temperature ↑ → resistance ↓<br>NTC：温度升 → 电阻降 |
+| LDR resistance increases in bright light<br>LDR 光照强电阻大 | Bright light → resistance ↓<br>光照强 → 电阻降 |
+| Fuse/switch on the neutral wire<br>保险丝/开关接中性线 | They must be on the **live** wire<br>必须接**火线** |
+| The earth wire carries current normally<br>地线平时有工作电流 | It is a safety wire; it carries current only in a fault<br>地线是保护线，正常无电流 |
+| Transformers work with d.c.<br>变压器可接直流 | They work only with a.c.<br>只能用于交流 |
+| A steady magnetic field induces an e.m.f.<br>磁场不变也能感应 | The conductor must cut field lines or the flux must change<br>必须切割磁感线或磁通量变化 |
 
 ---
 
