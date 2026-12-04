@@ -124,6 +124,10 @@ Sources:
 - **核聚变（fusion）**：轻核**结合**成较重的核，同时释放能量。
 - Both can be represented by **nuclide equations**, which must conserve **A** and **Z**.
 - 反应可用**核素方程**表示，并满足 **A 守恒、Z 守恒**。
+  - fission: `^(235)_(92) U + ^1_0 n → ^(141)_(56) Ba + ^(92)_(36) Kr + 3 ^1_0 n`
+  - 裂变：`^(235)_(92) U + ^1_0 n → ^(141)_(56) Ba + ^(92)_(36) Kr + 3 ^1_0 n`
+  - fusion: `^2_1 H + ^3_1 H → ^4_2 He + ^1_0 n`
+  - 聚变：`^2_1 H + ^3_1 H → ^4_2 He + ^1_0 n`
 - Qualitative mass–energy change: the total mass after the reaction is slightly **less**, and the lost mass is released as energy (no numerical calculation required).
 - 定性理解：反应后**总质量略有减少**，减少的质量转化为能量（不要求数值）。
 - Relationships:
@@ -169,7 +173,7 @@ Sources:
 - **校正计数率 = 实测计数率 − 背景计数率**。
 
 **Common traps / 易错点**
-- Always **subtract the background** when measuring a source.
+- **If** a reading includes background, **subtract it** to get the corrected count rate.
 - 测样品时必须**扣除背景**，否则结果偏大。
 - Count rate fluctuates randomly; a single reading is not enough.
 - 计数率会随机涨落，不能凭一次读数下结论。
@@ -276,12 +280,12 @@ Sources:
 - 经过 n 个半衰期：
   - fraction remaining = **(1/2)^n**;
   - 剩余未衰变比例 = **(1/2)^n**；
-  - the count rate falls by the same factor (after subtracting background).
-  - 计数率也按同样比例下降（先扣背景）。
-- Half-life can be found from **tables or decay curves**; Calculations do **not** include background.
-- 可从**表格或衰变曲线**求半衰期；计算**不涉及背景**。
-- Calculate half-life from data or decay curves **from which background radiation has not been subtracted** (deal with the background first).
-- 从未扣除背景的数据/曲线中求半衰期（需要先处理背景）。
+  - the count rate falls by the same factor (**if** the data include background, subtract it first).
+  - 计数率也按同样比例下降（**若**数据含背景，先扣）。
+- **Core:** half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
+- **Core：** 可从**表格或衰变曲线**求半衰期；Core 计算**不含背景**。
+- **Supplement:** calculate half-life from data or decay curves **from which background has not been subtracted** (subtract it first).
+- **Supplement：** 从未扣除背景的数据/曲线求半衰期（先扣背景）。
 - The **type of radiation** and the **half-life** determine which isotope is used:
 - 根据**辐射类型 + 半衰期**选择应用：
   - **household smoke alarms**: α source with a long half-life (e.g. americium-241);
@@ -429,7 +433,7 @@ Decay examples:
 | Gamma emission changes the element | Gamma leaves **A and Z unchanged** |
 | After 2 half-lives, half remains | **One quarter** remains: `(1/2)² = 1/4` |
 | Heating a sample changes its half-life | Half-life is a nuclear property, **unaffected** by external conditions |
-| Count rate can be used without subtracting background | Always **subtract the background** |
+| Count rate can be used without subtracting background | Subtract it **when** you need the source's own count rate |
 | Alpha is most dangerous externally | Alpha is easily stopped by paper; it is dangerous if **inhaled/swallowed** |
 | Paper shields gamma | Gamma needs **thick lead/concrete** |
 
@@ -444,7 +448,7 @@ Decay examples:
 | γ 改变元素种类 | γ **不改变 A、Z** |
 | 2 个半衰期后剩一半 | 剩 **(1/2)² = 1/4** |
 | 半衰期可被加热改变 | 半衰期是核性质，**不受外界影响** |
-| 计数率不用减背景 | 必须**减去背景** |
+| 计数率不用减背景 | 需要样品**本身**的计数率时才减背景 |
 | α 外照射最危险 | α 外照射易挡；**吸入/食入**才危险 |
 | γ 用纸就能挡 | γ 需**厚铅/混凝土** |
 

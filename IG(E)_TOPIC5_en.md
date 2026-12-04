@@ -81,6 +81,8 @@ Sources:
 - **Nuclear fission**: a heavy nucleus **splits** into two smaller nuclei, releasing energy (and neutrons).
 - **Nuclear fusion**: light nuclei **join** to form a heavier nucleus, releasing energy.
 - Both can be represented by **nuclide equations**, which must conserve **A** and **Z**.
+  - fission: `^(235)_(92) U + ^1_0 n → ^(141)_(56) Ba + ^(92)_(36) Kr + 3 ^1_0 n`
+  - fusion: `^2_1 H + ^3_1 H → ^4_2 He + ^1_0 n`
 - Qualitative mass–energy change: the total mass after the reaction is slightly **less**, and the lost mass is released as energy (no numerical calculation required).
 - Relationships:
   - relative charge on the nucleus = **+Z**;
@@ -109,7 +111,7 @@ Sources:
 - **Corrected count rate = measured count rate − background count rate**.
 
 **Common traps**
-- Always **subtract the background** when measuring a source.
+- **If** a reading includes background, **subtract it** to get the corrected count rate.
 - Count rate fluctuates randomly; a single reading is not enough.
 - Background radiation is natural, not an instrument fault.
 
@@ -171,9 +173,9 @@ Sources:
 - **Half-life**: the time taken for **half the nuclei** of a particular isotope in any sample to decay.
 - After n half-lives:
   - fraction remaining = **(1/2)^n**;
-  - the count rate falls by the same factor (after subtracting background).
-- Half-life can be found from **tables or decay curves**; Calculations do **not** include background.
-- Calculate half-life from data or decay curves **from which background radiation has not been subtracted** (deal with the background first).
+  - the count rate falls by the same factor (**if** the data include background, subtract it first).
+- **Core:** half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
+- **Supplement:** calculate half-life from data or decay curves **from which background has not been subtracted** (subtract it first).
 - The **type of radiation** and the **half-life** determine which isotope is used:
   - **household smoke alarms**: α source with a long half-life (e.g. americium-241);
   - **irradiating food to kill bacteria**: γ;
@@ -264,7 +266,7 @@ Decay examples:
 | Gamma emission changes the element | Gamma leaves **A and Z unchanged** |
 | After 2 half-lives, half remains | **One quarter** remains: `(1/2)² = 1/4` |
 | Heating a sample changes its half-life | Half-life is a nuclear property, **unaffected** by external conditions |
-| Count rate can be used without subtracting background | Always **subtract the background** |
+| Count rate can be used without subtracting background | Subtract it **when** you need the source's own count rate |
 | Alpha is most dangerous externally | Alpha is easily stopped by paper; it is dangerous if **inhaled/swallowed** |
 | Paper shields gamma | Gamma needs **thick lead/concrete** |
 

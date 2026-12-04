@@ -251,8 +251,8 @@ Sources:
 - **H₀ and the age of the Universe**: H₀ is "how fast it is expanding now"; its reciprocal `1/H₀` is "roughly how long it has been expanding".
 - **H₀ 与宇宙年龄**：H₀ 是“现在膨胀得多快”；把它取倒数 `1/H₀`，就是“从开始膨胀到现在大概多久”。
 
-> The following values are beyond the syllabus, for understanding only – do not memorise: axial tilt about 23.5°; Earth's orbit about 365.25 days; Moon's orbit about 27.3 days and phase cycle about 29.5 days; Solar System formed about 4.6 billion years ago; the Sun is about 73% hydrogen and 25% helium; core temperature about 15 million °C; about 8 solar masses separates low- and high-mass stars; iron fusion absorbs energy; black dwarfs; a remnant of about 3 solar masses forms a neutron star; the CMBR was emitted about 380 000 years after the Big Bang; the Universe is about 13.8 billion years old.
-> 以下数值超出考纲，仅供理解，不要背：地轴倾角约 23.5°；地球公转约 365.25 天；月球公转约 27.3 天、月相周期约 29.5 天；太阳系约 46 亿年前形成；太阳约 73% 氢、25% 氦；核心约 1500 万 °C；约 8 倍太阳质量是分野；铁聚变吸能；黑矮星；残余约 3 倍太阳质量形成中子星；CMBR 约宇宙诞生后 38 万年；宇宙年龄约 138 亿年。
+> The following values are beyond the syllabus, for understanding only – do not memorise: axial tilt about 23.5°; Earth's orbit about 365.25 days; Moon's orbit about 27.3 days and phase cycle about 29.5 days; Solar System formed about 4.6 billion years ago; the Sun is about 73% hydrogen and 25% helium; core temperature about 15 million °C; about 8 solar masses separates low- and high-mass stars; iron fusion absorbs energy; black dwarfs; a remnant of about 3 solar masses forms a neutron star; the CMBR was emitted about 380 000 years after the Big Bang; the Universe is ≈ 14 billion years (estimate from H₀) old.
+> 以下数值超出考纲，仅供理解，不要背：地轴倾角约 23.5°；地球公转约 365.25 天；月球公转约 27.3 天、月相周期约 29.5 天；太阳系约 46 亿年前形成；太阳约 73% 氢、25% 氦；核心约 1500 万 °C；约 8 倍太阳质量是分野；铁聚变吸能；黑矮星；残余约 3 倍太阳质量形成中子星；CMBR 约宇宙诞生后 38 万年；宇宙年龄约 138 亿年（模型值，非 1/H₀ 所得）。
 
 ---
 
@@ -264,7 +264,7 @@ Sources:
 | Light travel time | `t = d / c` | c = 3.0 × 10⁸ m/s |
 | Light-year | `1 ly = 9.5 × 10¹⁵ m` | — |
 | Hubble's law | `H₀ = v / d`, i.e. `v = H₀ d` | H₀ = 2.2 × 10⁻¹⁸ s⁻¹ |
-| Age of Universe | `t ≈ 1 / H₀` | about 13.8 billion years |
+| Age of Universe | `t ≈ 1 / H₀` | ≈ 14 billion years (estimate from H₀) |
 | Earth's rotation | about 24 hours | day/night, apparent solar motion |
 | Earth's orbit | about 365 days | seasons |
 | Moon's orbit | about one month | moon phases |
@@ -276,7 +276,7 @@ Sources:
 | 光传播时间 | `t = d / c` | c = 3.0 × 10⁸ m/s |
 | 光年 | `1 ly = 9.5 × 10¹⁵ m` | — |
 | 哈勃定律 | `H₀ = v / d`，即 `v = H₀ d` | H₀ = 2.2 × 10⁻¹⁸ s⁻¹ |
-| 宇宙年龄估算 | `t ≈ 1 / H₀` | 约 138 亿年 |
+| 宇宙年龄估算 | `t ≈ 1 / H₀` | 约 140 亿年（由 H₀ 估算）|
 | 地球自转 | 约 24 小时 | 昼夜、太阳视运动 |
 | 地球公转 | 约 365 天 | 季节 |
 | 月球公转 | 约 1 个月 | 月相 |

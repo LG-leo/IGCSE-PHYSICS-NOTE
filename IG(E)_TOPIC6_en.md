@@ -156,7 +156,7 @@ Sources:
 - **Light-year = a distance**: not "one year", but the distance light travels in one year (about 9.5 × 10¹⁵ m).
 - **H₀ and the age of the Universe**: H₀ is "how fast it is expanding now"; its reciprocal `1/H₀` is "roughly how long it has been expanding".
 
-> The following values are beyond the syllabus, for understanding only – do not memorise: axial tilt about 23.5°; Earth's orbit about 365.25 days; Moon's orbit about 27.3 days and phase cycle about 29.5 days; Solar System formed about 4.6 billion years ago; the Sun is about 73% hydrogen and 25% helium; core temperature about 15 million °C; about 8 solar masses separates low- and high-mass stars; iron fusion absorbs energy; black dwarfs; a remnant of about 3 solar masses forms a neutron star; the CMBR was emitted about 380 000 years after the Big Bang; the Universe is about 13.8 billion years old.
+> The following values are beyond the syllabus, for understanding only – do not memorise: axial tilt about 23.5°; Earth's orbit about 365.25 days; Moon's orbit about 27.3 days and phase cycle about 29.5 days; Solar System formed about 4.6 billion years ago; the Sun is about 73% hydrogen and 25% helium; core temperature about 15 million °C; about 8 solar masses separates low- and high-mass stars; iron fusion absorbs energy; black dwarfs; a remnant of about 3 solar masses forms a neutron star; the CMBR was emitted about 380 000 years after the Big Bang; the Universe is about 13.8 billion years old (model value; 1/H₀ gives ≈ 14 billion).
 
 ---
 
@@ -168,7 +168,7 @@ Sources:
 | Light travel time | `t = d / c` | c = 3.0 × 10⁸ m/s |
 | Light-year | `1 ly = 9.5 × 10¹⁵ m` | — |
 | Hubble's law | `H₀ = v / d`, i.e. `v = H₀ d` | H₀ = 2.2 × 10⁻¹⁸ s⁻¹ |
-| Age of Universe | `t ≈ 1 / H₀` | about 13.8 billion years |
+| Age of Universe | `t ≈ 1 / H₀` | ≈ 14 billion years (estimate from H₀) |
 | Earth's rotation | about 24 hours | day/night, apparent solar motion |
 | Earth's orbit | about 365 days | seasons |
 | Moon's orbit | about one month | moon phases |
