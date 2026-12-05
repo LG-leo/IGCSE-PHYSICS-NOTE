@@ -303,7 +303,6 @@ Sources:
 - **Core：** 可从**表格或衰变曲线**求半衰期；Core 计算**不含背景**。
 - **Supplement:** calculate half-life from data or decay curves **from which background has not been subtracted** (subtract it first).
 - **Supplement：** 从未扣除背景的数据/曲线求半衰期（先扣背景）。
-
 > 🧪 **Worked example 1 — no background:** a source gives **800 counts/min**; **after 30 days** it gives **200 counts/min**. 800 → 400 → 200 is 2 half-lives → half-life = 30 ÷ 2 = **15 days**.
 > 🧪 **算例 1（无背景）：** 某源读数 **800 counts/min**，**30 天后**读到 **200 counts/min**。800 → 400 → 200 是 2 个半衰期 → 半衰期 = 30 ÷ 2 = **15 天**。
 >

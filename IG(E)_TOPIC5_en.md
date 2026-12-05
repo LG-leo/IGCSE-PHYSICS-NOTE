@@ -188,7 +188,6 @@ This topic assumes you already know the four things below. If not, spend ten min
   - **Why the same factor?** In each half-life every nucleus that has not yet decayed has the same probability of decaying, so the count rate is halved each time. This is a statistical law: it only works for a very large number of nuclei.
 - **Core:** half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
 - **Supplement:** calculate half-life from data or decay curves **from which background has not been subtracted** (subtract it first).
-
 > 🧪 **Worked example 1 — no background:** a source gives **800 counts/min**; **after 30 days** it gives **200 counts/min**. 800 → 400 → 200 is 2 half-lives → half-life = 30 ÷ 2 = **15 days**.
 >
 > 🧪 **Worked example 2 — background not subtracted (Supplement):** with the source removed the counter reads **20 counts/min**; with the source it reads **220 counts/min**, and **after 12 days** it reads **70 counts/min**. Correct both readings first: 220 − 20 = **200**, 70 − 20 = **50**. 200 → 100 → 50 is 2 half-lives → half-life = 12 ÷ 2 = **6 days**.

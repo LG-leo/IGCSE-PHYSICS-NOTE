@@ -4,11 +4,10 @@
 
 ---
 > ⚠️ **本文件的定位（请先读这一段）**
-> - 这是**早期复习草稿 / 扩展补充**，**不是**按 CAIE 0625 考纲编号组织的成品笔记；编号（如 5.3 / 5.4 / 5.5）与官方小节划分**并不对应**。
-> - 其中混有**超出考纲**的内容（碳-14 定年、链式反应与控制棒、ITER 托卡马克、暗物质等），**既不标 Core / Supplement，也不在考试范围内**。
+> - 这是**早期的复习草稿 / 扩展补充**，**不是**按 CAIE 0625 考纲编号组织的成品笔记，编号（如 5.3 / 5.4 / 5.5）与官方考纲的小节划分**并不对应**。
+> - 其中混有**超出考纲**的内容（如碳-14 定年、链式反应与控制棒、ITER 托卡马克、暗物质等），**这些内容不标注 Core / Supplement，也不在考试范围内**。
 > - 想按考纲系统地学，请用 `IG(E)_TOPICn_*.md`（全考纲）或 `IG(C)_TOPICn_core_*.md`（仅 Core）；本文件只适合当**课外拓展阅读**。
-> - This file is an **early draft / extension reading**, not a syllabus-organised note. Its numbering does **not** match the official 0625 sections, and it contains **beyond-syllabus** material. Use the `IG(E)_*` / `IG(C)_*` notes for syllabus-based study.
-
+> - This file is an **early draft / extension reading**, not a syllabus-organised note. Its numbering does **not** match the official 0625 sections, and it contains **beyond-syllabus** material (carbon-14 dating, chain reactions and control rods, ITER, dark matter, …). Use the `IG(E)_*` / `IG(C)_*` notes for syllabus-based study.
 ---
 
 # TOPIC 1: MOTION, FORCES AND ENERGY
