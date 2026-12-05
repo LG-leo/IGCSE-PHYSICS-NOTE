@@ -123,12 +123,16 @@ Sources:
   - 形成过程依赖**引力**；
   - the presence of many elements in interstellar clouds of gas and dust;
   - 星际云中含有大量**气体和尘埃元素**；
-  - the **rotation** of material in the cloud and the formation of an **accretion disc**.
-  - 云的**旋转**形成**吸积盘**。
-- The strength of the gravitational field at a planet's surface depends on the planet's **mass**; it decreases as the distance from the planet increases.
-- 行星表面的**引力场强度**取决于行星的**质量**；离行星越远，引力场越弱。
-  - **Why:** the field is produced by mass, and it weakens with distance (inverse-square). A more massive planet, or a point closer to its centre, therefore has a stronger field.
-  - **为什么：** 引力场由质量产生，并随距离按平方减弱；所以行星质量越大、离中心越近，场越强。
+  - the **rotation** of material in the cloud and the formation of an **accretion disc**;
+  - 云的**旋转**形成**吸积盘**；
+  - the **inner disc being hot** (only rock and metal condense) and the **outer disc cold** (ices and gases accumulate) — hence small rocky inner planets and large gaseous outer planets.
+  - **内圈热**（只有岩石和金属能凝结）、**外圈冷**（冰与气体得以聚集）→ 内太阳系是小而岩石质的行星，外太阳系是大而气态的行星。
+- **Gravitational field strength at a planet's surface depends on the planet's mass**: a more massive planet has a stronger field at its surface.
+- 行星表面的**引力场强度取决于行星的质量**：质量越大，表面引力场越强。
+- **Field strength decreases as the distance from the planet increases**: the further a point is from the planet's centre, the weaker the field there.
+- **离行星中心越远，引力场越弱**。
+  - **Why:** the field is produced by mass and spreads out over a larger area further from the source. So a more massive planet has a stronger surface field, and a point closer to its centre feels a stronger field. *(The exact weakening follows an inverse-square law — beyond the syllabus; understanding only.)*
+  - **为什么：** 引力场由质量产生，向远处扩散到更大的球面上；所以行星质量越大表面场越强，离中心越近场也越强。（精确关系是平方反比律——超出考纲，仅作理解。）
 - Calculate the time for light to travel a significant distance, e.g. between objects in the Solar System: `t = d / c`, where `c = 3.0 × 10⁸ m/s`.
 - 计算光在太阳系中传播一段显著距离所需的时间：`t = d / c`，`c = 3.0 × 10⁸ m/s`。
 - The Sun contains **most of the mass** of the Solar System; this explains why the planets orbit the Sun.
@@ -335,17 +339,17 @@ Sources:
 
 > 说明：答题模板的答案保留英文原文，便于直接背诵；标题为中英对照。
 
-- **Day/night / Day/night**：The Earth rotates on its tilted axis once about every 24 hours, so the side facing the Sun is in daylight while the other side is in darkness.
-- **Seasons / Seasons**：The Earth orbits the Sun once about every 365 days; because its axis is tilted, the angle at which sunlight strikes each hemisphere changes during the year, producing the seasons.
-- **Moon phases / Moon phases**：The Moon orbits the Earth about once a month; the changing relative positions of the Sun, Earth and Moon change the fraction of the Moon's illuminated half that we can see.
-- **Orbital speed / Orbital speed**：For a nearly circular orbit, average orbital speed `v = 2πr / t`, where r is the orbital radius and t is the orbital period.
-- **Solar System formation / Solar system formation**：A cloud of gas and dust collapsed under gravity, rotated and formed an accretion disc; the inner region was hot, so only rocky materials condensed to form small rocky planets, while the outer region was cold enough for gases to accumulate and form large gas giants.
-- **Light travel time / Light travel time**：`t = d / c`, where c is the speed of light.
-- **Elliptical orbit / Elliptical orbit**：A body moves fastest when it is closest to the Sun because gravitational potential energy is smallest and kinetic energy is largest (energy is conserved).
-- **Life cycle of a star / Life cycle of a star**：A nebula collapses to form a protostar; when gravity is balanced by thermal pressure from hydrogen fusion, it becomes a stable star. When the hydrogen runs out, a low-mass star becomes a red giant and then a planetary nebula with a white dwarf, while a high-mass star becomes a red supergiant and then a supernova, leaving a neutron star or black hole.
-- **Redshift / Redshift**：Light from a receding galaxy has a longer observed wavelength (redshift); this is evidence that the Universe is expanding and supports the Big Bang theory.
-- **Hubble's law / Hubble's law**：`v = H₀d`; the Hubble constant is the ratio of recession speed to distance, and `1/H₀` gives an estimate of the age of the Universe.
-- **CMBR / CMBR**：Cosmic microwave background radiation is microwave radiation observed in all directions; it was produced shortly after the Universe formed and has been stretched into the microwave region as the Universe expanded.
+- **Day/night（昼夜交替）**：The Earth rotates on its tilted axis once about every 24 hours, so the side facing the Sun is in daylight while the other side is in darkness.
+- **Seasons（季节）**：The Earth orbits the Sun once about every 365 days; because its axis is tilted, the angle at which sunlight strikes each hemisphere changes during the year, producing the seasons.
+- **Moon phases（月相）**：The Moon orbits the Earth about once a month; the changing relative positions of the Sun, Earth and Moon change the fraction of the Moon's illuminated half that we can see.
+- **Orbital speed（轨道速度）**：For a nearly circular orbit, average orbital speed `v = 2πr / t`, where r is the orbital radius and t is the orbital period.
+- **Solar System formation（太阳系形成）**：A cloud of gas and dust collapsed under gravity, rotated and formed an accretion disc; the inner region was hot, so only rocky materials condensed to form small rocky planets, while the outer region was cold enough for gases to accumulate and form large gas giants.
+- **Light travel time（光传播时间）**：`t = d / c`, where c is the speed of light.
+- **Elliptical orbit（椭圆轨道）**：A body moves fastest when it is closest to the Sun because gravitational potential energy is smallest and kinetic energy is largest (energy is conserved).
+- **Life cycle of a star（恒星生命周期）**：A nebula collapses to form a protostar; when gravity is balanced by thermal pressure from hydrogen fusion, it becomes a stable star. When the hydrogen runs out, a low-mass star becomes a red giant and then a planetary nebula with a white dwarf, while a high-mass star becomes a red supergiant and then a supernova, leaving a neutron star or black hole.
+- **Redshift（红移）**：Light from a receding galaxy has a longer observed wavelength (redshift); this is evidence that the Universe is expanding and supports the Big Bang theory.
+- **Hubble's law（哈勃定律）**：`v = H₀d`; the Hubble constant is the ratio of recession speed to distance, and `1/H₀` gives an estimate of the age of the Universe.
+- **CMBR（宇宙微波背景辐射）**：Cosmic microwave background radiation is microwave radiation observed in all directions; it was produced shortly after the Universe formed and has been stretched into the microwave region as the Universe expanded.
 
 ---
 

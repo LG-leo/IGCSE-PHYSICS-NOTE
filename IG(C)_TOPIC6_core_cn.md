@@ -2,7 +2,7 @@
 
 > **Core 专用版**：只保留 0625 考纲 **Core** 层级条目，与 `(E)` 版同源（Core / Extended 是同一份考纲的两档，不是“完整版 → 删减版”的关系）。
 > 小节内的 *Common traps* 已省略；Core 易错点汇总见 Part 4。
-> **Core-only edition.** Supplement, Extension and not-examined content has been removed.
+> **Core-only edition.** Supplement, Extension and not-examined content has been removed, except a few items explicitly tagged *(beyond the syllabus)* as reference.
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
@@ -18,12 +18,12 @@
    - Wavelength λ = distance between neighbouring crests; frequency f = vibrations per second; `v = f λ`; `c = 3.0 × 10⁸ m/s`.
 2. **电磁波谱**（波长从长到短）：无线电波 → 微波 → 红外 → **可见光** → 紫外 → X 射线 → γ 射线。记忆口诀：**R**adio **M**en **I**nvade **V**enus **U**sing **X**-ray **G**uns。
    - EM spectrum (longest to shortest wavelength): radio → microwave → infrared → **visible** → ultraviolet → X-ray → gamma. Mnemonic: Radio Men Invade Venus Using X-ray Guns.
-3. **光年**：光在**一年**里走过的距离，`1 ly ≈ 9.5 × 10¹⁵ m`。它是**距离**单位，不是时间单位。
-   - A light-year is the distance light travels in one year, `1 ly ≈ 9.5 × 10¹⁵ m`. It is a unit of **distance**, not time.
+3. **光年**：光在**一年**里走过的距离。它是**距离**单位，不是时间单位。
+   - A light-year is the **distance** light travels in one year. It is a unit of **distance**, not time.
 4. **引力**：任何有质量的物体互相吸引；地球表面 `g ≈ 9.8 N/kg`；离中心越远，引力场越弱。行星绕太阳转，是因为太阳的引力提供向心力。
    - Any two masses attract; at the Earth's surface `g ≈ 9.8 N/kg`; the further from the centre, the weaker the field. Planets orbit the Sun because the Sun's gravity provides the centripetal force.
 
-> 🧠 **一句话串起来**：地球自转公转 → 昼夜与季节；太阳靠引力拉住行星、靠核聚变发光；恒星的光传到地球 → 波长被宇宙膨胀拉长 → 红移 → 宇宙在膨胀。
+> 🧠 **一句话串起来**：地球自转公转 → 昼夜与季节；太阳靠引力拉住行星；远处星系的光传到地球 → 波长被宇宙膨胀拉长 → 红移 → 宇宙在膨胀。
 
 ## Part 1: 考纲结构（Syllabus Structure）
 
@@ -37,8 +37,8 @@
 | 6.2.2 | Stars | 恒星 |
 | 6.2.3 | The Universe | 宇宙 |
 
-> Memory hook: **Earth's motion (6.1.1) → the Solar System (6.1.2) → the Sun (6.2.1) → the life of stars (6.2.2) → cosmology (6.2.3)**.
-> 记忆框架：**地球运动（6.1.1）→ 太阳系（6.1.2）→ 太阳（6.2.1）→ 恒星一生（6.2.2）→ 宇宙学（6.2.3）**。
+> Memory hook: **Earth's motion (6.1.1) → the Solar System (6.1.2) → the Sun (6.2.1) → stars and galaxies (6.2.2) → cosmology (6.2.3)**.
+> 记忆框架：**地球运动（6.1.1）→ 太阳系（6.1.2）→ 太阳（6.2.1）→ 恒星与星系（6.2.2）→ 宇宙学（6.2.3）**。
 
 > 说明：本文件只收录 Core 内容，不含 Supplement。
 
@@ -157,19 +157,13 @@
 |---|---|
 | Seasons are caused by distance from the Sun | Caused by **revolution + axial tilt** |
 | Day/night is caused by revolution | Caused by **rotation** |
-| Seasons/moon phases are Supplement | Both are **Core** |
 | A light-year is a unit of time | It is a unit of **distance** |
-| Light travel time is Supplement | It is **6.1.2 Core** |
-| Redshift is Supplement content | Redshift is **Core**; CMBR/Hubble's law are **Supplement** (not covered in this edition: CMBR = the microwave afterglow of the early Universe; Hubble's law = galaxies recede faster the further they are) |
 
 | 错误说法 | 正确理解 |
 |---|---|
 | 四季由地球离太阳远近造成 | 由**公转 + 地轴倾斜**造成 |
 | 昼夜由公转造成 | 由**自转**造成 |
-| 四季/月相是 Supplement | 都是 **Core** |
 | 光年是时间单位 | 是**距离**单位 |
-| 光传播时间属于 Supplement | 属于 **6.1.2 Core** |
-| 红移是整个 6.2.3 的 Supplement | 红移是 **Core**；CMBR/哈勃定律属 **Supplement**（本版不展开：CMBR = 早期宇宙的微波余晖；哈勃定律 = 星系越远退行越快）|
 
 ---
 

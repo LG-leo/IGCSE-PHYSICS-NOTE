@@ -1,6 +1,6 @@
 # IGCSE Physics 0625 – Topic 6: Space Physics — Core Only Edition
 
-> **Core-only edition.** Same source as the `(E)` edition: only the Core-tier statements of the 0625 syllabus are kept; Supplement, Extension and not-examined content has been removed.
+> **Core-only edition.** Same source as the `(E)` edition: only the Core-tier statements of the 0625 syllabus are kept; Supplement, Extension and not-examined content has been removed, except a few items explicitly tagged *(beyond the syllabus)* as reference.
 > Section-level *Common traps* are omitted; the chapter's Core trap list is in Part 4.
 > 本文件只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
 
@@ -16,10 +16,10 @@ This topic assumes you already know the four things below. If not, spend ten min
 
 1. **Wave quantities**: wavelength λ = distance between neighbouring crests; frequency f = vibrations per second; `v = f λ`; `c = 3.0 × 10⁸ m/s`.
 2. **The EM spectrum** (longest to shortest wavelength): radio → microwave → infrared → **visible** → ultraviolet → X-ray → gamma. Mnemonic: **R**adio **M**en **I**nvade **V**enus **U**sing **X**-ray **G**uns.
-3. **Light-year**: the distance light travels in **one year**, `1 ly ≈ 9.5 × 10¹⁵ m`. It is a unit of **distance**, not time.
+3. **Light-year**: the **distance** light travels in **one year**. It is a unit of **distance**, not time.
 4. **Gravity**: any two masses attract; at the Earth's surface `g ≈ 9.8 N/kg`; the further from the centre, the weaker the field. Planets orbit the Sun because the Sun's gravity provides the centripetal force.
 
-> 🧠 **In one sentence:** Earth's rotation and orbit → day/night and seasons; the Sun holds the planets by gravity and shines by nuclear fusion; starlight reaching us is stretched by the expanding Universe → redshift → the Universe is expanding.
+> 🧠 **In one sentence:** Earth's rotation and orbit → day/night and seasons; the Sun holds the planets by gravity; light from distant galaxies reaches us stretched (redshift) → the Universe is expanding.
 
 ## Part 1: Syllabus Structure
 
@@ -33,7 +33,7 @@ This topic assumes you already know the four things below. If not, spend ten min
 | 6.2.2 | Stars | 恒星 |
 | 6.2.3 | The Universe | 宇宙 |
 
-> Memory hook: **Earth's motion (6.1.1) → the Solar System (6.1.2) → the Sun (6.2.1) → the life of stars (6.2.2) → cosmology (6.2.3)**.
+> Memory hook: **Earth's motion (6.1.1) → the Solar System (6.1.2) → the Sun (6.2.1) → stars and galaxies (6.2.2) → cosmology (6.2.3)**.
 
 > Note: this edition contains only Core content; Supplement material is not included.
 
@@ -112,10 +112,7 @@ This topic assumes you already know the four things below. If not, spend ten min
 |---|---|
 | Seasons are caused by distance from the Sun | Caused by **revolution + axial tilt** |
 | Day/night is caused by revolution | Caused by **rotation** |
-| Seasons/moon phases are Supplement | Both are **Core** |
 | A light-year is a unit of time | It is a unit of **distance** |
-| Light travel time is Supplement | It is **6.1.2 Core** |
-| Redshift is Supplement content | Redshift is **Core**; CMBR/Hubble's law are **Supplement** (not covered in this edition: CMBR = the microwave afterglow of the early Universe; Hubble's law = galaxies recede faster the further they are) |
 
 ---
 

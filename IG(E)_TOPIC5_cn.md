@@ -303,6 +303,12 @@ Sources:
 - **Core：** 可从**表格或衰变曲线**求半衰期；Core 计算**不含背景**。
 - **Supplement:** calculate half-life from data or decay curves **from which background has not been subtracted** (subtract it first).
 - **Supplement：** 从未扣除背景的数据/曲线求半衰期（先扣背景）。
+
+> 🧪 **Worked example 1 — no background:** a source gives **800 counts/min**; **after 30 days** it gives **200 counts/min**. 800 → 400 → 200 is 2 half-lives → half-life = 30 ÷ 2 = **15 days**.
+> 🧪 **算例 1（无背景）：** 某源读数 **800 counts/min**，**30 天后**读到 **200 counts/min**。800 → 400 → 200 是 2 个半衰期 → 半衰期 = 30 ÷ 2 = **15 天**。
+>
+> 🧪 **Worked example 2 — background not subtracted (Supplement):** with the source removed the counter reads **20 counts/min**; with the source it reads **220 counts/min**, and **after 12 days** it reads **70 counts/min**. Correct both readings first: 220 − 20 = **200**, 70 − 20 = **50**. 200 → 100 → 50 is 2 half-lives → half-life = 12 ÷ 2 = **6 days**.
+> 🧪 **算例 2（未扣背景，Supplement）：** 拿走源后计数为 **20 counts/min**；放上源为 **220 counts/min**，**12 天后**为 **70 counts/min**。先扣背景：220 − 20 = **200**，70 − 20 = **50**。200 → 100 → 50 是 2 个半衰期 → 半衰期 = 12 ÷ 2 = **6 天**。
 - The **type of radiation** and the **half-life** determine which isotope is used:
 - 根据**辐射类型 + 半衰期**选择应用：
   - **household smoke alarms**: α source with a long half-life (e.g. americium-241);
@@ -346,8 +352,8 @@ Sources:
   - 使用**远程工具**（长柄钳、机械手）；
   - store and dispose of radioactive waste safely;
   - 规范**储存与处置**放射性废料；
-  - wear a **dosimeter** to monitor the accumulated dose (beyond the syllabus; 了解即可).
-  - 佩戴**剂量计**监测累积剂量。
+  - wear a **dosimeter** to monitor the accumulated dose *(beyond the syllabus — reference only)*.
+  - 佩戴**剂量计**监测累积剂量（超出考纲，仅供了解）。
 - Three principles of radiation protection:
 - 防护三原则：
   1. **reduce exposure time**;
@@ -520,7 +526,7 @@ Decay examples:
 | **Fusion** | joining of light nuclei |
 | **Mutation** | change in genetic material caused by radiation |
 | **Shielding** | material used to absorb radiation |
-| **Dosimeter** | device that monitors accumulated radiation dose |
+| **Dosimeter** | device that monitors accumulated radiation dose *(beyond the syllabus)* |
 
 | 关键词 | 定义 |
 |---|---|
@@ -550,7 +556,7 @@ Decay examples:
 | **Fusion**（聚变） | 轻核结合 |
 | **Mutation**（突变） | 辐射导致基因改变 |
 | **Shielding**（屏蔽） | 用材料吸收辐射 |
-| **Dosimeter**（剂量计） | 监测累积辐射剂量 |
+| **Dosimeter**（剂量计） | 监测累积辐射剂量（超出考纲） |
 
 ---
 

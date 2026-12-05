@@ -82,9 +82,11 @@ This topic assumes you already know the four things below. If not, spend ten min
 - The four planets nearest the Sun are **rocky and small**; the four furthest from the Sun are **gaseous and large**. This difference is explained by the **accretion model** of Solar System formation, including:
   - the model's dependence on **gravity**;
   - the presence of many elements in interstellar clouds of gas and dust;
-  - the **rotation** of material in the cloud and the formation of an **accretion disc**.
-- The strength of the gravitational field at a planet's surface depends on the planet's **mass**; it decreases as the distance from the planet increases.
-  - **Why:** the field is produced by mass, and it weakens with distance (inverse-square). A more massive planet, or a point closer to its centre, therefore has a stronger field.
+  - the **rotation** of material in the cloud and the formation of an **accretion disc**;
+  - the **inner disc being hot** (only rock and metal condense) and the **outer disc cold** (ices and gases accumulate) — hence small rocky inner planets and large gaseous outer planets.
+- **Gravitational field strength at a planet's surface depends on the planet's mass**: a more massive planet has a stronger field at its surface.
+- **Field strength decreases as the distance from the planet increases**: the further a point is from the planet's centre, the weaker the field there.
+  - **Why:** the field is produced by mass and spreads out over a larger area further from the source. So a more massive planet has a stronger surface field, and a point closer to its centre feels a stronger field. *(The exact weakening follows an inverse-square law — beyond the syllabus; understanding only.)*
 - Calculate the time for light to travel a significant distance, e.g. between objects in the Solar System: `t = d / c`, where `c = 3.0 × 10⁸ m/s`.
 - The Sun contains **most of the mass** of the Solar System; this explains why the planets orbit the Sun.
 - The force that keeps an object in orbit around the Sun is the **gravitational attraction of the Sun**.

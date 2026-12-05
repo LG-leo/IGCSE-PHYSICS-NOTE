@@ -26,7 +26,7 @@
 > - **`(C)` — Core 考生**：只保留 Core，Supplement 内容、Paper 4 答题模板、附录全部剔除。
 
 > `(E)` = Extended / Entire syllabus，`(C)` = Core。
-> `(C)` 版由 `(E)` 版按官方考纲的 Core 条目逐条抽取：Supplement 段落、Paper 4 答题模板、附录均已删除，只含 Supplement 的小节（如 Topic 1 的动量、Topic 4 的交流发电机）保留一行说明。**抽取过程不修改 `(E)` 原文件。**
+> `(C)` 版与 `(E)` 版同源，按官方考纲的 Core 条目逐条取舍：Supplement 段落、Paper 4 答题模板、附录均已删除，只含 Supplement 的小节（如 Topic 1 的动量、Topic 4 的交流发电机）保留一行说明；个别原先只在 `(C)` 版出现的说明（Topic 5 的半衰期算例、Topic 6 的吸积盘内外温差）已同步回 `(E)` 版，两版在 Core 内容上不再有差异。超出考纲但保留作参考的条目，一律标注 `(beyond the syllabus)` / 超出考纲。
 
 **适用对象**：
 - Core 考生（用 `(C)`）与 Supplement / Extended 考生（用 `(E)`）
@@ -75,7 +75,7 @@
 | 6 | 关键词词汇表 | 考前自检 |
 | 7 | 考前自检 | — |
 
-> `(E)` 版全文已不再出现 `Core` / `Supplement` 字样：Part 1 / Part 3 的 Tier 列已删除，Part 2 两部分内容合并为一条连续列表（Supplement 考生两样都要学）；`(C)` 版同样去掉了 Tier 列和标题里的 `(Core)` 后缀，只保留 Core 内容。
+> `(E)` 版除 **Topic 5 的半衰期与背景辐射**一处外，全文已不再出现 `Core` / `Supplement` 字样：Part 1 / Part 3 的 Tier 列已删除，Part 2 内容合并为一条连续列表（Supplement 考生两样都要学）。保留那一处，是因为“Core 计算不含背景、Supplement 要先扣背景”本身就是考试要求，标出来对考生有用。`(C)` 版同样去掉了 Tier 列和标题里的 `(Core)` 后缀，只保留 Core 内容。
 >
 > **Topic 4（电与磁）** 结构更细：全考纲版另有 Part 0 学习路线、Part 2.6 例题 + Mark Scheme、Part 2.7 知识连接、附录 A 底层原理（不考），这些属 Extended 专属，`(C)` 版不含。
 >

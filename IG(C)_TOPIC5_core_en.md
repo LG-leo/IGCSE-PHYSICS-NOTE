@@ -1,8 +1,8 @@
 # IGCSE Physics 0625 – Topic 5: Nuclear Physics — Core Only Edition
 
-> **Core-only edition.** Same source as the `(E)` edition: only the Core-tier statements of the 0625 syllabus are kept; Supplement, Extension and not-examined content has been removed.
+> **Core-only edition.** Same source as the `(E)` edition: only the Core-tier statements of the 0625 syllabus are kept; Supplement, Extension and not-examined content has been removed, except a few items explicitly tagged *(beyond the syllabus)* as reference.
 > Section-level *Common traps* are omitted; the chapter's Core trap list is in Part 4.
-> 本文件只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
+> 本文件只保留考纲 **Core** 层级内容，与 `(E)` 版同源；个别保留的参考条目已标注“超出考纲”。
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
@@ -104,7 +104,7 @@ This topic assumes you already know the four things below. If not, spend ten min
   - the count rate falls by the same factor.
 - Half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
 
-> 🧪 **Worked example:** 800 counts/min → 400 → 200 is 2 half-lives, so half-life = 30 ÷ 2 = 15 days.
+> 🧪 **Worked example:** a source gives **800 counts/min**; **after 30 days** it gives **200 counts/min**. 800 → 400 → 200 is 2 half-lives, so half-life = 30 ÷ 2 = **15 days**.
 
 #### 5.2.5 Safety Precautions
 
@@ -116,7 +116,7 @@ This topic assumes you already know the four things below. If not, spend ten min
   - store and transport in **shielded containers** (e.g. lead);
   - use **remote handling tools** (long tongs, manipulators);
   - store and dispose of radioactive waste safely;
-  - wear a **dosimeter** to monitor the accumulated dose (beyond the syllabus; 了解即可).
+  - wear a **dosimeter** to monitor the accumulated dose *(beyond the syllabus — reference only)*.
 
 ---
 
@@ -168,7 +168,7 @@ This topic assumes you already know the four things below. If not, spend ten min
 | **Half-life** | time for half the nuclei in a sample to decay |
 | **Mutation** | change in genetic material caused by radiation |
 | **Shielding** | material used to absorb radiation |
-| **Dosimeter** | device that monitors accumulated radiation dose |
+| **Dosimeter** | device that monitors accumulated radiation dose *(beyond the syllabus)* |
 
 ---
 

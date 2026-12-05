@@ -2,7 +2,7 @@
 
 > **Core 专用版**：只保留 0625 考纲 **Core** 层级条目，与 `(E)` 版同源（Core / Extended 是同一份考纲的两档，不是“完整版 → 删减版”的关系）。
 > 小节内的 *Common traps* 已省略；Core 易错点汇总见 Part 4。
-> **Core-only edition.** Supplement, Extension and not-examined content has been removed.
+> **Core-only edition.** Supplement, Extension and not-examined content has been removed, except a few items explicitly tagged *(beyond the syllabus)* as reference.
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
@@ -123,7 +123,7 @@
 > Syllabus note: **β⁺ is not included**; "β" refers to the β⁻ particle.
 > 考纲说明：**β⁺ 不考**；β 指 β⁻ 粒子。
 
-> ⚠️ **电荷列属 Supplement 语境**：Core 只要求比较电离能力与穿透能力的相对强弱。
+> ⚠️ **电荷列仅作参考**：Core 只要求比较电离能力与穿透能力的**相对**强弱。
 
 #### 5.2.3 放射性衰变（Radioactive Decay）
 
@@ -165,8 +165,8 @@
   - 使用**远程工具**（长柄钳、机械手）；
   - store and dispose of radioactive waste safely;
   - 规范**储存与处置**放射性废料；
-  - wear a **dosimeter** to monitor the accumulated dose (beyond the syllabus; 了解即可).
-  - 佩戴**剂量计**监测累积剂量。
+  - wear a **dosimeter** to monitor the accumulated dose *(beyond the syllabus — reference only)*.
+  - 佩戴**剂量计**监测累积剂量（超出考纲，仅供了解）。
 
 ---
 
@@ -231,7 +231,7 @@
 | **Half-life** | time for half the nuclei in a sample to decay |
 | **Mutation** | change in genetic material caused by radiation |
 | **Shielding** | material used to absorb radiation |
-| **Dosimeter** | device that monitors accumulated radiation dose |
+| **Dosimeter** | device that monitors accumulated radiation dose *(beyond the syllabus)* |
 
 | 关键词 | 定义 |
 |---|---|
@@ -258,7 +258,7 @@
 | **Half-life**（半衰期） | 一半核衰变所需时间 |
 | **Mutation**（突变） | 辐射导致基因改变 |
 | **Shielding**（屏蔽） | 用材料吸收辐射 |
-| **Dosimeter**（剂量计） | 监测累积辐射剂量 |
+| **Dosimeter**（剂量计） | 监测累积辐射剂量（超出考纲） |
 
 ---
 
