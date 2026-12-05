@@ -10,6 +10,18 @@
 
 ---
 
+## 开始之前（Before You Start）
+
+- This topic assumes you already know the four things below. If not, spend ten minutes on them first.
+- 本主题假定你已经掌握下面四件事；如果没有，先花十分钟补上。
+
+1. **Particles / 粒子**：一切由不停运动的微粒组成。固体内微粒密排、只振动；液体内可滑动；气体内相距很远、自由飞行。
+2. **Heat flows from hot to cold / 热从高温流向低温**，不会自发反向。温度计测的是**温度**（°C），不是能量多少。
+3. **Reading a graph / 读图**：曲线**水平段**表示纵轴那个量**不再变化**，但另一件事仍在发生。先看清两条轴各是什么。
+4. **Units / 单位**：质量 kg、能量 J、温度 °C；1 kg = 1000 g，0 °C 是冰的熔点。
+
+> 🧠 **一句话串起来：** 用粒子模型解释三态、膨胀与物态变化 → 用传导、对流、辐射三条路解释热能怎么走。
+
 ## Part 1: 考纲结构（Syllabus Structure）
 
 | No. | Content | Chinese |
@@ -173,6 +185,17 @@
 
 ---
 
+## Part 2.6 例题（Worked examples）
+
+> 🧪 **例 1（开尔文）**：27 °C 换成开尔文。T = θ + 273 = 27 + 273 = **300 K**。
+> 🧪 **Example 1**：27 °C → T = θ + 273 = **300 K**.
+
+> 🧪 **例 2（反算）**：气体 350 K。θ = 350 − 273 = **77 °C**。
+> 🧪 **Example 2**：350 K → θ = 350 − 273 = **77 °C**.
+
+> 🧪 **例 3（粒子解释，3 分题）**：*定质量气体体积不变时，加热为何压强变大？* 微粒运动**更快** → 撞击容器壁**更频繁、更猛烈** → 单位面积受力更大，压强更大。（认出微粒 → 说清变化 → 连到压强，各 1 分。）
+> 🧪 **Example 3 (3 marks)**：particles move faster → hit walls more often and harder → greater force per unit area → greater pressure.
+
 ## Part 3: 必背公式与常量（Equations and Constants）
 
 | Quantity | Equation | Unit |
@@ -185,7 +208,7 @@
 
 Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atmospheric pressure).
 
-常量：水的比热容 `4200 J/(kg·°C)`；水的熔点 `0 °C`、沸点 `100 °C`（标准大气压）。
+常量：水的熔点 `0 °C`、沸点 `100 °C`（标准大气压）。
 
 > Note: there is **no** `E = mL`, no `C = mc`, no `p/T` and no `V/T` in this syllabus. Questions using them come from other boards or older resources.
 > 注意：本考纲**没有** `E = mL`，也**没有** `C = mc`、`p/T`、`V/T`。看到这些公式的题目可能来自其他考试局或旧资料。

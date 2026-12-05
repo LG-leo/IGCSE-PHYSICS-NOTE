@@ -10,6 +10,18 @@
 
 ---
 
+## 开始之前（Before You Start）
+
+- This topic assumes you already know the four things below. If not, spend ten minutes on them first.
+- 本主题假定你已经掌握下面四件事；如果没有，先花十分钟补上。
+
+1. **Rate means per second / 频率就是每秒几次**：50 Hz = 每秒 50 个完整波；1 kHz = 1000 Hz。
+2. **Measuring an angle / 量角**：量角器要从**你量的那条线**读起，不是从纸边；直角是 90°。
+3. **Reading a wave drawing / 看波形图**：相邻两个波峰之间的距离是**波长**；每秒通过某点的波峰个数是**频率**。
+4. **Multiplying quickly / 快速相乘**：6 × 50 = 300，所以 f = 50 Hz、λ = 6 m 时 v = 300 m/s。留意十的幂。
+
+> 🧠 **一句话串起来：** 波传递能量；`v = f λ` 把速度、频率、波长连起来；光按固定规律反射折射；声是纵波，音调看频率、响度看振幅。
+
 ## Part 1: 考纲结构（Syllabus Structure）
 
 | No. | Content | Chinese |
@@ -257,6 +269,20 @@
 - **超声波（ultrasound）**：频率 **高于 20 kHz**，人耳听不到。
 
 ---
+
+## Part 2.6 例题（Worked examples）
+
+> 🧪 **例 1（波速）**：水波频率 50 Hz，相邻波峰相距 6.0 m。v = f λ = 50 × 6.0 = **300 m/s**。
+> 🧪 **Example 1**：f = 50 Hz, λ = 6.0 m → v = f λ = **300 m/s**.
+
+> 🧪 **例 2（频率）**：声波波长 0.50 m，声速 340 m/s。f = v ÷ λ = 340 ÷ 0.50 = **680 Hz**。
+> 🧪 **Example 2**：λ = 0.50 m, v = 340 m/s → f = v ÷ λ = **680 Hz**.
+
+> 🧪 **例 3（回声）**：拍手后 0.80 s 听到回声，声速 340 m/s。声音**去又回**，所以 d = v t ÷ 2 = 340 × 0.80 ÷ 2 = **136 m**。
+> 🧪 **Example 3**：echo after 0.80 s → d = v t ÷ 2 = **136 m**.
+
+> 🧪 **例 4（反射）**：光以与法线成 35° 射到平面镜。反射角 = 入射角 = **35°**。（角度一律从**法线**量。）
+> 🧪 **Example 4**：angle of incidence 35° → angle of reflection = **35°**.
 
 ## Part 3: 必背公式（Equations and Constants）
 

@@ -10,6 +10,17 @@
 
 ---
 
+## Before You Start
+
+This topic assumes you already know the four things below. If not, spend ten minutes on them first.
+
+1. **Particles**: everything is made of tiny particles that are always moving. In a solid they are packed and vibrate; in a liquid they slide past each other; in a gas they fly about far apart.
+2. **Heat flows from hot to cold** — never the other way on its own. A thermometer measures temperature (°C), not the amount of energy.
+3. **Reading a graph**: a flat section means the quantity on the vertical axis is **not changing** while something else continues. Watch which quantity is on each axis.
+4. **Units**: mass in kg, energy in J, temperature in °C. 1 kg = 1000 g, and 0 °C is the melting point of ice.
+
+> 🧠 **In one sentence:** particles explain the three states, expansion, changes of state and the three ways thermal energy travels (conduction, convection, radiation).
+
 ## Part 1: Syllabus Structure
 
 | No. | Content | Chinese |
@@ -122,6 +133,14 @@
   - **Heating a room with a radiator**: air is heated, rises, and cooler air sinks, forming a **convection current**.
 
 ---
+
+## Part 2.6: Worked examples (Core)
+
+> 🧪 **Example 1 — kelvin**: convert 27 °C to kelvin. T = θ + 273 = 27 + 273 = **300 K**.
+
+> 🧪 **Example 2 — backwards**: a gas is at 350 K. θ = 350 − 273 = **77 °C**.
+
+> 🧪 **Example 3 — particle explanation (3 marks)**: *why does the pressure of a fixed mass of gas rise when it is heated at constant volume?* Particles move **faster** → they hit the walls **more often** and **harder** → the force on each unit of area is greater, so the pressure is greater. (Name the particles, say what changes, then link it to pressure — one mark each.)
 
 ## Part 3: Equations and Constants
 

@@ -10,6 +10,17 @@
 
 ---
 
+## Before You Start
+
+This topic assumes you already know the four things below. If not, spend ten minutes on them first — otherwise the formulae will look familiar but the answers will still be wrong.
+
+1. **Units**: 1 m = 100 cm = 1000 mm, 1 kg = 1000 g. Convert to the base unit *before* you calculate, and always write the unit with the answer.
+2. **Rearranging a formula**: `v = s / t` also gives `s = v t` and `t = s / v`. Every Core formula in this topic is a three-term relationship like this.
+3. **Reading a graph**: the gradient means "vertical quantity per horizontal quantity"; the area under the line means "vertical x horizontal". A distance–time graph is not a picture of the journey.
+4. **Mass vs weight**: mass (kg) is the amount of matter; weight (N) is the pull of gravity on that mass. Different ideas, different units.
+
+> 🧠 **In one sentence:** describe motion with `v = s / t` and graphs → explain what changes motion (forces, moments, pressure) → account for the work, energy and power involved.
+
 ## Part 1: Syllabus Structure
 
 | No. | Content | Chinese |
@@ -145,6 +156,20 @@
 - Describe qualitatively how pressure beneath the surface of a liquid changes with **depth** and **density**.
 
 ---
+
+## Part 2.6: Worked examples (Core)
+
+> 🧪 **Example 1 — average speed**: a trolley travels 150 m in 12 s. Average speed = total distance ÷ total time = 150 ÷ 12 = **12.5 m/s**.
+
+> 🧪 **Example 2 — density**: a metal block has mass 240 g and volume 30 cm³. ρ = m ÷ V = 240 ÷ 30 = **8.0 g/cm³** (= 8000 kg/m³).
+
+> 🧪 **Example 3 — weight**: a bag of mass 5.0 kg on the Earth. W = m × g = 5.0 × 9.8 = **49 N**.
+
+> 🧪 **Example 4 — moment**: a 20 N force acts 0.30 m from a pivot. Moment = F × d = 20 × 0.30 = **6.0 N m**.
+
+> 🧪 **Example 5 — pressure**: a person weighing 600 N stands on both feet, total contact area 0.030 m². p = F ÷ A = 600 ÷ 0.030 = **2.0 × 10⁴ Pa**.
+
+> 🧪 **Example 6 — work and power**: a 200 N force pushes a box 3.0 m in 5.0 s. Work done = F × d = 200 × 3.0 = **600 J**; power = W ÷ t = 600 ÷ 5.0 = **120 W**.
 
 ## Part 3: Equations and Constants
 

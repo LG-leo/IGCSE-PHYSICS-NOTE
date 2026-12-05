@@ -10,6 +10,26 @@
 
 ---
 
+## 开始之前（Before You Start）
+
+- This topic assumes you already know the four things below. If not, spend ten minutes on them first.
+- 本主题假定你已经掌握下面四件事；如果没有，先花十分钟补上，否则公式都认得、题还是做错。
+
+1. **Units / 单位**：1 m = 100 cm = 1000 mm，1 kg = 1000 g。
+   - Convert to the base unit **before** you calculate, and always write the unit with the answer.
+   - 计算前先换成基本单位；答案必须带单位。
+2. **Rearranging a formula / 变形公式**：`v = s / t` 可以写成 `s = v t` 或 `t = s / v`。
+   - Every Core formula in this topic is a three-term relationship like this.
+   - 本主题的 Core 公式全是这种三项关系。
+3. **Reading a graph / 读图**：斜率 = 纵轴量 ÷ 横轴量；线下面积 = 纵轴量 × 横轴量。
+   - A distance–time graph is not a picture of the journey.
+   - 位移-时间图**不是**行程照片。
+4. **Mass vs weight / 质量与重量**：mass（kg）是物质的多少；weight（N）是重力对它的拉力。
+   - Different ideas, different units.
+   - 两个概念、两种单位。
+
+> 🧠 **一句话串起来：** 用 `v = s / t` 和图像描述运动 → 用力的效果（力、力矩、压强）解释运动为何改变 → 用功、能、功率算清能量去了哪。
+
 ## Part 1: 考纲结构（Syllabus Structure）
 
 | No. | Content | Chinese |
@@ -212,6 +232,26 @@
 - 定性描述液体内部压力随**深度**和**液体密度**的变化。
 
 ---
+
+## Part 2.6 例题（Worked examples）
+
+> 🧪 **例 1（平均速率）**：小车 12 s 走 150 m。平均速率 = 150 ÷ 12 = **12.5 m/s**。
+> 🧪 **Example 1**：a trolley travels 150 m in 12 s. Average speed = 150 ÷ 12 = **12.5 m/s**.
+
+> 🧪 **例 2（密度）**：金属块质量 240 g、体积 30 cm³。ρ = m ÷ V = 240 ÷ 30 = **8.0 g/cm³**（= 8000 kg/m³）。
+> 🧪 **Example 2**：mass 240 g, volume 30 cm³. ρ = m ÷ V = 240 ÷ 30 = **8.0 g/cm³** (= 8000 kg/m³).
+
+> 🧪 **例 3（重力）**：质量 5.0 kg 的书包在地球上。W = m × g = 5.0 × 9.8 = **49 N**。
+> 🧪 **Example 3**：a 5.0 kg bag on the Earth. W = m × g = 5.0 × 9.8 = **49 N**.
+
+> 🧪 **例 4（力矩）**：20 N 的力作用在离支点 0.30 m 处。力矩 = F × d = 20 × 0.30 = **6.0 N m**。
+> 🧪 **Example 4**：a 20 N force acts 0.30 m from the pivot. Moment = F × d = 20 × 0.30 = **6.0 N m**.
+
+> 🧪 **例 5（压强）**：体重 600 N 的人双脚站立，接触面积共 0.030 m²。p = F ÷ A = 600 ÷ 0.030 = **2.0 × 10⁴ Pa**。
+> 🧪 **Example 5**：600 N on a total area 0.030 m². p = F ÷ A = 600 ÷ 0.030 = **2.0 × 10⁴ Pa**.
+
+> 🧪 **例 6（功与功率）**：200 N 的力把箱子推 3.0 m，用 5.0 s。W = F × d = **600 J**；P = W ÷ t = 600 ÷ 5.0 = **120 W**。
+> 🧪 **Example 6**：a 200 N force moves a box 3.0 m in 5.0 s. W = 600 J; P = 600 ÷ 5.0 = **120 W**.
 
 ## Part 3: 必背公式与常量（Equations and Constants）
 

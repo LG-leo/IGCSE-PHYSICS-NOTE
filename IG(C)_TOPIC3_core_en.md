@@ -10,6 +10,17 @@
 
 ---
 
+## Before You Start
+
+This topic assumes you already know the four things below. If not, spend ten minutes on them first.
+
+1. **Rate means per second**: a frequency of 50 Hz means 50 complete waves every second. 1 kHz = 1000 Hz.
+2. **Measuring an angle**: a protractor is read from the line you are measuring from, not from the edge of the paper. A right angle is 90°.
+3. **Reading a wave drawing**: the distance from one crest to the next is the **wavelength**; how many crests pass a point each second is the **frequency**.
+4. **Multiplying quickly**: 6 × 50 = 300, so f = 50 Hz with λ = 6 m gives v = 300 m/s.
+
+> 🧠 **In one sentence:** waves carry energy; v = f λ links speed, frequency and wavelength; light reflects and refracts by fixed rules; sound is longitudinal.
+
 ## Part 1: Syllabus Structure
 
 | No. | Content | Chinese |
@@ -160,6 +171,16 @@
 - **Ultrasound**: sound with a frequency **above 20 kHz**, inaudible to humans.
 
 ---
+
+## Part 2.6: Worked examples (Core)
+
+> 🧪 **Example 1 — wave speed**: frequency 50 Hz, crests 6.0 m apart. v = f λ = 50 × 6.0 = **300 m/s**.
+
+> 🧪 **Example 2 — frequency**: wavelength 0.50 m, speed 340 m/s. f = v ÷ λ = 340 ÷ 0.50 = **680 Hz**.
+
+> 🧪 **Example 3 — echo**: a clap returns 0.80 s later, speed of sound 340 m/s. The sound went there **and back**, so d = v t ÷ 2 = 340 × 0.80 ÷ 2 = **136 m**.
+
+> 🧪 **Example 4 — reflection**: light hits a plane mirror at 35° to the normal. Angle of reflection = angle of incidence = **35°**. (Angles are always measured from the normal.)
 
 ## Part 3: Equations and Constants
 
