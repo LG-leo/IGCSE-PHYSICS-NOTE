@@ -4,6 +4,7 @@
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
+- 🇨🇳 国内镜像（GitCode）：https://gitcode.com/oiiioiiiooiiioio/IGCSE_physics_note
 Topic 1~6 每个章节都有一个 Part “完整考点一览表”（用 ★ 数量表示子主题在 Paper 2 和 Paper 4 中的出现频率）。表中对应考点的内容详见各 Topic 笔记正文。
 
 

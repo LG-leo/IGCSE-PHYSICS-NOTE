@@ -3,6 +3,8 @@
 > 基于 CAIE 2026–2028 最新考纲，融合超过 20 份历年真题（2017–2025）的高分知识点与答题模板。
 >
 > 本笔记为个人整理，非 CAIE 官方教材；考纲条目与层级以官方 syllabus 为准。
+>
+> 🇨🇳 **国内访问慢？用国内镜像：** https://gitcode.com/oiiioiiiooiiioio/IGCSE_physics_note （与 GitHub 内容相同）
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
