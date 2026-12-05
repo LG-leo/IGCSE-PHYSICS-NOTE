@@ -86,9 +86,9 @@
   - the presence of many elements in interstellar clouds of gas and dust;
   - 星际云中含有大量**气体和尘埃元素**；
   - the **rotation** of material in the cloud and the formation of an **accretion disc**.
+  - 云的**旋转**形成**吸积盘**。
   - inner disc hot → only rock and metal condense; outer disc cold → ices and gases accumulate.
   - **内圈热** → 只有岩石、金属能凝结；**外圈冷** → 冰与气体才能积聚。
-  - 云的**旋转**形成**吸积盘**。
 - The strength of the gravitational field at a planet's surface depends on the planet's **mass**; it decreases as the distance from the planet increases.
 - 行星表面的**引力场强度**取决于行星的**质量**；离行星越远，引力场越弱。
 - Calculate the time for light to travel a significant distance, e.g. between objects in the Solar System: `t = d / c`, where `c = 3.0 × 10⁸ m/s`.

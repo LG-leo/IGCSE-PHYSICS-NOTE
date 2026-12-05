@@ -309,6 +309,7 @@ Sources:
 >
 > 🧪 **Worked example 2 — background not subtracted (Supplement):** with the source removed the counter reads **20 counts/min**; with the source it reads **220 counts/min**, and **after 12 days** it reads **70 counts/min**. Correct both readings first: 220 − 20 = **200**, 70 − 20 = **50**. 200 → 100 → 50 is 2 half-lives → half-life = 12 ÷ 2 = **6 days**.
 > 🧪 **算例 2（未扣背景，Supplement）：** 拿走源后计数为 **20 counts/min**；放上源为 **220 counts/min**，**12 天后**为 **70 counts/min**。先扣背景：220 − 20 = **200**，70 − 20 = **50**。200 → 100 → 50 是 2 个半衰期 → 半衰期 = 12 ÷ 2 = **6 天**。
+
 - The **type of radiation** and the **half-life** determine which isotope is used:
 - 根据**辐射类型 + 半衰期**选择应用：
   - **household smoke alarms**: α source with a long half-life (e.g. americium-241);

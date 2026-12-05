@@ -192,6 +192,7 @@ This topic assumes you already know the four things below. If not, spend ten min
 > 🧪 **Worked example 1 — no background:** a source gives **800 counts/min**; **after 30 days** it gives **200 counts/min**. 800 → 400 → 200 is 2 half-lives → half-life = 30 ÷ 2 = **15 days**.
 >
 > 🧪 **Worked example 2 — background not subtracted (Supplement):** with the source removed the counter reads **20 counts/min**; with the source it reads **220 counts/min**, and **after 12 days** it reads **70 counts/min**. Correct both readings first: 220 − 20 = **200**, 70 − 20 = **50**. 200 → 100 → 50 is 2 half-lives → half-life = 12 ÷ 2 = **6 days**.
+
 - The **type of radiation** and the **half-life** determine which isotope is used:
   - **household smoke alarms**: α source with a long half-life (e.g. americium-241);
   - **irradiating food to kill bacteria**: γ;

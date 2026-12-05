@@ -89,7 +89,7 @@ This topic assumes you already know the four things below. If not, spend ten min
 
 > Syllabus note: **β⁺ is not included**; "β" refers to the β⁻ particle.
 
-> ⚠️ **Charge column is Supplement context**: Core only requires comparing relative ionising and penetrating power.
+> ⚠️ **The Charge column is for reference only**: Core only requires comparing **relative** ionising and penetrating power.
 
 #### 5.2.3 Radioactive Decay
 
