@@ -68,6 +68,8 @@ This topic assumes you already know the four things below. If not, spend ten min
   - inner disc hot → only rock and metal condense; outer disc cold → ices and gases accumulate.
 - The strength of the gravitational field at a planet's surface depends on the planet's **mass**; it decreases as the distance from the planet increases.
 - Calculate the time for light to travel a significant distance, e.g. between objects in the Solar System: `t = d / c`, where `c = 3.0 × 10⁸ m/s`.
+> 🧪 **Worked example 1 (one-way):** the Earth-Sun distance is **1.5 × 10¹¹ m**. How long does sunlight take to reach the Earth? (M1) `t = d / c` = (1.5 × 10¹¹) ÷ (3.0 × 10⁸) (A1) = **500 s** ≈ **8.3 minutes**.
+> 🧪 **Worked example 2 (round trip, so divide by 2):** a laser pulse sent to the Moon returns after **2.6 s** in total. How far away is the Moon? The light goes there *and* back, so `d = c t / 2` = (3.0 × 10⁸ × 2.6) ÷ 2 (A1) = **3.9 × 10⁸ m**.
 - The Sun contains **most of the mass** of the Solar System; this explains why the planets orbit the Sun.
 - The force that keeps an object in orbit around the Sun is the **gravitational attraction of the Sun**.
 
@@ -91,6 +93,19 @@ This topic assumes you already know the four things below. If not, spend ten min
 - **Redshift**: an increase in the observed **wavelength** of electromagnetic radiation emitted from **receding** stars and galaxies.
 - Light emitted from distant galaxies appears **redshifted** compared with light emitted on Earth.
 - Redshift is evidence that the **Universe is expanding** and supports the **Big Bang theory**.
+
+---
+
+## Part 2.5: Intuitive Understanding (memory aid, not examined)
+
+- **Day/night vs seasons = spinning on the spot vs walking round a lamp while tilted.** Day/night is caused by **rotation**: you turn to face the Sun, then away from it. Seasons are caused by the **orbit plus the tilt**: the same lamp, but your surface is tipped, so the light arrives more slanted and for fewer hours. It is **not** because we are closer to the Sun in summer.
+- **Moon phases = a ball lit by one lamp.** The Moon does not shine. A lamp always lights one half of the ball; as the ball moves round you, you see a different share of that lit half → phases. No Earth-shadow picture is needed.
+- **Solar System formation = spinning pizza dough.** A cloud of gas and dust collapses under gravity, spins faster as it shrinks and flattens into an **accretion disc**. The centre becomes the Sun; lumps in the disc become planets. The inner disc is hot, so only rock and metal can condense; the outer disc is cold, so ices and gases survive → small rocky planets inside, large gaseous planets outside.
+- **Redshift = an ambulance driving away.** As the siren recedes the pitch drops, i.e. the wavelength gets longer. Light from a receding galaxy does the same: its wavelength lengthens, so it appears shifted towards the red end. The further away a galaxy is, the faster it recedes and the bigger the redshift.
+- **Expanding Universe = raisin bread.** As the dough rises every raisin moves away from every other raisin, and no raisin is the centre. Space itself is stretching; galaxies are not flying through space.
+- **Light-year = a distance, not a time.** It is how far light travels in one year. Use it for distance only.
+
+> Core only: the life cycle of a star (protostar → red giant → white dwarf / supernova), the metre value of the light-year, cosmic microwave background radiation and the Hubble constant H₀ are Supplement — deliberately not in this edition.
 
 ---
 

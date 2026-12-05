@@ -100,6 +100,8 @@
 - 电离辐射可用**探测器（如 GM 管）+ 计数器**测量。
 - **Count rate**: counts per unit time, in **counts/s** or **counts/min**.
 - **计数率（count rate）**：单位时间内的计数，单位 **counts/s** 或 **counts/min**。
+- **Why it matters:** the detector counts the **background** as well, so a reading is **sample + background**. Until you know how big the background is, the reading has no meaning. *(Core calculations will not ask you to subtract it.)*
+- **为什么要知道它**：探测器同时也在计**本底**，所以读数 = **样品 + 本底**。不先知道本底有多大，读数就没有意义。*（Core 的计算题不会要求你扣本底。）*
 
 #### 5.2.2 三种核辐射（The Three Types of Nuclear Emission）
 
@@ -146,6 +148,8 @@
 - 可从**表格或衰变曲线**求半衰期；Core 计算**不涉及背景**。
 
 > 🧪 **算例：** 初始 800 counts/min，30 天后 200 counts/min。800 → 400 → 200 是 2 个半衰期 → 半衰期 = 30 ÷ 2 = 15 天。
+> 🧪 **Worked example 2 (fraction and time):** an isotope has a half-life of **12 days** and a sample starts at **960 counts/min**. (a) What fraction remains after 4 half-lives? `(1/2)^4 = 1/16`. (b) What is the count rate after 48 days? 48 ÷ 12 = 4 half-lives, so 960 ÷ 16 = **60 counts/min**. *(Core: no background correction in these calculations.)*
+> 🧪 **算例 2（分数与时间）：** 某同位素半衰期 **12 天**，初始计数率 **960 counts/min**。(a) 经过 4 个半衰期还剩多少比例？ `(1/2)^4 = 1/16`。(b) 48 天后的计数率是多少？ 48 ÷ 12 = 4 个半衰期 → 960 ÷ 16 = **60 counts/min**。*（Core：这类计算不含本底。）*
 
 #### 5.2.5 安全防护（Safety Precautions）
 
@@ -167,6 +171,26 @@
   - 规范**储存与处置**放射性废料；
   - wear a **dosimeter** to monitor the accumulated dose *(beyond the syllabus — reference only)*.
   - 佩戴**剂量计**监测累积剂量（超出考纲，仅供了解）。
+
+---
+
+## Part 2.5: 直觉理解（帮助记忆，不考）（Intuitive Understanding, memory aid only）
+
+- **Nuclide notation = a building address.** In `^A_Z X` the lower number Z is the building number (which element), the upper number A is the flat number (total nucleons). Same building, different flats = isotopes.
+- **核素符号 = 门牌地址**：`^A_Z X` 里，下面的 Z 是楼号（决定是哪个元素），上面的 A 是房间号（核子总数）。同一栋楼、不同房间 = 同位素。
+- **α / β / γ = bowling ball, bullet, light.** α is heavy, slow and carries +2, so it hits almost anything it meets and loses energy fast → strongest ionising, shortest range. β is light, fast and carries −1 → in between. γ has no charge and no mass, so it slips through almost everything → weakest ionising, most penetrating. One line to remember: **the harder it interacts with matter, the shorter its range.**
+- **α / β / γ = 保龄球、子弹、光**：α 又重又慢、带 +2，碰到什么都硬撞，能量掉得极快 → 电离最强、射程最短；β 轻、快、带 −1 → 居中；γ 不带电也没质量，几乎一路穿过去 → 电离最弱、穿透最强。一句话记：**跟物质作用得越狠，走得越近。**
+- **Random decay = every nucleus rolls its own dice.** You cannot say which nucleus decays or when; but with an enormous number of nuclei the overall proportion is very steady → that steady proportion is what half-life describes.
+- **随机衰变 = 每个核各自掷骰子**：说不清是哪一个核、什么时候衰变；但核的数量极大时，整体比例非常稳定 → 半衰期描述的就是这个稳定比例。
+- **Half-life = folding in half.** 800 → 400 → 200 → 100. After n half-lives `(1/2)^n` remains. It is **not** “every nucleus lives for exactly T”.
+- **半衰期 = 对折**：800 → 400 → 200 → 100；经过 n 个半衰期，剩下 `(1/2)^n`。**不是**“每个核的寿命都是 T”。
+- **Background radiation = the zero of the scale.** Stand on a scale that already reads 2 kg with nothing on it and every reading is meaningless until you know the zero. The background is that zero: you must know how big it is before “how much did I measure?” means anything.
+- **本底辐射 = 秤的零点**：秤上什么都没放已经显示 2 kg，不先知道零点，任何读数都没意义。本底就是这个零点：先知道它有多大，“我到底测到多少”才有意义。
+- **Safety = staying away from a fire.** Shorter time near it, more distance, or something in between you and it → so: long-handled tools, lead containers, short exposure. The Core requirement is to describe safe moving, use and storage; the full time/distance/shielding explanation is Supplement.
+- **安全防护 = 离火远一点**：待得越短、离得越远、中间隔一层东西，就越好 → 所以用长柄工具、铅罐、缩短接触时间。Core 只要求描述安全的搬运、使用与存放；“时间/距离/屏蔽”的完整解释属于 Supplement。
+
+> Core only: the α-scattering experiment, fission vs fusion, deflection in electric/magnetic fields and the mass–energy statement are Supplement or beyond the syllabus — deliberately not in this edition.
+> Core 边界提示：α 散射实验、裂变与聚变、电场/磁场中的偏转、质量亏损与 E=mc² 都属于 Supplement 或超出考纲，本版不收。
 
 ---
 

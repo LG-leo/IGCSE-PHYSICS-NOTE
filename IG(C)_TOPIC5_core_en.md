@@ -75,6 +75,7 @@ This topic assumes you already know the four things below. If not, spend ten min
   4. **cosmic rays**.
 - Ionising radiation can be measured using a **detector (e.g. GM tube) connected to a counter**.
 - **Count rate**: counts per unit time, in **counts/s** or **counts/min**.
+- **Why it matters:** the detector counts the **background** as well, so a reading is **sample + background**. Until you know how big the background is, the reading has no meaning. *(Core calculations will not ask you to subtract it.)*
 
 #### 5.2.2 The Three Types of Nuclear Emission
 
@@ -105,6 +106,7 @@ This topic assumes you already know the four things below. If not, spend ten min
 - Half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
 
 > 🧪 **Worked example:** a source gives **800 counts/min**; **after 30 days** it gives **200 counts/min**. 800 → 400 → 200 is 2 half-lives, so half-life = 30 ÷ 2 = **15 days**.
+> 🧪 **Worked example 2 (fraction and time):** an isotope has a half-life of **12 days** and a sample starts at **960 counts/min**. (a) What fraction remains after 4 half-lives? `(1/2)^4 = 1/16`. (b) What is the count rate after 48 days? 48 ÷ 12 = 4 half-lives, so 960 ÷ 16 = **60 counts/min**. *(Core: no background correction in these calculations.)*
 
 #### 5.2.5 Safety Precautions
 
@@ -117,6 +119,19 @@ This topic assumes you already know the four things below. If not, spend ten min
   - use **remote handling tools** (long tongs, manipulators);
   - store and dispose of radioactive waste safely;
   - wear a **dosimeter** to monitor the accumulated dose *(beyond the syllabus — reference only)*.
+
+---
+
+## Part 2.5: Intuitive Understanding (memory aid, not examined)
+
+- **Nuclide notation = a building address.** In `^A_Z X` the lower number Z is the building number (which element), the upper number A is the flat number (total nucleons). Same building, different flats = isotopes.
+- **α / β / γ = bowling ball, bullet, light.** α is heavy, slow and carries +2, so it hits almost anything it meets and loses energy fast → strongest ionising, shortest range. β is light, fast and carries −1 → in between. γ has no charge and no mass, so it slips through almost everything → weakest ionising, most penetrating. One line to remember: **the harder it interacts with matter, the shorter its range.**
+- **Random decay = every nucleus rolls its own dice.** You cannot say which nucleus decays or when; but with an enormous number of nuclei the overall proportion is very steady → that steady proportion is what half-life describes.
+- **Half-life = folding in half.** 800 → 400 → 200 → 100. After n half-lives `(1/2)^n` remains. It is **not** “every nucleus lives for exactly T”.
+- **Background radiation = the zero of the scale.** Stand on a scale that already reads 2 kg with nothing on it and every reading is meaningless until you know the zero. The background is that zero: you must know how big it is before “how much did I measure?” means anything.
+- **Safety = staying away from a fire.** Shorter time near it, more distance, or something in between you and it → so: long-handled tools, lead containers, short exposure. The Core requirement is to describe safe moving, use and storage; the full time/distance/shielding explanation is Supplement.
+
+> Core only: the α-scattering experiment, fission vs fusion, deflection in electric/magnetic fields and the mass–energy statement are Supplement or beyond the syllabus — deliberately not in this edition.
 
 ---
 

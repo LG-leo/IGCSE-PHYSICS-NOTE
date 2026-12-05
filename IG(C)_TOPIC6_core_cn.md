@@ -93,6 +93,10 @@
 - 行星表面的**引力场强度**取决于行星的**质量**；离行星越远，引力场越弱。
 - Calculate the time for light to travel a significant distance, e.g. between objects in the Solar System: `t = d / c`, where `c = 3.0 × 10⁸ m/s`.
 - 计算光在太阳系中传播一段显著距离所需的时间：`t = d / c`，`c = 3.0 × 10⁸ m/s`。
+> 🧪 **Worked example 1 (one-way):** the Earth-Sun distance is **1.5 × 10¹¹ m**. How long does sunlight take to reach the Earth? (M1) `t = d / c` = (1.5 × 10¹¹) ÷ (3.0 × 10⁸) (A1) = **500 s** ≈ **8.3 minutes**.
+> 🧪 **算例 1（光行时间·单程）：** 日地距离 **1.5 × 10¹¹ m**，阳光到地球要多久？(M1) `t = d / c` = (1.5 × 10¹¹) ÷ (3.0 × 10⁸) (A1) = **500 s** ≈ **8.3 分钟**。
+> 🧪 **Worked example 2 (round trip, so divide by 2):** a laser pulse sent to the Moon returns after **2.6 s** in total. How far away is the Moon? The light goes there *and* back, so `d = c t / 2` = (3.0 × 10⁸ × 2.6) ÷ 2 (A1) = **3.9 × 10⁸ m**.
+> 🧪 **算例 2（往返·先除以 2）：** 激光脉冲射向月球，共 **2.6 s** 返回。月球多远？光是一去一回，所以 `d = c t / 2` = (3.0 × 10⁸ × 2.6) ÷ 2 (A1) = **3.9 × 10⁸ m**。
 - The Sun contains **most of the mass** of the Solar System; this explains why the planets orbit the Sun.
 - 太阳包含太阳系的**绝大部分质量**，这解释了为什么行星绕太阳运动。
 - The force that keeps an object in orbit around the Sun is the **gravitational attraction of the Sun**.
@@ -128,6 +132,26 @@
 - 遥远星系的光与地球上光源相比，出现**红移**。
 - Redshift is evidence that the **Universe is expanding** and supports the **Big Bang theory**.
 - 红移是**宇宙膨胀**的证据，并支持**大爆炸理论**。
+
+---
+
+## Part 2.5: 直觉理解（帮助记忆，不考）（Intuitive Understanding, memory aid only）
+
+- **Day/night vs seasons = spinning on the spot vs walking round a lamp while tilted.** Day/night is caused by **rotation**: you turn to face the Sun, then away from it. Seasons are caused by the **orbit plus the tilt**: the same lamp, but your surface is tipped, so the light arrives more slanted and for fewer hours. It is **not** because we are closer to the Sun in summer.
+- **昼夜 vs 季节 = 原地转圈 vs 一边倾斜一边绕灯走**：昼夜是**自转**造成的（转到面向太阳，再转到背向太阳）；季节是**公转 + 倾角**造成的——同一盏灯，但地表是斜的，光更斜、照的时间更短。**不是**因为夏天离太阳更近。
+- **Moon phases = a ball lit by one lamp.** The Moon does not shine. A lamp always lights one half of the ball; as the ball moves round you, you see a different share of that lit half → phases. No Earth-shadow picture is needed.
+- **月相 = 一盏灯照一个球**：月亮自己不发光。灯永远只照亮球的一半；球绕着你转，你看到的“亮的一半”比例在变 → 这就是月相。不需要用地球影子去解释。
+- **Solar System formation = spinning pizza dough.** A cloud of gas and dust collapses under gravity, spins faster as it shrinks and flattens into an **accretion disc**. The centre becomes the Sun; lumps in the disc become planets. The inner disc is hot, so only rock and metal can condense; the outer disc is cold, so ices and gases survive → small rocky planets inside, large gaseous planets outside.
+- **太阳系形成 = 转动的披萨面团**：一团气体和尘埃在引力下塌缩，越缩转得越快，摊平成**吸积盘**。中心成了太阳，盘里的团块成了行星。内圈热 → 只有岩石和金属能凝结；外圈冷 → 冰和气才能留下 → 里面是小的岩石行星，外面是大的气态行星。
+- **Redshift = an ambulance driving away.** As the siren recedes the pitch drops, i.e. the wavelength gets longer. Light from a receding galaxy does the same: its wavelength lengthens, so it appears shifted towards the red end. The further away a galaxy is, the faster it recedes and the bigger the redshift.
+- **红移 = 远去的救护车**：救护车开走时音调变低，也就是波长变长。远去的星系发出的光同理：波长变长，看上去往红端偏。星系越远、退行越快，红移越大。
+- **Expanding Universe = raisin bread.** As the dough rises every raisin moves away from every other raisin, and no raisin is the centre. Space itself is stretching; galaxies are not flying through space.
+- **宇宙膨胀 = 葡萄干面包**：面团发起来，每颗葡萄干都在远离其他葡萄干，没有哪颗是中心。是空间本身在拉伸，不是星系在空间里飞。
+- **Light-year = a distance, not a time.** It is how far light travels in one year. Use it for distance only.
+- **光年是距离，不是时间**：它是光走一年的路程，只用来表示距离。
+
+> Core only: the life cycle of a star (protostar → red giant → white dwarf / supernova), the metre value of the light-year, cosmic microwave background radiation and the Hubble constant H₀ are Supplement — deliberately not in this edition.
+> Core 边界提示：恒星生命周期（原恒星 → 红巨星 → 白矮星 / 超新星）、光年的米制数值、宇宙微波背景辐射、哈勃常数 H₀ 都属于 Supplement，本版不收。
 
 ---
 
