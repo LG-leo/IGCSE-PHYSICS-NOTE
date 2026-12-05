@@ -42,7 +42,7 @@
   - **crest / trough**;
   - **amplitude A**: maximum displacement from equilibrium;
   - **wave speed v**: distance travelled per second; determined by the **medium**.
-- `v = f λ`; `T = 1/f`.
+- `v = f λ`; `T = 1/f` *(beyond the 2026–2028 syllabus formula list – for understanding only)*.
 - **Transverse wave**: vibration is **perpendicular** to the direction of propagation. Examples: electromagnetic radiation, water waves, seismic S-waves.
 - **Longitudinal wave**: vibration is **parallel** to the direction of propagation. Examples: sound waves, seismic P-waves.
 
@@ -96,6 +96,7 @@
 - **Experiment**: use transparent blocks of different shapes (rectangular, semicircular) with a ray box and protractor; measure i and r.
 - Only consider refraction at the **boundary between two media** (no repeated internal reflections).
 - **Critical angle**: the angle of incidence in the denser medium for which the angle of refraction is 90°.
+- **Internal reflection** (i < critical angle): the ray is **partly reflected** back inside the denser medium and **partly refracted** out – reflection is partial, not total.
 - **Total internal reflection (TIR)**:
   - both conditions required: (1) light travels from a **denser** to a **less dense** medium; (2) the angle of incidence is **greater than the critical angle**.
   - Examples: prism periscopes, diamond sparkle.
@@ -165,7 +166,7 @@
 | Quantity | Equation | Unit |
 |---|---|---|
 | Wave speed (all waves) | `v = f λ` | m/s, Hz, m |
-| Period (all waves) | `T = 1/f` | s, Hz |
+| Period (all waves) – beyond the syllabus, for understanding only | `T = 1/f` | s, Hz |
 | Law of reflection (angles measured from the normal) | `i = r` | degrees |
 | Echo distance (t is the round-trip time) | `d = v t / 2` | m, m/s, s |
 
@@ -191,6 +192,9 @@
 | Microwaves burn the skin | Microwaves heat body cells internally; infrared burns skin |
 | Echo distance without ÷2 | t is round-trip; `d = vt/2` |
 | Ultrasound = supersonic | Ultrasound means frequency > 20 kHz |
+| Angles measured from the mirror surface | All angles are measured from the **normal**, not from the mirror surface |
+| Draw only one ray for a lens diagram | Draw **at least two** special rays and mark the image position and characteristics; real images are inverted and projectable, virtual images are upright and not |
+| The prism "colours" the light | Dispersion is caused by **refraction**, not by the prism "colouring" the light |
 
 ---
 

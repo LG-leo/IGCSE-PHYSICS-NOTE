@@ -53,7 +53,7 @@ Sources:
   - **crest / trough**;
   - **amplitude A**: maximum displacement from equilibrium;
   - **wave speed v**: distance travelled per second; determined by the **medium**.
-- `v = f λ`; `T = 1/f`.
+- `v = f λ`; `T = 1/f` *(beyond the 2026–2028 syllabus formula list – for understanding only)*.
 - **Transverse wave**: vibration is **perpendicular** to the direction of propagation. Examples: electromagnetic radiation, water waves, seismic S-waves.
 - **Longitudinal wave**: vibration is **parallel** to the direction of propagation. Examples: sound waves, seismic P-waves.
 
@@ -102,7 +102,7 @@ Sources:
 - **Measuring wave speed**
   - 0625/42 Oct/Nov 2022 Q6(c): `v = fλ` / `4.0 × 1.6`; answer `6.4 cm/s` or `0.064 m/s`.
 - **Gap width / wavelength**
-  - 0625/43 May/June 2026 Q5(c)(ii): `decrease size of gap`; `increase wavelength` (guide: `gap size similar to wavelength`; `decrease frequency`).
+  - 0625/43 May/June 2026 Q5(c)(ii): `decrease size of gap`; `increase wavelength` (guide: `gap size similar to wavelength`; `decrease frequency`; a third accepted answer is `use deeper water`).
 - **Note**: shallow-water refraction and reflection are required by 3.1 item 8 and can be examined, but recent Paper 4 mark schemes focus mainly on drawing wavefronts and measuring speed. The stroboscope is not a direct mark-scheme point.
 - **Wavelength** and **gap size** affect diffraction through a gap: the narrower the gap and the longer the wavelength, the more the waves spread; diffraction is most obvious when gap width ≈ wavelength.
 - At an edge, a longer wavelength produces more diffraction.
@@ -146,6 +146,7 @@ Sources:
 - **Experiment**: use transparent blocks of different shapes (rectangular, semicircular) with a ray box and protractor; measure i and r.
 - Only consider refraction at the **boundary between two media** (no repeated internal reflections).
 - **Critical angle**: the angle of incidence in the denser medium for which the angle of refraction is 90°.
+- **Internal reflection** (i < critical angle): the ray is **partly reflected** back inside the denser medium and **partly refracted** out – reflection is partial, not total.
 - **Total internal reflection (TIR)**:
   - both conditions required: (1) light travels from a **denser** to a **less dense** medium; (2) the angle of incidence is **greater than the critical angle**.
   - Examples: optical fibres, prism periscopes, diamond sparkle.
@@ -286,7 +287,7 @@ Sources:
 | Quantity | Equation | Unit |
 |---|---|---|
 | Wave speed (all waves) | `v = f λ` | m/s, Hz, m |
-| Period (all waves) | `T = 1/f` | s, Hz |
+| Period (all waves) – beyond the syllabus, for understanding only | `T = 1/f` | s, Hz |
 | Law of reflection (angles measured from the normal) | `i = r` | degrees |
 | Refractive index (angles) (i in air, r in medium) | `n = sin i / sin r` | none |
 | Refractive index (speeds) (1 = incident medium, 2 = refracting medium) | `n = v₁ / v₂` | none |

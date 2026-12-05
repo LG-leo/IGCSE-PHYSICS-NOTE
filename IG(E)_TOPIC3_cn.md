@@ -79,8 +79,8 @@ Sources:
   - **amplitude A 振幅**：离平衡位置的最大位移；
   - **wave speed v**: distance travelled per second; determined by the **medium**.
   - **wave speed v 波速**：波每秒传播的距离，由**介质**决定。
-- `v = f λ`; `T = 1/f`.
-- `v = f λ`；`T = 1/f`。
+- `v = f λ`; `T = 1/f` *(beyond the 2026–2028 syllabus formula list – for understanding only)*.
+- `v = f λ`；`T = 1/f`（超出 2026–2028 考纲公式清单，仅供理解，不必背）。
 - **Transverse wave**: vibration is **perpendicular** to the direction of propagation. Examples: electromagnetic radiation, water waves, seismic S-waves.
 - **横波（transverse）**：振动方向**垂直**于传播方向。例：电磁波、水波、地震 S 波。
 - **Longitudinal wave**: vibration is **parallel** to the direction of propagation. Examples: sound waves, seismic P-waves.
@@ -164,8 +164,8 @@ Sources:
   - 0625/42 Oct/Nov 2022 Q6(c)：`v = fλ` / `4.0 × 1.6`；答案 `6.4 cm/s` 或 `0.064 m/s`。
 - **Gap width / wavelength**
 - **缝宽/波长**
-  - 0625/43 May/June 2026 Q5(c)(ii): `decrease size of gap`; `increase wavelength` (guide: `gap size similar to wavelength`; `decrease frequency`).
-  - 0625/43 May/June 2026 Q5(c)(ii)：`decrease size of gap`；`increase wavelength`（guide：`gap size similar to wavelength`；`decrease frequency`）。
+  - 0625/43 May/June 2026 Q5(c)(ii): `decrease size of gap`; `increase wavelength` (guide: `gap size similar to wavelength`; `decrease frequency`; a third accepted answer is `use deeper water`).
+  - 0625/43 May/June 2026 Q5(c)(ii)：`decrease size of gap`；`increase wavelength`（guide：`gap size similar to wavelength`；`decrease frequency`；另有第三个可接受答案 `use deeper water`）。
 - **Note**: shallow-water refraction and reflection are required by 3.1 item 8 and can be examined, but recent Paper 4 mark schemes focus mainly on drawing wavefronts and measuring speed. The stroboscope is not a direct mark-scheme point.
 - **注意**：浅水区折射、反射属于 3.1 item 8，可考；但近十年 P4 原句主要集中在画波前/测波速。频闪不是直接给分点。
 - **Wavelength** and **gap size** affect diffraction through a gap: the narrower the gap and the longer the wavelength, the more the waves spread; diffraction is most obvious when gap width ≈ wavelength.
@@ -238,6 +238,8 @@ Sources:
 - 只考虑**两种介质边界**上的折射（不涉及多次内部反射）。
 - **Critical angle**: the angle of incidence in the denser medium for which the angle of refraction is 90°.
 - **临界角（critical angle）**：光从光密介质射向光疏介质时，折射角恰好为 90° 所对应的入射角。
+- **Internal reflection** (i < critical angle): the ray is **partly reflected** back inside the denser medium and **partly refracted** out – reflection is partial, not total.
+- **内反射（internal reflection，i < 临界角）**：光线**部分反射**回光密介质、**部分折射**出去——反射是部分的，不是全部。
 - **Total internal reflection (TIR)**:
 - **全内反射（total internal reflection, TIR）**：
   - both conditions required: (1) light travels from a **denser** to a **less dense** medium; (2) the angle of incidence is **greater than the critical angle**.
@@ -481,7 +483,7 @@ Sources:
 | Quantity | Equation | Unit |
 |---|---|---|
 | Wave speed (all waves) | `v = f λ` | m/s, Hz, m |
-| Period (all waves) | `T = 1/f` | s, Hz |
+| Period (all waves) – beyond the syllabus, for understanding only | `T = 1/f` | s, Hz |
 | Law of reflection (angles measured from the normal) | `i = r` | degrees |
 | Refractive index (angles) (i in air, r in medium) | `n = sin i / sin r` | none |
 | Refractive index (speeds) (1 = incident medium, 2 = refracting medium) | `n = v₁ / v₂` | none |
@@ -492,7 +494,7 @@ Sources:
 | 名称 (条件/说明) | 公式 | 单位 |
 |---|---|---|
 | 波速 (所有波) | `v = f λ` | m/s、Hz、m |
-| 周期 (所有波) | `T = 1/f` | s、Hz |
+| 周期 (所有波) —— 超出考纲，仅供理解 | `T = 1/f` | s、Hz |
 | 反射定律 (角度相对法线) | `i = r` | 度 |
 | 折射率（角度） (i 在空气，r 在介质) | `n = sin i / sin r` | 无单位 |
 | 折射率（速度） (1 入射介质、2 折射介质) | `n = v₁ / v₂` | 无单位 |

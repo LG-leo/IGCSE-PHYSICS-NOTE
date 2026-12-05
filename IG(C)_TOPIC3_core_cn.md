@@ -52,8 +52,8 @@
   - **amplitude A 振幅**：离平衡位置的最大位移；
   - **wave speed v**: distance travelled per second; determined by the **medium**.
   - **wave speed v 波速**：波每秒传播的距离，由**介质**决定。
-- `v = f λ`; `T = 1/f`.
-- `v = f λ`；`T = 1/f`。
+- `v = f λ`; `T = 1/f` *(beyond the 2026–2028 syllabus formula list – for understanding only)*.
+- `v = f λ`；`T = 1/f`（超出 2026–2028 考纲公式清单，仅供理解，不必背）。
 - **Transverse wave**: vibration is **perpendicular** to the direction of propagation. Examples: electromagnetic radiation, water waves, seismic S-waves.
 - **横波（transverse）**：振动方向**垂直**于传播方向。例：电磁波、水波、地震 S 波。
 - **Longitudinal wave**: vibration is **parallel** to the direction of propagation. Examples: sound waves, seismic P-waves.
@@ -143,6 +143,8 @@
 - 只考虑**两种介质边界**上的折射（不涉及多次内部反射）。
 - **Critical angle**: the angle of incidence in the denser medium for which the angle of refraction is 90°.
 - **临界角（critical angle）**：光从光密介质射向光疏介质时，折射角恰好为 90° 所对应的入射角。
+- **Internal reflection** (i < critical angle): the ray is **partly reflected** back inside the denser medium and **partly refracted** out – reflection is partial, not total.
+- **内反射（internal reflection，i < 临界角）**：光线**部分反射**回光密介质、**部分折射**出去——反射是部分的，不是全部。
 - **Total internal reflection (TIR)**:
 - **全内反射（total internal reflection, TIR）**：
   - both conditions required: (1) light travels from a **denser** to a **less dense** medium; (2) the angle of incidence is **greater than the critical angle**.
@@ -261,14 +263,14 @@
 | Quantity | Equation | Unit |
 |---|---|---|
 | Wave speed (all waves) | `v = f λ` | m/s, Hz, m |
-| Period (all waves) | `T = 1/f` | s, Hz |
+| Period (all waves) – beyond the syllabus, for understanding only | `T = 1/f` | s, Hz |
 | Law of reflection (angles measured from the normal) | `i = r` | degrees |
 | Echo / sonar distance (t is the round-trip time) | `d = v t / 2` | m, m/s, s |
 
 | 名称 (条件/说明) | 公式 | 单位 |
 |---|---|---|
 | 波速 (所有波) | `v = f λ` | m/s、Hz、m |
-| 周期 (所有波) | `T = 1/f` | s、Hz |
+| 周期 (所有波) —— 超出考纲，仅供理解 | `T = 1/f` | s、Hz |
 | 反射定律 (角度相对法线) | `i = r` | 度 |
 | 回声测距 (t 为往返时间) | `d = v t / 2` | m、m/s、s |
 
@@ -294,6 +296,9 @@
 | Microwaves burn the skin | Microwaves heat body cells internally; infrared burns skin |
 | Echo distance without ÷2 | t is round-trip; `d = vt/2` |
 | Ultrasound = supersonic | Ultrasound means frequency > 20 kHz |
+| Angles measured from the mirror surface | All angles are measured from the **normal**, not from the mirror surface |
+| Draw only one ray for a lens diagram | Draw **at least two** special rays and mark the image position and characteristics; real images are inverted and projectable, virtual images are upright and not |
+| The prism "colours" the light | Dispersion is caused by **refraction**, not by the prism "colouring" the light |
 
 | 错误说法 | 正确理解 |
 |---|---|
@@ -313,6 +318,9 @@
 | 微波危害是灼伤皮肤 | 微波是体内组织加热；红外才是皮肤灼伤 |
 | 回声距离不除 2 | t 是往返时间，`d = vt/2` |
 | 超声波 = 超音速 | 超声波指频率 > 20 kHz |
+| 角度从镜面量 | 所有角度都从**法线**量，不是从镜面量 |
+| 透镜作图画一条光线就够 | 至少画**两条**特殊光线并标出像的位置与性质；实像倒立可投影、虚像正立不可投影 |
+| 棱镜给光"染色" | 色散源于**折射**，不是棱镜"染色" |
 
 ---
 
