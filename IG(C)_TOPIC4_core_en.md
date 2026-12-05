@@ -70,7 +70,7 @@
 - **The mechanism**: only **negative charge (electrons)** is transferred; protons do not move.
   - Losing electrons → positive charge; gaining electrons → negative charge.
   - The two objects receive **equal and opposite** charges.
-- **Electroscope**: touch the cap → charge **transferred** (same sign); bring near → charge **redistributed** (cap opposite, leaf same) → leaf diverges.
+- **Electroscope (detection only)**: touching the cap with a charged object **transfers** charge to the electroscope; bringing a charged object near also makes the leaf diverge. A **bigger angle means more charge**. How the charge redistributes inside the electroscope (cap opposite / leaf same) is *beyond the Core syllabus* and is **not required**.
 - **Conductors vs insulators experiment**: test whether charge can move through different materials.
 - **Electron model**:
   - Conductors (copper, aluminium, graphite) have **free electrons** that can move;

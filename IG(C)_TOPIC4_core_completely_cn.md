@@ -73,8 +73,8 @@
   - 失去电子 → 带正电；得到电子 → 带负电。
   - The two objects receive **equal and opposite** charges.
   - 两个物体带**等量异种**电荷。
-- **Electroscope**: touch the cap → charge **transferred** (same sign); bring near → charge **redistributed** (cap opposite, leaf same) → leaf diverges.
-- **验电器**：接触→**转移**（同号）；靠近→**重新分布**（盘异号、金箔同号）→金箔张开。
+- **Electroscope (detection only)**: touching the cap with a charged object **transfers** charge to the electroscope; bringing a charged object near also makes the leaf diverge. A **bigger angle means more charge**. How the charge redistributes inside the electroscope (cap opposite / leaf same) is *beyond the Core syllabus* and is **not required**.
+- **验电器（只要求会用于检测电荷）**：带电体接触金属盘时**电荷转移到验电器**；带电体仅靠近时金箔也会张开。**张角越大说明电荷越多**。验电器内部电荷如何重新分布（盘异号、杆与箔同号）**超出 Core 考纲，不要求**。
 - **Conductors vs insulators experiment**: test whether charge can move through different materials.
 - **导体与绝缘体实验**：用不同材料连接/接触验电器，观察电荷能否转移。
 - **Electron model**:

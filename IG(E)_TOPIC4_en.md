@@ -242,7 +242,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
   - Losing electrons → positive charge; gaining electrons → negative charge.
   - The two objects receive **equal and opposite** charges.
 - **Conductor/insulator test**: connect a cell, a lamp and two leads with a gap; place the material across the gap. The lamp lights if the material is a conductor; it does not light if it is an insulator.
-- **Electroscope**: bring a charged object near or touch it to the cap. If touched, charge is **transferred** and spreads to the stem and leaf; if only brought near, the electroscope's charge is **redistributed** (cap: opposite charge to the object; stem and leaf: same charge as the object). Like charges on the leaf repel, so it diverges. More charge → larger angle. Charging by contact gives the same sign; charging by induction gives the opposite sign.
+- **Electroscope**: bring a charged object near or touch it to the cap. If touched, charge is **transferred** and spreads to the stem and leaf; if only brought near, the electroscope's charge is **redistributed** (cap: opposite charge to the object; stem and leaf: same charge as the object). Like charges on the leaf repel, so it diverges. More charge → larger angle. Charging by contact gives the same sign; charging by induction gives the opposite sign. *(**Beyond the syllabus**: 0625 4.2.1 requires only that you can describe the **detection** of electrostatic charges — the induction mechanism above is not examined.)*
 - **Electron model**:
   - Conductors (copper, aluminium, graphite) have **free electrons** that can move;
   - Insulators (plastic, glass, dry wood) have electrons that are not free to move.

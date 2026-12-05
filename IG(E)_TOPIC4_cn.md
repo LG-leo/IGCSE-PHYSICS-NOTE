@@ -289,7 +289,7 @@ Sources:
 - **Conductor/insulator test**: connect a cell, a lamp and two leads with a gap; place the material across the gap. The lamp lights if the material is a conductor; it does not light if it is an insulator.
 - **导体/绝缘体实验**：把电池、灯泡和两根带缺口的导线连成电路；把材料接在缺口两端。灯亮 → 导体；灯不亮 → 绝缘体。
 - **Electroscope**: bring a charged object near or touch it to the cap. If touched, charge is **transferred** and spreads to the stem and leaf; if only brought near, the electroscope's charge is **redistributed** (cap: opposite charge to the object; stem and leaf: same charge as the object). Like charges on the leaf repel, so it diverges. More charge → larger angle. Charging by contact gives the same sign; charging by induction gives the opposite sign.
-- **验电器**：带电体**接触**金属盘时，电荷传到金属杆和金箔；仅**靠近**时，验电器内电荷**重新分布**（盘带异种电荷，杆与金箔带同种电荷）；金箔同种电荷相斥而张开。电荷越多，张角越大。接触起电带同种电荷；感应起电带异种电荷。
+- **验电器**：带电体**接触**金属盘时，电荷传到金属杆和金箔；仅**靠近**时，验电器内电荷**重新分布**（盘带异种电荷，杆与金箔带同种电荷）；金箔同种电荷相斥而张开。电荷越多，张角越大。接触起电带同种电荷；感应起电带异种电荷。（**超出考纲**：0625 4.2.1 只要求能描述“检测静电”的实验，上面这套感应机理不考。）
 - **Electron model / 电子模型**:
   - Conductors (copper, aluminium, graphite) have **free electrons** that can move;
   - 导体（铜、铝、石墨）：有**自由电子**，电荷容易移动；
