@@ -1,8 +1,8 @@
 # IGCSE Physics 0625 – Topic 1: Motion, Forces and Energy — Core Only Edition
 
-> **Core-only edition.** Extracted from the original topic file; Supplement, Extension and not-examined content has been removed. The original file is unchanged.
+> **Core-only edition.** Same source as the `(E)` edition: only the Core-tier statements of the 0625 syllabus are kept; Supplement, Extension and not-examined content has been removed.
 > Section-level *Common traps* are omitted; the chapter's Core trap list is in Part 4.
-> 本文件只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
+> 本文件只保留考纲 **Core** 层级内容，与 `(E)` 版同源。
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
@@ -172,7 +172,6 @@
 | Mass is smaller on the Moon | Mass is unchanged; **weight** is smaller |
 | 1 g/cm³ = 100 kg/m³ | 1 g/cm³ = **1000 kg/m³** |
 | Moment = force × distance from pivot to force | Force × **perpendicular** distance to the line of action |
-| Moments are Extended | Moments are **1.5.2 Core**; multi-force cases are Supplement |
 | Efficiency can reach 100% | Always less than 100% |
 | Deeper water has higher pressure because there is more water | Only because **depth h** is greater (not total volume) |
 | Atmospheric pressure is in 1.8 | The current 1.8 does **not** include atmospheric pressure/barometers/manometers |

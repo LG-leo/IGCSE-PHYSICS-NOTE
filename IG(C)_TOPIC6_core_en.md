@@ -2,7 +2,7 @@
 
 > **Core-only edition.** Same source as the `(E)` edition: only the Core-tier statements of the 0625 syllabus are kept; Supplement, Extension and not-examined content has been removed, except a few items explicitly tagged *(beyond the syllabus)* as reference.
 > Section-level *Common traps* are omitted; the chapter's Core trap list is in Part 4.
-> 本文件只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
+> 本文件只保留考纲 **Core** 层级内容，与 `(E)` 版同源；个别保留的参考条目已标注“超出考纲”。
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories

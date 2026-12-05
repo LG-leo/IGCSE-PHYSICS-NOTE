@@ -1,6 +1,6 @@
 # IGCSE Physics 0625 – Topic 2: Thermal Physics（热物理）（Core 专用版）
 
-> **Core 专用版**：只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
+> **Core 专用版**：只保留考纲 **Core** 层级内容，与 `(E)` 版同源。
 > 小节内的 *Common traps* 已省略；Core 易错点汇总见 Part 4。
 > **Core-only edition.** Supplement, Extension and not-examined content has been removed.
 

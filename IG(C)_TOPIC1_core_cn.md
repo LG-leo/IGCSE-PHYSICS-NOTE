@@ -1,6 +1,6 @@
 # IGCSE Physics 0625 – Topic 1: Motion, Forces and Energy（运动、力与能量）（Core 专用版）
 
-> **Core 专用版**：只保留考纲 **Core** 层级内容，由原文件抽取生成；原文件未做任何修改。
+> **Core 专用版**：只保留考纲 **Core** 层级内容，与 `(E)` 版同源。
 > 小节内的 *Common traps* 已省略；Core 易错点汇总见 Part 4。
 > **Core-only edition.** Supplement, Extension and not-examined content has been removed.
 
@@ -251,7 +251,6 @@
 | Mass is smaller on the Moon | Mass is unchanged; **weight** is smaller |
 | 1 g/cm³ = 100 kg/m³ | 1 g/cm³ = **1000 kg/m³** |
 | Moment = force × distance from pivot to force | Force × **perpendicular** distance to the line of action |
-| Moments are Extended | Moments are **1.5.2 Core**; multi-force cases are Supplement |
 | Efficiency can reach 100% | Always less than 100% |
 | Deeper water has higher pressure because there is more water | Only because **depth h** is greater (not total volume) |
 | Atmospheric pressure is in 1.8 | The current 1.8 does **not** include atmospheric pressure/barometers/manometers |
@@ -264,7 +263,6 @@
 | 月球上质量变小 | 质量不变，**重量**变小 |
 | 1 g/cm³ = 100 kg/m³ | = **1000 kg/m³** |
 | 力矩 = 力 × 支点到力的距离 | 力 × 到力作用线的**垂直距离** |
-| 力矩是 Extended | 力矩是 **1.5.2 Core**；多力平衡才是 Supplement |
 | 效率可以到 100% | 永远小于 100% |
 | 液体越深压强越大是因为水多 | 只因为 **深度 h 大**（与总量无关） |
 | 大气压是 1.8 考点 | 现行 1.8 **不考**大气压/气压计/压力计 |
