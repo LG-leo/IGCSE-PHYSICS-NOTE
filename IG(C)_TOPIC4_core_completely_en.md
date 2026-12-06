@@ -170,11 +170,9 @@
 - **Trip switch**: switches off the circuit when there is excess current or a fault; it can be reset.
 - **Mechanism**: the excess current operates an electromagnet (or heats a bimetallic strip), which releases a spring-loaded latch, so the contacts open in a fraction of a second.
 - **Casing safety**:
-  - a metal casing must be **earthed**;
-  - Fault path: the insulation fails → the live wire touches the metal casing → the casing is at a high potential → a person touching it drives a current through the body to earth (electric shock).
-  - Earthing holds the casing at earth potential and lets a large current flow through the earth wire to blow the fuse or trip the switch, so the supply is cut off.
-  - or the appliance is **double-insulated**, with an insulating casing, so no earth connection is needed.
-  - With double insulation the casing is an insulator, so it cannot become live and no earth wire is needed.
+  - **Fault path:** the insulation fails → the live wire touches the metal casing → the casing is at a high potential → a person touching it drives a current through the body to earth (electric shock).
+  - **So a metal casing must be earthed:** earthing holds the casing at earth potential and lets a large current flow through the earth wire to blow the fuse or trip the switch, so the supply is cut off.
+  - **Or the appliance is double-insulated:** an insulating casing means a single fault cannot make the casing live, so no earth wire is needed.
 - A fuse without an earth wire still protects the circuit and cabling of a double-insulated appliance.
 
 ### 4.1 Simple Phenomena of Magnetism

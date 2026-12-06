@@ -395,7 +395,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 | variable resistor | resistance can be varied |
 | potential divider | two resistors in series; tapped output voltage |
 | heater | electrical energy → internal energy |
-| thermistor (NTC only) | resistance **decreases** as temperature increases |
+| thermistor (NTC only) | resistance **decreases** as temperature increases — **NTC**: heating releases more **charge carriers**, so the resistance falls |
 | LDR (light-dependent resistor) | resistance **decreases** as light intensity increases |
 | lamp | electrical energy → light/heat; filament is non-ohmic |
 | motor | electrical energy → kinetic energy |
@@ -418,7 +418,6 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - Typical orders of magnitude: several MΩ in the dark, a few hundred Ω in bright light (orders of magnitude only — do not memorise values).
 - Common use: an LDR in a potential divider converts a change in light intensity into a change in voltage (street lights, light-operated switches, burglar alarms). If the output is taken across the LDR: dim light → high LDR resistance → larger share of the p.d.; bright light → smaller share.
 - The syllabus only requires: **resistance decreases as light intensity increases**; the mechanism and values above are not examined.
-- The thermistor works the same way: temperature ↑ → more charge carriers are released → resistance ↓.
 
 > ⚠️ The **mechanism** above is not examined, but the **potential-divider application** (LDR/thermistor) is examinable in 4.3.3.
 

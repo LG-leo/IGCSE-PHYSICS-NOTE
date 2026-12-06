@@ -253,16 +253,12 @@
 - 跳闸机理：过大电流使电磁铁动作（或使双金属片受热弯曲），释放弹簧锁扣，触点在极短时间内断开。
 - **Casing safety**:
 - **外壳安全**：
-  - a metal casing must be **earthed**;
-  - 金属外壳必须**接地（earthed）**；
-  - Fault path: the insulation fails → the live wire touches the metal casing → the casing is at a high potential → a person touching it drives a current through the body to earth (electric shock).
-  - 故障回路：绝缘失效 → 火线碰到金属外壳 → 外壳带电（高电势）→ 人一接触，电流就经人体流入大地 → 触电。
-  - Earthing holds the casing at earth potential and lets a large current flow through the earth wire to blow the fuse or trip the switch, so the supply is cut off.
-  - 接地把外壳钳在地电势；故障时大电流经地线流走，使保险丝熔断或跳闸开关断开，从而切断电源。
-  - or the appliance is **double-insulated**, with an insulating casing, so no earth connection is needed.
-  - 或采用**双重绝缘（double insulation）**，外壳为绝缘材料，不需要接地。
-  - With double insulation the casing is an insulator, so it cannot become live and no earth wire is needed.
-  - 采用双重绝缘时外壳是绝缘体，不会带电，因此不需要地线。
+  - **Fault path:** the insulation fails → the live wire touches the metal casing → the casing is at a high potential → a person touching it drives a current through the body to earth (electric shock).
+  - **故障回路：**绝缘失效 → 火线碰到金属外壳 → 外壳带电（高电势）→ 人一接触，电流就经人体流入大地 → 触电。
+  - **So a metal casing must be earthed:** earthing holds the casing at earth potential and lets a large current flow through the earth wire to blow the fuse or trip the switch, so the supply is cut off.
+  - **所以金属外壳必须接地：**接地把外壳钳在地电势；故障时大电流经地线流走，使保险丝熔断或跳闸开关断开，从而切断电源。
+  - **Or the appliance is double-insulated:** an insulating casing means a single fault cannot make the casing live, so no earth wire is needed.
+  - **或采用双重绝缘：**外壳为绝缘材料，单次故障不会使外壳带电，因此不需要地线。
 - A fuse without an earth wire still protects the circuit and cabling of a double-insulated appliance.
 - 双重绝缘电器即使**没有地线**，保险丝仍能保护电路和电缆。
 

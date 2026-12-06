@@ -517,7 +517,7 @@ Sources:
 | variable resistor | resistance can be varied |
 | potential divider | two resistors in series; tapped output voltage |
 | heater | electrical energy → internal energy |
-| thermistor (NTC only) | resistance **decreases** as temperature increases |
+| thermistor (NTC only) | resistance **decreases** as temperature increases — **NTC**: heating releases more **charge carriers**, so the resistance falls |
 | LDR (light-dependent resistor) | resistance **decreases** as light intensity increases |
 | lamp | electrical energy → light/heat; filament is non-ohmic |
 | motor | electrical energy → kinetic energy |
@@ -537,7 +537,7 @@ Sources:
 | variable resistor | 电阻可调 |
 | potential divider | 分压（两电阻串联，从分压点取出电压） |
 | heater | 电能 → 内能 |
-| thermistor（NTC only） | 温度升高 → 电阻**减小** |
+| thermistor（NTC only） | 温度升高 → 电阻**减小**（NTC：升温释放更多**载流子**，所以电阻下降） |
 | LDR（light-dependent resistor） | 光照增强 → 电阻**减小** |
 | lamp | 电能 → 光/热；灯丝非欧姆 |
 | motor | 电能 → 动能 |
@@ -566,8 +566,6 @@ Sources:
 - 常见用法：与固定电阻组成分压器，把光强变化转成电压变化（路灯、光控开关、防盗报警）。以取 LDR 两端电压为例：光弱 → LDR 电阻大 → 分得电压大；光强 → 分得电压小。
 - The syllabus only requires: **resistance decreases as light intensity increases**; the mechanism and values above are not examined.
 - 考纲只要求：**光照增强 → LDR 电阻减小**；上述机制与数值不考。
-- The thermistor works the same way: temperature ↑ → more charge carriers are released → resistance ↓.
-- 热敏电阻同理：温度升高 → 载流子增多 → 电阻下降。
 
 > ⚠️ 上面的**机制**不考，但**分压器应用**（热敏电阻/LDR）是 4.3.3 的考点。
 
