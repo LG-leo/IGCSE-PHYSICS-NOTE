@@ -583,8 +583,13 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 **Recognise the symbols and know how the components behave / 需要认识符号并知道其在电路中的行为**
 | Component | Behaviour |
 |---|---|
-| cell / battery / power supply / generator | source of e.m.f. |
+| cell / battery | source of e.m.f. |
+| d.c. power supply (long line = +, short line = −) | steady d.c. source |
+| a.c. power supply | a.c. source |
+| generator | source of e.m.f. |
 | switch | opens or closes the circuit |
+| junction of conductors | where wires join (shown by a dot) |
+| earth / ground | reference point; also the safety connection |
 | fixed resistor | fixed resistance |
 | variable resistor | resistance can be varied |
 | potential divider | two resistors in series; tapped output voltage |
@@ -599,12 +604,18 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 | magnetising coil | produces a magnetic field when current flows |
 | transformer | changes an alternating voltage |
 | fuse | melts when current is too large |
-| relay | electromagnetic switch |
+| relay coil | electromagnetic switch |
+> 📌 官方符号表在 **0625 考纲 p.49「Electrical symbols」** —— 以那一页的图形为准。各家教材在笔画细节上不同（例如保险丝中间的线、变压器线圈的画法）；考卷上出现的符号，按官方那页来认，不要以某一本教材为准。
 
 | 元件 | 作用/行为 |
 |---|---|
-| cell / battery / power supply / generator | 提供 e.m.f. |
+| cell / battery | 提供 e.m.f. |
+| d.c. power supply（长线 = +，短线 = −） | 恒定直流电源 |
+| a.c. power supply | 交流电源 |
+| generator | 提供 e.m.f.（发电机） |
 | switch | 接通/断开电路 |
+| junction of conductors | 导线连接点（用一个圆点表示） |
+| earth / ground | 参考点；也是安全接地端 |
 | fixed resistor | 固定电阻 |
 | variable resistor | 电阻可调 |
 | potential divider | 分压（两电阻串联，从分压点取出电压） |
@@ -619,7 +630,7 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 | magnetising coil | 通电产生磁场（电磁铁） |
 | transformer | 改变交流电压 |
 | fuse | 电流过大时熔断 |
-| relay | 电磁开关 |
+| relay coil | 电磁线圈（电磁开关） |
 - **Diode**: allows current in one direction only.
 - **二极管（diode）**：只允许电流单向通过；
 - **LED**: a diode that emits light when conducting.

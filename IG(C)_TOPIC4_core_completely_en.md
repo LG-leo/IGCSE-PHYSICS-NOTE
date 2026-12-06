@@ -158,8 +158,13 @@ reversal at                 ↑               ↑               ↑
 
 | Component | Behaviour |
 |---|---|
-| cell / battery / power supply / generator | source of e.m.f. |
+| cell / battery | source of e.m.f. |
+| d.c. power supply (long line = +, short line = −) | steady d.c. source |
+| a.c. power supply | a.c. source |
+| generator | source of e.m.f. |
 | switch | opens or closes the circuit |
+| junction of conductors | where wires join (shown by a dot) |
+| earth / ground | reference point; also the safety connection |
 | fixed resistor | fixed resistance |
 | variable resistor | resistance can be varied |
 | potential divider | two resistors in series; tapped output voltage |
@@ -174,7 +179,8 @@ reversal at                 ↑               ↑               ↑
 | magnetising coil | produces a magnetic field when current flows |
 | transformer | changes an alternating voltage |
 | fuse | melts when current is too large |
-| relay | electromagnetic switch |
+> 📌 The official list of symbols is **0625 syllabus p.49 “Electrical symbols”** — compare drawings with that page. Publishers differ in stroke details (e.g. how the fuse line and the transformer coils are drawn); if a paper shows a symbol, recognise it from that page rather than from one textbook.
+| relay coil | electromagnetic switch |
 
 - **Draw and interpret circuit diagrams** containing the components listed above.
 
