@@ -237,6 +237,7 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 | transformer | changes an alternating voltage |
 | fuse | melts when current is too large |
 | relay coil | electromagnetic switch |
+> 📌 官方符号表在 **0625 考纲 p.49「Electrical symbols」** —— 以那一页的图形为准。各家教材在笔画细节上不同（例如保险丝中间的线、变压器线圈的画法）；考卷上出现的符号，按官方那页来认，不要以某一本教材为准。
 
 - **Draw and interpret circuit diagrams** containing the components listed above.
 
@@ -262,15 +263,8 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 | voltmeter | 测电压，**并联** |
 | magnetising coil | 通电产生磁场（电磁铁） |
 | transformer | 改变交流电压 |
-
 | fuse | 电流过大时熔断 |
 | relay coil | 电磁线圈（电磁开关） |
-
-![变压器符号：两个线圈 + 中间铁芯](images/topic4_transformer_symbol.png)
-
-> 📌 官方符号表在 **0625 考纲 p.49「Electrical symbols」** —— 以那一页的图形为准。各家教材在笔画细节上不同（例如保险丝中间的线、变压器线圈的画法）；考卷上出现的符号，按官方那页来认，不要以某一本教材为准。
-
-> ⚠️ **小心网上流传的“电路符号表”：** 很多是 **AI 生图** 出来的——所以才会有 0625 根本没有的元件（脉冲/方波/正弦/三角波发生器、“signal ground”），而且把常用符号画得略有出入（例如保险丝中间那条线、变压器线圈的画法）。**只认考纲 p.49 列出的元件**，图形照那一页抄。
 
 - **要会画、会读电路图**：包含上表列出的元件。
 
@@ -502,6 +496,7 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 ---
 
 ## Part 4: 高频易错点速查（Common Traps）
+
 
 | Wrong statement / 错误说法 | Correct understanding / 正确理解 |
 |---|---|

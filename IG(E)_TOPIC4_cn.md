@@ -38,6 +38,7 @@ Sources:
 - [IITian Academy](https://www.iitianacademy.com/igcse-physics/) – topic-wise questions
 - [IITian Academy](https://www.iitianacademy.com/igcse-physics/) —— 按 topic 分类的试题与解析
 
+
 ---
 
 ## 目录（Contents）
@@ -69,6 +70,7 @@ Sources:
 4. **安全（4.4）**：保险丝、地线、开关为什么能保护人。
 5. **电磁效应（4.5）**：电生磁、磁生电、电动机、发电机、变压器。
 
+
 ### 0.2 全章知识地图（考试时这样串）
 
 ```text
@@ -93,6 +95,7 @@ Sources:
 | **电的“量”** | Q → I → V → R → P → E | 公式计算、单位、图像、实验 |
 | **电的“路”** | 串联 / 并联 / 分压器 | 求电流、电压、电阻；解释灯泡亮度 |
 | **电与磁的“互变”** | 电流 → 磁场；磁场变化 → 感应电流 | 右手/左手定则、发电机、电动机、变压器 |
+
 
 ### 0.3 三个生活类比（只帮助理解，不背）
 
@@ -150,6 +153,7 @@ Sources:
 - 附录 A 的“底层原理”是**理解用**。考试时请回到每节的 **考纲**表述。
 - 如果一道题看起来像 A Level，先问自己：**0625 的考纲是否真的要求这个公式？** 大多数时候，只要解释现象。
 
+
 ### 0.6 这份笔记怎么用（三遍法）
 
 | Pass 阶段 | 只看什么 | Goal 目标 |
@@ -172,6 +176,7 @@ Sources:
 | 深入原理（不考） | 附录 A（第一遍跳过） |
 
 > ✅ **IGCSE 复习原则：** 先把基础全部拿下，再攻难题；先把定义和现象说清楚，再追求难题。不要被附录 A 的大学物理内容带偏。
+
 
 ---
 
@@ -529,6 +534,7 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 > 🏠 **生活例子：** 2 kW 电水壶工作 1 小时用 2 kWh 电；电费单上的“度”就是 kWh。
 > 🔗 **知识连接：** 4.4 用 `I = P/V` 选保险丝；4.5.6 用 `P = I²R` 解释高压输电为什么省电。
 
+
 - Circuits transfer energy from a source (cell or mains supply) to components and then to the surroundings.
 - 电路把电能从电源（电池/市电）传给元件，再转化为其他形式散失到环境。
 - Power: `P = I V`, unit **watt (W)**.
@@ -573,6 +579,7 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 > 🏠 **生活例子：** 台灯调光、路灯天黑自动亮、电饭煲温控。
 > 🔗 **知识连接：** 4.3.3 用热敏电阻/LDR 组成分压器；4.5.3 的继电器是电磁开关；4.5.5 的电动机把电能变动能。
 
+
 **Recognise the symbols and know how the components behave / 需要认识符号并知道其在电路中的行为**
 | Component | Behaviour |
 |---|---|
@@ -598,6 +605,7 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 | transformer | changes an alternating voltage |
 | fuse | melts when current is too large |
 | relay coil | electromagnetic switch |
+> 📌 官方符号表在 **0625 考纲 p.49「Electrical symbols」** —— 以那一页的图形为准。各家教材在笔画细节上不同（例如保险丝中间的线、变压器线圈的画法）；考卷上出现的符号，按官方那页来认，不要以某一本教材为准。
 
 | 元件 | 作用/行为 |
 |---|---|
@@ -621,15 +629,8 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 | voltmeter | 测电压，**并联** |
 | magnetising coil | 通电产生磁场（电磁铁） |
 | transformer | 改变交流电压 |
-
 | fuse | 电流过大时熔断 |
 | relay coil | 电磁线圈（电磁开关） |
-
-![变压器符号：两个线圈 + 中间铁芯](images/topic4_transformer_symbol.png)
-
-> 📌 官方符号表在 **0625 考纲 p.49「Electrical symbols」** —— 以那一页的图形为准。各家教材在笔画细节上不同（例如保险丝中间的线、变压器线圈的画法）；考卷上出现的符号，按官方那页来认，不要以某一本教材为准。
-
-> ⚠️ **小心网上流传的“电路符号表”：** 很多是 **AI 生图** 出来的——所以才会有 0625 根本没有的元件（脉冲/方波/正弦/三角波发生器、“signal ground”），而且把常用符号画得略有出入（例如保险丝中间那条线、变压器线圈的画法）。**只认考纲 p.49 列出的元件**，图形照那一页抄。
 - **Diode**: allows current in one direction only.
 - **二极管（diode）**：只允许电流单向通过；
 - **LED**: a diode that emits light when conducting.
@@ -725,6 +726,7 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 > 🏠 **生活例子：** 三脚插头、保险丝、漏电保护器、金属外壳接地。
 > 🔗 **知识连接：** 4.2.5 用 `I = P/V` 选保险丝；4.2.4 解释为什么电流过大、导线会发热；4.5.6 解释高压输电和变压器。
 
+
 - **Hazards / 危险来源**:
   - damaged insulation;
   - 绝缘损坏（damaged insulation）；
@@ -817,6 +819,7 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 > 🧠 **一句话理解：** 线圈在磁场中转动 → 感应 e.m.f. 的大小和方向周期性变化 → 旋转线圈式用**滑环**输出交流电。
 > 🏠 **生活例子：** 自行车发电机、手摇发电机、发电厂交流发电机。
 > 🔗 **知识连接：** 4.5.1 电磁感应；e.m.f.–时间图像与 Topic 3 的波形、频率知识相连。
+
 
 - **Rotating-coil generator**: a coil rotates between the poles of a magnet; **slip rings** and **brushes** connect the rotating coil to the external circuit.
 - **旋转线圈式**：线圈在磁极间转动；**滑环（slip rings）** 和 **电刷（brushes）** 把旋转线圈接到外电路。
@@ -1056,6 +1059,8 @@ Soft iron is **easily magnetised**, so it becomes a strong electromagnet when cu
 
 **IGCSE 易错提醒 / Trap：** 不要写“soft iron is a permanent magnet”。软铁是**暂时磁铁**；钢才是永久磁铁材料。
 
+
+
 ---
 
 ### 例题 2｜4.2.1 摩擦起电 [4 marks]
@@ -1080,6 +1085,8 @@ When the rod and cloth are rubbed, **electrons are transferred** from the cloth 
 
 **IGCSE 易错提醒 / Trap：** 摩擦起电转移的是**电子**，不是质子；也不是“产生了电荷”。
 
+
+
 ---
 
 ### 例题 3｜4.2.1 电场线 [2 marks]
@@ -1101,6 +1108,8 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 | B1 | direction from positive plate to negative plate |
 
 **IGCSE 易错提醒 / Trap：** 电场方向是**正电荷受力方向**，所以从正极板指向负极板。
+
+
 
 ---
 
@@ -1128,6 +1137,8 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 | B1 | conventional current: positive terminal → external circuit → negative terminal |
 
 **IGCSE 易错提醒 / Trap：** 金属中电子实际从负极流向正极，但**规定电流方向**从正极到负极；两个方向相反。
+
+
 
 ---
 
@@ -1157,6 +1168,8 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 | A1 | `36 J` (unit required) |
 
 **IGCSE 易错提醒 / Trap：** 两者单位都是 V，但 e.m.f. 对应**电源/整个回路**，p.d. 对应**某个元件**。
+
+
 
 ---
 
@@ -1199,6 +1212,8 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 
 **IGCSE 易错提醒 / Trap：** 欧姆定律只适用于**温度不变**的金属导体。灯丝发热后电阻变大，是**非欧姆**元件。
 
+
+
 ---
 
 ### 例题 7｜4.2.5 电功率、电能与电费 [8 marks]
@@ -1233,6 +1248,8 @@ The field is **uniform**: the field lines are **straight, parallel and equally s
 | A1 | `¥0.05`（必须带币种）|
 
 **IGCSE 易错提醒 / Trap：** kWh 计算中功率用 **kW**、时间用 **h**；焦耳计算中功率用 **W**、时间用 **s**。不要混用。
+
+
 
 ---
 
@@ -1271,6 +1288,8 @@ branch currents: `I₁ = 6.0/4.0 = 1.5 A`, `I₂ = 6.0/6.0 = 1.0 A`.
 
 **IGCSE 易错提醒 / Trap：** 串联**电流相同、电压分配**；并联**电压相同、电流分配**。并联总电阻必须**小于任一支路电阻**。
 
+
+
 ---
 
 ### 例题 9｜4.3.3 分压器与传感器 [5 marks]
@@ -1299,6 +1318,8 @@ branch currents: `I₁ = 6.0/4.0 = 1.5 A`, `I₂ = 6.0/6.0 = 1.0 A`.
 
 **IGCSE 易错提醒 / Trap：** 分压比跟**电阻比**走，不是“谁离电源近谁电压大”。接上负载后输出还会变化（考纲只要求基本分压计算）。
 
+
+
 ---
 
 ### 例题 10｜4.4 用电安全 [5 marks]
@@ -1324,6 +1345,8 @@ The **fuse is in the live wire**. A fault causes a **large current**, so the fus
 
 **IGCSE 易错提醒 / Trap：** 开关和保险丝都要接在 **live wire**；地线正常工作时**不承载电流**，只在故障时保护。
 
+
+
 ---
 
 ### 例题 11｜4.5.1 电磁感应 [5 marks]
@@ -1348,6 +1371,8 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | B1 | more turns on the coil / larger area of coil |
 
 **IGCSE 易错提醒 / Trap：** 磁铁**停在**线圈里不动时，磁场不变化，**没有**感应电流。必须是“变化/切割”。
+
+
 
 ---
 
@@ -1376,6 +1401,8 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 **IGCSE 易错提醒 / Trap：** **滑环 → a.c.**；**换向器 → d.c.**。线圈平面**垂直**磁场时，磁通量最大，但瞬时变化率为零，所以 e.m.f. 为零。
 
+
+
 ---
 
 ### 例题 13｜4.5.3 电流的磁场 [4 marks]
@@ -1400,6 +1427,8 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | B1 | polarity/field direction by right-hand grip rule (fingers current, thumb N) |
 
 **IGCSE 易错提醒 / Trap：** 直导线的磁场是**一圈一圈的同心圆**，不是从 N 到 S 的直线；螺线管内部磁场方向和外侧外部磁场相反（磁感线闭合）。
+
+
 
 ---
 
@@ -1458,6 +1487,8 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | B1 | force reverses → coil keeps rotating in same direction |
 
 **IGCSE 易错提醒 / Trap：** 换向器改变的是**线圈中的电流方向**，不是磁场方向；没有换向器，线圈会在平衡位置附近来回摆动。
+
+
 
 ---
 
@@ -1538,6 +1569,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 5. 如果电流过大，**保险丝**（接在 live wire）熔断；金属外壳接 **earth**，防止漏电触电。
 6. 发电厂端用**变压器**升压输电，因为 `P = I²R` 告诉我们：电流越小，线路损耗越少。
 
+
 ### 2.7.4 IGCSE 最爱考的“对比”
 
 | Confusion 容易混 | 正确区分 | English distinction |
@@ -1550,6 +1582,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | **保险丝 vs 地线** | 保险丝防**过流**；地线防**漏电触电** | fuse protects against excess current; earth wire protects against electric shock |
 | **热敏电阻 vs LDR** | 温度升高 → NTC 电阻降；光照增强 → LDR 电阻降 | temperature ↑ → NTC resistance ↓; light ↑ → LDR resistance ↓ |
 | **升压 vs 降压** | 升压：`N_s > N_p`，V 升、I 降；降压相反 | step-up: `N_s > N_p`, V ↑, I ↓; step-down is the reverse |
+
 
 ---
 
@@ -1614,6 +1647,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | 变压器 | `Vp/Vs = Np/Ns` | 只适用于交流 |
 | 理想变压器 | `IpVp = IsVs` | 输入功率 = 输出功率 |
 
+
 ### 3.2 单位换算速查
 
 | 换算 | 关系 |
@@ -1624,6 +1658,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | 电流 | `1 mA = 1 × 10⁻³ A` |
 | 电荷 | `1 μC = 1 × 10⁻⁶ C` |
 | 电压 | `1 mV = 1 × 10⁻³ V` |
+
 
 > ⚠️ IGCSE 计算题最常见的丢分原因不是不会公式，而是：**min 没换成 s、kW 没换成 W、答案没写单位**。
 
@@ -1752,6 +1787,7 @@ E = P t
 - [ ] 方向类题目有没有写清楚“from … to …”？
 - [ ] 有没有把 **e.m.f. / p.d.**、**motor / generator**、**left hand / right hand** 搞混？
 - [ ] 我的答案能不能直接对应 mark scheme 的得分点？
+
 
 ---
 
@@ -2311,6 +2347,7 @@ E = P t
 - **焦耳计（joulemeter）** 直接测焦耳；**电能表（kWh meter）** 测千瓦时。
 - Energy transferred can also be calculated from power and time: `E = P t` (or `E = I V t`).
 - 也可由功率和时间计算电能：`E = P t`（或 `E = I V t`）。
+
 
 ### A.7 覆盖范围与后续（What is covered）
 

@@ -26,6 +26,7 @@ Sources:
 - [Save My Exams](https://www.savemyexams.com/igcse/physics/cie/23/) – topic-wise questions and answers
 - [IITian Academy](https://www.iitianacademy.com/igcse-physics/) – topic-wise questions
 
+
 ---
 
 ## Contents
@@ -158,6 +159,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 | read the deeper physics (not examined) | Appendix A (skip on the first pass) |
 
 > ✅ **IGCSE revision rule:** secure the fundamentals first, then tackle harder work. Explain definitions and phenomena clearly before chasing hard calculations.
+
 
 ---
 
@@ -321,6 +323,7 @@ reversal at                 ↑               ↑               ↑
     - **period `T`**: the time for one complete cycle; **frequency `f = 1/T`**. At 50 Hz, `T = 1/50 = 0.02 s`: every 0.02 s there is **one peak, one trough and two zeros**, and the direction reverses at each zero.
     - *(Sketching/reading these graphs and linking peaks, troughs and zeros to the coil position is Supplement 4.5.2 item 2.)*
 
+
 ![a.c.: the current reverses every half cycle](images/topic4_ac_current.png)
 
 > Figure: the current reverses direction every half cycle; red and blue show the two opposite directions.
@@ -401,6 +404,7 @@ reversal at                 ↑               ↑               ↑
 > 🏠 **Everyday example:** a 2 kW kettle used for 1 hour transfers 2 kWh of energy; the “unit” on a bill is 1 kWh.
 > 🔗 **Knowledge links:** use `I = P/V` to choose a fuse (4.4); use `P = I²R` to explain why high-voltage transmission reduces cable heating (4.5.6).
 
+
 - Circuits transfer energy from a source (cell or mains supply) to components and then to the surroundings.
 - Power: `P = I V`, unit **watt (W)**.
 - Energy: `E = I V t`, unit **joule (J)**.
@@ -431,6 +435,7 @@ reversal at                 ↑               ↑               ↑
 > 🏠 **Everyday examples:** dimmer switches, automatic street lights, thermostat-controlled appliances.
 > 🔗 **Knowledge links:** thermistors/LDRs in a potential divider (4.3.3); relays are electromagnetic switches (4.5.3); motors transfer electrical energy to kinetic energy (4.5.5).
 
+
 **Recognise the symbols and know how the components behave**
 | Component | Behaviour |
 |---|---|
@@ -454,16 +459,9 @@ reversal at                 ↑               ↑               ↑
 | voltmeter | measures p.d.; connected **in parallel** |
 | magnetising coil | produces a magnetic field when current flows |
 | transformer | changes an alternating voltage |
-
 | fuse | melts when current is too large |
-
-| relay coil | electromagnetic switch |
-
-![transformer symbol: two coils on a common core](images/topic4_transformer_symbol.png)
-
 > 📌 The official list of symbols is **0625 syllabus p.49 “Electrical symbols”** — compare drawings with that page. Publishers differ in stroke details (e.g. how the fuse line and the transformer coils are drawn); if a paper shows a symbol, recognise it from that page rather than from one textbook.
-
-> ⚠️ **Beware of “circuit symbol” charts from the internet:** many of them are **AI-generated** — that is why they contain components 0625 never uses (pulse / square / sine / triangular wave generators, “signal ground”) and draw common ones slightly wrong (e.g. the line through the fuse, the shape of the transformer coils). **Use only the components listed on syllabus p.49**, and copy the drawings from that page.
+| relay coil | electromagnetic switch |
 - **Diode**: allows current in one direction only.
 - **LED**: a diode that emits light when conducting.
 
@@ -530,6 +528,7 @@ reversal at                 ↑               ↑               ↑
 > 🏠 **Everyday examples:** three-pin plugs, fuses, residual-current devices, earthed metal cases.
 > 🔗 **Knowledge links:** `I = P/V` for fuse choice (4.2.5); `P = I²R` explains cable heating (4.2.5); transformers and high-voltage transmission (4.5.6).
 
+
 - **Hazards**:
   - damaged insulation;
   - overheating cables;
@@ -588,6 +587,7 @@ reversal at                 ↑               ↑               ↑
 > 🧠 **One-line idea:** a coil rotating in a magnetic field has an induced e.m.f. that changes size and direction periodically; in the rotating-coil type, **slip rings** give an alternating output.
 > 🏠 **Everyday examples:** bicycle dynamo, hand generator, power-station generator.
 > 🔗 **Knowledge links:** 4.5.1 electromagnetic induction; the e.m.f.–time graph is a wave, linking to Topic 3 (waves).
+
 
 - **Rotating-coil generator**: a coil rotates between the poles of a magnet; **slip rings** and **brushes** connect the rotating coil to the external circuit.
 - **Rotating-magnet generator**: a magnet rotates near a stationary coil; the changing field induces an e.m.f. **without slip rings**.
@@ -1190,6 +1190,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | **thermistor vs LDR** | temperature ↑ → NTC resistance ↓; light intensity ↑ → LDR resistance ↓ |
 | **step-up vs step-down** | step-up: `N_s > N_p`, V ↑, I ↓; step-down is the reverse |
 
+
 ---
 
 ## Part 3: Equations and Constants
@@ -1369,6 +1370,7 @@ E = P t
 - [ ] For direction questions, did I write “from … to …”?
 - [ ] Did I confuse **e.m.f./p.d.**, **motor/generator**, or **left hand/right hand**?
 - [ ] Can my answer be matched directly to mark-scheme points?
+
 
 ---
 
