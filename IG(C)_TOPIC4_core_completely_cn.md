@@ -113,6 +113,21 @@
   - 导线中每个自由电子同时在做两件事：(i) 以约 10⁶ m/s 的速率**向各个方向随机**运动；(ii) 以约 10⁻⁴ m/s 的速率**沿导线漂移**。随机运动**不产生净电流**，只有漂移才运送电荷。两者相差约 **10¹⁰ 倍**，所以“合上开关”几乎扰动不到电子的随机运动。
   - **Direction of motion — the only real difference:** in **d.c.** the drift keeps the **same direction**, so each electron's net displacement keeps growing one way (≈0.07 mm every second); in **a.c.** the drift **reverses every half-cycle** (100 times a second at 50 Hz), so an electron only shuffles back and forth through ≈0.2 µm and its **net displacement is zero**.
   - **运动方向的差别（唯一真正的差别）：** d.c. 里漂移**方向恒定**，每个电子的净位移朝一个方向不断累积（每秒约 0.07 mm）；a.c. 里漂移**每半周期反向**（50 Hz 下每秒 100 次），电子只在约 0.2 µm 的范围内来回抖动，**净位移为零**。
+
+```text
+d.c. —— 只看方向（不按比例）
+
+常规电流 conventional current  ────────────────►
+电子漂移 electron drift        ◄────────────────
+                               一直同向 / same direction all the time
+
+a.c.（50 Hz）—— 只看方向
+
+常规电流 conventional current  ────►│◄────│────►│◄────
+电子漂移 electron drift        ◄────│───►│◄────│───►
+                               每 0.01 s 全部一起反向 / reverse together
+```
+
   - **Why energy flows one way even though the electrons only shake:** across a resistor the p.d. and the current **reverse together**, so the instantaneous power `p = v i` is **always positive** — two minus signs make a plus. Energy therefore flows from the supply into the load during *both* halves of the cycle. *(Charges shaking ≠ energy shaking.)*
   - **为什么电子只在抖，能量却单向流：** 在电阻上，电压与电流**同时反向**，所以瞬时功率 `p = v i` **始终为正**——两个负号相乘得正。因此在**两个半周期里**能量都是从电源流向负载。*（电荷在抖 ≠ 能量在抖。）*
   - **Two consequences that only make sense at this level:** (i) a transformer responds only to a **changing** current — a steady d.c. gives a steady field, so the flux linking the secondary never changes and no e.m.f. is induced; (ii) a filament lamp does **not** appear to flicker at 50 Hz, because the filament cannot cool down within the 10 ms of one half-cycle.
