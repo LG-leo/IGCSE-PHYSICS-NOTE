@@ -95,6 +95,18 @@
 - **金属导电（electrical conduction）**：金属中的**自由电子**运动很快但方向**随机**，所以本身不产生净电流。导线两端加上电压后，电子被**沿导线同一方向**推动；在热运动之上叠加的这个缓慢整体**漂移**就是电流。
 - **Direct current (d.c.)**: current flows in one direction; **alternating current (a.c.)**: current repeatedly reverses direction.
 - **直流（d.c.）**：电流方向不变；**交流（a.c.）**：电流方向周期性改变。
+- **Why a.c. behaves like this (the underlying reason):**
+- **a.c. 为什么是这样（底层原因）：**
+  - An **a.c. generator** is a coil spinning in a magnetic field. During one half-turn the left side of the coil moves upward through the field while the right side moves downward; half a turn later the two sides have swapped places, so the side that was cutting upward is now cutting downward. The induced e.m.f. therefore **reverses every half-turn** — alternating current is what a rotating coil produces naturally, not a design choice. *(The a.c. generator itself is Supplement 4.5.2; this paragraph is the “why”.)*
+  - **交流发电机**就是**一个在磁场中转动的线圈**。半圈之内，线圈左侧向上切过磁场、右侧向下；再过半圈，两侧位置互换——原来向上切的那一侧变成向下切。所以**感应电动势必然每半圈反向一次**：交流不是人为设计，而是“转动的线圈”天然产生的结果。*（交流发电机本身属 Supplement 4.5.2，这一段讲的是“为什么”。）*
+  - **Why the graph is a smooth sine, not a square wave:** the *rate* at which the sides cut the field lines changes continuously — greatest when the coil plane is **parallel** to the field (sides moving straight across the lines), zero when the coil plane is **perpendicular** (sides moving along the lines). A greater rate of cutting gives a greater e.m.f., so the e.m.f. rises and falls smoothly and passes through zero twice per turn. *(4.5.1 Core 3 — factors affecting the magnitude of an induced e.m.f.)*
+  - **为什么图像是平滑的正弦波而不是方波：** 线圈两侧**切割磁感线的速率**在连续变化——线圈平面与磁场**平行**时两侧垂直切割、速率最大；与磁场**垂直**时两侧顺着磁感线走、速率为零。切割速率越大电动势越大，所以电动势每转一圈平滑地升降、两次经过零。*（4.5.1 Core 第 3 条：影响感应电动势大小的因素。）*
+  - **Why 50 Hz:** the frequency is fixed by the rotation speed (and the number of pole pairs) — 50 Hz means 50 complete turns every second, so the direction reverses 100 times a second.
+  - **为什么是 50 Hz：** 频率由转速（和磁极对数）决定——50 Hz 就是每秒转 50 整圈，方向每秒反向 100 次。
+  - **Why the grid uses a.c. and not d.c.:** a transformer works only when the current in the primary is **changing** — a steady d.c. gives a steady magnetic field and induces no e.m.f. at all. a.c. therefore makes transformers possible, transformers make high-voltage transmission possible, and **high-voltage transmission wastes less energy in the cables** (Core 4.5.6 items 4–5). *(The transformer principle and the `P = I²R` loss calculation are Supplement 4.5.6 items 6 and 8.)*
+  - **为什么电网用 a.c. 不用 d.c.：** 变压器只在初级电流**变化**时才能工作——恒定直流产生恒定磁场，次级一点电动势都没有。所以有 a.c. 才有变压器，有变压器才能升压远距离输电，而**高压输电在电缆上浪费的能量少得多**（Core 4.5.6 第 4–5 条）。*（变压器原理与 `P = I²R` 损耗计算属 Supplement 4.5.6 第 6、8 条。）*
+  - **Common misconception:** in a.c. the electrons do **not** travel from the power station to the house. At 50 Hz they only vibrate back and forth by a few micrometres; the **energy** is carried by the electromagnetic field, not by electrons making the journey.
+  - **常见误解：** a.c. 里电子**不会**从电厂“跑”到你家。50 Hz 下电子只有微米级的来回抖动；传递能量的是**电磁场**，不是电子本身的长途迁移。
 
 ![交流电：电流方向每半个周期反转](images/topic4_ac_current.png)
 
