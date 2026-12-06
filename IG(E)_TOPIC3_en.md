@@ -133,7 +133,7 @@ Sources:
   - **same size** as the object;
   - **same distance** behind the mirror as the object is in front;
   - **virtual** (cannot be projected on a screen).
-  - Commonly added: upright and laterally inverted.
+  - The image is **upright** and **laterally inverted** (left and right swapped).
   - **Why it is virtual**: the reflected rays **diverge**, so they never actually meet; their **backward extensions** meet at one point behind the mirror – that point is the image, so the image is as far behind the mirror as the object is in front, and it cannot be caught on a screen.
 - Use **simple constructions, measurements and calculations** for reflection by plane mirrors: locate the image, calculate angles and distances.
 

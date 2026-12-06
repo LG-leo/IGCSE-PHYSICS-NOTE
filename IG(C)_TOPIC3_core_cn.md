@@ -143,8 +143,8 @@
   - **成像过程**：物体上某点发出的光射到镜面后被反射，反射光线**发散**，不会真正相交；它们**反向延长**后在镜后交于一点，这一点就是**虚像**。
   - So the image is as far behind the mirror as the object is in front (image distance = object distance), and it cannot be formed on a screen.
   - 因此像距 = 物距，而且像**不能成在光屏上**。
-  - Commonly added: upright and laterally inverted.
-  - 常见补充：正立、左右相反。
+  - The image is **upright** and **laterally inverted** (left and right swapped).
+  - 像**正立**、**左右相反**（左右对调）。
 
 #### 3.2.2 光的折射（Refraction of Light）
 
@@ -293,17 +293,17 @@
 
 ## Part 2.6 例题（Worked examples）
 
-> 🧪 **例 1（波速）**：水波频率 50 Hz，相邻波峰相距 6.0 m。v = f λ = 50 × 6.0 = **300 m/s**。
 > 🧪 **Example 1**：f = 50 Hz, λ = 6.0 m → v = f λ = **300 m/s**.
+> 🧪 **例 1（波速）**：水波频率 50 Hz，相邻波峰相距 6.0 m。v = f λ = 50 × 6.0 = **300 m/s**。
 
-> 🧪 **例 2（频率）**：声波波长 0.50 m，声速 340 m/s。f = v ÷ λ = 340 ÷ 0.50 = **680 Hz**。
 > 🧪 **Example 2**：λ = 0.50 m, v = 340 m/s → f = v ÷ λ = **680 Hz**.
+> 🧪 **例 2（频率）**：声波波长 0.50 m，声速 340 m/s。f = v ÷ λ = 340 ÷ 0.50 = **680 Hz**。
 
-> 🧪 **例 3（回声）**：拍手后 0.80 s 听到回声，声速 340 m/s。声音**去又回**，所以 d = v t ÷ 2 = 340 × 0.80 ÷ 2 = **136 m**。
 > 🧪 **Example 3**：echo after 0.80 s → d = v t ÷ 2 = **136 m**.
+> 🧪 **例 3（回声）**：拍手后 0.80 s 听到回声，声速 340 m/s。声音**去又回**，所以 d = v t ÷ 2 = 340 × 0.80 ÷ 2 = **136 m**。
 
-> 🧪 **例 4（反射）**：光以与法线成 35° 射到平面镜。反射角 = 入射角 = **35°**。（角度一律从**法线**量。）
 > 🧪 **Example 4**：angle of incidence 35° → angle of reflection = **35°**.
+> 🧪 **例 4（反射）**：光以与法线成 35° 射到平面镜。反射角 = 入射角 = **35°**。（角度一律从**法线**量。）
 
 ## Part 3: 必背公式（Equations and Constants）
 

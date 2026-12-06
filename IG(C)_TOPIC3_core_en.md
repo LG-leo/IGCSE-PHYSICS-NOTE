@@ -100,7 +100,7 @@ This topic assumes you already know the four things below. If not, spend ten min
   - **virtual** (cannot be projected on a screen).
   - **How the image is formed**: rays from a point on the object hit the mirror and are reflected back **diverging**; they never actually meet, so their **backward extensions** meet at one point behind the mirror – that point is the **virtual image**.
   - So the image is as far behind the mirror as the object is in front (image distance = object distance), and it cannot be formed on a screen.
-  - Commonly added: upright and laterally inverted.
+  - The image is **upright** and **laterally inverted** (left and right swapped).
 
 #### 3.2.2 Refraction of Light
 

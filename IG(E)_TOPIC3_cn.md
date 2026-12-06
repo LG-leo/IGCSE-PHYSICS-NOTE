@@ -216,8 +216,8 @@ Sources:
   - 到镜面距离与物体到镜面距离**相等**；
   - **virtual** (cannot be projected on a screen).
   - **虚像**（不能在光屏上承接）。
-  - Commonly added: upright and laterally inverted.
-  - 常见补充：正立、左右相反。
+  - The image is **upright** and **laterally inverted** (left and right swapped).
+  - 像**正立**、**左右相反**（左右对调）。
   - **Why it is virtual**: the reflected rays **diverge**, so they never actually meet; their **backward extensions** meet at one point behind the mirror – that point is the image, so the image is as far behind the mirror as the object is in front, and it cannot be caught on a screen.
   - **为什么是虚像**：反射光线是**发散**的，实际不会相交；把它们**反向延长**，在镜后交于一点，这一点就是像 —— 所以像在镜后的距离等于物在镜前的距离，且不能用光屏承接。
 - Use **simple constructions, measurements and calculations** for reflection by plane mirrors: locate the image, calculate angles and distances.
