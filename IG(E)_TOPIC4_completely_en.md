@@ -415,7 +415,11 @@ reversal at                 ↑               ↑               ↑
 - 1 kWh is 3.6 × 10⁶ J, not 1 J.
 - In `P = IV`, V is the p.d. **across that component**.
 - Power and energy are different: W is a rate, J and kWh are amounts.
-- `P = V²/R` assumes V is the p.d. across that resistor; do not use the supply voltage unless it is the same.
+- **`P = V²/R` — which `V`?** `V` must be the p.d. **across that particular resistor**, not the supply p.d. — unless the two happen to be equal.
+  - **Series:** the supply p.d. is **shared**, so using it overstates `P`. Example: 12 V across two 6 Ω resistors in series → total 12 Ω → `I = 1 A`; each resistor has only 6 V across it, so `P = 6²/6 = 6 W`. Using 12 V would give `12²/6 = 24 W` — **four times too big**.
+  - **Parallel:** each branch *does* have the **full supply p.d.** across it, so there `V` = supply p.d. is correct for that branch.
+  - **Safer route:** if you know the current through the resistor, use `P = I²R` — in a series branch that current is the same everywhere, so there is no ambiguity.
+  - *(For 0625: `P = I²R` is required by Supplement 4.5.6 item 8; `P = V²/R` does not appear in the syllabus at all — it is the same equation rearranged, so use it only when it helps.)*
 
 ---
 

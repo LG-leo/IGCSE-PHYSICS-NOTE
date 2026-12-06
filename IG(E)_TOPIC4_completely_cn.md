@@ -533,8 +533,16 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 - P=IV 中 I 是电流、V 是**该元件两端**的电压。
 - Power and energy are different: W is a rate, J and kWh are amounts.
 - 功率和能量不同：W 是速率，J、kWh 是总量。
-- `P = V²/R` assumes V is the p.d. across that resistor; do not use the supply voltage unless it is the same.
-- `P = V²/R` 中的 V 是该电阻两端的电压；除非相同，不能直接用电源电压。
+- **`P = V²/R` — which `V`?** `V` must be the p.d. **across that particular resistor**, not the supply p.d. — unless the two happen to be equal.
+  - **Series:** the supply p.d. is **shared**, so using it overstates `P`. Example: 12 V across two 6 Ω resistors in series → total 12 Ω → `I = 1 A`; each resistor has only 6 V across it, so `P = 6²/6 = 6 W`. Using 12 V would give `12²/6 = 24 W` — **four times too big**.
+  - **Parallel:** each branch *does* have the **full supply p.d.** across it, so there `V` = supply p.d. is correct for that branch.
+  - **Safer route:** if you know the current through the resistor, use `P = I²R` — in a series branch that current is the same everywhere, so there is no ambiguity.
+  - *(For 0625: `P = I²R` is required by Supplement 4.5.6 item 8; `P = V²/R` does not appear in the syllabus at all — it is the same equation rearranged, so use it only when it helps.)*
+- **`P = V²/R` 里的 `V` 到底是哪一个？** `V` 必须是**该电阻两端**的电压，而不是电源电压——除非两者恰好相等。
+  - **串联：** 电源电压被**分掉**了，用电源电压会算大。例：12 V 电源接两个 6 Ω 串联 → 总电阻 12 Ω → `I = 1 A`；每个电阻两端只有 6 V，所以 `P = 6²/6 = 6 W`。若误用 12 V，得 `12²/6 = 24 W`——**大了 4 倍**。
+  - **并联：** 每条支路**确实**承受全部电源电压，所以在这个支路上 `V` = 电源电压是对的。
+  - **更稳的做法：** 如果知道通过该电阻的电流，改用 `P = I²R`——串联支路里电流处处相同，不存在“取哪个电压”的歧义。
+  - *（就 0625 而言：`P = I²R` 是 Supplement 4.5.6 第 8 条要求的内容；`P = V²/R` 根本不在考纲里，只是同一个式子变形，有用再用。）*
 
 ---
 
