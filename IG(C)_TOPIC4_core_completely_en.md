@@ -104,6 +104,10 @@ electron drift         ◄────│───►│◄────│──
   - **Why energy flows one way even though the electrons only shake:** across a resistor the p.d. and the current **reverse together**, so the instantaneous power `p = v i` is **always positive** — two minus signs make a plus. Energy therefore flows from the supply into the load during *both* halves of the cycle. *(Charges shaking ≠ energy shaking.)*
   - **Two consequences that only make sense at this level:** (i) a transformer responds only to a **changing** current — a steady d.c. gives a steady field, so the flux linking the secondary never changes and no e.m.f. is induced; (ii) a filament lamp does **not** appear to flicker at 50 Hz, because the filament cannot cool down within the 10 ms of one half-cycle.
   - *(These are reasoning aids. The examined statement is 4.2.2 Core 4 — know the difference between a.c. and d.c.)*
+  - **λ (wavelength) does not belong here — for either d.c. or a.c.:**
+    - **d.c.** has **no repeating cycle** at all, so it has **no period and no wavelength**;
+    - **a.c.** repeats in **time**, which gives it a **period `T`** (and `f = 1/T`), but the current in a wire is not a travelling wave, so **λ is not used** for it;
+    - **λ** is the **distance** between neighbouring crests of a **wave** (Topic 3), in metres. Watch out: on a displacement–**time** graph the mark for “one full cycle” looks exactly like the λ mark on a displacement–**distance** graph — same picture, different quantity (time vs distance).
   - **Reading the a.c. waveform** (the graph of current or e.m.f. against time):
     - **amplitude `A`** (also written `I₀` or `V₀`): the maximum value measured from the zero line — the height of a peak. A symmetrical a.c. supply has the same amplitude in both directions;
     - **peak** = **crest** (波峰): the maximum value in one direction; **trough** (波谷): the maximum in the opposite direction — for a symmetrical supply the two are the same size;

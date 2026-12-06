@@ -366,6 +366,14 @@ a.c.（50 Hz）—— 只看方向
   - **两个只有在这个层面才说得通的后果：** (i) 变压器只对**变化的**电流有反应——恒定直流产生恒定磁场，穿过次级线圈的磁通量从不变化，因此没有感应电动势；(ii) 50 Hz 下灯丝**看不出闪烁**，因为灯丝在半个周期（10 ms）内来不及冷却。
   - *(These are reasoning aids. The examined statement is 4.2.2 Core 4 — know the difference between a.c. and d.c.)*
   - *（这部分是推理辅助。真正的考点是 4.2.2 Core 第 4 条：知道 a.c. 与 d.c. 的区别。）*
+  - **λ (wavelength) does not belong here — for either d.c. or a.c.:**
+  - **λ（波长）在这里不适用，d.c. 和 a.c. 都一样：**
+    - **d.c.** has **no repeating cycle** at all, so it has **no period and no wavelength**;
+    - **d.c.** 根本没有**重复循环**，所以它**既没有周期、也没有波长**；
+    - **a.c.** repeats in **time**, which gives it a **period `T`** (and `f = 1/T`), but the current in a wire is not a travelling wave, so **λ is not used** for it;
+    - **a.c.** 在**时间**上重复，因此有**周期 `T`**（以及 `f = 1/T`），但导线里的电流不是行波，所以**不用 λ** 描述它；
+    - **λ** is the **distance** between neighbouring crests of a **wave** (Topic 3), in metres. Watch out: on a displacement–**time** graph the mark for “one full cycle” looks exactly like the λ mark on a displacement–**distance** graph — same picture, different quantity (time vs distance).
+    - **λ** 是**波**相邻两个波峰之间的**距离**（Topic 3），单位米。注意：位移–**时间**图上“一个完整循环”的标注，和位移–**距离**图上的 λ 标注长得一模一样——图形相同，量不同（时间 vs 距离）。
   - **Reading the a.c. waveform** (the graph of current or e.m.f. against time):
   - **怎么读 a.c. 的波形图**（电流或电动势随时间变化的图）：
     - **amplitude `A`** (also written `I₀` or `V₀`): the maximum value measured from the zero line — the height of a peak. A symmetrical a.c. supply has the same amplitude in both directions;
