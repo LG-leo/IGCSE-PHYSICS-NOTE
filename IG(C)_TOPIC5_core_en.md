@@ -20,6 +20,8 @@ This topic assumes you already know the four things below. If not, spend ten min
 3. **Kinetic energy**: moving particles carry **kinetic energy**; the more kinetic energy and the more charge, the more likely they are to knock electrons out of atoms.
 4. **Electromagnetic waves**: gamma rays are **electromagnetic waves** — no charge, no mass, travel at the speed of light, high energy.
 
+> ⚠️ **Don't misread item 3 above:** "ionising power" is compared by the number of **ion pairs produced per unit path length**, not by the energy of a single particle. γ carries no charge, so it hardly interacts at all and makes **very few ion pairs per cm**; α is charged and slow, so it makes **a huge number per cm**. That is why γ has the highest photon energy yet the **weakest** ionising power (see 5.2.2).
+
 > 🧠 **In one sentence:** an unstable nucleus → emits particles or EM waves → they ionise other atoms using their kinetic energy and charge → we tell α, β, γ apart by ionising and penetrating power, and describe how fast they decay by half-life.
 
 ## Part 1: Syllabus Structure
@@ -89,6 +91,8 @@ This topic assumes you already know the four things below. If not, spend ten min
 | **β⁻** | fast electron `^0_-1 e` | −1 | medium | medium (a few mm of aluminium) |
 | **γ** | high-frequency electromagnetic radiation / photon | 0 | **weakest** | **strongest** (thick lead/concrete) |
 
+> **Why the order is α > β > γ (mechanism, qualitatively):** α is charged, heavy and slow, so it collides with almost every atom on its path and knocks electrons out → very dense ionisation, which is why paper stops it. β is charged but light and fast, so its collisions are fewer and weaker → medium. γ has no charge, so it rarely interacts at all; when it does knock an electron out, that **ejected electron** goes on to ionise further atoms → few ion pairs, so weakest ionising yet most penetrating.
+
 > Syllabus note: **β⁺ is not included**; "β" refers to the β⁻ particle.
 
 > ⚠️ **The Charge column is for reference only**: Core only requires comparing **relative** ionising and penetrating power.
@@ -97,6 +101,7 @@ This topic assumes you already know the four things below. If not, spend ten min
 
 - **Radioactive decay**: an unstable nucleus spontaneously emits α particles, β particles and/or γ radiation, becoming more stable; the process is **spontaneous** and **random**.
 - After **α or β decay**, the nucleus changes into that of a **different element**.
+  - **Why the element changes:** α decay lowers the proton number by 2 (2 protons and 2 neutrons leave); β decay turns a neutron into a proton, so the proton number rises by 1. Proton number decides the element, so a different proton number means a **different element**. *(Core does not need nuclide equations — those are Supplement.)*
 
 #### 5.2.4 Half-life
 
@@ -179,7 +184,7 @@ This topic assumes you already know the four things below. If not, spend ten min
 | **Background radiation** | ionising radiation naturally present in the environment |
 | **Count rate** | counts per unit time (counts/s or counts/min) |
 | **Spontaneous** | happening without external trigger |
-| **Random** | impossible to predict which nucleus decays or when |
+| **Random** | impossible to predict **which** nucleus decays, **when** it decays, or **in which direction** the emission goes |
 | **Radioactive decay** | unstable nucleus emits radiation and becomes more stable |
 | **Half-life** | time for half the nuclei in a sample to decay |
 | **Mutation** | change in genetic material caused by radiation |

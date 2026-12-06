@@ -68,6 +68,8 @@
 - 通过**多次测量**求小距离/短时间的平均值，包括**单摆的振动周期**：
   - measure the total time t for n complete oscillations; `T = t/n`.
   - 测 n 次全振动的总时间 t，周期 `T = t/n`。
+  - Repeating a reading and taking the mean reduces **random error**, because readings scatter on both sides of the true value.
+  - 重复测量取平均可以**摊薄随机误差**：读数忽大忽小，平均后更接近真值。
 
 ### 1.2 运动（Motion）
 
@@ -87,6 +89,8 @@
 - 从 d–t 图**直线的斜率**求速率。
 - Calculate distance from the **area under** a speed–time graph (for constant speed or constant acceleration).
 - 从 v–t 图**曲线下面积**求距离（限匀速或匀加速的运动）。
+  - Why area = distance: `distance = speed × time`, which is exactly height × base of the rectangle under the line.
+  - 为什么面积 = 距离：`distance = speed × time`，正好是线下矩形的“高 × 底”。
 - The acceleration of free fall `g` near the Earth's surface is approximately constant, about **9.8 m/s²**.
 - 近地表**自由落体**的加速度 `g` 近似恒定，约 **9.8 m/s²**。
 
@@ -98,6 +102,10 @@
 - **重量（weight）**：作用在有质量物体上的**重力**；单位 N，方向竖直向下。
 - **Gravitational field strength**: `g = W / m`, unit **N/kg**; it is equivalent to the **acceleration of free fall** (m/s²).
 - **重力场强度**：`g = W / m`，单位 **N/kg**；它等于**自由落体加速度**（m/s²）。
+  - Unit bridge: `1 N/kg = 1 m/s²`, so `g = 9.8 N/kg` and `g = 9.8 m/s²` say the same thing.
+  - 单位桥：`1 N/kg = 1 m/s²`，所以 `g = 9.8 N/kg` 与 `g = 9.8 m/s²` 说的是同一件事。
+  - Meaning: `g` is the weight on each 1 kg of mass — every kilogram is pulled down with about 9.8 N.
+  - 物理含义：`g` 就是每 1 kg 质量收到的重力——每个千克被约 9.8 N 的力向下拉。
 - Balances can be used to compare masses/weights.
 - 天平（balances）可用来比较质量/重量。
 
@@ -113,6 +121,10 @@
   - **规则固体**：天平测质量，直尺量尺寸算体积；
   - **irregular solid that sinks**: mass with a balance, volume by **displacement**.
   - **会沉入液体的不规则固体**：天平测质量，**排水法**测体积。
+  - Displacement, step by step: read V₁, lower the object in until it is **fully submerged**, read V₂, then `V = V₂ − V₁`.
+  - 排水法步骤：先读水面 V₁，把物体**完全沉没**后读 V₂，体积 `V = V₂ − V₁`。
+  - It must be fully under the water: any part above the surface is not measured, so V₂ − V₁ is too small and ρ comes out too large.
+  - 必须完全沉没：露在水面外的部分没被计入，V₂ − V₁ 会偏小，算出的 ρ 偏大。
 - Use density data to determine whether an object **floats**:
 - 根据密度数据判断物体是否**漂浮**：
   - `ρ_object < ρ_fluid` → floats;
@@ -121,6 +133,10 @@
   - `ρ_object = ρ_fluid` → 悬浮；
   - `ρ_object > ρ_fluid` → sinks.
   - `ρ_object > ρ_fluid` → 下沉。
+  - **Suspended**: the object stays where it is put, completely under the surface — it neither rises nor sinks.
+  - **悬浮**：完全浸没在液体里，停在原处，既不上浮也不下沉。
+  - **Floating** is different: the object rests at the surface with part of it above the liquid.
+  - **漂浮**不同：物体停在液面上，只有一部分浸在液体里。
 
 ### 1.5 力的作用（Forces）
 
@@ -130,14 +146,22 @@
 - 力可能使物体**大小/形状**改变。
 - Sketch, plot and interpret **load–extension graphs** for an elastic solid; describe the experimental procedure.
 - 会画、会解释**弹性固体的载荷–伸长（load–extension）图**，并描述实验步骤。
+  - Procedure: record the **original length**; add masses one at a time and record the length after each, then `extension = new length − original length`.
+  - 步骤：先记下**原长**；逐个加砼码，每加一个读一次长度，`伸长量 = 现长 − 原长`。
+  - A **straight line through the origin** means load is directly proportional to extension; after the line bends it is **no longer proportional**.
+  - **过原点的直线**表示载荷与伸长量成正比；图线弯折之后**不再成正比**（伸长量增长得更快）。
+  - **elastic** = returns to its original shape when the load is removed; **load** = the force hung on it (N); **extension** = the increase in length.
+  - **elastic（弹性）** = 撤去载荷能恢复原状；**load（载荷）** = 作用在弹簧上的力（N）；**extension（伸长量）** = 长度的增加量。
 - Determine the **resultant** of two or more forces acting along the same straight line.
 - 求**同一直线上**两个或多个力的合力。
+  - Same direction → add the sizes; opposite directions → subtract; the resultant points along the larger force.
+  - 同向相加、反向相减；合力方向沿较大的那个力。
 - **Newton's first law**: an object remains at rest or continues at constant speed in a straight line unless acted on by a resultant force.
 - **牛顿第一定律**：没有合力时，物体保持静止或匀速直线运动。
 - A resultant force may change an object's **speed** or **direction of motion**.
 - 合力可以改变物体的**速度方向**或**速度大小**。
 - **Solid friction**: the force between surfaces that may impede motion and produce heating.
-- **固体摩擦**：阻碍运动并产生热。
+- **固体摩擦**：两个表面之间阻碍相对运动、并产生热的力。
 - **Drag**: friction on an object moving through a liquid or a gas (e.g. air resistance).
 - **阻力（drag）**：物体在液体或气体（如空气阻力）中运动时受到的阻力。
 
@@ -158,6 +182,12 @@
 - **重心**：物体重力作用的点。
 - Experiment: use a **plumb line** to find the centre of gravity of an irregular plane lamina.
 - 实验：用**铅垂线**确定不规则薄板的重心。
+  - Steps: hang the lamina freely from one point, let it settle, then hang a plumb line from the same point and draw that vertical line on the lamina; repeat from a second point.
+  - 步骤：从一点自由悬挂薄板，静止后从同一点挂铅垂线，在薄板上画出这条竖直线；换第二个悬挂点重复。
+  - The point where the lines **cross** is the centre of gravity.
+  - 各条线的**交点**就是重心。
+  - A **plumb line** is a thread with a small weight on the end; it always hangs vertically.
+  - **铅垂线（plumb line）** 是末端挂小重物的细线，总是竖直下垂。
 - **Stability**: a lower centre of gravity and a wider base make an object more stable.
 - **稳定性**：重心越低、底面积越大，物体越稳定。
 
@@ -211,10 +241,28 @@
   - **风能**（最终来自太阳）；
   - refer to the boiler, turbine and generator where used.
   - 需要时说明锅炉、涡轮机、发电机的作用。
+  - Chain: fuel burns → **boiler** makes high-pressure steam → steam turns the **turbine** → the turbine spins the **generator** → electrical power.
+  - 链条：燃料燃烧 → **锅炉（boiler）**产生高压蒸汽 → 蒸汽推动**涡轮机（turbine）** → 涡轮机带动**发电机（generator）** → 电能。
+  - **Fossil fuels / biofuels**: burnt in a boiler → steam → turbine → generator.
+  - **化石燃料 / 生物燃料**：在锅炉里燃烧 → 蒸汽 → 涡轮机 → 发电机。
+  - **Water**: waves, tides and dam water turn the turbine **directly**; **geothermal**: steam from hot rock drives the turbine.
+  - **水**：波浪、潮汐、水坝放出的水**直接**推动涡轮机；**地热**：热岩层产生的蒸汽推动涡轮机。
+  - **Nuclear fuel**: fission heats the steam circuit; **solar cells**: light → electricity directly; **solar panels**: infrared heats water; **wind**: air turns the blades → generator.
+  - **核燃料**：核裂变加热蒸汽回路（再走涡轮机、发电机）；**太阳能电池**：光直接变成电；**太阳能热水器**：红外线把水加热；**风能**：空气推动叶片 → 发电机。
 - Compare advantages/disadvantages in terms of **renewability, availability, reliability, scale and environmental impact**.
 - 从**可再生性、可用性、可靠性、规模、环境影响**比较各能源的优缺点。
+  - **Renewability / availability**: wind, solar, hydro, tidal, wave and geothermal are continually replaced; fossil and nuclear fuel are used up and exist only where they are found.
+  - **可再生性 / 可用性**：风、太阳、水力、潮汐、波浪、地热会被不断补充；化石燃料和核燃料会用完，且只能在有矿或能输入的地方获取。
+  - **Reliability**: fossil, nuclear and hydro can generate on demand; wind and solar are intermittent and need back-up supply.
+  - **可靠性**：化石燃料、核能、水力可以按需发电；风能和太阳能时有时无，需要备用电源。
+  - **Scale**: one large station supplies a city (MW–GW); one roof of solar panels or one turbine is small, so many units are needed.
+  - **规模**：一座大型电站可供一座城市（MW–GW 级）；一片屋顶太阳能电池或一台风机很小，要很多才顶得上。
+  - **Environment**: burning fuels adds CO₂ and pollutants; nuclear leaves radioactive waste; wind, hydro and solar use land and may be noisy or spoil the view.
+  - **环境**：燃烧燃料排放 CO₂ 和污染物；核能留下放射性废料；风、水、太阳能占地，可能噪声大或影响景观。
 - Understand **efficiency** qualitatively.
 - 定性理解**效率**。
+  - **Efficiency** = how much of the input energy is transferred usefully, compared with the total input; the rest is dissipated, mostly by heating, so it is always below 100%.
+  - **效率（efficiency）** = 输入能量中真正被有效转移的比例；其余以加热等方式散失，所以永远小于 100%。
 
 #### 1.7.4 功率（Power）
 
@@ -231,6 +279,8 @@
 - 压力随**力**增大而增大，随**面积**增大而减小；结合刀刃、图钉等例子说明。
 - Describe qualitatively how pressure beneath the surface of a liquid changes with **depth** and **density**.
 - 定性描述液体内部压力随**深度**和**液体密度**的变化。
+  - Why: the deeper the point, the taller the liquid column above it, so the greater its weight pressing on each unit of area.
+  - 原因：越深，上方液柱越高、越重，压在每单位面积上的力就越大，压强也就越大。
 
 ---
 
@@ -366,5 +416,5 @@
 7. 力矩与力矩原理？平衡条件？重心与稳定性？
 8. What are energy stores and transfers, work, power and the qualitative idea of efficiency?
 8. 能量储存/转移、功、功率与效率的定性理解？
-9. What are the advantages/disadvantages of energy resources? Why is the Sun the main source?
-9. 各种能源的优缺点？为什么太阳是大多数能源的最终来源？
+9. How do the boiler, turbine and generator turn a fuel into electrical power? Compare energy resources on renewability, reliability, scale and environment. What does efficiency mean qualitatively?
+9. 锅炉、涡轮机、发电机如何把燃料变成电能？各类资源在可再生性、可靠性、规模、环境上的优缺点？效率的定性含义？

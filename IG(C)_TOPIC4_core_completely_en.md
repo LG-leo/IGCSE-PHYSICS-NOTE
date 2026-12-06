@@ -122,7 +122,7 @@
 | variable resistor | resistance can be varied |
 | potential divider | two resistors in series; tapped output voltage |
 | heater | electrical energy → internal energy |
-| thermistor (NTC only) | resistance **decreases** as temperature increases |
+| thermistor (NTC only) | resistance **decreases** as temperature increases; **NTC** = **negative temperature coefficient** — heating releases more charge carriers, so the resistance falls |
 | LDR (light-dependent resistor) | resistance **decreases** as light intensity increases |
 | lamp | electrical energy → light/heat |
 | motor | electrical energy → kinetic energy |
@@ -157,16 +157,24 @@
   - overheating cables;
   - damp conditions;
   - excess current from overloading plugs, extension leads, single and multiple sockets on a mains supply.
+  - Why they are dangerous: damaged insulation exposes the live conductor; overheating melts the insulation and may start a fire; damp conditions lower the resistance of the body, so at the same voltage a larger current flows through it and the shock is more dangerous.
 - **Mains circuit**:
   - **live (line)** wire: at a high potential;
   - **neutral** wire: near earth potential;
   - **earth** wire: safety connection.
 - A **switch must be connected to the live wire** so that the appliance is isolated when switched off.
+- If the switch were placed in the neutral wire, the lamp would still be connected to the live wire when switched off, so a person changing the bulb could be electrocuted.
 - **Fuse**: melts when the current is too large; its rating should be **slightly greater** than the normal operating current.
+- Mechanism: a current larger than the rating heats the fuse wire until it melts, breaking the circuit before the cables overheat.
+- The fuse, like the switch, must be fitted in the **live** wire; in the neutral wire the appliance would still be connected to the live wire after the fuse had blown.
 - **Trip switch**: switches off the circuit when there is excess current or a fault; it can be reset.
+- Mechanism: the excess current operates an electromagnet (or heats a bimetallic strip), which releases a spring-loaded latch, so the contacts open in a fraction of a second.
 - **Casing safety**:
   - a metal casing must be **earthed**;
+  - Fault path: the insulation fails → the live wire touches the metal casing → the casing is at a high potential → a person touching it drives a current through the body to earth (electric shock).
+  - Earthing holds the casing at earth potential and lets a large current flow through the earth wire to blow the fuse or trip the switch, so the supply is cut off.
   - or the appliance is **double-insulated**, with an insulating casing, so no earth connection is needed.
+  - With double insulation the casing is an insulator, so it cannot become live and no earth wire is needed.
 - A fuse without an earth wire still protects the circuit and cabling of a double-insulated appliance.
 
 ### 4.1 Simple Phenomena of Magnetism
@@ -208,6 +216,7 @@ This section is arranged in cause-and-effect order: a current creates a magnetic
 #### 4.5.5 The d.c. Motor
 
 - A current-carrying coil in a magnetic field may experience a **turning effect**.
+- The current in the two sides of the coil flows in **opposite directions**, so the forces on those two sides act in **opposite directions**; the pair of forces forms a **couple** that turns the coil.
 - The turning effect is increased by: **more turns on the coil, a larger current, a stronger magnetic field**.
 
 #### 4.5.1 Electromagnetic Induction
@@ -309,7 +318,7 @@ This section is arranged in cause-and-effect order: a current creates a magnetic
 | **Resistance** | `R = V/I`; unit ohm (Ω) |
 | **Series circuit** | single path; current is the same everywhere |
 | **Parallel circuit** | branches; p.d. is the same across each branch |
-| **Thermistor** | NTC resistor: resistance decreases as temperature increases |
+| **Thermistor** | **NTC** = **negative temperature coefficient**: resistance decreases as temperature increases, because heating releases more charge carriers |
 | **LDR** | light-dependent resistor: resistance decreases as light intensity increases |
 | **Relay** | switch operated by an electromagnet |
 | **Live / neutral / earth** | the three wires of a mains circuit; earth is for safety |

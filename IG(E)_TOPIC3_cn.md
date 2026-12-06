@@ -70,6 +70,8 @@ Sources:
 - **波的特征**：
   - **wavefront**: a line joining points in phase;
   - **wavefront 波前**：振动相位相同的点连成的面/线；
+  - **in phase**: two points are in phase when they have the **same displacement** and are moving in the **same direction** (e.g. two adjacent crests);
+  - **in phase 同相位**：两点**位移相同**、且运动**方向相同**（如相邻两个波峰）；
   - **wavelength λ**: distance between consecutive points in phase (crest to crest, compression to compression);
   - **wavelength λ 波长**：相邻同相位点的距离（峰到峰、密到密）；
   - **frequency f**: number of complete waves passing a point per second (Hz);
@@ -110,6 +112,10 @@ Sources:
   - 通过窄缝的衍射；
   - diffraction at an edge.
   - 通过边缘的衍射。
+- **Ripple tank set-up**: a shallow tank of water, a **vibrator (dipper)** that makes the waves, and a **lamp above with a screen below**; each crest acts as a lens, so the crests appear as bright and dark bands on the screen.
+- **波纹槽装置**：一个浅水槽、产生水波的**振子（dipper）**、上方**灯**与下方**光屏**；每个波峰相当于一个透镜，屏上出现明暗相间的条纹。
+- **How each effect is produced**: reflection – a straight barrier in the water; refraction – a sheet of glass makes one region shallower, so the speed changes; diffraction – a barrier with a narrow gap; edge diffraction – a single barrier edge.
+- **各现象如何产生**：反射 —— 水中放一条直挡板；折射 —— 放一块玻璃让某区域变浅，波速因此改变；衍射 —— 带窄缝的挡板；边缘衍射 —— 只有一条边缘的挡板。
 
 ![衍射示意图：窄缝与宽缝对比](images/topic3_diffraction.png)
 
@@ -212,6 +218,8 @@ Sources:
   - **虚像**（不能在光屏上承接）。
   - Commonly added: upright and laterally inverted.
   - 常见补充：正立、左右相反。
+  - **Why it is virtual**: the reflected rays **diverge**, so they never actually meet; their **backward extensions** meet at one point behind the mirror – that point is the image, so the image is as far behind the mirror as the object is in front, and it cannot be caught on a screen.
+  - **为什么是虚像**：反射光线是**发散**的，实际不会相交；把它们**反向延长**，在镜后交于一点，这一点就是像 —— 所以像在镜后的距离等于物在镜前的距离，且不能用光屏承接。
 - Use **simple constructions, measurements and calculations** for reflection by plane mirrors: locate the image, calculate angles and distances.
 - 能用**简单光路图、测量和计算**处理平面镜反射：确定像的位置、求角度/距离等。
 
@@ -233,12 +241,18 @@ Sources:
   - 空气 → 水/玻璃：速度**变慢** → 向法线偏折；
   - water/glass → air: faster → bends **away** from the normal.
   - 水/玻璃 → 空气：速度**变快** → 偏离法线。
+- **How the wavefront turns**: a wavefront arriving at an angle reaches the boundary **first on one side**; that side enters the new medium and changes speed first, while the rest is still travelling at the old speed, so the whole wavefront **swings round** – the ray is perpendicular to the wavefront, so the ray changes direction.
+- **波前如何转向**：斜着入射的波前会**先有一侧**到达界面；这一侧先进入新介质、先改变波速，其余部分仍按原速度传播，于是整个波前**转向** —— 光线垂直于波前，所以光线方向改变。
 - **Experiment**: use transparent blocks of different shapes (rectangular, semicircular) with a ray box and protractor; measure i and r.
 - **实验**：用不同形状的透明块（矩形、半圆形）配合光具箱（ray box）和量角器（protractor），测量入射角与折射角。
 - Only consider refraction at the **boundary between two media** (no repeated internal reflections).
 - 只考虑**两种介质边界**上的折射（不涉及多次内部反射）。
 - **Critical angle**: the angle of incidence in the denser medium for which the angle of refraction is 90°.
 - **临界角（critical angle）**：光从光密介质射向光疏介质时，折射角恰好为 90° 所对应的入射角。
+- **Why a critical angle exists**: in the denser medium, increase the angle of incidence and the angle of refraction increases too; the angle of refraction reaches **90° first**. At that point the refracted ray runs along the boundary. Increase i further and refraction is **impossible**, so all the light is reflected back inside the medium (TIR).
+- **为什么会有临界角**：在光密介质中，入射角增大，折射角也随之增大，**折射角先到 90°**。此时折射光线沿界面掠过；入射角再增大就**无法折射**，光全部反射回介质内（TIR）。
+- **Where `n = 1 / sin c` comes from**: substitute r = 90° into Snell's law written for medium → air, `n = sin r / sin i`; then `n = sin 90° / sin c = 1 / sin c`.
+- **`n = 1 / sin c` 从哪里来**：把 r = 90° 代入「介质 → 空气」形式的 Snell 定律 `n = sin r / sin i`，得 `n = sin 90° / sin c = 1 / sin c`。
 - **Internal reflection** (i < critical angle): the ray is **partly reflected** back inside the denser medium and **partly refracted** out – reflection is partial, not total.
 - **内反射（internal reflection，i < 临界角）**：光线**部分反射**回光密介质、**部分折射**出去——反射是部分的，不是全部。
 - **Total internal reflection (TIR)**:
@@ -259,11 +273,13 @@ Sources:
 **Common traps / 易错点**
 - The **frequency does not change** during refraction; speed and wavelength do.
 - 折射时**频率不变**，变的是波速和波长。
+- **Why the frequency cannot change**: the number of waves **arriving at the boundary each second** must equal the number **leaving it each second** – waves cannot pile up at the boundary – so f is still fixed by the source; then `v = f λ` forces the wavelength to change when the speed changes.
+- **为什么频率不可能变**：每秒**到达界面**的波数必然等于每秒**离开界面**的波数 —— 波不可能在界面上堆积 —— 所以频率仍由波源决定；由 `v = f λ`，波速改变就只能靠波长改变。
 - Air → water bends towards the normal; water → air bends away – do not reverse them.
 - 光从空气入水向法线偏折；从水入空气偏离法线——方向别反。
 - For TIR, state **both** conditions, not just "large angle".
 - TIR 两个条件要同时写，只说“角度大”不够。
-- The larger n is, the slower light travels and the more it bends.
+- The larger n is, the slower light travels and the more it bends. Note that n is **not** the same as mass density, although an optically denser medium usually has a larger n.
 - `n` 越大，光在介质中越慢、偏折越明显；不要与密度直接等同（但通常光密介质 n 大）。
 - Everyday explanations must state the direction of the light: a "broken" pencil and a shallower pool both involve light travelling **from water into air**.
 - 常见现象解释要指明光路方向：筷子“折断”、池水变浅都是“水中 → 空气”。
@@ -280,6 +296,8 @@ Sources:
   - **principal focus / focal point 主焦点**：平行于主光轴的光线经透镜后会聚（或反向延长后相交）的点；
   - **focal length**: distance from the lens to the principal focus.
   - **focal length 焦距**：透镜到主焦点的距离。
+  - **optical centre**: the centre point of the lens on the principal axis; a ray through it passes on **undeviated**.
+  - **optical centre 光心**：主光轴上透镜的中心点；通过光心的光线方向**不变**。
 - **Three special rays** (ray diagrams):
 - **三条特殊光线**（作图）：
   - parallel to the principal axis → passes through the principal focus after refraction (for a diverging lens, the backward extension passes through the focus);
@@ -292,12 +310,16 @@ Sources:
 - 凸透镜成**实像**：倒立，可用光屏承接；像用 enlarged/same size/diminished、upright/inverted、real/virtual 描述。
 - A **virtual image** is formed where diverging rays are extrapolated backwards; it **cannot be projected on a screen**.
 - **虚像**：出射光线发散，反向延长线相交而成，**不能投影到光屏**。
-- Draw ray diagrams for a **virtual image** formed by a converging lens (object inside the focal length) – the magnifying glass.
+- Draw ray diagrams for a **virtual image** formed by a converging lens (object inside the focal length) – the magnifying glass. The image is **upright, enlarged and virtual**.
 - 画**物在焦距内**的凸透镜成像光路图（放大镜）：正立、放大、虚像。
 - **Magnifying glass**: a single converging lens with the object closer than the focal length.
 - **放大镜**：单个凸透镜，物距小于焦距。
 - **Vision correction**: long-sightedness with a **converging** lens; short-sightedness with a **diverging** lens.
 - **视力矫正**：远视（long-sighted）用**凸透镜**；近视（short-sighted）用**凹透镜**。
+  - long-sighted: the eye would focus a near object **behind the retina**, so a converging lens adds convergence and **pulls the image forward onto the retina**;
+  - 远视：眼睛把近处物体成像在**视网膜后**，用**凸透镜**先加会聚，把像**向前推回视网膜**；
+  - short-sighted: a distant object is focused **in front of the retina**, so a diverging lens spreads the rays first and **pushes the focus back onto the retina**.
+  - 近视：远处物体成像在**视网膜前**，用**凹透镜**先把光线发散，把焦点**向后推回视网膜**。
 
 **Common traps / 易错点**
 - 0625 does **not** require the lens formula or magnification equation – do not waste time on them.
@@ -392,6 +414,8 @@ Sources:
 - 声音可以用模拟或数字信号传输。
 - **Benefits of digital signalling**: a higher rate of data transmission and a greater range because the signal can be regenerated accurately.
 - **数字信号的优点**：数据传输速率更高；可准确再生，因此传输距离更远。
+- **Why a digital signal can be regenerated**: it has only **two levels**, so noise only matters if it is large enough to push the signal across the **decision threshold**; the receiver then rebuilds a clean 0 or 1 pulse, so the noise is not passed on and does not build up along the link.
+- **为什么数字信号能再生**：它**只有两个电平**，噪声只要没大到把信号推过**判决阈值**，接收端就能判回原来的 0 或 1、重建出干净的脉冲；噪声不会被传递，也不会沿线路累积。
 
 **Common traps / 易错点**
 - All electromagnetic waves have the **same speed in a vacuum**; higher frequency does not mean faster.
@@ -411,7 +435,7 @@ Sources:
 - 声音由**振动源**产生。
 - Sound waves are **longitudinal**: regions of **compression** and **rarefaction** travel through the medium.
 - 声波是**纵波**：介质中出现**压缩区与稀疏区**交替。
-- A **medium is needed**; sound cannot travel through a vacuum.
+- A **medium is needed**; sound cannot travel through a vacuum. Solids, liquids and gases can all carry sound.
 - **需要介质**：固体、液体、气体都能传声，**真空不能传声**。
 - The speed of sound in air is approximately **330–350 m/s** (often taken as 340 m/s).
 - 空气中声速约 **330–350 m/s**（常取 340）。
@@ -577,6 +601,7 @@ Sources:
 | **Longitudinal wave** | vibration parallel to the direction of propagation |
 | **Wavefront** | a line joining points that are in phase |
 | **Wavelength λ** | distance between consecutive points in phase |
+| **In phase** | same displacement and moving in the same direction |
 | **Frequency f** | number of complete waves passing a point per second (Hz) |
 | **Amplitude** | maximum displacement from the equilibrium position |
 | **Wave speed** | distance travelled per second; determined by the medium |
@@ -589,6 +614,7 @@ Sources:
 | **Total internal reflection** | complete reflection when light goes from denser to less dense medium with i > c |
 | **Refractive index n** | `n = sin i / sin r = v₁ / v₂` |
 | **Principal axis** | line through the centre of the lens, perpendicular to it |
+| **Optical centre** | centre point of the lens; a ray through it passes undeviated |
 | **Focal length** | distance from the lens to the principal focus |
 | **Principal focus** | point where rays parallel to the principal axis converge (or appear to diverge from) |
 | **Real image** | formed by actual rays; can be projected |
@@ -609,6 +635,7 @@ Sources:
 | **Longitudinal wave**（纵波） | 振动方向平行于传播方向 |
 | **Wavefront**（波前） | 振动相位相同的点连成的线/面 |
 | **Wavelength λ**（波长） | 相邻同相位点的距离 |
+| **In phase**（同相位） | 位移相同、运动方向相同 |
 | **Frequency f**（频率） | 每秒通过的完整波数（Hz） |
 | **Amplitude**（振幅） | 离平衡位置的最大位移 |
 | **Wave speed**（波速） | 波每秒传播的距离，由介质决定 |
@@ -621,6 +648,7 @@ Sources:
 | **Total internal reflection**（全内反射） | 光密→光疏且入射角大于临界角时全部反射 |
 | **Refractive index n**（折射率） | `n = sin i / sin r = v₁ / v₂` |
 | **Principal axis**（主光轴） | 过光心且垂直透镜的直线 |
+| **Optical centre**（光心） | 透镜中心点；过光心的光线方向不变 |
 | **Focal length**（焦距） | 透镜到主焦点的距离 |
 | **Principal focus**（主焦点） | 平行主光轴的光线会聚/发散延长线相交的点 |
 | **Real image**（实像） | 实际光线相交而成，可投影 |

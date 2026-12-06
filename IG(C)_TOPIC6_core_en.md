@@ -49,7 +49,9 @@ This topic assumes you already know the four things below. If not, spend ten min
 - The Earth is a planet that rotates on its **tilted axis** once every **approximately 24 hours**.
   - The Earth is opaque, so only the half facing the Sun is illuminated; rotation carries each place into and out of the illuminated half → **day and night**;
   - Rotation also causes the **apparent daily motion of the Sun** (rising in the east and setting in the west).
+    - The Earth spins **from west to east**, so the Sun merely **appears** to move from east to west across the sky; the apparent motion is what an observer sees, not a real motion of the Sun.
 - The Earth orbits the Sun once every **approximately 365 days**; this explains the **periodic nature of the seasons**.
+  - One premise must be stated: the **direction** of the tilted axis stays the **same throughout the orbit**, so different hemispheres lean towards the Sun at different times of year.
   - The tilt of the axis changes the Sun's **altitude** and the **length of the day** during the year → different amounts of solar radiation are received in different seasons.
 - The Moon orbits the Earth once every **approximately one month**; this explains the **periodic cycle of the Moon's phases**.
   - The Moon does not emit light; we see the half illuminated by the Sun. As the Sun–Earth–Moon positions change, the fraction of the illuminated half that we can see changes → moon phases.
@@ -62,16 +64,21 @@ This topic assumes you already know the four things below. If not, spend ten min
   - **minor planets**, including **dwarf planets** such as Pluto and **asteroids** in the asteroid belt;
   - **moons** that orbit the planets;
   - smaller bodies, including **comets** and natural satellites.
+  - a **natural satellite** is a body that orbits a planet (or a smaller body), e.g. the Moon orbiting the Earth;
 - The four planets nearest the Sun are **rocky and small**; the four furthest from the Sun are **gaseous and large**. This difference is explained by the **accretion model** of Solar System formation, including:
   - the model's dependence on **gravity**;
+  - gravity pulls the cloud together → the infalling material loses **gravitational potential energy** → **friction** heats the disc;
+  - the inner disc is therefore **hottest** and the outer disc **coolest** → only rock and metal condense inside, while ices and gases are retained outside;
   - the presence of many elements in interstellar clouds of gas and dust;
   - the **rotation** of material in the cloud and the formation of an **accretion disc**.
   - inner disc hot → only rock and metal condense; outer disc cold → ices and gases accumulate.
+  - hence the observed result: **four small rocky planets near the Sun, four large gaseous planets far from it**.
 - The strength of the gravitational field at a planet's surface depends on the planet's **mass**; it decreases as the distance from the planet increases.
 - Calculate the time for light to travel a significant distance, e.g. between objects in the Solar System: `t = d / c`, where `c = 3.0 × 10⁸ m/s`.
 > 🧪 **Worked example 1 (one-way):** the Earth-Sun distance is **1.5 × 10¹¹ m**. How long does sunlight take to reach the Earth? (M1) `t = d / c` = (1.5 × 10¹¹) ÷ (3.0 × 10⁸) (A1) = **500 s** ≈ **8.3 minutes**.
 > 🧪 **Worked example 2 (round trip, so divide by 2):** a laser pulse sent to the Moon returns after **2.6 s** in total. How far away is the Moon? The light goes there *and* back, so `d = c t / 2` = (3.0 × 10⁸ × 2.6) ÷ 2 (A1) = **3.9 × 10⁸ m**.
 - The Sun contains **most of the mass** of the Solar System; this explains why the planets orbit the Sun.
+  - more mass → **stronger gravitational field** → the Sun's pull **dominates** → every planet orbits the Sun.
 - The force that keeps an object in orbit around the Sun is the **gravitational attraction of the Sun**.
 
 ### 6.2 Stars and the Universe
@@ -94,6 +101,8 @@ This topic assumes you already know the four things below. If not, spend ten min
 - **Redshift**: an increase in the observed **wavelength** of electromagnetic radiation emitted from **receding** stars and galaxies.
 - Light emitted from distant galaxies appears **redshifted** compared with light emitted on Earth.
 - Redshift is evidence that the **Universe is expanding** and supports the **Big Bang theory**.
+  - chain of reasoning: light from a distant galaxy arrives with **longer wavelengths** → that galaxy is **receding** → the **further** the galaxy, the **faster** it recedes → **space itself is stretching**;
+  - run the film backwards: stretching space means everything was once **closer, denser and hotter** → a **dense hot beginning**, the Big Bang.
 
 ---
 

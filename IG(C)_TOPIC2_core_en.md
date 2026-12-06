@@ -88,14 +88,20 @@ This topic assumes you already know the four things below. If not, spend ten min
 - **Core**: describe qualitatively the thermal expansion of solids, liquids and gases **at constant pressure**; describe everyday applications and consequences.
 - Applications: **bimetallic strip** (two metals expand by different amounts → bends) used in thermostats; thermometers.
 - Consequences: **expansion gaps** in bridges, gaps in railway tracks, sagging power lines in summer.
+- **Expansion in all three states** (the syllabus names solids, liquids **and** gases): on heating the particles move more vigorously, so the material takes up more space.
+  - **Solids**: a bimetallic strip bends and a metal rod lengthens → expansion gaps in bridges and railway tracks.
+  - **Liquids**: the liquid in a thermometer, or in a car cooling system, rises as it warms; a bottle filled to the brim can overflow in the sun.
+  - **Gases**: a balloon left in the sun swells, and a gas trapped by a free piston pushes the piston out when heated — faster particles hit the walls harder, so at constant pressure the volume must grow. Of the three states a gas shows the biggest change in volume (the *reason* for this order is not required at Core).
 
 #### 2.2.2 Specific Heat Capacity
 
 - A rise in the temperature of an object **increases its internal energy**.
+- The chain to write in an exam answer: **temperature rises → the particles move more vigorously → internal energy increases.**
+- Internal energy = the total kinetic energy **plus** the **potential energy stored in the forces between the particles** — so a high temperature alone does not mean a large internal energy (the number of particles matters too).
 
 #### 2.2.3 Melting, Boiling and Evaporation
 
-- **Melting/boiling**: energy is supplied continuously but the **temperature does not change**; the energy is used to overcome the forces between particles and change their arrangement and separation (increasing potential energy), not their average kinetic energy.
+- **Melting/boiling**: energy is supplied continuously but the **temperature does not change**; the energy is used to overcome the forces between particles and change their arrangement and separation (increasing **potential energy** — the energy stored in the forces between the particles), not their average kinetic energy.
 - Melting point of water **0 °C**, boiling point **100 °C** (at standard atmospheric pressure).
 - **Condensation**: gas particles lose energy, move less freely and come closer together → liquid.
 - **Solidification**: liquid particles lose energy → arrange into fixed positions and **continue to vibrate**.
@@ -107,12 +113,16 @@ This topic assumes you already know the four things below. If not, spend ten min
 #### 2.3.1 Conduction
 
 - Describe experiments comparing good and bad thermal conductors/insulators: e.g. wax melting along metal and plastic rods, or comparing cooling rates of hot water wrapped in different materials.
+- What to write for any of these experiments:
+  - **What you compare**: the rod material / the wrapping — same size, same starting temperature, same heat supply.
+  - **What you look at**: how far the wax melts along the rod in a fixed time, or the cooling time / temperature drop of the hot water.
+  - **What you conclude**: the better conductor melts the wax further (cools faster); the other one behaves as an insulator.
 
 #### 2.3.2 Convection
 
-- Convection is an important method of thermal energy transfer in **liquids and gases**; at normal temperature and pressure it **cannot occur in solids**.
+- Convection is an important method of thermal energy transfer in **liquids and gases**, i.e. in **fluids** (**fluid** = the general name for a liquid or a gas); convection **only happens in fluids**, so it can never occur in solids — a solid cannot flow at any temperature or pressure.
 - Mechanism:
-  1. The fluid is heated → particles gain kinetic energy → the fluid expands → **density decreases**.
+  1. The fluid (the liquid or gas) is heated → particles gain kinetic energy → the fluid expands → **density decreases**.
   2. The less dense hot fluid **rises**.
   3. The denser cooler fluid **sinks** to replace it and is then heated.
   4. A **convection current** is set up.
@@ -124,8 +134,10 @@ This topic assumes you already know the four things below. If not, spend ten min
 - Thermal radiation is **infrared radiation**; **all objects** emit it.
 - Radiation **does not require a medium** – it can travel through a vacuum (the Sun's energy reaches the Earth).
 - Effect of surface colour and texture:
-  - **Black, dull** surfaces: good absorbers and good emitters.
-  - **White/light, shiny** surfaces: poor absorbers and poor emitters, good reflectors.
+  - **Colour decides absorption/emission; texture (dull = matte, shiny = polished) decides reflection.**
+  - **Black + dull (matte)**: good absorber **and** good emitter, almost no reflection — the "good" end of the scale.
+  - **White + shiny (polished)**: poor absorber, poor emitter, good reflector — the "poor" end of the scale.
+  - **Mixed: black + shiny** reflects part of the radiation, so it absorbs a little less than dull black and, for the same reason, emits less; **white + dull** absorbs poorly (colour) but, having no polish, emits better than shiny white.
 
 #### 2.3.4 Consequences of Thermal Energy Transfer
 

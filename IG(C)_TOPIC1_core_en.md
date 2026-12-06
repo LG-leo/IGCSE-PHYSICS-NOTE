@@ -54,6 +54,7 @@ This topic assumes you already know the four things below. If not, spend ten min
 - Use **clocks and digital timers** to measure a variety of time intervals.
 - Determine an average value for a small distance or short interval by **measuring multiples**, including the **period of a pendulum**:
   - measure the total time t for n complete oscillations; `T = t/n`.
+  - Repeating a reading and taking the mean spreads out **random error**: readings fall on both sides of the true value, so the average is closer to it.
 
 ### 1.2 Motion
 
@@ -65,6 +66,7 @@ This topic assumes you already know the four things below. If not, spend ten min
   - speed–time: horizontal line → constant speed; straight line → speed changing steadily; curve → speed changing at a changing rate.
 - Calculate speed from the **gradient** of a straight section of a distance–time graph.
 - Calculate distance from the **area under** a speed–time graph (for constant speed or constant acceleration).
+  - Why area = distance: `distance = speed × time`, and on the graph speed × time is exactly height × base — the rectangle under a horizontal line.
 - The acceleration of free fall `g` near the Earth's surface is approximately constant, about **9.8 m/s²**.
 
 ### 1.3 Mass and Weight
@@ -72,6 +74,8 @@ This topic assumes you already know the four things below. If not, spend ten min
 - **Mass**: the quantity of matter in an object at rest relative to the observer; unit kg.
 - **Weight**: the gravitational force acting on an object with mass; unit N, directed vertically downwards.
 - **Gravitational field strength**: `g = W / m`, unit **N/kg**; it is equivalent to the **acceleration of free fall** (m/s²).
+  - Unit bridge: `1 N/kg = 1 (kg m/s²) / kg = 1 m/s²`, so N/kg and m/s² are two names for the same quantity.
+  - Meaning: `g` is the weight on each 1 kg of mass — at 9.8 N/kg every kilogram is pulled down with 9.8 N.
 - Balances can be used to compare masses/weights.
 
 ### 1.4 Density
@@ -81,10 +85,14 @@ This topic assumes you already know the four things below. If not, spend ten min
   - **liquid**: mass with a balance, volume with a measuring cylinder;
   - **regular solid**: mass with a balance, dimensions with a ruler;
   - **irregular solid that sinks**: mass with a balance, volume by **displacement**.
+  - Displacement, step by step: read the water level V₁, lower the object in until it is **fully submerged**, read V₂, then `V = V₂ − V₁`.
+  - It must be fully under the surface: any part above the water is not measured, so V₂ − V₁ comes out too small and ρ too large.
 - Use density data to determine whether an object **floats**:
   - `ρ_object < ρ_fluid` → floats;
   - `ρ_object = ρ_fluid` → suspended;
   - `ρ_object > ρ_fluid` → sinks.
+  - **Suspended**: the object stays where it is put, completely under the surface — it neither rises nor sinks.
+  - **Floating** is different: the object rests at the surface with part of it above the liquid.
 
 ### 1.5 Forces
 
@@ -92,7 +100,12 @@ This topic assumes you already know the four things below. If not, spend ten min
 
 - Forces may produce changes in the **size and shape** of an object.
 - Sketch, plot and interpret **load–extension graphs** for an elastic solid; describe the experimental procedure.
+  - Procedure: hang the spring with no load and record its **original length**; add masses one at a time, and after each one record the length, then `extension = new length − original length`.
+  - Plot load (y-axis) against extension (x-axis): a **straight line through the origin** means load is directly proportional to extension (double the load → double the extension).
+  - After the line bends, extension grows faster than the load — it is still increasing, but the two are **no longer proportional**.
+  - **elastic** = returns to its original shape when the load is removed; **load** = the force hung on it, in N; **extension** = the increase in length.
 - Determine the **resultant** of two or more forces acting along the same straight line.
+  - Same direction → add the sizes; opposite directions → subtract the smaller from the larger, and the resultant points along the larger force.
 - **Newton's first law**: an object remains at rest or continues at constant speed in a straight line unless acted on by a resultant force.
 - A resultant force may change an object's **speed** or **direction of motion**.
 - **Solid friction**: the force between surfaces that may impede motion and produce heating.
@@ -109,6 +122,9 @@ This topic assumes you already know the four things below. If not, spend ten min
 
 - **Centre of gravity**: the point through which the weight of an object acts.
 - Experiment: use a **plumb line** to find the centre of gravity of an irregular plane lamina.
+  - Steps: hang the lamina freely from one point so that it can swing; when it settles, hang a plumb line from the same point and draw that vertical line on the lamina.
+  - Repeat from a second suspension point: the point where the drawn lines **cross** is the centre of gravity.
+  - A **plumb line** is a fine thread with a small weight on the end; it always hangs vertically, so it marks the vertical through the point it hangs from.
 - **Stability**: a lower centre of gravity and a wider base make an object more stable.
 
 > Note: **1.6 Momentum** is Supplement only and is omitted from this Core edition.
@@ -142,8 +158,17 @@ This topic assumes you already know the four things below. If not, spend ten min
   - **infrared/other electromagnetic waves from the Sun → solar panels** to heat water;
   - **wind** (ultimately driven by the Sun);
   - refer to the boiler, turbine and generator where used.
+  - Chain where steam is used: fuel burns → **boiler** turns water into high-pressure steam → steam turns the **turbine** → the turbine spins the **generator** → electrical power.
+  - **Fossil fuels / biofuels**: burnt in a boiler → steam → turbine → generator (coal, oil, gas, wood, biogas).
+  - **Water**: waves, tides and water released from a dam turn the turbine **directly**, with no boiler; **geothermal**: steam or hot water from hot rock drives the turbine.
+  - **Nuclear fuel**: fission heats the steam circuit → turbine → generator; **solar cells**: light → electricity directly; **solar panels**: infrared heats water; **wind**: moving air turns the blades → generator.
 - Compare advantages/disadvantages in terms of **renewability, availability, reliability, scale and environmental impact**.
+  - **Renewability / availability**: wind, solar, hydro, tidal, wave and geothermal are continually replaced; fossil and nuclear fuel are used up, and are available only where they are found or imported.
+  - **Reliability**: fossil, nuclear and hydro can generate whenever demand rises; wind and solar depend on weather and time of day, so they are intermittent and need back-up supply.
+  - **Scale**: one large fossil, nuclear or hydro station supplies a city (MW–GW); a roof of solar panels or one turbine is small, so many units are needed to match it.
+  - **Environment**: burning fuels adds CO₂ and pollutants; nuclear leaves radioactive waste; wind, hydro and solar use land and can be noisy or spoil the view, though they add little CO₂ in use.
 - Understand **efficiency** qualitatively.
+  - **Efficiency** = how much of the input energy is transferred usefully, compared with the total input energy; the rest is dissipated, mostly by heating, so it is always below 100%.
 
 #### 1.7.4 Power
 
@@ -154,7 +179,9 @@ This topic assumes you already know the four things below. If not, spend ten min
 
 - **Pressure**: force per unit area, `P = F / A`, unit Pa (N/m²).
 - Describe how pressure varies with force and area in everyday examples (e.g. knife edge, pin).
+  - Same force on a smaller area → larger pressure; a larger force on the same area → larger pressure. A sharp knife edge and a drawing pin concentrate the force on a tiny area.
 - Describe qualitatively how pressure beneath the surface of a liquid changes with **depth** and **density**.
+  - Why: the deeper the point, the taller the column of liquid above it, so the greater the weight pressing on each unit of area.
 
 ---
 
@@ -235,4 +262,4 @@ This topic assumes you already know the four things below. If not, spend ten min
 6. What are the effects of forces, resultant force and Newton's first law?
 7. What are moments, the principle of moments, equilibrium, centre of gravity and stability?
 8. What are energy stores and transfers, work, power and the qualitative idea of efficiency?
-9. What are the advantages/disadvantages of energy resources? Why is the Sun the main source?
+9. How do the boiler, turbine and generator turn a fuel into electrical power? Compare energy resources on renewability, reliability, scale and environment. What does efficiency mean qualitatively?

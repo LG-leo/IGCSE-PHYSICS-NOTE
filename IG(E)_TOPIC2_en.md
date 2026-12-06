@@ -96,6 +96,7 @@ Sources:
 
 **Common traps**
 - Temperature measures **average** kinetic energy, not total internal energy (a cup and a droplet of water at the same temperature have the same average KE, but the cup has more internal energy because it has more particles).
+  - **Internal energy** = the **total** kinetic energy **plus** the potential energy of **all** the particles in an object; it depends on the temperature **and** on how many particles there are (and on the state).
 - Brownian motion is **not** molecular motion itself – it is **indirect evidence** for it.
 - At 0 K particles have **least** kinetic energy; `not moving` is usually accepted, but do not write "no energy at all" (zero-point energy and potential energy remain).
 
@@ -120,7 +121,10 @@ Sources:
 #### 2.2.1 Thermal Expansion
 
 - Describe qualitatively the thermal expansion of solids, liquids and gases **at constant pressure**; describe everyday applications and consequences.
-- Mechanism: heating → particles vibrate with greater amplitude → average separation increases → volume increases.
+- Mechanism: heating → particles gain energy and move more (vibrate with greater amplitude, or move faster) → average separation increases → volume increases. **How large the expansion is depends on how the particles are arranged:**
+  - **Gas**: particles are **far apart** and move **freely** (they fly about until they collide); heating makes them move faster, so the spacing increases a lot → **largest expansion**.
+  - **Liquid**: particles are **close together but not fixed** and can slide past each other; heating mainly **increases the amplitude of vibration** and the spacing increases **only slightly** → **medium expansion**.
+  - **Solid**: particles are held in **fixed positions** by strong forces, so heating can only make them **vibrate with greater amplitude**; spacing and volume increase **least** → **smallest expansion**.
 - Order: **gases expand most, liquids next, solids least** (requires a particle explanation).
 - Applications: **bimetallic strip** (two metals expand by different amounts → bends) used in thermostats; thermometers.
 - Consequences: **expansion gaps** in bridges, gaps in railway tracks, sagging power lines in summer.
@@ -168,6 +172,8 @@ Sources:
 
 - Factors increasing the rate of evaporation: **higher temperature, larger surface area, greater air movement over the surface**.
 - Explaining cooling of an object in contact with an evaporating liquid: evaporation removes energy from the liquid (and from the object), so the liquid and object cool; evaporation also lowers the liquid's own temperature.
+  - Chain of reasoning: the **most energetic particles escape** → the **average kinetic energy of the remaining liquid falls** → the liquid's temperature falls **below that of the object** → energy is transferred **from the object into the liquid** → the **object cools**.
+  - The energy needed for further evaporation comes **from the object and the liquid itself**, not from the surroundings alone, so the object keeps losing energy.
 
 **Heating curve (temperature–time graph)**
 - Sloping sections: temperature changes – think of `E = mcΔθ` (no latent heat calculation required).
@@ -190,9 +196,13 @@ Sources:
 #### 2.3.1 Conduction
 
 - Describe experiments comparing good and bad thermal conductors/insulators: e.g. wax melting along metal and plastic rods, or comparing cooling rates of hot water wrapped in different materials.
+  - **Apparatus**: rods of **equal length and equal diameter** (one metal, one plastic), each coated with a thin layer of wax with **small pins / wax blobs at equal intervals**, with one end of each rod at the **same distance from the same heat source**.
+  - **Control variables**: same length and thickness of rod, same heat source at the same distance, same thickness of wax, same room temperature.
+  - **Criterion and conclusion**: the wax on the **metal rod melts first** (pins fall off sooner, wax melts further along) → **metal is a good conductor**; on the plastic rod the wax melts slowly and only near the heated end → **plastic is a poor conductor (thermal insulator)**.
 - In **all solids**, thermal energy is transferred by **lattice vibrations**: particles at the hot end vibrate more vigorously and pass the vibrations to neighbouring particles.
 - **Metals** also have **free (delocalised) electrons**, which move freely and carry kinetic energy rapidly from the hot end to the cold end → metals are good conductors.
 - **Gases and most liquids** are poor conductors: particles are far apart and collisions transfer energy inefficiently (gases are the worst).
+  - In terms of particles: the particles are **far apart**, so each particle **collides with its neighbours less often** (fewer collisions per unit time) → energy is handed on **slowly**; in gases the spacing is largest and collisions are rarest, so gases conduct **worst** of all.
 - Among solids: good conductors (metals) > poor conductors (e.g. glass, plastic) > thermal insulators; insulators still conduct slowly.
 
 **Common traps**
@@ -216,6 +226,9 @@ Sources:
   3. The denser cooler fluid **sinks** to replace it and is then heated.
   4. A **convection current** is set up.
 - Experiments: potassium permanganate crystal in heated water, convection tube, smoke box.
+  - **Potassium permanganate in water**: a crystal is placed in a beaker of water at one side and that side is heated gently; **coloured water rises from the crystal, spreads across the surface and sinks down the cooler side** → a convection current is shown.
+  - **Convection tube**: a closed loop of glass tubing filled with water, heated at **one corner** (a crystal of potassium permanganate marks the flow); the coloured water **circulates round the loop in one fixed direction**, rising at the heated corner.
+  - **Smoke box**: a box with a glass front and a candle inside; smoke from smouldering paper shows that air rises **above the flame, moves across the top and comes down the far side** → the smoke traces the convection current.
 - Applications: radiators heating a room, hot water circulation, sea/land breezes.
 
 **Common traps**

@@ -81,10 +81,16 @@ Sources:
   - 地球不透明，只有面向太阳的一半被照亮；自转使同一地点不断进入/离开被照亮区域 → **昼夜交替**；
   - Rotation also causes the **apparent daily motion of the Sun** (rising in the east and setting in the west).
   - 自转也造成太阳的**周日视运动**（东升西落）。
+    - The Earth spins from **west to east**, so the Sun only **appears** to rise in the east and set in the west: it is the Earth that turns, not the Sun that travels round the Earth.
+    - 地球**自西向东**自转，所以太阳看起来**东升西落**：是地球在转，不是太阳绕地球转。
 - The Earth orbits the Sun once every **approximately 365 days**; this explains the **periodic nature of the seasons**.
 - 地球绕太阳公转一周约 **365 天**，由此解释**季节的周期性**。
   - The tilt of the axis changes the Sun's **altitude** and the **length of the day** during the year → different amounts of solar radiation are received in different seasons.
   - 地轴倾斜使一年中不同时期太阳的**高度角**和**昼长**发生变化 → 不同季节获得的太阳辐射不同。
+  - **The axis keeps pointing in the same direction in space** for the whole orbit (the North Pole always points the same way), so one hemisphere is tilted towards the Sun for half the year and away from it for the other half;
+  - **地轴指向在公转全程保持不变**（北极始终指向同一方向），所以半年北半球朝向太阳、半年背向太阳；
+  - **Altitude of the Sun** = the angle of the Sun above the horizon: a larger altitude means the same amount of energy is concentrated on a **smaller area**, so **more radiation is received per unit area** → the warmer season.
+  - **太阳高度角（altitude）**：太阳高出地平线的角度；高度角越大，同样多的能量集中在**更小的面积**上 → **单位面积接收的辐射更多** → 该季节更热。
 - The Moon orbits the Earth once every **approximately one month**; this explains the **periodic cycle of the Moon's phases**.
 - 月球绕地球公转一周约 **一个月**，由此解释**月相的周期性变化**。
   - The Moon does not emit light; we see the half illuminated by the Sun. As the Sun–Earth–Moon positions change, the fraction of the illuminated half that we can see changes → moon phases.
@@ -102,7 +108,7 @@ Sources:
 - Day/night is caused by **rotation**; seasons are caused by **revolution + axial tilt**, not by changing distance from the Sun.
 - 昼夜由**自转**造成；四季由**公转 + 地轴倾斜**造成，不是“离太阳远近”。
 - In `v = 2πr/t`, r must be the distance from the **centre** of the central body; add the radius of the central body if an altitude is given.
-- 算轨道速度时，`r` 要用**到中心天体中心**的距离；题目给“高度”时要加中心天体半径。
+- 算轨道速度时，`r` 要用**到中心天体中心**的距离；题目给“高度”时要加中心天体半径（此处的“高度”是离表面高度，与 6.1.1 的太阳高度角含义不同）。
 
 #### 6.1.2 太阳系（The Solar System）
 
@@ -113,7 +119,7 @@ Sources:
   - **eight named planets**, in order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune;
   - **八颗行星**，按离太阳由近到远：水星、金星、地球、火星、木星、土星、天王星、海王星；
   - **minor planets**, including **dwarf planets** such as Pluto and **asteroids** in the asteroid belt;
-  - **矮行星与小天体（minor planets）**：包括**矮行星**（如冥王星）与**小行星**（主要在火星与木星之间的**小行星带**）；
+  - **minor planets（小天体，含 dwarf planets 与 asteroids）**：绕太阳运动、但不属于八大行星也不属于卫星的天体，包括**矮行星**（dwarf planets，如冥王星）与**小行星**（asteroids，主要在火星与木星之间的**小行星带**）；
   - **moons** that orbit the planets;
   - 绕行星运动的**卫星（moons）**；
   - smaller bodies, including **comets** and natural satellites.
@@ -122,6 +128,10 @@ Sources:
 - 四颗最靠近太阳的行星**小而岩石质**；四颗最远的行星**大而气态**。用**吸积模型**解释这种差异：
   - the model's dependence on **gravity**;
   - 形成过程依赖**引力**；
+    - **gravity** pulls the gas and dust together (gravitational collapse): gravitational potential energy → kinetic energy → **thermal energy** from collisions and friction, so the **centre and the inner disc are the hottest** and the temperature falls with distance from the Sun;
+    - **引力**把气体与尘埃拉近（引力坍缩）：引力势能 → 动能 → 碰撞与摩擦转成**热能**，所以**中心与内圈最热**，温度随离太阳距离增大而降低；
+    - that temperature gradient is why the outer disc stays cold enough for ices and gases to remain, while only rock and metal can condense in the inner disc → small rocky planets **inside**, large gaseous planets **outside**;
+    - 正是这个温度梯度使外圈足够冷、冰与气体得以保留，而内圈只有岩石与金属能凝结 → **岩石小行星在内、气态大行星在外**；
   - the presence of many elements in interstellar clouds of gas and dust;
   - 星际云中含有大量**气体和尘埃元素**；
   - the **rotation** of material in the cloud and the formation of an **accretion disc**;
@@ -138,6 +148,8 @@ Sources:
 - 计算光在太阳系中传播一段显著距离所需的时间：`t = d / c`，`c = 3.0 × 10⁸ m/s`。
 - The Sun contains **most of the mass** of the Solar System; this explains why the planets orbit the Sun.
 - 太阳包含太阳系的**绝大部分质量**，这解释了为什么行星绕太阳运动。
+  - the greater the mass, the **stronger the gravitational field** it produces; because the Sun holds most of the mass, its pull **dominates** the pull of every planet and moon → the planets orbit the **Sun**, not one another;
+  - 质量越大，产生的**引力场越强**；太阳占据绝大部分质量，其引力**压过**所有行星与卫星的引力 → 行星绕**太阳**运动，而不是绕彼此运动；
 - The force that keeps an object in orbit around the Sun is the **gravitational attraction of the Sun**.
 - 维持行星绕太阳运动的力是**太阳对行星的万有引力**。
 - Planets, minor planets and comets have **elliptical orbits**; the Sun is **not at the centre** of the ellipse (except when the orbit is approximately circular).
@@ -150,6 +162,8 @@ Sources:
 - 离太阳越远：太阳引力场越弱，行星**轨道速度越小**。
 - An object in an elliptical orbit travels **faster when it is closer to the Sun**; this can be explained by **conservation of energy** (lower potential energy, higher kinetic energy near the Sun).
 - 椭圆轨道上，天体离太阳**越近速度越快**；可用**能量守恒**解释（近日点势能小、动能大）。
+  - **Perihelion** is the point of the orbit **closest to the Sun** (fastest); **aphelion** is the point **furthest from the Sun** (slowest).
+  - **近日点（perihelion）**是轨道上**离太阳最近**的点（速度最快）；**远日点（aphelion）**是**离太阳最远**的点（速度最慢）。
 
 **Common traps / 易错点**
 - A light-year is a unit of **distance**, not time.
@@ -199,7 +213,7 @@ Sources:
   2. A **protostar** is a collapsing cloud that increases in temperature because of its internal gravitational attraction.
   2. **原恒星（protostar）**：云团在自身引力下坍缩，内部温度升高；
   3. The protostar becomes a **stable star** when the inward gravitational force is balanced by the outward force due to the high temperature in its centre.
-  3. 当向内的**引力**与向外的**热压力**平衡时，原恒星成为**稳定恒星**；
+  3. 当向内的**引力**与**因中心高温产生的外向压力**平衡时，原恒星成为**稳定恒星**；
   4. All stars eventually **run out of hydrogen** as fuel for the nuclear reactions.
   4. 所有恒星最终会**耗尽氢燃料**；
   5. Most stars expand to form **red giants**; more massive stars expand to form **red supergiants** when most of the hydrogen in the centre has been converted to helium.
@@ -228,6 +242,10 @@ Sources:
 - Light emitted from distant galaxies appears **redshifted** compared with light emitted on Earth.
 - 遥远星系的光与地球上光源相比，出现**红移**。
 - Redshift is evidence that the **Universe is expanding** and supports the **Big Bang theory**.
+  - a longer observed **wavelength** shows that the galaxy is **receding**; all distant galaxies show redshift, and the **further** a galaxy is, the **faster** it recedes;
+  - 观测到的**波长变长**说明该星系在**退行**；所有遥远星系都有红移，且**越远退行越快**；
+  - so it is **space itself** that is stretching, not galaxies flying through space; running the expansion backwards gives a **very hot, very dense initial state** → the **Big Bang**.
+  - 所以拉伸的是**空间本身**，不是星系在空间中飞行；把膨胀倒推回去 → **极高温、极致密的初态** → **大爆炸（Big Bang）**。
 - 红移是**宇宙膨胀**的证据，并支持**大爆炸理论**。
 - **Cosmic microwave background radiation (CMBR)**: microwave radiation of a specific frequency observed at all points in space around us.
 - **宇宙微波背景辐射（CMBR）**：在空间各点都能观测到的、特定频率的**微波辐射**。
@@ -246,7 +264,7 @@ Sources:
 
 **Common traps / 易错点**
 - Redshift means the **wavelength increases**; it is not simply "the colour becomes red".
-- 红移是**波长变长**，不是“颜色变红”这么简单；它是宇宙膨胀的证据。
+- 红移是**波长变长**，不是“颜色变红”这么简单。
 - The unit of H₀ is **s⁻¹**, not km/s.
 - `H₀` 的单位是 **s⁻¹**，不是 km/s。
 - The age of the Universe is approximately **1/H₀**, not H₀.

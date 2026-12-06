@@ -49,6 +49,7 @@ This topic assumes you already know the four things below. If not, spend ten min
 - **Wave motion** can be illustrated by vibrations in ropes and springs and by experiments using water waves.
 - **Features of a wave**:
   - **wavefront**: a line joining points in phase;
+  - **in phase**: two points are in phase when they have the **same displacement** and are **moving in the same direction** at the same instant;
   - **wavelength λ**: distance between consecutive points in phase (crest to crest);
   - **frequency f**: number of complete waves passing a point per second (Hz);
   - **crest / trough**;
@@ -97,6 +98,8 @@ This topic assumes you already know the four things below. If not, spend ten min
   - **same size** as the object;
   - **same distance** behind the mirror as the object is in front;
   - **virtual** (cannot be projected on a screen).
+  - **How the image is formed**: rays from a point on the object hit the mirror and are reflected back **diverging**; they never actually meet, so their **backward extensions** meet at one point behind the mirror – that point is the **virtual image**.
+  - So the image is as far behind the mirror as the object is in front (image distance = object distance), and it cannot be formed on a screen.
   - Commonly added: upright and laterally inverted.
 
 #### 3.2.2 Refraction of Light
@@ -105,9 +108,13 @@ This topic assumes you already know the four things below. If not, spend ten min
 - **Cause**: light travels at **different speeds** in different media.
   - air → water/glass: slower → bends **towards** the normal;
   - water/glass → air: faster → bends **away** from the normal.
+- **Frequency does not change**: the number of waves reaching the boundary each second equals the number leaving it (waves cannot pile up at the boundary), so `f` is fixed by the source and is the same in the new medium; the speed does change, so `v = f λ` forces `λ` to change.
+- **Why the ray bends**: the side of the wavefront that reaches the slower medium first slows down first, so that side lags behind; the whole wavefront turns, and the ray (perpendicular to the wavefront) turns with it.
 - **Experiment**: use transparent blocks of different shapes (rectangular, semicircular) with a ray box and protractor; measure i and r.
 - Only consider refraction at the **boundary between two media** (no repeated internal reflections).
+- **Light passing through a transparent material** (rectangular glass block): at the top face the ray slows and bends **towards** the normal; at the bottom face it speeds up and bends **away** from the normal. The emergent ray is **parallel** to the incident ray but **displaced sideways**. A ray travelling along the normal passes straight through without bending.
 - **Critical angle**: the angle of incidence in the denser medium for which the angle of refraction is 90°.
+  - **denser** = the medium in which light travels **more slowly**; **less dense** = the medium in which it travels faster.
 - **Internal reflection** (i < critical angle): the ray is **partly reflected** back inside the denser medium and **partly refracted** out – reflection is partial, not total.
 - **Total internal reflection (TIR)**:
   - both conditions required: (1) light travels from a **denser** to a **less dense** medium; (2) the angle of incidence is **greater than the critical angle**.
@@ -120,10 +127,12 @@ This topic assumes you already know the four things below. If not, spend ten min
   - **principal axis**: the line through the centre of the lens, perpendicular to the lens;
   - **principal focus / focal point**: the point where rays parallel to the principal axis converge (or appear to diverge from);
   - **focal length**: distance from the lens to the principal focus.
+  - **optical centre**: the centre point of the lens; a ray passing through it goes straight on, **undeviated**.
 - **Three special rays** (ray diagrams):
   1. parallel to the principal axis → passes through the principal focus after refraction (for a diverging lens, the backward extension passes through the focus);
   2. through the optical centre → continues undeviated;
   3. through the principal focus → emerges parallel to the principal axis.
+- **Drawing steps (in words)**: (1) from the top of the object draw a ray **parallel to the principal axis**, then refract it **through the principal focus**; (2) from the same point draw a ray **through the optical centre** and continue it straight on **without bending**; (3) if you want a third ray, draw one **through the principal focus**, then refract it **parallel to the principal axis**. Where the refracted rays meet is the image.
 - A **real image** formed by a converging lens is inverted and can be projected on a screen; describe images using enlarged/same size/diminished, upright/inverted and real/virtual.
 - A **virtual image** is formed where diverging rays are extrapolated backwards; it **cannot be projected on a screen**.
 
@@ -162,6 +171,7 @@ This topic assumes you already know the four things below. If not, spend ten min
 ### 3.4 Sound
 
 - Sound is produced by **vibrating sources**.
+- **Chain**: the vibrating body (e.g. a tuning fork, or the cone of a loudspeaker) pushes the air in front of it and squeezes it into a **compression**; moving back it leaves a **rarefaction**. Compressions and rarefactions travel outwards as a **longitudinal wave**, while the air particles only vibrate about fixed positions.
 - Sound waves are **longitudinal**: the particles vibrate parallel to the direction of travel.
 - A **medium is needed**; sound cannot travel through a vacuum.
 - The speed of sound in air is approximately **330–350 m/s** (often taken as 340 m/s).
@@ -240,6 +250,7 @@ This topic assumes you already know the four things below. If not, spend ten min
 | **Critical angle** | angle of incidence for which the angle of refraction is 90° |
 | **Total internal reflection** | complete reflection when light goes from denser to less dense medium with i > c |
 | **Principal axis** | line through the centre of the lens, perpendicular to it |
+| **Optical centre** | the centre point of the lens; a ray through it passes straight on, undeviated |
 | **Focal length** | distance from the lens to the principal focus |
 | **Principal focus** | point where rays parallel to the principal axis converge (or appear to diverge from) |
 | **Real image** | formed by actual rays; can be projected |

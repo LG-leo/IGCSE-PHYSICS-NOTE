@@ -210,10 +210,13 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - **Field lines around a bar magnet**: outside the magnet they go from **N to S**; inside they go from S to N; field lines **never cross**.
 - The **spacing** of field lines represents the relative strength of the field: closer lines = stronger field.
 - **Plotting**: iron filings show the pattern; a **plotting compass** shows the direction.
+- **Iron filings:** lay a sheet of paper over the magnet, sprinkle iron filings thinly and tap gently — each filing becomes an induced magnet and lines up along the field, showing the pattern.
+- **Plotting compass:** mark where the N pole points, move the compass so that its S pole sits on the mark, mark the next N-pole position, and repeat to trace one field line; draw the arrow from N to S.
 - **Uses**:
   - Permanent magnets: compasses, permanent magnets in loudspeakers, door catches, fridge magnets.
   - Electromagnets: cranes, relays, motors, generators, loudspeaker coils.
 - Magnetic forces are due to **interactions between magnetic fields**.
+- Each magnet brings its own field, and where the two fields overlap they **add**: between two like poles the two fields point in opposite directions there, so they oppose each other → repulsion; between unlike poles they point the same way and reinforce → attraction.
 
 **Common traps**
 - Field lines are **imaginary** and never cross.
@@ -419,6 +422,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - Typical orders of magnitude: several MΩ in the dark, a few hundred Ω in bright light (orders of magnitude only — do not memorise values).
 - Common use: an LDR in a potential divider converts a change in light intensity into a change in voltage (street lights, light-operated switches, burglar alarms). If the output is taken across the LDR: dim light → high LDR resistance → larger share of the p.d.; bright light → smaller share.
 - The syllabus only requires: **resistance decreases as light intensity increases**; the mechanism and values above are not examined.
+- The thermistor works the same way: temperature ↑ → more charge carriers are released → resistance ↓.
 
 > ⚠️ The **mechanism** above is not examined, but the **potential-divider application** (LDR/thermistor) is examinable in 4.3.3.
 
@@ -484,12 +488,19 @@ cause (because…) → mechanism (so…) → result (therefore…)
   - **neutral** wire: near earth potential;
   - **earth** wire: safety connection.
 - A **switch must be connected to the live wire** so that the appliance is isolated when switched off.
+- **Explain why:** the **live** wire is at a high potential and the **neutral** is near earth potential. If the switch were in the neutral wire, switching off would leave the appliance still joined to the live wire; anyone touching it would then complete the path live → body → earth and receive a shock.
 - **Fuse**: melts when the current is too large; its rating should be **slightly greater** than the normal operating current.
+- **Why it melts:** too large a current heats the thin fuse wire (`P = I²R`); when the wire reaches its melting point it melts and breaks the circuit.
+- The fuse must also be in the **live** wire, for the same reason as the switch: once it has melted, the appliance is isolated from the high potential.
 - **Trip switch**: switches off the circuit when there is excess current or a fault; it can be reset.
+- **How it works:** the excess current makes an **electromagnet** strong enough to release a spring-loaded contact, so the circuit is broken quickly; unlike a fuse, no part is replaced — it is simply reset.
 - The trip-switch setting should be slightly above the normal operating current but below the rating of the cable it protects.
+- **Choosing a fuse rating:** find the working current with `P = IV` (`I = P/V`), then choose a fuse rated **slightly above** that current (working 2.6 A → 3 A fuse), so normal use does not melt it but a fault does.
 - **Casing safety**:
   - a metal casing must be **earthed**;
   - or the appliance is **double-insulated**, with an insulating casing, so no earth connection is needed.
+  - **Why earthing works:** if the insulation fails, the metal casing becomes live; a person touching it would complete a path through the body to earth. The earth wire holds the casing at **earth potential** (so there is no p.d. across the person) and lets a large current flow to earth, which melts the fuse or trips the switch.
+  - **Why double insulation is enough:** a second insulating layer means a single fault cannot make the outer casing live, so the casing never becomes a shock hazard and no earth wire is needed.
 - For a double-insulated appliance with no earth wire, the fuse still protects the circuit and cabling.
 
 **Common traps**
@@ -509,6 +520,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 > 🔗 **Knowledge links:** 4.1 magnetic fields (a changing field is what induces the e.m.f.); induction is the basis of the 4.5.2 generator and the 4.5.6 transformer.
 
 - An e.m.f. is induced in a conductor when it **moves across a magnetic field** (cuts field lines) or when the **magnetic field linking it changes**.
+- **Magnetic flux**: the total number of magnetic field lines passing through a given area; the flux through a coil changes when the field strength, the area or the angle of the coil changes.
 - Experiment: moving a magnet into or out of a coil causes a galvanometer to deflect; alternatively, move a wire between the poles of a magnet.
 - **Factors affecting the magnitude of the induced e.m.f.**: speed of movement, strength of the magnetic field, number of turns on the coil, area of the coil.
 - **Lenz's law**: the direction of the induced e.m.f./current **opposes the change** that causes it.
@@ -554,6 +566,7 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - **Uses**: **relays** and **loudspeakers**.
   - Relay: an electromagnet attracts an armature to make or break another circuit.
   - Loudspeaker: the current-carrying coil experiences a force in the permanent magnet's field, making the cone vibrate.
+  - **Why it makes sound:** the current is **alternating**, so it reverses every half cycle → the force on the coil reverses → the coil and the cone fixed to it are pushed in and out → the air vibrates → a sound wave of the same frequency as the a.c. is produced.
 - For a **straight wire**, the field is stronger closer to the wire and is increased by a larger current.
 - For a **solenoid**, the field is increased by a larger current, more turns and a soft-iron core.
 - Reversing the current reverses the field direction.
@@ -1331,7 +1344,7 @@ E = P t
 | **Series circuit** | single path; current is the same everywhere |
 | **Parallel circuit** | branches; p.d. is the same across each branch |
 | **Potential divider** | arrangement of resistors to obtain a fraction of the supply p.d. |
-| **Thermistor** | NTC resistor: resistance decreases as temperature increases |
+| **Thermistor** | NTC (negative temperature coefficient) resistor: resistance decreases as temperature increases |
 | **LDR** | light-dependent resistor: resistance decreases as light intensity increases |
 | **Diode** | component that allows current in one direction only |
 | **LED** | diode that emits light when conducting |

@@ -115,20 +115,32 @@
 - 应用：**双金属片**（两种金属膨胀程度不同 → 受热弯曲）用于恒温器/温控开关；温度计。
 - Consequences: **expansion gaps** in bridges, gaps in railway tracks, sagging power lines in summer.
 - 后果：桥梁**伸缩缝**、铁轨留缝、电线夏天松弛等。
+- **Expansion in all three states** (the syllabus names solids, liquids **and** gases): on heating the particles move more vigorously, so the material takes up more space.
+- **三态都会膨胀**（考纲点名固体、液体**和**气体）：受热时粒子运动更剧烈，物体占据的空间变大。
+  - **Solids**: a bimetallic strip bends and a metal rod lengthens → expansion gaps in bridges and railway tracks.
+  - **固体**：双金属片弯曲、金属棒变长 → 桥梁与铁轨的伸缩缝。
+  - **Liquids**: the liquid in a thermometer, or in a car cooling system, rises as it warms; a bottle filled to the brim can overflow in the sun.
+  - **液体**：温度计或汽车冷却系统里的液体受热时液面升高；装满液体的瓶子放在太阳下会溢出。
+  - **Gases**: a balloon left in the sun swells, and a gas trapped by a free piston pushes the piston out when heated — faster particles hit the walls harder, so at constant pressure the volume must grow. Of the three states a gas shows the biggest change in volume (the *reason* for this order is not required at Core).
+  - **气体**：太阳下的气球会胀大；被可自由移动的活塞封住的气体受热会把活塞推出去——粒子更快、撞壁更猛，所以压强不变时体积必须变大。三态之中气体的体积变化最明显（这个大小顺序的**原因** Core 不作要求）。
 
 #### 2.2.2 比热容（Specific Heat Capacity）
 
 - A rise in the temperature of an object **increases its internal energy**.
 - 物体温度升高，**内能增加**。
+- The chain to write in an exam answer: **temperature rises → the particles move more vigorously → internal energy increases.**
+- 答题链条：**温度升高 → 粒子运动更剧烈 → 内能增大。**
+- Internal energy = the total kinetic energy **plus** the **potential energy stored in the forces between the particles** — so a high temperature alone does not mean a large internal energy (the number of particles matters too).
+- 内能 = 所有粒子的动能 **加上** **粒子间相互作用力所储存的势能**——所以温度高不等于内能大（还要看粒子数目）。
 
 #### 2.2.3 熔化、沸腾与蒸发（Melting, Boiling and Evaporation）
 
-- **Melting/boiling**: energy is supplied continuously but the **temperature does not change**; the energy is used to overcome the forces between particles and change their arrangement and separation (increasing potential energy), not their average kinetic energy.
-- **熔化/沸腾**：持续输入能量，但**温度不变**；能量用于克服粒子间作用力、改变粒子的排列与间距（增加势能），而不是增加平均动能。
+- **Melting/boiling**: energy is supplied continuously but the **temperature does not change**; the energy is used to overcome the forces between particles and change their arrangement and separation (increasing **potential energy** — the energy stored in the forces between the particles), not their average kinetic energy.
+- **熔化/沸腾**：持续输入能量，但**温度不变**；能量用于克服粒子间作用力、改变粒子的排列与间距（增加**势能**——储存在粒子间作用力中的能量），而不是增加平均动能。
 - Melting point of water **0 °C**, boiling point **100 °C** (at standard atmospheric pressure).
 - 水的熔点 **0 °C**、沸点 **100 °C**（标准大气压）。
 - **Condensation**: gas particles lose energy, move less freely and come closer together → liquid.
-- **凝结（condensation）**：气体粒子失去能量、运动减慢、彼此靠近 → 形成液体。
+- **凝结（condensation）**：气体粒子失去能量、活动更不自由（指活动范围被限制，不是速率变慢）、彼此靠近 → 形成液体。
 - **Solidification**: liquid particles lose energy → arrange into fixed positions and **continue to vibrate**.
 - **凝固（solidification）**：液体粒子失去能量 → 排列到固定位置，**仍在振动**。
 - **Evaporation**: the **more energetic particles at the surface** escape to become gas; it occurs at **any temperature**.
@@ -142,15 +154,23 @@
 
 - Describe experiments comparing good and bad thermal conductors/insulators: e.g. wax melting along metal and plastic rods, or comparing cooling rates of hot water wrapped in different materials.
 - 通过实验比较良导体与不良导体（热绝缘体）：如金属棒与塑料/木棒上蜡的熔化快慢、不同材料包裹热水降温快慢。
+- What to write for any of these experiments:
+- 这类实验怎么写：
+  - **What you compare**: the rod material / the wrapping — same size, same starting temperature, same heat supply.
+  - **比什么**：棒的材质 / 包裹材料——尺寸、初温、供热都要相同。
+  - **What you look at**: how far the wax melts along the rod in a fixed time, or the cooling time / temperature drop of the hot water.
+  - **看什么**：固定时间内蜡沿棒熔化的距离，或热水的冷却时间 / 降温多少。
+  - **What you conclude**: the better conductor melts the wax further (cools faster); the other one behaves as an insulator.
+  - **得出什么**：良导体上蜡熔得更远（降温更快）；另一个就起热绝缘体的作用。
 
 #### 2.3.2 对流（Convection）
 
-- Convection is an important method of thermal energy transfer in **liquids and gases**; at normal temperature and pressure it **cannot occur in solids**.
-- 对流是**液体和气体**中重要的传热方式；**常温常压下固体不能对流**。
+- Convection is an important method of thermal energy transfer in **liquids and gases**, i.e. in **fluids** (**fluid** = the general name for a liquid or a gas); convection **only happens in fluids**, so it can never occur in solids — a solid cannot flow at any temperature or pressure.
+- 对流是**液体和气体**（即**流体 fluid**：液体与气体的统称）中重要的传热方式；**对流只发生在流体中**，所以固体永远不可能对流——固体在任何温度、任何压强下都不会流动。
 - Mechanism:
 - 机制：
-  1. The fluid is heated → particles gain kinetic energy → the fluid expands → **density decreases**.
-  1. 流体受热 → 粒子动能增大 → 膨胀 → **密度减小**。
+  1. The fluid (the liquid or gas) is heated → particles gain kinetic energy → the fluid expands → **density decreases**.
+  1. 流体（液体或气体）受热 → 粒子动能增大 → 膨胀 → **密度减小**。
   2. The less dense hot fluid **rises**.
   2. 密度较小的热流体**上升**。
   3. The denser cooler fluid **sinks** to replace it and is then heated.
@@ -170,10 +190,14 @@
 - 辐射**不需要介质**，可在真空中传播（太阳热量传到地球）。
 - Effect of surface colour and texture:
 - 表面颜色与质地的影响：
-  - **Black, dull** surfaces: good absorbers and good emitters.
-  - **黑色、粗糙（dull）**：良吸收体、良发射体。
-  - **White/light, shiny** surfaces: poor absorbers and poor emitters, good reflectors.
-  - **白色/浅色、光滑/光亮（shiny）**：不良吸收体、不良发射体，良反射体。
+  - **Colour decides absorption/emission; texture (dull = matte, shiny = polished) decides reflection.**
+  - **颜色决定吸收/发射，质地（dull = 无光泽/哑光，shiny = 有光泽/抛光）决定反射。**
+  - **Black + dull (matte)**: good absorber **and** good emitter, almost no reflection — the "good" end of the scale.
+  - **黑色 + 无光泽（哑光）**：良吸收体**也**是良发射体，几乎不反射——"好"的那一端。
+  - **White + shiny (polished)**: poor absorber, poor emitter, good reflector — the "poor" end of the scale.
+  - **白色/浅色 + 有光泽（抛光）**：不良吸收体、不良发射体、良反射体——"差"的那一端。
+  - **Mixed: black + shiny** absorbs well (colour) but reflects more, so it emits less than dull black; **white + dull** absorbs poorly (colour) but, having no polish, emits better than shiny white.
+  - **混合情况**：**黑色 + 有光泽**会反射掉一部分辐射，所以吸热略弱于哑光黑，同样道理发射也弱于哑光黑；**白色 + 无光泽**吸热差（看颜色），但没有抛光，发射强于有光泽的白。
 
 #### 2.3.4 热传递的后果（Consequences of Thermal Energy Transfer）
 
@@ -239,7 +263,7 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 | 压缩气体使粒子变快 | 等温压缩只增加**碰撞频率**，速率不变 |
 | 状态变化时温度升高 | 温度**不变**，能量改变势能 |
 | 蒸发只在沸点发生 | 任何温度、只在**表面**发生 |
-| 蒸发致冷 = 热量跑掉 | **平均动能下降**，温度降低 |
+| 蒸发致冷 = 热量跑掉 | **剩余**粒子的**平均动能下降**，温度降低 |
 | 金属手感冷 = 温度低 | 同温；金属**导热快**，迅速带走手上的热 |
 | 对流可在固体中发生 | 只在**流体**中，靠密度差 |
 | 黑色只吸热不散热 | 黑色是良**吸收体**也是良**发射体** |
@@ -281,7 +305,7 @@ Constants: melting point of water `0 °C`, boiling point `100 °C` (standard atm
 | **Convection**（对流） | 流体因密度差产生整体流动而传热 |
 | **Radiation**（辐射） | 以红外辐射传热，不需要介质 |
 | **Infrared radiation**（红外辐射） | 热辐射的实质；所有物体都发射 |
-| **Emitter / absorber**（发射体/吸收体） | 黑色粗糙表面：良发射体、良吸收体 |
+| **Emitter / absorber**（发射体/吸收体） | 黑色、**无光泽 dull（哑光，不是"粗糙"）**表面：良发射体、良吸收体 |
 | **Insulator**（热绝缘体） | 导热很慢的材料，如塑料、木头、空气 |
 | **Convection current**（对流循环） | 热流体上升、冷流体下沉形成的循环 |
 | **Bimetallic strip**（双金属片） | 两种金属粘合，受热因膨胀不同而弯曲 |

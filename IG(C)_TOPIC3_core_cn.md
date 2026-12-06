@@ -55,6 +55,8 @@
 - **波的特征**：
   - **wavefront**: a line joining points in phase;
   - **wavefront 波前**：振动相位相同的点连成的面/线；
+  - **in phase**: two points are in phase when they have the **same displacement** and are **moving in the same direction** at the same instant;
+  - **in phase 同相**：同一时刻**位移相同**、**运动方向相同**；
   - **wavelength λ**: distance between consecutive points in phase (crest to crest);
   - **wavelength λ 波长**：相邻同相位点的距离（峰到峰、密到密）；
   - **frequency f**: number of complete waves passing a point per second (Hz);
@@ -137,6 +139,10 @@
   - 到镜面距离与物体到镜面距离**相等**；
   - **virtual** (cannot be projected on a screen).
   - **虚像**（不能在光屏上承接）。
+  - **How the image is formed**: rays from a point on the object hit the mirror and are reflected back **diverging**; they never actually meet, so their **backward extensions** meet at one point behind the mirror – that point is the **virtual image**.
+  - **成像过程**：物体上某点发出的光射到镜面后被反射，反射光线**发散**，不会真正相交；它们**反向延长**后在镜后交于一点，这一点就是**虚像**。
+  - So the image is as far behind the mirror as the object is in front (image distance = object distance), and it cannot be formed on a screen.
+  - 因此像距 = 物距，而且像**不能成在光屏上**。
   - Commonly added: upright and laterally inverted.
   - 常见补充：正立、左右相反。
 
@@ -150,12 +156,20 @@
   - 空气 → 水/玻璃：速度**变慢** → 向法线偏折；
   - water/glass → air: faster → bends **away** from the normal.
   - 水/玻璃 → 空气：速度**变快** → 偏离法线。
+- **Frequency does not change**: the number of waves reaching the boundary each second equals the number leaving it (waves cannot pile up at the boundary), so `f` is fixed by the source and is the same in the new medium; the speed does change, so `v = f λ` forces `λ` to change.
+- **频率不变**：每秒到达界面的波数 = 每秒离开界面的波数（波不能在界面堆积），所以 f 由波源决定、进入新介质后不变；波速变了，`v = f λ` 就迫使 λ 改变。
+- **Why the ray bends**: the side of the wavefront that reaches the slower medium first slows down first, so that side lags behind; the whole wavefront turns, and the ray (perpendicular to the wavefront) turns with it.
+- **偏折的原因**：波前先到达慢介质的一侧先减速、先落后，整个波前随之转向，光线（与波前垂直）也跟着转向。
 - **Experiment**: use transparent blocks of different shapes (rectangular, semicircular) with a ray box and protractor; measure i and r.
 - **实验**：用不同形状的透明块（矩形、半圆形）配合光具箱（ray box）和量角器（protractor），测量入射角与折射角。
 - Only consider refraction at the **boundary between two media** (no repeated internal reflections).
 - 只考虑**两种介质边界**上的折射（不涉及多次内部反射）。
+- **Light passing through a transparent material** (rectangular glass block): at the top face the ray slows and bends **towards** the normal; at the bottom face it speeds up and bends **away** from the normal. The emergent ray is **parallel** to the incident ray but **displaced sideways**. A ray travelling along the normal passes straight through without bending.
+- **光穿过透明材料**（矩形玻璃砖）：在上表面变慢、**向法线**偏折；在下表面变快、**偏离法线**。出射光线与入射光线**平行**，但有**侧向平移**。沿法线入射的光线不偏折，直线穿过。
 - **Critical angle**: the angle of incidence in the denser medium for which the angle of refraction is 90°.
 - **临界角（critical angle）**：光从光密介质射向光疏介质时，折射角恰好为 90° 所对应的入射角。
+  - **denser** = the medium in which light travels **more slowly**; **less dense** = the medium in which it travels faster.
+  - **光密（denser）**指**光速较小**的介质；**光疏（less dense）**指光速较大的介质。
 - **Internal reflection** (i < critical angle): the ray is **partly reflected** back inside the denser medium and **partly refracted** out – reflection is partial, not total.
 - **内反射（internal reflection，i < 临界角）**：光线**部分反射**回光密介质、**部分折射**出去——反射是部分的，不是全部。
 - **Total internal reflection (TIR)**:
@@ -177,6 +191,8 @@
   - **principal focus / focal point 主焦点**：平行于主光轴的光线经透镜后会聚（或反向延长后相交）的点；
   - **focal length**: distance from the lens to the principal focus.
   - **focal length 焦距**：透镜到主焦点的距离。
+  - **optical centre**: the centre point of the lens; a ray passing through it goes straight on, **undeviated**.
+  - **optical centre 光心**：透镜的中心点；过光心的光线方向不变（不偏折）。
 - **Three special rays** (ray diagrams):
 - **三条特殊光线**（作图）：
   - parallel to the principal axis → passes through the principal focus after refraction (for a diverging lens, the backward extension passes through the focus);
@@ -185,6 +201,8 @@
   - 过光心 → 方向不变；
   - through the principal focus → emerges parallel to the principal axis.
   - 过主焦点 → 折射后平行主光轴。
+- **Drawing steps (in words)**: (1) from the top of the object draw a ray **parallel to the principal axis**, then refract it **through the principal focus**; (2) from the same point draw a ray **through the optical centre** and continue it straight on **without bending**; (3) if you want a third ray, draw one **through the principal focus**, then refract it **parallel to the principal axis**. Where the refracted rays meet is the image.
+- **作图步骤（文字版）**：① 从物体顶端画一条**平行主光轴**的光线，折射后**过主焦点**；② 从同一点画一条**过光心**的光线，**不偏折**继续走；③ 若需第三条，画**过主焦点**的光线，折射后**平行主光轴**射出。折射光线的交点就是像的位置。
 - A **real image** formed by a converging lens is inverted and can be projected on a screen; describe images using enlarged/same size/diminished, upright/inverted and real/virtual.
 - 凸透镜成**实像**：倒立，可用光屏承接；像用 enlarged/same size/diminished、upright/inverted、real/virtual 描述。
 - A **virtual image** is formed where diverging rays are extrapolated backwards; it **cannot be projected on a screen**.
@@ -252,6 +270,8 @@
 
 - Sound is produced by **vibrating sources**.
 - 声音由**振动源**产生。
+- **Chain**: the vibrating body (e.g. a tuning fork, or the cone of a loudspeaker) pushes the air in front of it and squeezes it into a **compression**; moving back it leaves a **rarefaction**. Compressions and rarefactions travel outwards as a **longitudinal wave**, while the air particles only vibrate about fixed positions.
+- **链条**：振动体（如音叉、扬声器纸盆）向外推压空气 → 形成**压缩（密部）**；退回时留下**稀疏（疏部）**。压缩与稀疏向外传播即**纵波**，空气粒子只在原地振动。
 - Sound waves are **longitudinal**: the particles vibrate parallel to the direction of travel.
 - 声波是**纵波**：介质粒子沿传播方向前后振动。
 - A **medium is needed**; sound cannot travel through a vacuum.
@@ -292,7 +312,7 @@
 | Wave speed (all waves) | `v = f λ` | m/s, Hz, m |
 | Period (all waves) – beyond the syllabus, for understanding only | `T = 1/f` | s, Hz |
 | Law of reflection (angles measured from the normal) | `i = r` | degrees |
-| Echo / sonar distance (t is the round-trip time) | `d = v t / 2` | m, m/s, s |
+| Echo distance (t is the round-trip time) | `d = v t / 2` | m, m/s, s |
 
 | 名称 (条件/说明) | 公式 | 单位 |
 |---|---|---|
@@ -371,6 +391,7 @@
 | **Critical angle** | angle of incidence for which the angle of refraction is 90° |
 | **Total internal reflection** | complete reflection when light goes from denser to less dense medium with i > c |
 | **Principal axis** | line through the centre of the lens, perpendicular to it |
+| **Optical centre** | the centre point of the lens; a ray through it passes straight on, undeviated |
 | **Focal length** | distance from the lens to the principal focus |
 | **Principal focus** | point where rays parallel to the principal axis converge (or appear to diverge from) |
 | **Real image** | formed by actual rays; can be projected |
@@ -398,6 +419,7 @@
 | **Critical angle**（临界角） | 折射角为 90° 时的入射角 |
 | **Total internal reflection**（全内反射） | 光密→光疏且入射角大于临界角时全部反射 |
 | **Principal axis**（主光轴） | 过光心且垂直透镜的直线 |
+| **Optical centre**（光心） | 透镜的中心点；过光心的光线不偏折 |
 | **Focal length**（焦距） | 透镜到主焦点的距离 |
 | **Principal focus**（主焦点） | 平行主光轴的光线会聚/发散延长线相交的点 |
 | **Real image**（实像） | 实际光线相交而成，可投影 |

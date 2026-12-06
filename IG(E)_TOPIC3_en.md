@@ -49,6 +49,7 @@ Sources:
 - **Wave motion** can be illustrated by vibrations in ropes and springs and by experiments using water waves.
 - **Features of a wave**:
   - **wavefront**: a line joining points in phase;
+  - **in phase**: two points are in phase when they have the **same displacement** and are moving in the **same direction** (e.g. two adjacent crests);
   - **wavelength λ**: distance between consecutive points in phase (crest to crest, compression to compression);
   - **frequency f**: number of complete waves passing a point per second (Hz);
   - **crest / trough**;
@@ -71,6 +72,8 @@ Sources:
   2. refraction due to a change in speed caused by a change in depth;
   3. diffraction at a gap;
   4. diffraction at an edge.
+- **Ripple tank set-up**: a shallow tank of water, a **vibrator (dipper)** that makes the waves, and a **lamp above with a screen below**; each crest acts as a lens, so the crests appear as bright and dark bands on the screen.
+- **How each effect is produced**: reflection – a straight barrier in the water; refraction – a sheet of glass makes one region shallower, so the speed changes; diffraction – a barrier with a narrow gap; edge diffraction – a single barrier edge.
 
 ![Diffraction diagram: narrow gap vs wide gap](images/topic3_diffraction.png)
 
@@ -131,6 +134,7 @@ Sources:
   - **same distance** behind the mirror as the object is in front;
   - **virtual** (cannot be projected on a screen).
   - Commonly added: upright and laterally inverted.
+  - **Why it is virtual**: the reflected rays **diverge**, so they never actually meet; their **backward extensions** meet at one point behind the mirror – that point is the image, so the image is as far behind the mirror as the object is in front, and it cannot be caught on a screen.
 - Use **simple constructions, measurements and calculations** for reflection by plane mirrors: locate the image, calculate angles and distances.
 
 **Common traps**
@@ -144,9 +148,12 @@ Sources:
 - **Cause**: light travels at **different speeds** in different media.
   - air → water/glass: slower → bends **towards** the normal;
   - water/glass → air: faster → bends **away** from the normal.
+- **How the wavefront turns**: a wavefront arriving at an angle reaches the boundary **first on one side**; that side enters the new medium and changes speed first, while the rest is still travelling at the old speed, so the whole wavefront **swings round** – the ray is perpendicular to the wavefront, so the ray changes direction.
 - **Experiment**: use transparent blocks of different shapes (rectangular, semicircular) with a ray box and protractor; measure i and r.
 - Only consider refraction at the **boundary between two media** (no repeated internal reflections).
 - **Critical angle**: the angle of incidence in the denser medium for which the angle of refraction is 90°.
+- **Why a critical angle exists**: in the denser medium, increase the angle of incidence and the angle of refraction increases too; the angle of refraction reaches **90° first**. At that point the refracted ray runs along the boundary. Increase i further and refraction is **impossible**, so all the light is reflected back inside the medium (TIR).
+- **Where `n = 1 / sin c` comes from**: substitute r = 90° into Snell's law written for medium → air, `n = sin r / sin i`; then `n = sin 90° / sin c = 1 / sin c`.
 - **Internal reflection** (i < critical angle): the ray is **partly reflected** back inside the denser medium and **partly refracted** out – reflection is partial, not total.
 - **Total internal reflection (TIR)**:
   - both conditions required: (1) light travels from a **denser** to a **less dense** medium; (2) the angle of incidence is **greater than the critical angle**.
@@ -158,9 +165,10 @@ Sources:
 
 **Common traps**
 - The **frequency does not change** during refraction; speed and wavelength do.
+- **Why the frequency cannot change**: the number of waves **arriving at the boundary each second** must equal the number **leaving it each second** – waves cannot pile up at the boundary – so f is still fixed by the source; then `v = f λ` forces the wavelength to change when the speed changes.
 - Air → water bends towards the normal; water → air bends away – do not reverse them.
 - For TIR, state **both** conditions, not just "large angle".
-- The larger n is, the slower light travels and the more it bends.
+- The larger n is, the slower light travels and the more it bends. Note that n is **not** the same as mass density, although an optically denser medium usually has a larger n.
 - Everyday explanations must state the direction of the light: a "broken" pencil and a shallower pool both involve light travelling **from water into air**.
 
 #### 3.2.3 Thin Lenses
@@ -170,15 +178,18 @@ Sources:
   - **principal axis**: the line through the centre of the lens, perpendicular to the lens;
   - **principal focus / focal point**: the point where rays parallel to the principal axis converge (or appear to diverge from);
   - **focal length**: distance from the lens to the principal focus.
+  - **optical centre**: the centre point of the lens on the principal axis; a ray through it passes on **undeviated**.
 - **Three special rays** (ray diagrams):
   1. parallel to the principal axis → passes through the principal focus after refraction (for a diverging lens, the backward extension passes through the focus);
   2. through the optical centre → continues undeviated;
   3. through the principal focus → emerges parallel to the principal axis.
 - A **real image** formed by a converging lens is inverted and can be projected on a screen; describe images using enlarged/same size/diminished, upright/inverted and real/virtual.
 - A **virtual image** is formed where diverging rays are extrapolated backwards; it **cannot be projected on a screen**.
-- Draw ray diagrams for a **virtual image** formed by a converging lens (object inside the focal length) – the magnifying glass.
+- Draw ray diagrams for a **virtual image** formed by a converging lens (object inside the focal length) – the magnifying glass. The image is **upright, enlarged and virtual**.
 - **Magnifying glass**: a single converging lens with the object closer than the focal length.
 - **Vision correction**: long-sightedness with a **converging** lens; short-sightedness with a **diverging** lens.
+  - long-sighted: the eye would focus a near object **behind the retina**, so a converging lens adds convergence and **pulls the image forward onto the retina**;
+  - short-sighted: a distant object is focused **in front of the retina**, so a diverging lens spreads the rays first and **pushes the focus back onto the retina**.
 
 **Common traps**
 - 0625 does **not** require the lens formula or magnification equation – do not waste time on them.
@@ -232,6 +243,7 @@ Sources:
 - **Digital vs analogue signals**: an analogue signal varies continuously; a digital signal has only two states (0 and 1).
 - Sound can be transmitted as a digital or an analogue signal.
 - **Benefits of digital signalling**: a higher rate of data transmission and a greater range because the signal can be regenerated accurately.
+- **Why a digital signal can be regenerated**: it has only **two levels**, so noise only matters if it is large enough to push the signal across the **decision threshold**; the receiver then rebuilds a clean 0 or 1 pulse, so the noise is not passed on and does not build up along the link.
 
 **Common traps**
 - All electromagnetic waves have the **same speed in a vacuum**; higher frequency does not mean faster.
@@ -245,7 +257,7 @@ Sources:
 
 - Sound is produced by **vibrating sources**.
 - Sound waves are **longitudinal**: regions of **compression** and **rarefaction** travel through the medium.
-- A **medium is needed**; sound cannot travel through a vacuum.
+- A **medium is needed**; sound cannot travel through a vacuum. Solids, liquids and gases can all carry sound.
 - The speed of sound in air is approximately **330–350 m/s** (often taken as 340 m/s).
 - **Measuring the speed of sound in air**: measure a known distance s and the time t taken, then `v = s / t` (e.g. two observers far apart: one fires a starting pistol, the other starts a stopwatch on seeing the flash and stops on hearing the sound; or use an echo method).
 - Audible range for humans: **20 Hz – 20 000 Hz**.
@@ -349,6 +361,7 @@ Sources:
 | **Longitudinal wave** | vibration parallel to the direction of propagation |
 | **Wavefront** | a line joining points that are in phase |
 | **Wavelength λ** | distance between consecutive points in phase |
+| **In phase** | same displacement and moving in the same direction |
 | **Frequency f** | number of complete waves passing a point per second (Hz) |
 | **Amplitude** | maximum displacement from the equilibrium position |
 | **Wave speed** | distance travelled per second; determined by the medium |
@@ -361,6 +374,7 @@ Sources:
 | **Total internal reflection** | complete reflection when light goes from denser to less dense medium with i > c |
 | **Refractive index n** | `n = sin i / sin r = v₁ / v₂` |
 | **Principal axis** | line through the centre of the lens, perpendicular to it |
+| **Optical centre** | centre point of the lens; a ray through it passes undeviated |
 | **Focal length** | distance from the lens to the principal focus |
 | **Principal focus** | point where rays parallel to the principal axis converge (or appear to diverge from) |
 | **Real image** | formed by actual rays; can be projected |

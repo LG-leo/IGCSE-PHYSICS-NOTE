@@ -238,6 +238,10 @@ Sources:
 - 磁感线的**疏密**表示磁场的相对强弱：越密越强。
 - **Plotting**: iron filings show the pattern; a **plotting compass** shows the direction.
 - 用**铁屑**显示磁感线形状，用**小磁针（plotting compass）** 确定方向。
+- **Iron filings:** lay a sheet of paper over the magnet, sprinkle iron filings thinly and tap gently — each filing becomes an induced magnet and lines up along the field, showing the pattern.
+- **铁屑法：** 把纸盖在磁铁上，薄薄撒一层铁屑并轻敲，每粒铁屑被磁化后沿磁场方向首尾相接排列，显示出磁场图案。
+- **Plotting compass:** mark where the N pole points, move the compass so that its S pole sits on the mark, mark the next N-pole position, and repeat to trace one field line; draw the arrow from N to S.
+- **小磁针描点法：** 先记下小磁针 N 极的指向，把磁针移到 S 极落在该点，再记新的 N 极位置，逐点连成一条磁感线；箭头由 N 极指向 S 极。
 - **Uses / 用途**:
   - Permanent magnets: compasses, permanent magnets in loudspeakers, door catches, fridge magnets.
   - 永久磁铁：指南针、扬声器中的永磁体、门吸、冰箱贴；
@@ -245,6 +249,8 @@ Sources:
   - 电磁铁：起重机、继电器、电动机、发电机、扬声器线圈。
 - Magnetic forces are due to **interactions between magnetic fields**.
 - 磁力来源于**磁场之间的相互作用**。
+- Each magnet brings its own field, and where the two fields overlap they **add**: between two like poles the two fields point in opposite directions there, so they oppose each other → repulsion; between unlike poles they point the same way and reinforce → attraction.
+- 每块磁铁都有自己的磁场，两个磁场叠加：同极之间在该处磁场方向相抗 → 相互排斥；异极之间方向相同、相互加强 → 相互吸引。
 
 **Common traps / 易错点**
 - Field lines are **imaginary** and never cross.
@@ -560,6 +566,8 @@ Sources:
 - 常见用法：与固定电阻组成分压器，把光强变化转成电压变化（路灯、光控开关、防盗报警）。以取 LDR 两端电压为例：光弱 → LDR 电阻大 → 分得电压大；光强 → 分得电压小。
 - The syllabus only requires: **resistance decreases as light intensity increases**; the mechanism and values above are not examined.
 - 考纲只要求：**光照增强 → LDR 电阻减小**；上述机制与数值不考。
+- The thermistor works the same way: temperature ↑ → more charge carriers are released → resistance ↓.
+- 热敏电阻同理：温度升高 → 载流子增多 → 电阻下降。
 
 > ⚠️ 上面的**机制**不考，但**分压器应用**（热敏电阻/LDR）是 4.3.3 的考点。
 
@@ -656,17 +664,31 @@ Sources:
   - **earth 地线**：安全保护。
 - A **switch must be connected to the live wire** so that the appliance is isolated when switched off.
 - **开关必须接在火线**上，断开开关时用电器才不带电。
+- **Explain why:** the **live** wire is at a high potential and the **neutral** is near earth potential. If the switch were in the neutral wire, switching off would leave the appliance still joined to the live wire; anyone touching it would then complete the path live → body → earth and receive a shock.
+- **为什么（4.4.2 要求 explain）：** 火线处于高电位，中性线接近地电位。若开关接在中性线上，关掉开关后用电器仍与火线相连；人一碰它就形成“火线 → 人体 → 大地”的通路，因而触电。
 - **Fuse**: melts when the current is too large; its rating should be **slightly greater** than the normal operating current.
 - **保险丝（fuse）**：电流过大时熔断；额定电流应**略大于**正常工作电流。
+- **Why it melts:** too large a current heats the thin fuse wire (`P = I²R`); when the wire reaches its melting point it melts and breaks the circuit.
+- **为什么熔断：** 电流过大使细熔丝发热（`P = I²R`），温度达到熔点时熔丝熔化、电路断开。
+- The fuse must also be in the **live** wire, for the same reason as the switch: once it has melted, the appliance is isolated from the high potential.
+- 保险丝也必须接在**火线**上，理由同开关：熔断后用电器就与高电位脱离。
 - **Trip switch**: switches off the circuit when there is excess current or a fault; it can be reset.
 - **跳闸开关（trip switch）**：过流或故障（如漏电）时切断电路，可复位。
+- **How it works:** the excess current makes an **electromagnet** strong enough to release a spring-loaded contact, so the circuit is broken quickly; unlike a fuse, no part is replaced — it is simply reset.
+- **工作原理：** 过流使**电磁铁**吸力增大，释放被弹簧拉住的触点，电路迅速断开；与保险丝不同，不需要更换零件，复位即可再用。
 - The trip-switch setting should be slightly above the normal operating current but below the rating of the cable it protects.
 - 跳闸开关的设定值应略高于正常工作电流，但低于它所保护电缆的额定电流。
+- **Choosing a fuse rating:** find the working current with `P = IV` (`I = P/V`), then choose a fuse rated **slightly above** that current (working 2.6 A → 3 A fuse), so normal use does not melt it but a fault does.
+- **怎么选保险丝额定值：** 先用 `P = IV`（即 `I = P/V`）算出工作电流，再选**略大于**它的额定值（工作 2.6 A → 3 A），正常使用不熔断、故障时熔断。
 - **Casing safety / 外壳安全**:
   - a metal casing must be **earthed**;
   - 金属外壳必须**接地（earthed）**；
   - or the appliance is **double-insulated**, with an insulating casing, so no earth connection is needed.
   - 或采用**双重绝缘（double insulation）**，外壳为绝缘材料，不需要接地。
+  - **Why earthing works:** if the insulation fails, the metal casing becomes live; a person touching it would complete a path through the body to earth. The earth wire holds the casing at **earth potential** (so there is no p.d. across the person) and lets a large current flow to earth, which melts the fuse or trips the switch.
+  - **接地为什么有效：** 绝缘一旦失效，金属外壳带电；人触碰时经人体到地形成通路。地线把外壳钳在地电位（人与外壳之间没有 p.d.），并让大电流经地线流入大地，使保险丝熔断或跳闸开关动作。
+  - **Why double insulation is enough:** a second insulating layer means a single fault cannot make the outer casing live, so the casing never becomes a shock hazard and no earth wire is needed.
+  - **双重绝缘为什么足够：** 多一层绝缘，单一故障不会让外壳带电，所以外壳不构成触电危险，不需要接地线。
 - A fuse without an earth wire still protects the circuit and cabling of a double-insulated appliance.
 - 双重绝缘电器即使**没有地线**，保险丝仍能保护电路和电缆。
 
@@ -692,6 +714,8 @@ Sources:
 
 - An e.m.f. is induced in a conductor when it **moves across a magnetic field** (cuts field lines) or when the **magnetic field linking it changes**.
 - **导体切割磁感线**，或**穿过导体的磁场发生变化**时，导体中会产生**感应 e.m.f.**。
+- **Magnetic flux**: the total number of magnetic field lines passing through a given area; the flux through a coil changes when the field strength, the area or the angle of the coil changes.
+- **磁通量（magnetic flux）：** 穿过某一面积的磁感线总数；磁场强弱、面积或线圈与磁场的夹角改变时，穿过线圈的磁通量就改变。
 - Experiment: moving a magnet into or out of a coil causes a galvanometer to deflect; alternatively, move a wire between the poles of a magnet.
 - 实验：磁铁插入/拔出线圈，检流计偏转；也可让导线在磁极之间运动。
 - **Factors affecting the magnitude of the induced e.m.f.**: speed of movement, strength of the magnetic field, number of turns on the coil, area of the coil.
@@ -762,6 +786,8 @@ Sources:
   - 继电器：电磁铁吸引衔铁，接通/断开另一电路；
   - Loudspeaker: the current-carrying coil experiences a force in the permanent magnet's field, making the cone vibrate.
   - 扬声器：通电线圈在永磁体磁场中受力，带动纸盆振动发声。
+  - **Why it makes sound:** the current is **alternating**, so it reverses every half cycle → the force on the coil reverses → the coil and the cone fixed to it are pushed in and out → the air vibrates → a sound wave of the same frequency as the a.c. is produced.
+  - **为什么发声：** 交流电每半周期反向 → 线圈受力方向反向 → 线圈连同纸盆往复振动 → 推动空气振动，发出与交流电同频率的声波。
 - For a **straight wire**, the field is stronger closer to the wire and is increased by a larger current.
 - **直导线**：离导线越近磁场越强；增大电流会增强磁场。
 - For a **solenoid**, the field is increased by a larger current, more turns and a soft-iron core.
@@ -1705,7 +1731,7 @@ E = P t
 | **Series circuit** | single path; current is the same everywhere |
 | **Parallel circuit** | branches; p.d. is the same across each branch |
 | **Potential divider** | arrangement of resistors to obtain a fraction of the supply p.d. |
-| **Thermistor** | NTC resistor: resistance decreases as temperature increases |
+| **Thermistor** | NTC (negative temperature coefficient) resistor: resistance decreases as temperature increases |
 | **LDR** | light-dependent resistor: resistance decreases as light intensity increases |
 | **Diode** | component that allows current in one direction only |
 | **LED** | diode that emits light when conducting |

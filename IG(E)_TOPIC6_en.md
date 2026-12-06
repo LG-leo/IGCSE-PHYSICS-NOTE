@@ -59,8 +59,11 @@ This topic assumes you already know the four things below. If not, spend ten min
 - The Earth is a planet that rotates on its **tilted axis** once every **approximately 24 hours**.
   - The Earth is opaque, so only the half facing the Sun is illuminated; rotation carries each place into and out of the illuminated half → **day and night**;
   - Rotation also causes the **apparent daily motion of the Sun** (rising in the east and setting in the west).
+    - The Earth spins from **west to east**, so the Sun only **appears** to rise in the east and set in the west: it is the Earth that turns, not the Sun that travels round the Earth.
 - The Earth orbits the Sun once every **approximately 365 days**; this explains the **periodic nature of the seasons**.
   - The tilt of the axis changes the Sun's **altitude** and the **length of the day** during the year → different amounts of solar radiation are received in different seasons.
+  - **The axis keeps pointing in the same direction in space** for the whole orbit (the North Pole always points the same way), so one hemisphere is tilted towards the Sun for half the year and away from it for the other half;
+  - **Altitude of the Sun** = the angle of the Sun above the horizon: a larger altitude means the same amount of energy is concentrated on a **smaller area**, so **more radiation is received per unit area** → the warmer season.
 - The Moon orbits the Earth once every **approximately one month**; this explains the **periodic cycle of the Moon's phases**.
   - The Moon does not emit light; we see the half illuminated by the Sun. As the Sun–Earth–Moon positions change, the fraction of the illuminated half that we can see changes → moon phases.
 - **Average orbital speed**: `v = 2πr / t`
@@ -70,7 +73,7 @@ This topic assumes you already know the four things below. If not, spend ten min
 
 **Common traps**
 - Day/night is caused by **rotation**; seasons are caused by **revolution + axial tilt**, not by changing distance from the Sun.
-- In `v = 2πr/t`, r must be the distance from the **centre** of the central body; add the radius of the central body if an altitude is given.
+- In `v = 2πr/t`, r must be the distance from the **centre** of the central body; add the radius of the central body if an altitude is given (here an *altitude* is a height above the surface — a different meaning from the Sun's altitude in 6.1.1).
 
 #### 6.1.2 The Solar System
 
@@ -82,6 +85,8 @@ This topic assumes you already know the four things below. If not, spend ten min
   - smaller bodies, including **comets** and natural satellites.
 - The four planets nearest the Sun are **rocky and small**; the four furthest from the Sun are **gaseous and large**. This difference is explained by the **accretion model** of Solar System formation, including:
   - the model's dependence on **gravity**;
+    - **gravity** pulls the gas and dust together (gravitational collapse): gravitational potential energy → kinetic energy → **thermal energy** from collisions and friction, so the **centre and the inner disc are the hottest** and the temperature falls with distance from the Sun;
+    - that temperature gradient is why the outer disc stays cold enough for ices and gases to remain, while only rock and metal can condense in the inner disc → small rocky planets **inside**, large gaseous planets **outside**;
   - the presence of many elements in interstellar clouds of gas and dust;
   - the **rotation** of material in the cloud and the formation of an **accretion disc**;
   - the **inner disc being hot** (only rock and metal condense) and the **outer disc cold** (ices and gases accumulate) — hence small rocky inner planets and large gaseous outer planets.
@@ -90,12 +95,14 @@ This topic assumes you already know the four things below. If not, spend ten min
   - **Why:** the field is produced by mass and spreads out over a larger area further from the source. So a more massive planet has a stronger surface field, and a point closer to its centre feels a stronger field. *(The exact weakening follows an inverse-square law — beyond the syllabus; understanding only.)*
 - Calculate the time for light to travel a significant distance, e.g. between objects in the Solar System: `t = d / c`, where `c = 3.0 × 10⁸ m/s`.
 - The Sun contains **most of the mass** of the Solar System; this explains why the planets orbit the Sun.
+  - the greater the mass, the **stronger the gravitational field** it produces; because the Sun holds most of the mass, its pull **dominates** the pull of every planet and moon → the planets orbit the **Sun**, not one another;
 - The force that keeps an object in orbit around the Sun is the **gravitational attraction of the Sun**.
 - Planets, minor planets and comets have **elliptical orbits**; the Sun is **not at the centre** of the ellipse (except when the orbit is approximately circular).
 - Analyse and interpret planetary data: orbital distance, orbital duration, density, surface temperature and gravitational field strength at the surface.
 - **Light-year**: the **distance** light travels in a vacuum in one year, `1 ly ≈ 9.5 × 10¹⁵ m`; a unit of distance, not time.
 - As distance from the Sun increases: the Sun's gravitational field becomes weaker and the planets' **orbital speeds decrease**.
 - An object in an elliptical orbit travels **faster when it is closer to the Sun**; this can be explained by **conservation of energy** (lower potential energy, higher kinetic energy near the Sun).
+  - **Perihelion** is the point of the orbit **closest to the Sun** (fastest); **aphelion** is the point **furthest from the Sun** (slowest).
 
 **Common traps**
 - A light-year is a unit of **distance**, not time.
@@ -144,6 +151,8 @@ This topic assumes you already know the four things below. If not, spend ten min
 - The Milky Way is one of **many billions of galaxies** making up the Universe; its diameter is approximately **100 000 light-years**.
 - **Redshift**: an increase in the observed **wavelength** of electromagnetic radiation emitted from **receding** stars and galaxies.
 - Light emitted from distant galaxies appears **redshifted** compared with light emitted on Earth.
+  - a longer observed **wavelength** shows that the galaxy is **receding**; all distant galaxies show redshift, and the **further** a galaxy is, the **faster** it recedes;
+  - so it is **space itself** that is stretching, not galaxies flying through space; running the expansion backwards gives a **very hot, very dense initial state** → the **Big Bang**.
 - Redshift is evidence that the **Universe is expanding** and supports the **Big Bang theory**.
 - **Cosmic microwave background radiation (CMBR)**: microwave radiation of a specific frequency observed at all points in space around us.
 - The CMBR was produced **shortly after the Universe was formed**; as the Universe expanded, this radiation was stretched into the **microwave** region of the electromagnetic spectrum.

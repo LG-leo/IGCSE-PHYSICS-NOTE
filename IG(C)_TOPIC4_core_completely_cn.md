@@ -157,7 +157,7 @@
 | variable resistor | resistance can be varied |
 | potential divider | two resistors in series; tapped output voltage |
 | heater | electrical energy → internal energy |
-| thermistor (NTC only) | resistance **decreases** as temperature increases |
+| thermistor (NTC only) | resistance **decreases** as temperature increases; **NTC** = **negative temperature coefficient** — heating releases more charge carriers, so the resistance falls |
 | LDR (light-dependent resistor) | resistance **decreases** as light intensity increases |
 | lamp | electrical energy → light/heat |
 | motor | electrical energy → kinetic energy |
@@ -179,7 +179,7 @@
 | variable resistor | 电阻可调 |
 | potential divider | 分压（两电阻串联，从分压点取出电压） |
 | heater | 电能 → 内能 |
-| thermistor（NTC only） | 温度升高 → 电阻**减小** |
+| thermistor（NTC only） | 温度升高 → 电阻**减小**；**NTC** = **negative temperature coefficient**（负温度系数）：温度升高 → 载流子增多 → 电阻下降 |
 | LDR（light-dependent resistor） | 光照增强 → 电阻**减小** |
 | lamp | 电能 → 光/热 |
 | motor | 电能 → 动能 |
@@ -227,6 +227,8 @@
   - 潮湿环境（damp conditions）；
   - excess current from overloading plugs, extension leads, single and multiple sockets on a mains supply.
   - 插头、延长线、单/多插座**过载**导致过大电流。
+  - Why they are dangerous: damaged insulation exposes the live conductor; overheating melts the insulation and may start a fire; damp conditions lower the resistance of the body, so at the same voltage a larger current flows through it and the shock is more dangerous.
+  - 危险成因：绝缘损坏使火线裸露；电缆过热使绝缘熔化甚至起火；**潮湿使人体电阻降低**，同样电压下通过人体的电流更大，触电更危险。
 - **Mains circuit**:
 - **市电三线**：
   - **live (line)** wire: at a high potential;
@@ -237,16 +239,30 @@
   - **earth 地线**：安全保护。
 - A **switch must be connected to the live wire** so that the appliance is isolated when switched off.
 - **开关必须接在火线**上，断开开关时用电器才不带电。
+- If the switch were placed in the neutral wire, the lamp would still be connected to the live wire when switched off, so a person changing the bulb could be electrocuted.
+- 若开关接在**中性线**上，关断后灯具仍与**火线**相连，人换灯泡时就会触电。
 - **Fuse**: melts when the current is too large; its rating should be **slightly greater** than the normal operating current.
 - **保险丝（fuse）**：电流过大时熔断；额定电流应**略大于**正常工作电流。
+- Mechanism: a current larger than the rating heats the fuse wire until it melts, breaking the circuit before the cables overheat.
+- 熔断机理：电流超过额定值 → 熔丝发热 → 熔丝熔断，在电缆过热之前切断电路。
+- The fuse, like the switch, must be fitted in the **live** wire; in the neutral wire the appliance would still be connected to the live wire after the fuse had blown.
+- **保险丝同样必须接在火线上**，理由与开关相同：若接在中性线上，熔断后用电器仍与火线相连。
 - **Trip switch**: switches off the circuit when there is excess current or a fault; it can be reset.
 - **跳闸开关（trip switch）**：过流/漏电时切断电路，可复位。
+- Mechanism: the excess current operates an electromagnet (or heats a bimetallic strip), which releases a spring-loaded latch, so the contacts open in a fraction of a second.
+- 跳闸机理：过大电流使电磁铁动作（或使双金属片受热弯曲），释放弹簧锁扣，触点在极短时间内断开。
 - **Casing safety**:
 - **外壳安全**：
   - a metal casing must be **earthed**;
   - 金属外壳必须**接地（earthed）**；
+  - Fault path: the insulation fails → the live wire touches the metal casing → the casing is at a high potential → a person touching it drives a current through the body to earth (electric shock).
+  - 故障回路：绝缘失效 → 火线碰到金属外壳 → 外壳带电（高电势）→ 人一接触，电流就经人体流入大地 → 触电。
+  - Earthing holds the casing at earth potential and lets a large current flow through the earth wire to blow the fuse or trip the switch, so the supply is cut off.
+  - 接地把外壳钳在地电势；故障时大电流经地线流走，使保险丝熔断或跳闸开关断开，从而切断电源。
   - or the appliance is **double-insulated**, with an insulating casing, so no earth connection is needed.
   - 或采用**双重绝缘（double insulation）**，外壳为绝缘材料，不需要接地。
+  - With double insulation the casing is an insulator, so it cannot become live and no earth wire is needed.
+  - 采用双重绝缘时外壳是绝缘体，不会带电，因此不需要地线。
 - A fuse without an earth wire still protects the circuit and cabling of a double-insulated appliance.
 - 双重绝缘电器即使**没有地线**，保险丝仍能保护电路和电缆。
 
@@ -311,6 +327,8 @@
 
 - A current-carrying coil in a magnetic field may experience a **turning effect**.
 - 通电线圈在磁场中可能受到**转动力矩**。
+- The current in the two sides of the coil flows in **opposite directions**, so the forces on those two sides act in **opposite directions**; the pair of forces forms a **couple** that turns the coil.
+- 线圈两侧的**电流方向相反** → 两侧**受力方向相反** → 两个力形成**力偶**，使线圈转动。
 - The turning effect is increased by: **more turns on the coil, a larger current, a stronger magnetic field**.
 - 增强转动效果：**增加线圈匝数、增大电流、增强磁场**。
 
@@ -319,9 +337,9 @@
 - An e.m.f. is induced in a conductor when it **moves across a magnetic field** (cuts field lines) or when the **magnetic field linking it changes**.
 - **导体切割磁感线**，或**穿过导体的磁场发生变化**时，导体中会产生**感应 e.m.f.**。
 - Experiment: moving a magnet into or out of a coil causes a galvanometer to deflect.
-- 实验：磁铁插入/拔出线圈，电流计偏转；导体在磁场中运动。
+- 实验：磁铁插入/拔出线圈，电流计偏转。
 - **Factors affecting the magnitude of the induced e.m.f.**: speed of movement, strength of the magnetic field, number of turns on the coil.
-- **影响感应 e.m.f. 大小的因素**：运动速度、磁场强弱、线圈匝数（切割方式/角度也有影响）。
+- **影响感应 e.m.f. 大小的因素**：运动速度、磁场强弱、线圈匝数。
 
 #### 4.5.6 变压器（The Transformer）
 
@@ -435,7 +453,7 @@
 | **Resistance** | `R = V/I`; unit ohm (Ω) |
 | **Series circuit** | single path; current is the same everywhere |
 | **Parallel circuit** | branches; p.d. is the same across each branch |
-| **Thermistor** | NTC resistor: resistance decreases as temperature increases |
+| **Thermistor** | **NTC** = **negative temperature coefficient**: resistance decreases as temperature increases, because heating releases more charge carriers |
 | **LDR** | light-dependent resistor: resistance decreases as light intensity increases |
 | **Relay** | switch operated by an electromagnet |
 | **Live / neutral / earth** | the three wires of a mains circuit; earth is for safety |
@@ -459,7 +477,7 @@
 | **Resistance**（电阻） | `R = V/I`，单位 Ω |
 | **Series circuit**（串联） | 只有一条路径，电流处处相同 |
 | **Parallel circuit**（并联） | 多条支路，各支路电压相同 |
-| **Thermistor**（热敏电阻） | NTC：温度升，电阻降 |
+| **Thermistor**（热敏电阻） | NTC：温度升，电阻降（**NTC** = **negative temperature coefficient**，负温度系数；温度升高 → 载流子增多 → 电阻下降） |
 | **LDR**（光敏电阻） | 光照增强，电阻减小 |
 | **Relay**（继电器） | 用电磁铁控制的开关 |
 | **Live / neutral / earth**（火线/中性线/地线） | 市电三根线，地线用于保护 |

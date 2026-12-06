@@ -24,6 +24,8 @@
 4. **电磁波**：γ 射线是**电磁波**，不带电、无质量、以光速传播，能量高。
    - Gamma rays are electromagnetic waves: no charge, no mass, travel at the speed of light.
 
+> ⚠️ **“电离强弱”要比“单位路径上的离子对数”，不是比单个粒子的能量**：γ 不带电，与物质作用的概率极低，**每 cm 产生的离子对很少**；α 带电又慢，**每 cm 离子对极多**。所以 γ 单个光子能量最高，电离能力反而**最弱**（见 5.2.2）。
+
 > 🧠 **一句话串起来**：原子核不稳定 → 放出粒子或电磁波 → 粒子靠动能和电荷去**电离**别的原子 → 我们用"电离能力 / 穿透能力"区分 α、β、γ，用"半衰期"描述它们衰减多快。
 
 ## Part 1: 考纲结构（Syllabus Structure）
@@ -86,7 +88,7 @@
 #### 5.2.1 放射性的探测（Detection of Radioactivity）
 
 - **Background radiation**: ionising radiation that is always present in the environment.
-- **背景辐射（background radiation）**：环境中天然存在的电离辐射。
+- **本底辐射（background radiation）**：环境中天然存在的电离辐射。
 - Main sources:
 - 主要来源：
   1. **radon gas** (from rocks and soil);
@@ -123,6 +125,9 @@
 | **β⁻** | 高速电子 `^0_-1 e` | −1 | 中等 | 中等（几 mm 铝） |
 | **γ** | 高频电磁波/光子 | 0 | **最弱** | **最强**（厚铅/混凝土） |
 
+> **Why the order is α > β > γ (mechanism, qualitatively):** α is charged, heavy and slow, so it collides with almost every atom on its path and knocks electrons out → very dense ionisation, which is why paper stops it. β is charged but light and fast, so its collisions are fewer and weaker → medium. γ has no charge, so it rarely interacts at all; when it does knock an electron out, that **ejected electron** goes on to ionise further atoms → few ion pairs, so weakest ionising yet most penetrating.
+> **为什么顺序是 α > β > γ（机制，定性）**：α 带电、重、慢，沿途几乎撞上每个原子并打出电子 → 电离最密集，所以一张纸就能挡住；β 带电但轻、快，碰撞更少更弱 → 中等；γ 不带电，极少与物质作用；偶尔击出一个电子，这个**被击出的电子**再去电离别的原子 → 离子对很少，所以电离最弱、穿透最强。
+
 > Syllabus note: **β⁺ is not included**; "β" refers to the β⁻ particle.
 > 考纲说明：**β⁺ 不考**；β 指 β⁻ 粒子。
 
@@ -134,6 +139,8 @@
 - **放射性衰变**：不稳定原子核自发发射 α 粒子、β 粒子或 γ 辐射，变成更稳定的核；过程**自发、随机**。
 - After **α or β decay**, the nucleus changes into that of a **different element**.
 - 发生 **α 衰变或 β 衰变**后，原子核变成**另一种元素**。
+  - **Why the element changes:** α decay lowers the proton number by 2 (2 protons and 2 neutrons leave); β decay turns a neutron into a proton, so the proton number rises by 1. Proton number decides the element, so a different proton number means a **different element**. *(Core does not need nuclide equations — those are Supplement.)*
+  - **为什么会变成另一种元素**：α 衰变质子数减 2（带走 2 个质子和 2 个中子）；β 衰变时一个中子变成质子，质子数加 1。质子数决定元素种类，质子数一变，元素就变了。*（Core 不要求写核素方程，那是 Supplement。）*
 
 #### 5.2.4 半衰期（Half-life）
 
@@ -146,7 +153,7 @@
   - the count rate falls by the same factor.
   - 计数率也按同样比例下降。
 - Half-life can be found from **tables or decay curves**; Core calculations do **not** include background.
-- 可从**表格或衰变曲线**求半衰期；Core 计算**不涉及背景**。
+- 可从**表格或衰变曲线**求半衰期；Core 计算**不涉及本底**。
 
 > 🧪 **算例：** 初始 800 counts/min，30 天后 200 counts/min。800 → 400 → 200 是 2 个半衰期 → 半衰期 = 30 ÷ 2 = 15 天。
 > 🧪 **Worked example 2 (fraction and time):** an isotope has a half-life of **12 days** and a sample starts at **960 counts/min**. (a) What fraction remains after 4 half-lives? `(1/2)^4 = 1/16`. (b) What is the count rate after 48 days? 48 ÷ 12 = 4 half-lives, so 960 ÷ 16 = **60 counts/min**. *(Core: no background correction in these calculations.)*
@@ -251,7 +258,7 @@
 | **Background radiation** | ionising radiation naturally present in the environment |
 | **Count rate** | counts per unit time (counts/s or counts/min) |
 | **Spontaneous** | happening without external trigger |
-| **Random** | impossible to predict which nucleus decays or when |
+| **Random** | impossible to predict **which** nucleus decays, **when** it decays, or **in which direction** the emission goes |
 | **Radioactive decay** | unstable nucleus emits radiation and becomes more stable |
 | **Half-life** | time for half the nuclei in a sample to decay |
 | **Mutation** | change in genetic material caused by radiation |
@@ -275,10 +282,10 @@
 | **Gamma radiation**（γ 辐射） | 高频电磁波/光子 |
 | **Ionising**（电离） | 使原子失去电子形成离子 |
 | **Penetrating power**（穿透能力） | 穿过物质的本领 |
-| **Background radiation**（背景辐射） | 环境中天然存在的电离辐射 |
+| **Background radiation**（本底辐射，也写作“背景辐射”） | 环境中天然存在的电离辐射 |
 | **Count rate**（计数率） | 单位时间计数（counts/s 或 /min） |
 | **Spontaneous**（自发） | 不受外界触发，自行发生 |
-| **Random**（随机） | 无法预测哪一个核、何时衰变 |
+| **Random**（随机） | 无法预测**哪一个**核、**何时**衰变，也**无法预测发射的方向** |
 | **Radioactive decay**（放射性衰变） | 不稳定核发射辐射变成更稳定的核 |
 | **Half-life**（半衰期） | 一半核衰变所需时间 |
 | **Mutation**（突变） | 辐射导致基因改变 |
@@ -296,7 +303,7 @@
 3. Can you write nuclide notation and define isotopes?
 3. 核素符号会写？同位素定义能说？
 4. Do you know the four sources of background radiation?
-4. 背景辐射的四个来源？
+4. 本底辐射的四个来源？
 5. Can you compare α, β and γ in nature, charge, ionising power and penetrating power?
 5. α/β/γ 的本质、电荷、电离能力、穿透能力能列表？
 6. Can you define half-life, use `(1/2)^n`, and find half-life from a curve?

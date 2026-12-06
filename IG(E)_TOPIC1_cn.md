@@ -90,10 +90,12 @@ Sources:
 - 求**两个互相垂直的矢量**的合力：可用计算或作图，**只限力或速度**（官方 1.1 第 7 条）。
   - magnitude: `R = √(F₁² + F₂²)`;
   - 大小：`R = √(F₁² + F₂²)`；
-  - direction: `tan θ = F₂ / F₁` (relative to F₁);
-  - 方向：`tan θ = F₂ / F₁`（相对 F₁）。
-  - **Past-paper example (0625/42 Feb/March 2023 Q1)**: a boat crosses at 3.5 m/s while a current of 2.5 m/s flows at right angles; `R = √(3.5² + 2.5²) ≈ 4.3 m/s`, and `tan θ = 3.5/2.5` → θ ≈ 54° to the bank.
-  - **真题例（0625/42 Feb/March 2023 Q1）**：船横渡速度 3.5 m/s，水流 2.5 m/s 与之垂直；`R = √(3.5² + 2.5²) ≈ 4.3 m/s`，`tan θ = 3.5/2.5` → θ ≈ 54°（相对河岸）。
+  - direction: `tan θ = opposite / adjacent`, where θ is measured **from** the adjacent side (the side touching θ); label the two sides of the triangle first – there is no fixed `F₁`/`F₂` order;
+  - the hypotenuse is always the **resultant R**, so the **opposite** side (the one across from θ) goes on top and the **adjacent** side on the bottom;
+  - 方向：`tan θ = 对边 / 邻边`，θ 从**邻边**方向量起（邻边就是紧挨着 θ 的那条边）；先把三角形的对边/邻边标出来再代入，没有固定的 F₁/F₂ 顺序；
+  - 斜边一定是**合力 R**，所以分子永远取“对边”、分母永远取“邻边”，与下标 1、2 无关；
+  - **Past-paper example (0625/42 Feb/March 2023 Q1)**: a boat crosses at 3.5 m/s while a current of 2.5 m/s flows at right angles; `R = √(3.5² + 2.5²) ≈ 4.3 m/s`, and `tan θ = 3.5/2.5` (3.5 m/s is the side opposite θ, 2.5 m/s the side adjacent to θ) → θ ≈ 54° to the bank.
+  - **真题例（0625/42 Feb/March 2023 Q1）**：船横渡速度 3.5 m/s，水流 2.5 m/s 与之垂直；`R = √(3.5² + 2.5²) ≈ 4.3 m/s`，`tan θ = 3.5/2.5`（3.5 m/s 是对边，2.5 m/s 是邻边）→ θ ≈ 54°（相对河岸）。
 
 **Common traps / 易错点**
 - Micrometer screw gauge and vernier caliper are **not part of 0625 2026–2028**; do not memorise their names or precisions.
@@ -168,6 +170,12 @@ Sources:
 - 把重量理解为**重力场对质量的作用效果**。
 - **Gravitational field strength**: `g = W / m`, unit **N/kg**; it is equivalent to the **acceleration of free fall** (m/s²).
 - **重力场强度**：`g = W / m`，单位 **N/kg**；它等于**自由落体加速度**（m/s²）。
+  - **Unit bridge**: `1 N/kg = 1 (kg·m/s²) / kg = 1 m/s²` – N/kg and m/s² are the same unit written in two ways;
+  - **What each reading means**: N/kg says "how many newtons of weight act on each kilogram"; m/s² says "how many metres per second the speed changes every second when weight is the only force";
+  - in free fall weight is the only force, so "weight per kilogram" *is* "acceleration per kilogram" – `W/m` and the free-fall acceleration must be the same number.
+  - **单位桥**：`1 N/kg = 1 (kg·m/s²) / kg = 1 m/s²`——N/kg 与 m/s² 是同一个单位的两种写法；
+  - **两个读法**：N/kg 说的是“每千克质量受到多少牛的重量”；m/s² 说的是“只受重量时，每秒速度变化多少 m/s”；
+  - 自由落体时重量是唯一的力，所以“每千克受到的重量”就是“每千克得到的加速度”，`W/m` 与自由落体加速度必然数值相同。
 - Balances can be used to compare masses/weights.
 - 天平（balances）可用来比较质量/重量。
 
@@ -234,6 +242,12 @@ Sources:
 - **阻力（drag）**：物体在液体或气体（如空气阻力）中运动时受到的阻力。
 - Sketch, plot and interpret **load–extension graphs** for an elastic solid; describe the experimental procedure.
 - 会画、会解释**弹性固体的载荷–伸长（load–extension）图**，并描述实验步骤。
+  - **Procedure**: clamp the spring vertically and record its **original length**; add **one known mass at a time**, let it settle, record the new length, then find the **extension x = new length − original length** and the **load F = m g**;
+  - **Control the variables**: same spring (same k), masses added **vertically and gently**, never beyond the point where the line starts to bend, so the load is the only quantity changed;
+  - **Plot and interpret**: plot **F on the y-axis against x on the x-axis**; a **straight line through the origin** means the extension is **directly proportional** to the load (`F ∝ x`), and the point where the line begins to bend is the limit of proportionality.
+  - **实验步骤**：把弹簧竖直夹好，先记**原长**；**每次只加一个已知砝码**，待静止后记总长度，则**伸长量 x = 现长 − 原长**、**载荷 F = m g**；
+  - **控制变量**：同一根弹簧（同样的 k）、砝码**竖直轻放**、不越过直线开始弯曲的那一点，全程只改变载荷；
+  - **作图与结论**：横轴画**伸长量 x**、纵轴画**载荷 F**；得到**过原点的直线**就说明伸长量与载荷**成正比**（`F ∝ x`），直线开始弯曲的点即比例极限。
 - **Spring constant**: `k = F / x`, unit N/m.
 - **弹簧常数**：`k = F / x`，单位 N/m。
 - **Limit of proportionality**: the point beyond which the load–extension graph is no longer a straight line; identify it on a graph.
@@ -292,6 +306,12 @@ Sources:
 - **重心**：物体重力作用的点。
 - Experiment: use a **plumb line** to find the centre of gravity of an irregular plane lamina.
 - 实验：用**铅垂线**确定不规则薄板的重心。
+  - **Step 1**: make a small hole near one edge and let the lamina **hang freely** from a pin through it, so that it settles with the weight acting through the pivot;
+  - **Step 2**: hang a **plumb line** from the same pin and **draw a line on the lamina along the thread**; then repeat from a **second hole in a different position** and draw the second line;
+  - **Step 3**: the **intersection of the two drawn lines** is the centre of gravity – check it by hanging the lamina from that point, when it should balance in any orientation.
+  - **第 1 步**：在薄板靠近边缘处打一个小孔，用针穿过它让薄板**自由悬挂**，静止后重力作用线必过悬点；
+  - **第 2 步**：在同一悬点挂**铅垂线**，沿细线在薄板上**画一条直线**；再换另一个位置的小孔重复一次，画出第二条线；
+  - **第 3 步**：两条线的**交点就是重心**；把薄板悬挂在该点检验——它应在任意方向都能平衡。
 - **Stability**: a lower centre of gravity and a wider base make an object more stable.
 - **稳定性**：重心越低、底面积越大，物体越稳定。
 
@@ -350,6 +370,8 @@ Sources:
 - 重力势能变化：`ΔGPE = m g Δh`。
 - Apply conservation of energy to **complex multi-stage processes**, including **Sankey diagrams**.
 - 用能量守恒分析**多阶段复杂过程**，包括 **Sankey 图**。
+  - a **Sankey diagram** is an energy flow diagram in which the **width of each arrow is proportional to the energy** it represents, so a wider arrow means a larger energy transfer;
+  - **Sankey 图**是能量流向图，图中**箭头宽度与它代表的能量成正比**——箭头越宽，表示能量转移越大。
 
 **Common traps / 易错点**
 - Distinguish **energy stores** from **energy transfers**; energy is not a force.
@@ -398,8 +420,24 @@ Sources:
   - **风能**（最终来自太阳）；
   - refer to the boiler, turbine and generator where used.
   - 需要时说明锅炉、涡轮机、发电机的作用。
+  - **boiler → turbine → generator**: burning fuel (or nuclear fission, or hot rock) turns water into **steam** in a **boiler**; the steam is forced through a **turbine** and spins it, and the turbine shaft drives a **generator** that makes electricity;
+  - **fossil fuels and biofuels** burn to heat the boiler water, **nuclear** fuel heats it by fission and **geothermal** heat comes from hot rock – all four then follow steam → turbine → generator;
+  - **water** (hydroelectric dam, waves, tides) and **wind** spin the **turbine** **directly**, so no boiler is needed;
+  - **solar cells** turn sunlight **directly** into electricity; **solar panels** absorb the Sun's infrared to **heat water** – neither needs a turbine.
+  - **锅炉 → 涡轮机 → 发电机**：燃料燃烧（或核裂变、或地下热岩）在**锅炉**里把水变成**蒸汽**；蒸汽冲过**涡轮机**使其转动；涡轮机轴带动**发电机**发电；
+  - **化石燃料、生物燃料**燃烧加热锅炉水，**核燃料**靠裂变加热锅炉水，**地热**用地下热岩加热水——这四类之后都走“蒸汽 → 涡轮机 → 发电机”；
+  - **水**（水坝水力、波浪、潮汐）和**风**直接推动**涡轮机**，不需要锅炉；
+  - **太阳能电池（solar cells）**把阳光**直接**变成电；**太阳能热水器（solar panels）**吸收太阳红外线**加热水**——这两者都不需要涡轮机。
 - Compare advantages/disadvantages in terms of **renewability, availability, reliability, scale and environmental impact**.
 - 从**可再生性、可用性、可靠性、规模、环境影响**比较各能源的优缺点。
+  - **Renewability / availability**: wind, solar, hydro, wave, tidal, geothermal and biofuels are replaced naturally, while fossil fuels and nuclear fuel are **finite**; geothermal and large dams are only available in some places;
+  - **Reliability**: wind and solar are **intermittent** (no wind or no sun → no output); tidal is regular but periodic; hydro and geothermal are steadier but depend on the site;
+  - **Scale**: one wind turbine or solar panel gives a small output, so many of them are needed; a dam or nuclear station gives a large output from one site;
+  - **Environmental impact**: fossil fuels release CO₂ (global warming) and SO₂; nuclear produces radioactive waste; dams flood land and damage habitats; wind turbines are noisy and visual; solar farms need large areas.
+  - **可再生性/可用性**：风、太阳、水力、波浪、潮汐、地热和生物燃料可自然补充；化石燃料与核燃料**储量有限**；地热、大坝等只在部分地区可用；
+  - **可靠性**：风能和太阳能**间歇**（无风或阴天就没有输出）；潮汐有规律但具周期性；水力与地热较稳定，但取决于地点；
+  - **规模**：单个风机或太阳能板输出小，需要大量并网才有规模；一个大坝或核电站单站输出很大；
+  - **环境影响**：化石燃料排放 CO₂（全球变暖）和 SO₂；核能产生放射性废料；水坝淹没土地、破坏栖息地；风机有噪声与视觉影响；太阳能场占地大。
 - Understand **efficiency** qualitatively and calculate it:
 - 定性理解**效率**，并会计算：
   - `% efficiency = useful energy output / total energy input × 100%`;
@@ -444,10 +482,14 @@ Sources:
 
 - **Pressure**: force per unit area, `P = F / A`, unit Pa (N/m²).
 - **压力（压强）**：单位面积上的力，`P = F / A`，单位 Pa（N/m²）。
-- Describe how pressure varies with force and area in everyday examples (e.g. knife edge, pin).
-- 压力随**力**增大而增大，随**面积**增大而减小；结合刀刃、图钉等例子说明。
+- Describe how pressure varies with force and area in everyday examples: for the same force a **smaller area** gives a **greater** pressure, and for the same area a **larger force** gives a **greater** pressure (e.g. knife edge, pin).
+- 结合刀刃、图钉等日常例子说明压强随力和面积的变化：力相同时**面积越小压强越大**，面积相同时**力越大压强越大**。
 - Describe qualitatively how pressure beneath the surface of a liquid changes with **depth** and **density**.
 - 定性描述液体内部压力随**深度**和**液体密度**的变化。
+  - **deeper → greater pressure**: a deeper point has a **taller column of liquid above it**, and that column has more weight pressing on the same area, so the pressure is greater;
+  - **denser → greater pressure**: at the same depth a denser liquid has more **mass per unit volume**, so the same column is heavier and the pressure is greater.
+  - **越深 → 压强越大**：位置越深，其**上方液柱越高**，这段液柱更重、压在同样面积上，所以压强更大；
+  - **密度越大 → 压强越大**：同样深度下，密度大的液体**单位体积质量更大**，同样的液柱更重，所以压强更大。
 - Change in pressure beneath a liquid surface: `Δp = ρ g Δh`.
 - 液体表面下压力变化：`Δp = ρ g Δh`。
 

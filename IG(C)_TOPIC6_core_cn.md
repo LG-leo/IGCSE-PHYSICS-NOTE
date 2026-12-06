@@ -57,8 +57,12 @@
   - 地球不透明，只有面向太阳的一半被照亮；自转使同一地点不断进入/离开被照亮区域 → **昼夜交替**；
   - Rotation also causes the **apparent daily motion of the Sun** (rising in the east and setting in the west).
   - 自转也造成太阳的**周日视运动**（东升西落）。
+    - The Earth spins **from west to east**, so the Sun merely **appears** to move from east to west across the sky; the apparent motion is what an observer sees, not a real motion of the Sun.
+    - 地球**自西向东**自转，所以太阳只是**看起来**东升西落——“**视**”指观测到的表象，不是太阳真的在绕地球转。
 - The Earth orbits the Sun once every **approximately 365 days**; this explains the **periodic nature of the seasons**.
 - 地球绕太阳公转一周约 **365 天**，由此解释**季节的周期性**。
+  - One premise must be stated: the **direction** of the tilted axis stays the **same throughout the orbit**, so different hemispheres lean towards the Sun at different times of year.
+  - 必须补一个前提：**地轴指向在公转全程保持不变**，所以一年中不同时期倾斜朝向太阳的半球不同。
   - The tilt of the axis changes the Sun's **altitude** and the **length of the day** during the year → different amounts of solar radiation are received in different seasons.
   - 地轴倾斜使一年中不同时期太阳的**高度角**和**昼长**发生变化 → 不同季节获得的太阳辐射不同。
 - The Moon orbits the Earth once every **approximately one month**; this explains the **periodic cycle of the Moon's phases**.
@@ -75,31 +79,41 @@
   - **eight named planets**, in order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune;
   - **八颗行星**，按离太阳由近到远：水星、金星、地球、火星、木星、土星、天王星、海王星；
   - **minor planets**, including **dwarf planets** such as Pluto and **asteroids** in the asteroid belt;
-  - **矮行星与小天体（minor planets）**：包括**矮行星**（如冥王星）与**小行星**（主要在火星与木星之间的**小行星带**）；
+  - **minor planets（含 dwarf planets 与 asteroids）**：包括**矮行星**（dwarf planets，如冥王星）与**小行星**（asteroids，主要在火星与木星之间的**小行星带**）；
   - **moons** that orbit the planets;
   - 绕行星运动的**卫星（moons）**；
   - smaller bodies, including **comets** and natural satellites.
   - 更小的天体，包括**彗星**和天然卫星。
+  - a **natural satellite** is a body that orbits a planet (or a smaller body), e.g. the Moon orbiting the Earth;
+  - **natural satellite**（天然卫星）指绕行星（或小天体）运行的天体，例如绕地球运行的月球；
 - The four planets nearest the Sun are **rocky and small**; the four furthest from the Sun are **gaseous and large**. This difference is explained by the **accretion model** of Solar System formation, including:
 - 四颗最靠近太阳的行星**小而岩石质**；四颗最远的行星**大而气态**。用**吸积模型**解释这种差异：
   - the model's dependence on **gravity**;
   - 形成过程依赖**引力**；
+  - gravity pulls the cloud together → the infalling material loses **gravitational potential energy** → **friction** heats the disc;
+  - 引力把气体尘埃云拉拢 → 下落的物质失去**重力势能** → **摩擦**把吸积盘加热；
+  - the inner disc is therefore **hottest** and the outer disc **coolest** → only rock and metal condense inside, while ices and gases are retained outside;
+  - 因此**内圈最热、外圈最冷** → 只有岩石和金属能在内圈凝结，冰与气体只能保留在外圈；
   - the presence of many elements in interstellar clouds of gas and dust;
   - 星际云中含有大量**气体和尘埃元素**；
   - the **rotation** of material in the cloud and the formation of an **accretion disc**.
   - 云的**旋转**形成**吸积盘**。
   - inner disc hot → only rock and metal condense; outer disc cold → ices and gases accumulate.
   - **内圈热** → 只有岩石、金属能凝结；**外圈冷** → 冰与气体才能积聚。
+  - hence the observed result: **four small rocky planets near the Sun, four large gaseous planets far from it**.
+  - 结果就是观测到的格局：**靠近太阳的四颗小而岩石质，远处的四颗大而气态**。
 - The strength of the gravitational field at a planet's surface depends on the planet's **mass**; it decreases as the distance from the planet increases.
 - 行星表面的**引力场强度**取决于行星的**质量**；离行星越远，引力场越弱。
 - Calculate the time for light to travel a significant distance, e.g. between objects in the Solar System: `t = d / c`, where `c = 3.0 × 10⁸ m/s`.
-- 计算光在太阳系中传播一段显著距离所需的时间：`t = d / c`，`c = 3.0 × 10⁸ m/s`。
+- 计算光传播一段显著距离（例如太阳系中两个天体之间）所需的时间：`t = d / c`，`c = 3.0 × 10⁸ m/s`。
 > 🧪 **Worked example 1 (one-way):** the Earth-Sun distance is **1.5 × 10¹¹ m**. How long does sunlight take to reach the Earth? (M1) `t = d / c` = (1.5 × 10¹¹) ÷ (3.0 × 10⁸) (A1) = **500 s** ≈ **8.3 minutes**.
 > 🧪 **算例 1（光行时间·单程）：** 日地距离 **1.5 × 10¹¹ m**，阳光到地球要多久？(M1) `t = d / c` = (1.5 × 10¹¹) ÷ (3.0 × 10⁸) (A1) = **500 s** ≈ **8.3 分钟**。
 > 🧪 **Worked example 2 (round trip, so divide by 2):** a laser pulse sent to the Moon returns after **2.6 s** in total. How far away is the Moon? The light goes there *and* back, so `d = c t / 2` = (3.0 × 10⁸ × 2.6) ÷ 2 (A1) = **3.9 × 10⁸ m**.
 > 🧪 **算例 2（往返·先除以 2）：** 激光脉冲射向月球，共 **2.6 s** 返回。月球多远？光是一去一回，所以 `d = c t / 2` = (3.0 × 10⁸ × 2.6) ÷ 2 (A1) = **3.9 × 10⁸ m**。
 - The Sun contains **most of the mass** of the Solar System; this explains why the planets orbit the Sun.
 - 太阳包含太阳系的**绝大部分质量**，这解释了为什么行星绕太阳运动。
+  - more mass → **stronger gravitational field** → the Sun's pull **dominates** → every planet orbits the Sun.
+  - 质量越大 → **引力场越强** → 太阳的引力占主导 → 行星都在绕太阳运动。
 - The force that keeps an object in orbit around the Sun is the **gravitational attraction of the Sun**.
 - 维持行星绕太阳运动的力是**太阳对行星的万有引力**。
 
@@ -133,6 +147,10 @@
 - 遥远星系的光与地球上光源相比，出现**红移**。
 - Redshift is evidence that the **Universe is expanding** and supports the **Big Bang theory**.
 - 红移是**宇宙膨胀**的证据，并支持**大爆炸理论**。
+  - chain of reasoning: light from a distant galaxy arrives with **longer wavelengths** → that galaxy is **receding** → the **further** the galaxy, the **faster** it recedes → **space itself is stretching**;
+  - 推理链：远处星系的光波长变长 → 说明该星系在**退行** → **越远退行越快** → 说明**空间本身在拉伸**；
+  - run the film backwards: stretching space means everything was once **closer, denser and hotter** → a **dense hot beginning**, the Big Bang.
+  - 反过来回溯：空间在拉伸，说明越早物质越**密集、越热** → 回到**致密高温的初态**，即**大爆炸**。
 
 ---
 
@@ -221,7 +239,7 @@
 | **Moon phase**（月相） | 从地球看到的月球被照亮部分的比例 |
 | **Asteroid belt**（小行星带） | 火星与木星之间的小行星集中区 |
 | **Dwarf planet**（矮行星） | 绕太阳运动但未清空轨道附近的天体 |
-| **Comet**（彗星） | 冰、尘埃、岩石组成，轨道高度椭圆 |
+| **Comet**（彗星） | 冰与尘埃组成，绕太阳沿很长的轨道运行（long orbit） |
 | **Accretion model**（吸积模型） | 太阳系由气体尘埃云吸积形成 |
 | **Accretion disc**（吸积盘） | 旋转云团摊成的盘状结构 |
 | **Gravitational field strength**（引力场强度） | 单位质量所受引力；随距离减小 |

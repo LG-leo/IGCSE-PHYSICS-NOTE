@@ -147,6 +147,8 @@ Sources:
 **Common traps / 易错点**
 - Temperature measures **average** kinetic energy, not total internal energy (a cup and a droplet of water at the same temperature have the same average KE, but the cup has more internal energy because it has more particles).
 - 温度只反映**平均**动能，不反映总内能（一杯热水与一滴同温度热水：平均动能相同，一杯水的总内能更大）。
+  - **Internal energy** = the **total** kinetic energy **plus** the potential energy of **all** the particles in an object; it depends on the temperature **and** on how many particles there are (and on the state).
+  - **内能（internal energy）**：物体内**所有**粒子的动能**与**势能**之和**；它取决于温度，也取决于粒子的多少（以及物态）。
 - Brownian motion is **not** molecular motion itself – it is **indirect evidence** for it.
 - 布朗运动**不是**分子运动本身，而是分子运动的**间接证据**。
 - At 0 K particles have **least** kinetic energy; `not moving` is usually accepted, but do not write "no energy at all" (zero-point energy and potential energy remain).
@@ -183,8 +185,14 @@ Sources:
 
 - Describe qualitatively the thermal expansion of solids, liquids and gases **at constant pressure**; describe everyday applications and consequences.
 - 定性描述固体、液体、气体在**压强不变**时的热膨胀；举例说明日常应用与后果。
-- Mechanism: heating → particles vibrate with greater amplitude → average separation increases → volume increases.
-- 现象：加热 → 粒子振动幅度增大 → 平均间距增大 → 体积膨胀。
+- Mechanism: heating → particles gain energy and move more (vibrate with greater amplitude, or move faster) → average separation increases → volume increases. **How large the expansion is depends on how the particles are arranged:**
+- 机制：加热 → 粒子获得能量、运动加剧（振动幅度增大或运动更快）→ 平均间距增大 → 体积膨胀。**膨胀幅度的大小取决于粒子的排列方式：**
+  - **Gas**: particles are **far apart** and move **freely** (they fly about until they collide); heating makes them move faster, so the spacing increases a lot → **largest expansion**.
+  - **气体**：粒子**间距大**且**自由飞行**（直到碰撞才改变方向）；加热使它们运动更快，间距大幅增大 → **膨胀最大**。
+  - **Liquid**: particles are **close together but not fixed** and can slide past each other; heating mainly **increases the amplitude of vibration** and the spacing increases **only slightly** → **medium expansion**.
+  - **液体**：粒子**靠得近但位置不固定**、可以相互滑动；加热主要使**振动幅度增大**，间距**只略微增大** → **膨胀居中**。
+  - **Solid**: particles are held in **fixed positions** by strong forces, so heating can only make them **vibrate with greater amplitude**; spacing and volume increase **least** → **smallest expansion**.
+  - **固体**：粒子被强作用力**固定在确定位置**，加热只能使**振动幅度增大**；间距和体积增大**最小** → **膨胀最小**。
 - Order: **gases expand most, liquids next, solids least** (requires a particle explanation).
 - 顺序：**气体膨胀最大，液体次之，固体最小**（要求用粒子运动与排列解释）。
 - Applications: **bimetallic strip** (two metals expand by different amounts → bends) used in thermostats; thermometers.
@@ -198,7 +206,7 @@ Sources:
 - Gases expand most because their particles are farthest apart with the weakest forces.
 - 气体膨胀最明显，是因为粒子间作用力最弱、间距最大。
 - Thermal expansion is a **volume** change; only a qualitative treatment is required.
-- 热膨胀是**体积**变化；固体线膨胀在考纲中只做定性要求。
+- 热膨胀是**体积**变化；只要求作**定性**说明。
 
 #### 2.2.2 比热容（Specific Heat Capacity）
 
@@ -268,6 +276,10 @@ Sources:
 - 影响蒸发速率的因素：**温度更高、表面积更大、表面空气流动更快**。
 - Explaining cooling of an object in contact with an evaporating liquid: evaporation removes energy from the liquid (and from the object), so the liquid and object cool; evaporation also lowers the liquid's own temperature.
 - 解释"物体与蒸发中的液体接触会变冷"：液体蒸发吸收能量，使与其接触的物体温度下降；同时蒸发致冷使液体本身温度降低。
+  - Chain of reasoning: the **most energetic particles escape** → the **average kinetic energy of the remaining liquid falls** → the liquid's temperature falls **below that of the object** → energy is transferred **from the object into the liquid** → the **object cools**.
+  - 推理链条：**动能最大的粒子先逸出** → **剩余液体的平均动能下降** → 液体温度**低于物体温度** → 能量**由物体流入液体** → **物体被冷却**。
+  - The energy needed for further evaporation comes **from the object and the liquid itself**, not from the surroundings alone, so the object keeps losing energy.
+  - 继续蒸发所需的能量**来自物体和液体本身**，不只来自周围环境，所以物体会持续失去能量。
 
 **Heating curve (temperature–time graph) / 加热曲线（温度–时间图）**
 - Sloping sections: temperature changes – think of `E = mcΔθ` (no latent heat calculation required).
@@ -300,12 +312,20 @@ Sources:
 
 - Describe experiments comparing good and bad thermal conductors/insulators: e.g. wax melting along metal and plastic rods, or comparing cooling rates of hot water wrapped in different materials.
 - 通过实验比较良导体与不良导体（热绝缘体）：如金属棒与塑料/木棒上蜡的熔化快慢、不同材料包裹热水降温快慢。
+  - **Apparatus**: rods of **equal length and equal diameter** (one metal, one plastic), each coated with a thin layer of wax with **small pins / wax blobs at equal intervals**, with one end of each rod at the **same distance from the same heat source**.
+  - **装置**：取**长度、粗细相同**的金属棒与塑料棒，各涂一层薄蜡并**等间距**粘小蜡块/大头针，两根棒的一端到**同一热源的距离相同**。
+  - **Control variables**: same length and thickness of rod, same heat source at the same distance, same thickness of wax, same room temperature.
+  - **控制变量**：棒的长度与粗细相同、热源相同且距离相同、蜡层厚度相同、环境温度相同。
+  - **Criterion and conclusion**: the wax on the **metal rod melts first** (pins fall off sooner, wax melts further along) → **metal is a good conductor**; on the plastic rod the wax melts slowly and only near the heated end → **plastic is a poor conductor (thermal insulator)**.
+  - **判据与结论**：**金属棒上的蜡先熔化**（针先掉落、蜡熔化得更远）→ **金属是良导体**；塑料棒上的蜡只靠近热端处缓慢熔化 → **塑料是不良导体（热绝缘体）**。
 - In **all solids**, thermal energy is transferred by **lattice vibrations**: particles at the hot end vibrate more vigorously and pass the vibrations to neighbouring particles.
 - 所有固体都能通过**晶格振动**传热：热端粒子振动更剧烈，把振动传给相邻粒子。
 - **Metals** also have **free (delocalised) electrons**, which move freely and carry kinetic energy rapidly from the hot end to the cold end → metals are good conductors.
 - **金属**额外依靠**自由电子（free / delocalised electrons）**：电子自由移动，快速把动能从热端带到冷端 → 金属是良导体。
 - **Gases and most liquids** are poor conductors: particles are far apart and collisions transfer energy inefficiently (gases are the worst).
 - **气体和大部分液体**导热差：粒子间距大、碰撞传能效率低（气体最差）。
+  - In terms of particles: the particles are **far apart**, so each particle **collides with its neighbours less often** (fewer collisions per unit time) → energy is handed on **slowly**; in gases the spacing is largest and collisions are rarest, so gases conduct **worst** of all.
+  - 用粒子解释：粒子**间距大**，单位时间内与相邻粒子的**碰撞次数少** → 能量传递**慢**；气体间距最大、碰撞最少，所以气体导热**最差**。
 - Among solids: good conductors (metals) > poor conductors (e.g. glass, plastic) > thermal insulators; insulators still conduct slowly.
 - 固体中：良导体（金属）> 不良导体（如玻璃、塑料）> 热绝缘体；热绝缘体仍能缓慢导热。
 
@@ -345,6 +365,12 @@ Sources:
   4. 形成**对流循环（convection current）**。
 - Experiments: potassium permanganate crystal in heated water, convection tube, smoke box.
 - 实验：水中放入高锰酸钾晶体并加热，观察紫色水流；对流管；烟箱。
+  - **Potassium permanganate in water**: a crystal is placed in a beaker of water at one side and that side is heated gently; **coloured water rises from the crystal, spreads across the surface and sinks down the cooler side** → a convection current is shown.
+  - **高锰酸钾晶体在水中**：把晶体放在烧杯一侧的水中，只对该侧缓慢加热；**紫色水从晶体处上升、沿水面散开、再从冷的一侧下沉** → 显示出对流。
+  - **Convection tube**: a closed loop of glass tubing filled with water, heated at **one corner** (a crystal of potassium permanganate marks the flow); the coloured water **circulates round the loop in one fixed direction**, rising at the heated corner.
+  - **对流管**：装满水的玻璃管闭合回路，在**一角**加热（用高锰酸钾晶体显示流向）；有色水沿回路**朝同一方向循环**，在受热角上升。
+  - **Smoke box**: a box with a glass front and a candle inside; smoke from smouldering paper shows that air rises **above the flame, moves across the top and comes down the far side** → the smoke traces the convection current.
+  - **烟箱**：正面为玻璃的箱内放一支蜡烛；点燃的纸产生的烟显示空气**在火焰上方上升、沿顶部流动、再从另一侧下降** → 烟迹勾勒出对流循环。
 - Applications: radiators heating a room, hot water circulation, sea/land breezes.
 - 应用：暖气片加热房间、热水循环、海陆风。
 

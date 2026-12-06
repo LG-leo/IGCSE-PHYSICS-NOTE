@@ -63,8 +63,9 @@ Sources:
 - Vectors: **force, weight, velocity, acceleration, momentum, electric field strength, gravitational field strength**.
 - Determine the **resultant of two vectors at right angles**, by calculation or graphically, **limited to forces or velocities only** (syllabus 1.1 item 7):
   - magnitude: `R = √(F₁² + F₂²)`;
-  - direction: `tan θ = F₂ / F₁` (relative to F₁);
-  - **Past-paper example (0625/42 Feb/March 2023 Q1)**: a boat crosses at 3.5 m/s while a current of 2.5 m/s flows at right angles; `R = √(3.5² + 2.5²) ≈ 4.3 m/s`, and `tan θ = 3.5/2.5` → θ ≈ 54° to the bank.
+  - direction: `tan θ = opposite / adjacent`, where θ is measured **from** the adjacent side (the side touching θ); label the two sides of the triangle first – there is no fixed `F₁`/`F₂` order;
+  - the hypotenuse is always the **resultant R**, so the **opposite** side (the one across from θ) goes on top and the **adjacent** side on the bottom;
+  - **Past-paper example (0625/42 Feb/March 2023 Q1)**: a boat crosses at 3.5 m/s while a current of 2.5 m/s flows at right angles; `R = √(3.5² + 2.5²) ≈ 4.3 m/s`, and `tan θ = 3.5/2.5` (3.5 m/s is the side opposite θ, 2.5 m/s the side adjacent to θ) → θ ≈ 54° to the bank.
 
 **Common traps**
 - Micrometer screw gauge and vernier caliper are **not part of 0625 2026–2028**; do not memorise their names or precisions.
@@ -109,6 +110,9 @@ Sources:
 - **Weight**: the gravitational force acting on an object with mass; unit N, directed vertically downwards.
 - Understand weight as the **effect of a gravitational field on a mass**.
 - **Gravitational field strength**: `g = W / m`, unit **N/kg**; it is equivalent to the **acceleration of free fall** (m/s²).
+  - **Unit bridge**: `1 N/kg = 1 (kg·m/s²) / kg = 1 m/s²` – N/kg and m/s² are the same unit written in two ways;
+  - **What each reading means**: N/kg says "how many newtons of weight act on each kilogram"; m/s² says "how many metres per second the speed changes every second when weight is the only force";
+  - in free fall weight is the only force, so "weight per kilogram" *is* "acceleration per kilogram" – `W/m` and the free-fall acceleration must be the same number.
 - Balances can be used to compare masses/weights.
 
 **Common traps**
@@ -150,6 +154,9 @@ Sources:
 - **Solid friction**: the force between surfaces that may impede motion and produce heating.
 - **Drag**: friction on an object moving through a liquid or a gas (e.g. air resistance).
 - Sketch, plot and interpret **load–extension graphs** for an elastic solid; describe the experimental procedure.
+  - **Procedure**: clamp the spring vertically and record its **original length**; add **one known mass at a time**, let it settle, record the new length, then find the **extension x = new length − original length** and the **load F = m g**;
+  - **Control the variables**: same spring (same k), masses added **vertically and gently**, never beyond the point where the line starts to bend, so the load is the only quantity changed;
+  - **Plot and interpret**: plot **F on the y-axis against x on the x-axis**; a **straight line through the origin** means the extension is **directly proportional** to the load (`F ∝ x`), and the point where the line begins to bend is the limit of proportionality.
 - **Spring constant**: `k = F / x`, unit N/m.
 - **Limit of proportionality**: the point beyond which the load–extension graph is no longer a straight line; identify it on a graph.
   - The syllabus states that **elastic limit is not required**.
@@ -184,6 +191,9 @@ Sources:
 
 - **Centre of gravity**: the point through which the weight of an object acts.
 - Experiment: use a **plumb line** to find the centre of gravity of an irregular plane lamina.
+  - **Step 1**: make a small hole near one edge and let the lamina **hang freely** from a pin through it, so that it settles with the weight acting through the pivot;
+  - **Step 2**: hang a **plumb line** from the same pin and **draw a line on the lamina along the thread**; then repeat from a **second hole in a different position** and draw the second line;
+  - **Step 3**: the **intersection of the two drawn lines** is the centre of gravity – check it by hanging the lamina from that point, when it should balance in any orientation.
 - **Stability**: a lower centre of gravity and a wider base make an object more stable.
 
 **Common traps**
@@ -221,6 +231,7 @@ Sources:
 - `KE = ½ m v²`.
 - Change in gravitational potential energy: `ΔGPE = m g Δh`.
 - Apply conservation of energy to **complex multi-stage processes**, including **Sankey diagrams**.
+  - a **Sankey diagram** is an energy flow diagram in which the **width of each arrow is proportional to the energy** it represents, so a wider arrow means a larger energy transfer;
 
 **Common traps**
 - Distinguish **energy stores** from **energy transfers**; energy is not a force.
@@ -250,7 +261,15 @@ Sources:
   - **infrared/other electromagnetic waves from the Sun → solar panels** to heat water;
   - **wind** (ultimately driven by the Sun);
   - refer to the boiler, turbine and generator where used.
+  - **boiler → turbine → generator**: burning fuel (or nuclear fission, or hot rock) turns water into **steam** in a **boiler**; the steam is forced through a **turbine** and spins it, and the turbine shaft drives a **generator** that makes electricity;
+  - **fossil fuels and biofuels** burn to heat the boiler water, **nuclear** fuel heats it by fission and **geothermal** heat comes from hot rock – all four then follow steam → turbine → generator;
+  - **water** (hydroelectric dam, waves, tides) and **wind** spin the **turbine** **directly**, so no boiler is needed;
+  - **solar cells** turn sunlight **directly** into electricity; **solar panels** absorb the Sun's infrared to **heat water** – neither needs a turbine.
 - Compare advantages/disadvantages in terms of **renewability, availability, reliability, scale and environmental impact**.
+  - **Renewability / availability**: wind, solar, hydro, wave, tidal, geothermal and biofuels are replaced naturally, while fossil fuels and nuclear fuel are **finite**; geothermal and large dams are only available in some places;
+  - **Reliability**: wind and solar are **intermittent** (no wind or no sun → no output); tidal is regular but periodic; hydro and geothermal are steadier but depend on the site;
+  - **Scale**: one wind turbine or solar panel gives a small output, so many of them are needed; a dam or nuclear station gives a large output from one site;
+  - **Environmental impact**: fossil fuels release CO₂ (global warming) and SO₂; nuclear produces radioactive waste; dams flood land and damage habitats; wind turbines are noisy and visual; solar farms need large areas.
 - Understand **efficiency** qualitatively and calculate it:
   - `% efficiency = useful energy output / total energy input × 100%`;
   - `% efficiency = useful power output / total power input × 100%`.
@@ -279,8 +298,10 @@ Sources:
 ### 1.8 Pressure
 
 - **Pressure**: force per unit area, `P = F / A`, unit Pa (N/m²).
-- Describe how pressure varies with force and area in everyday examples (e.g. knife edge, pin).
+- Describe how pressure varies with force and area in everyday examples: for the same force a **smaller area** gives a **greater** pressure, and for the same area a **larger force** gives a **greater** pressure (e.g. knife edge, pin).
 - Describe qualitatively how pressure beneath the surface of a liquid changes with **depth** and **density**.
+  - **deeper → greater pressure**: a deeper point has a **taller column of liquid above it**, and that column has more weight pressing on the same area, so the pressure is greater;
+  - **denser → greater pressure**: at the same depth a denser liquid has more **mass per unit volume**, so the same column is heavier and the pressure is greater.
 - Change in pressure beneath a liquid surface: `Δp = ρ g Δh`.
 
 **Common traps**

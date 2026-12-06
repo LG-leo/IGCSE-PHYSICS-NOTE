@@ -74,7 +74,7 @@ This topic assumes you already know the four things below. If not, spend ten min
 - Conclusions (three pieces of evidence):
   1. the atom is **mostly empty space** (most pass straight through);
   2. the nucleus is **very small** but contains **most of the mass** (very few bounce back);
-  3. the nucleus is **positively charged** (alpha particles are repelled).
+  3. the nucleus is **positively charged** (alpha particles are repelled — **like charges repel**, so the positive alpha particle is pushed away by the positive nucleus).
 
 **Common traps**
 - "Most pass straight through" shows the atom is mostly empty space, not that the nucleus is positive.
@@ -119,6 +119,7 @@ This topic assumes you already know the four things below. If not, spend ten min
   3. **food and drink**;
   4. **cosmic rays**.
 - Ionising radiation can be measured using a **detector (e.g. GM tube) connected to a counter**.
+  - **How a GM tube works**: the radiation **ionises the gas inside the tube**, producing a small pulse of current; the counter counts these pulses.
 - **Count rate**: counts per unit time, in **counts/s** or **counts/min**.
 - **Corrected count rate = measured count rate − background count rate**.
 
@@ -130,6 +131,8 @@ This topic assumes you already know the four things below. If not, spend ten min
 #### 5.2.2 The Three Types of Nuclear Emission
 
 - Nuclear emission is **spontaneous** and **random** in direction.
+  - **spontaneous** = not triggered by external conditions such as temperature, pressure or chemical state — the nucleus decays on its own;
+  - **random** = for any one nucleus you cannot predict **which** nucleus decays, **when** it decays, or **in which direction** the emission travels.
 - The three emissions:
 
 | Type | Nature | Charge | Ionising power | Penetrating power |
@@ -147,9 +150,9 @@ This topic assumes you already know the four things below. If not, spend ten min
   - use Fleming's left-hand rule for a positive charge; α and β are deflected in **opposite** directions;
   - γ is uncharged → no deflection.
 - **Why ionising powers differ** (in terms of kinetic energy and charge):
-  - α: charge +2, large mass, relatively slow → dense ionisation → **strongest**;
-  - β: charge −1, small mass, fast → weaker ionisation;
-  - γ: uncharged and highly penetrating → **weakest** ionisation.
+  - **α**: charge **+2** and large mass → strong attraction for atomic electrons, and because it is relatively **slow** it collides with one atom after another along its short track, giving up its kinetic energy in a **dense** trail of ions → **strongest** ionisation;
+  - **β**: charge **−1**, small mass and fast → weaker attraction and far fewer collisions per cm, so its ions are spread thinly over a **longer** range → **medium** ionisation;
+  - **γ**: **uncharged**, so it is not attracted to atomic electrons and loses no energy steadily on the way; it ionises by **knocking electrons out** of atoms in single collisions, and those ejected electrons then ionise other atoms → only a few ions per cm → **weakest** ionisation, but nothing stops it early → **strongest** penetration.
 
 **Common traps**
 - **Ionising power and penetrating power are opposite**: α is most ionising but least penetrating; γ is the reverse.
@@ -160,6 +163,7 @@ This topic assumes you already know the four things below. If not, spend ten min
 #### 5.2.3 Radioactive Decay
 
 - **Radioactive decay**: an unstable nucleus spontaneously emits α particles, β particles and/or γ radiation, becoming more stable; the process is **spontaneous** and **random**.
+  - *spontaneous* and *random* keep the meaning given in 5.2.2: no external trigger, and which nucleus, when, and in which direction are all unpredictable.
 - After **α or β decay**, the nucleus changes into that of a **different element**.
 - An isotope may be radioactive because it has **too many neutrons** and/or a **nucleus that is too heavy**.
 - **Alpha decay**: emits `^4_2 He`.
@@ -199,12 +203,17 @@ This topic assumes you already know the four things below. If not, spend ten min
   - **sterilising equipment**: γ;
   - **measuring and controlling thickness**: choose the radiation according to **penetration and absorption** (β is often used for thin materials);
   - **diagnosis and treatment of cancer**: γ.
+- **Why each choice (syllabus verb: Explain)**:
+  - **smoke alarm**: it needs a **long half-life** (otherwise the source would have to be replaced or re-calibrated often) **and** a **short α range** (α is stopped by a few cm of air, so it ionises only inside the detector and cannot reach people outside) — smoke absorbs the α and the ion current falls → alarm;
+  - **irradiating food / sterilising equipment**: **γ**, because it **penetrates packaging and thick material**, killing bacteria inside without opening the pack or the instrument;
+  - **tracers / medical diagnosis** *(beyond the syllabus list — reference only)*: a **short** half-life, so the dose to the patient falls quickly once the measurement is done, yet still long enough to be measured.
 
 **Common traps**
 - Half-life is a **statistical** property of a large number of nuclei; it does not mean every nucleus decays exactly at time T.
 - After 2 half-lives, **1/4** remains, not 1/2.
 - Subtract the background **before** calculating with count rates.
 - Half-life is a property of the nucleus and is **not affected** by temperature, pressure or chemical state.
+  - **Why?** Chemical and thermal energies are of the order of **eV** and nuclear energy levels of the order of **keV–MeV**, so heating, squeezing or reacting a sample is far too weak to change the nuclear energy levels that fix the half-life.
 
 #### 5.2.5 Safety Precautions
 
@@ -225,6 +234,7 @@ This topic assumes you already know the four things below. If not, spend ten min
      - α: paper or gloves (most importantly, prevent inhalation/ingestion);
      - β: a few mm of aluminium or perspex;
      - γ: thick lead or concrete.
+- **Why each principle works**: **time** → dose = dose rate × time, so the ionisations in your cells pile up the longer you stay; **distance** → the radiation is spread over a sphere of area `∝ r²`, so the dose rate at the body falls roughly as `1/r²`; **shielding** → the material absorbs the radiation before it reaches the body, so the dose is cut down.
 
 **Common traps**
 - α is not very dangerous externally, but is most dangerous if **inhaled or swallowed**.

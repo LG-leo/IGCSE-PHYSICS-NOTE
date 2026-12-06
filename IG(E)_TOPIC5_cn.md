@@ -183,6 +183,8 @@ Sources:
   4. **宇宙射线（cosmic rays）**。
 - Ionising radiation can be measured using a **detector (e.g. GM tube) connected to a counter**.
 - 电离辐射可用**探测器（如 GM 管）+ 计数器**测量。
+  - **How a GM tube works**: the radiation **ionises the gas inside the tube**, producing a small pulse of current; the counter counts these pulses.
+  - **GM 管怎么工作**：辐射**电离管内的气体**，产生一个很小的电流脉冲；计数器就在数这些脉冲。
 - **Count rate**: counts per unit time, in **counts/s** or **counts/min**.
 - **计数率（count rate）**：单位时间内的计数，单位 **counts/s** 或 **counts/min**。
 - **Corrected count rate = measured count rate − background count rate**.
@@ -200,6 +202,10 @@ Sources:
 
 - Nuclear emission is **spontaneous** and **random** in direction.
 - 放射性发射是**自发的、随机的**，方向也随机。
+  - **spontaneous** = not triggered by external conditions such as temperature, pressure or chemical state — the nucleus decays on its own;
+  - **自发（spontaneous）** = 不由外界条件（温度、压强、化学状态）触发，原子核自己就衰变；
+  - **random** = for any one nucleus you cannot predict **which** nucleus decays, **when** it decays, or **in which direction** the emission travels.
+  - **随机（random）** = 对单个核，无法预测**哪一个**核衰变、**在何时**衰变、辐射朝**哪个方向**射出。
 - The three emissions:
 - 三种辐射：
 
@@ -233,16 +239,16 @@ Sources:
   - γ 不带电 → 不偏转。
 - **Why ionising powers differ** (in terms of kinetic energy and charge):
 - **为什么电离能力不同**（从动能与电荷解释）：
-  - α: charge +2, large mass, relatively slow → dense ionisation → **strongest**;
-  - α：电荷 +2、质量大、速度较慢 → 与原子碰撞密集 → **强电离**；
-  - β: charge −1, small mass, fast → weaker ionisation;
-  - β：电荷 −1、质量小、速度快 → 电离较弱；
-  - γ: uncharged and highly penetrating → **weakest** ionisation.
-  - γ：不带电、穿透强 → 电离最弱。
+  - **α**: charge **+2** and large mass → strong attraction for atomic electrons; relatively **slow**, so it collides with one atom after another along its short track and gives up its kinetic energy in a **dense** trail of ions → **strongest** ionisation;
+  - **α**：电荷 **+2**、质量大 → 对核外电子吸引强；速度较**慢**，在很短的射程内一路密集碰撞，把动能消耗成一串**密集的离子** → **电离最强**；
+  - **β**: charge **−1**, small mass and fast → weaker attraction and far fewer collisions per cm → ions spread thinly over a **longer** range → **medium**;
+  - **β**：电荷 **−1**、质量小、速度快 → 吸引弱、每 cm 碰撞次数少 → 离子稀疏地分布在更长的射程上 → **中等**；
+  - **γ**: **uncharged** → not attracted to atomic electrons and no steady energy loss; it ionises by **knocking electrons out** of atoms in single collisions, and those ejected electrons ionise other atoms in turn → only a few ions per cm → **weakest** ionisation, but nothing stops it early → **strongest** penetration.
+  - **γ**：**不带电** → 不被核外电子吸引，沿途也不会稳定地损失能量；它靠**单次碰撞把电子打出原子**来电离，被打出的电子再去电离别的原子 → 每 cm 只有很少离子 → **电离最弱**，但没有东西能及早挡住它 → **穿透最强**。
 
 **Common traps / 易错点**
 - **Ionising power and penetrating power are opposite**: α is most ionising but least penetrating; γ is the reverse.
-- **电离能力与穿透能力通常相反**：α 电离最强但穿透最弱，γ 相反。
+- **电离能力与穿透能力相反**：α 电离最强但穿透最弱，γ 相反。
 - γ is uncharged, so it is **not deflected** by electric or magnetic fields.
 - γ 不带电，所以电场/磁场中**不偏转**。
 - α is easily stopped by paper externally, but is dangerous if **inhaled or swallowed**.
@@ -254,6 +260,8 @@ Sources:
 
 - **Radioactive decay**: an unstable nucleus spontaneously emits α particles, β particles and/or γ radiation, becoming more stable; the process is **spontaneous** and **random**.
 - **放射性衰变**：不稳定原子核自发发射 α 粒子、β 粒子或 γ 辐射，变成更稳定的核；过程**自发、随机**。
+  - *spontaneous* and *random* keep the meaning given in 5.2.2: no external trigger, and which nucleus, when, and in which direction are all unpredictable.
+  - **自发、随机**的含义同 5.2.2：不受外界条件触发；哪一个核、何时、朝哪个方向，都无法预测。
 - After **α or β decay**, the nucleus changes into that of a **different element**.
 - 发生 **α 衰变或 β 衰变**后，原子核变成**另一种元素**。
 - An isotope may be radioactive because it has **too many neutrons** and/or a **nucleus that is too heavy**.
@@ -322,6 +330,10 @@ Sources:
   - **厚度测量/控制**：根据材料厚度与射线**穿透/吸收**选择（β 常用于薄材料）；
   - **diagnosis and treatment of cancer**: γ.
   - **癌症诊断与治疗**：γ。
+- **Why each choice (syllabus verb: Explain)**: **smoke alarm** — it needs a **long half-life** (otherwise the source must be replaced or re-calibrated often) **and** a **short α range** (α is stopped by a few cm of air, so it ionises only inside the detector and cannot reach people outside); smoke absorbs the α and the ion current falls → alarm;
+- **为什么这样选（考纲动词 Explain）**：**烟雾报警器**——需要**长半衰期**（否则源要频繁更换或重新标定），并且 **α 射程短**（几 cm 空气就被挡住，只在探测器内部电离，照不到外面的人）；烟吸收 α、电离电流下降 → 报警；
+- **irradiating food / sterilising equipment** — **γ**, because it **penetrates packaging and thick material** and kills bacteria inside; **tracers / medical diagnosis** *(beyond the syllabus list)* — a **short** half-life keeps the dose small while still lasting long enough to measure.
+- **食品辐照/器械灭菌**——用 **γ**，因为它能**穿透包装和较厚材料**，从外面就能杀死里面的细菌；**示踪/医学诊断**（超出考纲列表）——用**短半衰期**，在还测得准的前提下把剂量降到最低。
 
 **Common traps / 易错点**
 - Half-life is a **statistical** property of a large number of nuclei; it does not mean every nucleus decays exactly at time T.
@@ -332,6 +344,8 @@ Sources:
 - 有背景时，**先减背景再计算**。
 - Half-life is a property of the nucleus and is **not affected** by temperature, pressure or chemical state.
 - 半衰期由核本身决定，**不受温度、压强、化学状态影响**。
+  - **Why?** Chemical and thermal energies are of the order of **eV** and nuclear energy levels of the order of **keV–MeV**, so heating, squeezing or reacting a sample is far too weak to change the nuclear energy levels that fix the half-life.
+  - **为什么？** 化学能、热能只有 **eV** 量级，而核能级是 **keV–MeV** 量级；加热、加压、发生化学反应都不足以改变决定半衰期的核能级。
 
 #### 5.2.5 安全防护（Safety Precautions）
 
@@ -369,6 +383,8 @@ Sources:
      - β：几 mm 铝或有机玻璃；
      - γ: thick lead or concrete.
      - γ：厚铅或混凝土。
+- **Why each principle works**: **time** → dose = dose rate × time, so the ionisations in your cells pile up the longer you stay; **distance** → the radiation is spread over a sphere of area `∝ r²`, so the dose rate at the body falls roughly as `1/r²`; **shielding** → the material absorbs the radiation before it reaches the body, so the dose is cut down.
+- **每条为什么有效**：**时间** → 剂量 = 剂量率 × 时长，待得越久，细胞里累积的电离就越多；**距离** → 同样的辐射摊在面积 `∝ r²` 的球面上，体表剂量率约按 `1/r²` 下降；**屏蔽** → 材料先把辐射吸收掉，辐射才到不了人体，剂量因此被削减。
 
 **Common traps / 易错点**
 - α is not very dangerous externally, but is most dangerous if **inhaled or swallowed**.
