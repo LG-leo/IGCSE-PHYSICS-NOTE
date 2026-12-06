@@ -366,10 +366,14 @@ def build():
         next_p = order[idx + 1] if idx + 1 < len(order) else None
         prev = '<a class="pg prev" href="%s"><span>上一份</span>%s</a>' % (prev_p["url"], html.escape(prev_p["title"])) if prev_p else "<span></span>"
         nxt = '<a class="pg next" href="%s"><span>下一份</span>%s</a>' % (next_p["url"], html.escape(next_p["title"])) if next_p else "<span></span>"
+        html_out = page_tpl(p["title"], body, nav_html(p), toc_html, meta,
+                            '<div class="pager">%s%s</div>' % (prev, nxt), "", "")
         with io.open(os.path.join(DOCS, p["url"]), "w", encoding="utf-8") as f:
-            f.write(page_tpl(p["title"], body, nav_html(p), toc_html, meta,
-                             '<div class="pager">%s%s</div>' % (prev, nxt),
-                             "", ""))
+            f.write(html_out)
+        # 兼容页：与源文件名同名，如 IG(E)_TOPIC4_cn.html —— 便于直接分享"原文件名"
+        compat = p["file"][:-3] + ".html"
+        with io.open(os.path.join(DOCS, compat), "w", encoding="utf-8") as f:
+            f.write(html_out.replace("</head>", '<link rel="canonical" href="%s"></head>' % p["url"]))
 
     # home page
     rows = []
