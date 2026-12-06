@@ -126,6 +126,18 @@
   - **为什么电网用 a.c. 不用 d.c.：** 变压器只在初级电流**变化**时才能工作——恒定直流产生恒定磁场，次级一点电动势都没有。所以有 a.c. 才有变压器，有变压器才能升压远距离输电，而**高压输电在电缆上浪费的能量少得多**（Core 4.5.6 第 4–5 条）。*（变压器原理与 `P = I²R` 损耗计算属 Supplement 4.5.6 第 6、8 条。）*
   - **Common misconception:** in a.c. the electrons do **not** travel from the power station to the house. At 50 Hz they only vibrate back and forth by a few micrometres; the **energy** is carried by the electromagnetic field, not by electrons making the journey.
   - **常见误解：** a.c. 里电子**不会**从电厂“跑”到你家。50 Hz 下电子只有零点几微米（1 mm² 铜导线通 1 A 时约 0.2 µm）的来回抖动；传递能量的是**电磁场**，不是电子本身的长途迁移。
+- **A microscopic view — two layers of electron motion:**
+- **微观图像：电子的两层运动**
+  - Every free electron in the wire is (i) moving **randomly** in all directions at about 10⁶ m/s and (ii) **drifting** along the wire at about 10⁻⁴ m/s. Random motion gives **no net current** — only the drift carries charge. The two speeds differ by about **10¹⁰**, so “switching on” hardly disturbs the random motion at all.
+  - 导线中每个自由电子同时在做两件事：(i) 以约 10⁶ m/s 的速率**向各个方向随机**运动；(ii) 以约 10⁻⁴ m/s 的速率**沿导线漂移**。随机运动**不产生净电流**，只有漂移才运送电荷。两者相差约 **10¹⁰ 倍**，所以“合上开关”几乎扰动不到电子的随机运动。
+  - **Direction of motion — the only real difference:** in **d.c.** the drift keeps the **same direction**, so each electron's net displacement keeps growing one way (≈0.07 mm every second); in **a.c.** the drift **reverses every half-cycle** (100 times a second at 50 Hz), so an electron only shuffles back and forth through ≈0.2 µm and its **net displacement is zero**.
+  - **运动方向的差别（唯一真正的差别）：** d.c. 里漂移**方向恒定**，每个电子的净位移朝一个方向不断累积（每秒约 0.07 mm）；a.c. 里漂移**每半周期反向**（50 Hz 下每秒 100 次），电子只在约 0.2 µm 的范围内来回抖动，**净位移为零**。
+  - **Why energy flows one way even though the electrons only shake:** across a resistor the p.d. and the current **reverse together**, so the instantaneous power `p = v i` is **always positive** — two minus signs make a plus. Energy therefore flows from the supply into the load during *both* halves of the cycle. *(Charges shaking ≠ energy shaking.)*
+  - **为什么电子只在抖，能量却单向流：** 在电阻上，电压与电流**同时反向**，所以瞬时功率 `p = v i` **始终为正**——两个负号相乘得正。因此在**两个半周期里**能量都是从电源流向负载。*（电荷在抖 ≠ 能量在抖。）*
+  - **Two consequences that only make sense at this level:** (i) a transformer responds only to a **changing** current — a steady d.c. gives a steady field, so the flux linking the secondary never changes and no e.m.f. is induced; (ii) a filament lamp does **not** appear to flicker at 50 Hz, because the filament cannot cool down within the 10 ms of one half-cycle.
+  - **两个只有在这个层面才说得通的后果：** (i) 变压器只对**变化的**电流有反应——恒定直流产生恒定磁场，穿过次级线圈的磁通量从不变化，因此没有感应电动势；(ii) 50 Hz 下灯丝**看不出闪烁**，因为灯丝在半个周期（10 ms）内来不及冷却。
+  - *(These are reasoning aids. The examined statement is 4.2.2 Core 4 — know the difference between a.c. and d.c.)*
+  - *（这部分是推理辅助。真正的考点是 4.2.2 Core 第 4 条：知道 a.c. 与 d.c. 的区别。）*
 
 ![交流电：电流方向每半个周期反转](images/topic4_ac_current.png)
 
