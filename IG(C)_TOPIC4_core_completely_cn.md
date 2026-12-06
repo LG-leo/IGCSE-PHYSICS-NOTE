@@ -243,13 +243,13 @@
 - 若开关接在**中性线**上，关断后灯具仍与**火线**相连，人换灯泡时就会触电。
 - **Fuse**: melts when the current is too large; its rating should be **slightly greater** than the normal operating current.
 - **保险丝（fuse）**：电流过大时熔断；额定电流应**略大于**正常工作电流。
-- Mechanism: a current larger than the rating heats the fuse wire until it melts, breaking the circuit before the cables overheat.
+- **Mechanism**: a current larger than the rating heats the fuse wire until it melts, breaking the circuit before the cables overheat.
 - 熔断机理：电流超过额定值 → 熔丝发热 → 熔丝熔断，在电缆过热之前切断电路。
 - The fuse, like the switch, must be fitted in the **live** wire; in the neutral wire the appliance would still be connected to the live wire after the fuse had blown.
 - **保险丝同样必须接在火线上**，理由与开关相同：若接在中性线上，熔断后用电器仍与火线相连。
 - **Trip switch**: switches off the circuit when there is excess current or a fault; it can be reset.
 - **跳闸开关（trip switch）**：过流/漏电时切断电路，可复位。
-- Mechanism: the excess current operates an electromagnet (or heats a bimetallic strip), which releases a spring-loaded latch, so the contacts open in a fraction of a second.
+- **Mechanism**: the excess current operates an electromagnet (or heats a bimetallic strip), which releases a spring-loaded latch, so the contacts open in a fraction of a second.
 - 跳闸机理：过大电流使电磁铁动作（或使双金属片受热弯曲），释放弹簧锁扣，触点在极短时间内断开。
 - **Casing safety**:
 - **外壳安全**：

@@ -171,10 +171,10 @@
 - A **switch must be connected to the live wire** so that the appliance is isolated when switched off.
 - If the switch were placed in the neutral wire, the lamp would still be connected to the live wire when switched off, so a person changing the bulb could be electrocuted.
 - **Fuse**: melts when the current is too large; its rating should be **slightly greater** than the normal operating current.
-- Mechanism: a current larger than the rating heats the fuse wire until it melts, breaking the circuit before the cables overheat.
+- **Mechanism**: a current larger than the rating heats the fuse wire until it melts, breaking the circuit before the cables overheat.
 - The fuse, like the switch, must be fitted in the **live** wire; in the neutral wire the appliance would still be connected to the live wire after the fuse had blown.
 - **Trip switch**: switches off the circuit when there is excess current or a fault; it can be reset.
-- Mechanism: the excess current operates an electromagnet (or heats a bimetallic strip), which releases a spring-loaded latch, so the contacts open in a fraction of a second.
+- **Mechanism**: the excess current operates an electromagnet (or heats a bimetallic strip), which releases a spring-loaded latch, so the contacts open in a fraction of a second.
 - **Casing safety**:
   - a metal casing must be **earthed**;
   - Fault path: the insulation fails → the live wire touches the metal casing → the casing is at a high potential → a person touching it drives a current through the body to earth (electric shock).

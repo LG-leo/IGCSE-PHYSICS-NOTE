@@ -189,10 +189,10 @@
   - **principal axis 主光轴**：过透镜中心、垂直于透镜的直线；
   - **principal focus / focal point**: the point where rays parallel to the principal axis converge (or appear to diverge from);
   - **principal focus / focal point 主焦点**：平行于主光轴的光线经透镜后会聚（或反向延长后相交）的点；
-  - **focal length**: distance from the lens to the principal focus.
-  - **focal length 焦距**：透镜到主焦点的距离。
   - **optical centre**: the centre point of the lens; a ray passing through it goes straight on, **undeviated**.
   - **optical centre 光心**：透镜的中心点；过光心的光线方向不变（不偏折）。
+  - **focal length**: distance from the lens to the principal focus.
+  - **focal length 焦距**：透镜到主焦点的距离。
 - **Three special rays** (ray diagrams):
 - **三条特殊光线**（作图）：
   - parallel to the principal axis → passes through the principal focus after refraction (for a diverging lens, the backward extension passes through the focus);

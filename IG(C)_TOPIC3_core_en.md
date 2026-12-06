@@ -126,8 +126,8 @@ This topic assumes you already know the four things below. If not, spend ten min
 - Terms:
   - **principal axis**: the line through the centre of the lens, perpendicular to the lens;
   - **principal focus / focal point**: the point where rays parallel to the principal axis converge (or appear to diverge from);
-  - **focal length**: distance from the lens to the principal focus.
   - **optical centre**: the centre point of the lens; a ray passing through it goes straight on, **undeviated**.
+  - **focal length**: distance from the lens to the principal focus.
 - **Three special rays** (ray diagrams):
   1. parallel to the principal axis → passes through the principal focus after refraction (for a diverging lens, the backward extension passes through the focus);
   2. through the optical centre → continues undeviated;
