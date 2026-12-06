@@ -317,8 +317,10 @@ Sources:
 - `I = Q / t`，单位安培（A），1 A = 1 C/s。
 - **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges. Choose a range larger than the expected current, as close to it as possible; read an analogue meter to half a division.
 - **电流表（ammeter）**：**串联**接入电路；模拟/数字电流表有不同量程。量程要大于待测电流并尽量接近；模拟表读数估读到半格。
-- **Conduction in metals**: due to the movement of **free electrons**.
-- **金属导电**：靠**自由电子的定向移动**。
+- **Electrical conduction in metals**: a metal already contains **free electrons** moving at high speed **at random**, so by themselves they carry **no net current**. Apply a p.d. and the resulting **electric field** pushes every electron the same way, adding a small **drift** on top of the random motion; that drift *is* the current.
+- **金属导电（electrical conduction）**：金属中本来就有**自由电子**，它们高速**无规则**运动、方向随机，所以本身**不产生净电流**。加上电压后，导线内建立的**电场**把每个电子往同一方向推，于是在热运动之上叠加一个很小的**漂移**——这个漂移**就是**电流。
+  - Drift is very slow (≈ 0.1 mm/s), yet the lamp lights instantly: it is the **field** (and the energy it carries) that spreads at nearly the speed of light, not the electrons.
+  - 漂移非常慢（≈ 0.1 mm/s），可是灯瞬间就亮：快的是**电场**（以及它携带的能量）以接近光速建立，不是电子。
 - **Conventional current**: from the **positive** terminal of the supply, through the external circuit, to the **negative** terminal.
 - **规定电流方向（conventional current）**：从电源**正极**经外电路到**负极**。
 - **Free electrons** actually flow in the **opposite** direction (from negative to positive).

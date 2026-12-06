@@ -75,7 +75,7 @@
 
 - Electric current is the **rate of flow of charge**.
 - **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges.
-- **Conduction in metals**: due to the movement of **free electrons**.
+- **Electrical conduction in metals**: the metal's **free electrons** move fast but **at random**, so by themselves they carry **no net current**. A p.d. across the wire pushes them along it in **one direction**; this slow overall **drift** on top of the random motion is the current.
 - **Direct current (d.c.)**: current flows in one direction; **alternating current (a.c.)**: current repeatedly reverses direction.
 
 ![a.c.: the current reverses every half cycle](images/topic4_ac_current.png)

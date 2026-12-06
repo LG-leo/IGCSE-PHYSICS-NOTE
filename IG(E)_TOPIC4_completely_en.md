@@ -272,7 +272,8 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - Electric current is related to the **flow of charge**.
 - `I = Q / t`, unit ampere (A), 1 A = 1 C/s.
 - **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges. Choose a range larger than the expected current, as close to it as possible; read an analogue meter to half a division.
-- **Conduction in metals**: due to the movement of **free electrons**.
+- **Electrical conduction in metals**: a metal already contains **free electrons** moving at high speed **at random**, so by themselves they carry **no net current**. Apply a p.d. and the resulting **electric field** pushes every electron the same way, adding a small **drift** on top of the random motion; that drift *is* the current.
+  - Drift is very slow (≈ 0.1 mm/s), yet the lamp lights instantly: it is the **field** (and the energy it carries) that spreads at nearly the speed of light, not the electrons.
 - **Conventional current**: from the **positive** terminal of the supply, through the external circuit, to the **negative** terminal.
 - **Free electrons** actually flow in the **opposite** direction (from negative to positive).
 - **Direct current (d.c.)**: current flows in one direction; **alternating current (a.c.)**: current repeatedly reverses direction.

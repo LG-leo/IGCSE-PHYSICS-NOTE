@@ -533,7 +533,7 @@ Constants: specific heat capacity of water `4200 J/(kg·°C)`; melting point of 
 - **Specific heat capacity experiment / 比热容实验**：Use an insulated container, measure the mass with a balance, heat with an electrical heater of known power for a measured time, and measure the temperature rise with a thermometer. `E = Pt = IVt`, then `c = E/(mΔθ)`. Lagging reduces heat loss to the surroundings.
 - **Change of state / 状态变化**：Energy supplied is used to overcome the forces between particles (increasing their potential energy), not to increase their average kinetic energy, so the temperature stays constant.
 - **Evaporative cooling / 蒸发致冷**：The most energetic particles escape from the surface, so the average kinetic energy of the remaining particles decreases and the temperature of the liquid falls.
-- **Conduction in metals / 传导（金属）**：Metals contain free electrons that move freely and transfer kinetic energy rapidly from the hot end to the cold end, in addition to lattice vibrations.
+- **Thermal conduction in metals / 金属中的热传导**：Metals contain free electrons that move freely and transfer kinetic energy rapidly from the hot end to the cold end, in addition to lattice vibrations.
 - **Convection / 对流**：The fluid near the heat source expands, so its density decreases and it rises. Cooler, denser fluid sinks to replace it, setting up a convection current.
 - **Radiation / 辐射**：All objects emit infrared radiation. Black, dull surfaces are good absorbers and emitters; shiny, silvered surfaces are poor absorbers and emitters but good reflectors.
 - **Vacuum flask / 真空瓶**：The vacuum between the walls prevents conduction and convection; the silvered surfaces reflect infrared radiation; the stopper reduces convection and evaporation.

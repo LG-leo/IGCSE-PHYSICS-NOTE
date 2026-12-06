@@ -91,8 +91,8 @@
 - 电流是**每秒通过某点的电荷量**。
 - **Ammeter**: connected **in series**; analogue and digital ammeters have different ranges.
 - **电流表（ammeter）**：**串联**接入电路；模拟/数字电流表有不同量程。
-- **Conduction in metals**: due to the movement of **free electrons**.
-- **金属导电**：靠**自由电子的定向移动**。
+- **Electrical conduction in metals**: the metal's **free electrons** move fast but **at random**, so by themselves they carry **no net current**. A p.d. across the wire pushes them along it in **one direction**; this slow overall **drift** on top of the random motion is the current.
+- **金属导电（electrical conduction）**：金属中的**自由电子**运动很快但方向**随机**，所以本身不产生净电流。导线两端加上电压后，电子被**沿导线同一方向**推动；在热运动之上叠加的这个缓慢整体**漂移**就是电流。
 - **Direct current (d.c.)**: current flows in one direction; **alternating current (a.c.)**: current repeatedly reverses direction.
 - **直流（d.c.）**：电流方向不变；**交流（a.c.）**：电流方向周期性改变。
 
