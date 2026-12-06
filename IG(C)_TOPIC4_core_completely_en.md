@@ -318,7 +318,7 @@ This section is arranged in cause-and-effect order: a current creates a magnetic
 > - **Series:** the supply p.d. is **shared**, so using it overstates `P`. Example: 12 V across two 6 Ω resistors in series → total 12 Ω → `I = 1 A`; each resistor has only 6 V across it, so `P = 6²/6 = 6 W`. Using 12 V would give `12²/6 = 24 W` — **four times too big**.
 > - **Parallel:** each branch *does* have the **full supply p.d.** across it, so there `V` = supply p.d. is correct for that branch.
 > - **Safer route:** if you know the current through the resistor, use `P = I²R` — in a series branch that current is the same everywhere, so there is no ambiguity.
-> *(Both `P = V²/R` and `P = I²R` are **Supplement** — not required in the Core paper.)*
+> *(In the syllabus, `P = I²R` appears only in **4.5.6 Supplement 8**, and `P = V²/R` does not appear at all. 4.2.5 has an empty Supplement column, so neither is examined in the Core paper.)*
 
 ### 3.2 Unit conversions
 
