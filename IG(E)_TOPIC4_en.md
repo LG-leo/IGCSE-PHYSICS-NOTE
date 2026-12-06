@@ -308,6 +308,25 @@ electron drift         ◄────│───►│◄────│──
   - **Why energy flows one way even though the electrons only shake:** across a resistor the p.d. and the current **reverse together**, so the instantaneous power `p = v i` is **always positive** — two minus signs make a plus. Energy therefore flows from the supply into the load during *both* halves of the cycle. *(Charges shaking ≠ energy shaking.)*
   - **Two consequences that only make sense at this level:** (i) a transformer responds only to a **changing** current — a steady d.c. gives a steady field, so the flux linking the secondary never changes and no e.m.f. is induced; (ii) a filament lamp does **not** appear to flicker at 50 Hz, because the filament cannot cool down within the 10 ms of one half-cycle.
   - *(These are reasoning aids. The examined statement is 4.2.2 Core 4 — know the difference between a.c. and d.c.)*
+  - **Reading the a.c. waveform** (the graph of current or e.m.f. against time):
+    - **amplitude `A`** (also written `I₀` or `V₀`): the maximum value measured from the zero line — the height of a peak. A symmetrical a.c. supply has the same amplitude in both directions;
+    - **peak** = **crest** (波峰): the maximum value in one direction; **trough** (波谷): the maximum in the opposite direction — for a symmetrical supply the two are the same size;
+    - **zero**: the instant the current changes direction — the graph crosses the axis and the current is momentarily zero;
+    - **period `T`**: the time for one complete cycle; **frequency `f = 1/T`**. At 50 Hz, `T = 1/50 = 0.02 s`: every 0.02 s there is **one peak, one trough and two zeros**, and the direction reverses at each zero.
+    - *(Sketching/reading these graphs and linking peaks, troughs and zeros to the coil position is Supplement 4.5.2 item 2.)*
+
+```text
+current
+  ▲
+  │        ╱╲
+ A┤       ╱  ╲
+  │      ╱    ╲
+──┼─────╱──────╲────────► time
+  │          ╲  ╱
+  │           ╲╱
+  │   |←─── T ───→|
+```
+
 
 ![a.c.: the current reverses every half cycle](images/topic4_ac_current.png)
 

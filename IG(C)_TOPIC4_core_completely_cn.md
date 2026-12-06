@@ -134,6 +134,30 @@ a.c.（50 Hz）—— 只看方向
   - **两个只有在这个层面才说得通的后果：** (i) 变压器只对**变化的**电流有反应——恒定直流产生恒定磁场，穿过次级线圈的磁通量从不变化，因此没有感应电动势；(ii) 50 Hz 下灯丝**看不出闪烁**，因为灯丝在半个周期（10 ms）内来不及冷却。
   - *(These are reasoning aids. The examined statement is 4.2.2 Core 4 — know the difference between a.c. and d.c.)*
   - *（这部分是推理辅助。真正的考点是 4.2.2 Core 第 4 条：知道 a.c. 与 d.c. 的区别。）*
+  - **Reading the a.c. waveform** (the graph of current or e.m.f. against time):
+  - **怎么读 a.c. 的波形图**（电流或电动势随时间变化的图）：
+    - **amplitude `A`** (also written `I₀` or `V₀`): the maximum value measured from the zero line — the height of a peak. A symmetrical a.c. supply has the same amplitude in both directions;
+    - **振幅 `A`**（也写作 `I₀` 或 `V₀`）：从零线量起的最大值——就是波峰的高度。对称的交流电源，两个方向的振幅相同；
+    - **peak** = **crest** (波峰): the maximum value in one direction; **trough** (波谷): the maximum in the opposite direction — for a symmetrical supply the two are the same size;
+    - **峰值 = 波峰（peak = crest）**：一个方向上的最大值；**波谷（trough）**：相反方向上的最大值——对称的电源两者大小相同；
+    - **zero**: the instant the current changes direction — the graph crosses the axis and the current is momentarily zero;
+    - **零点（zero）**：电流换方向的那一瞬间——图线穿过坐标轴，此时电流瞬时为零；
+    - **period `T`**: the time for one complete cycle; **frequency `f = 1/T`**. At 50 Hz, `T = 1/50 = 0.02 s`: every 0.02 s there is **one peak, one trough and two zeros**, and the direction reverses at each zero.
+    - **周期 `T`**：完成一个完整循环所需的时间；**频率 `f = 1/T`**。50 Hz 时 `T = 1/50 = 0.02 s`：每 0.02 s 有**一个波峰、一个波谷、两个零点**，每次过零方向就反一次。
+    - *(Sketching/reading these graphs and linking peaks, troughs and zeros to the coil position is Supplement 4.5.2 item 2.)*
+    - *（画出并读懂这类图像、把峰值/波谷/零点与线圈位置对应起来，属 Supplement 4.5.2 第 2 条。）*
+
+```text
+电流 current
+  ▲
+  │        ╱╲
+ A┤       ╱  ╲
+  │      ╱    ╲
+──┼─────╱──────╲────────► 时间 time
+  │          ╲  ╱
+  │           ╲╱
+  │   |←─── T ───→|
+```
 
 ![交流电：电流方向每半个周期反转](images/topic4_ac_current.png)
 
