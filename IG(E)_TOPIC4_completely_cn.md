@@ -389,18 +389,6 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
     - *(Sketching/reading these graphs and linking peaks, troughs and zeros to the coil position is Supplement 4.5.2 item 2.)*
     - *（画出并读懂这类图像、把峰值/波谷/零点与线圈位置对应起来，属 Supplement 4.5.2 第 2 条。）*
 
-```text
-电流 current
-  ▲
-  │        ╱╲
- A┤       ╱  ╲
-  │      ╱    ╲
-──┼─────╱──────╲────────► 时间 time
-  │          ╲  ╱
-  │           ╲╱
-  │   |←─── T ───→|
-```
-
 ![交流电：电流方向每半个周期反转](images/topic4_ac_current.png)
 
 > Figure: the current reverses direction every half cycle; red and blue show the two opposite directions.

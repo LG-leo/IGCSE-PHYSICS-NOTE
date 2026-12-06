@@ -123,18 +123,6 @@ reversal at                 ↑               ↑               ↑
     - **period `T`**: the time for one complete cycle; **frequency `f = 1/T`**. At 50 Hz, `T = 1/50 = 0.02 s`: every 0.02 s there is **one peak, one trough and two zeros**, and the direction reverses at each zero.
     - *(Sketching/reading these graphs and linking peaks, troughs and zeros to the coil position is Supplement 4.5.2 item 2.)*
 
-```text
-current
-  ▲
-  │        ╱╲
- A┤       ╱  ╲
-  │      ╱    ╲
-──┼─────╱──────╲────────► time
-  │          ╲  ╱
-  │           ╲╱
-  │   |←─── T ───→|
-```
-
 
 ![a.c.: the current reverses every half cycle](images/topic4_ac_current.png)
 
