@@ -2,3 +2,17 @@
 **/.DS_Store
 .AppleDouble
 *~
+
+docs/cn/
+docs/en/
+site/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+docs/cn/
+docs/en/
+docs/assets/
+site/
