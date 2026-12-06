@@ -376,6 +376,7 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
     - **a.c.** 在**时间**上重复，因此有**周期 `T`**（以及 `f = 1/T`），但导线里的电流不是行波，所以**不用 λ** 描述它；
     - **λ** is the **distance** between neighbouring crests of a **wave** (Topic 3), in metres. Watch out: on a displacement–**time** graph the mark for “one full cycle” looks exactly like the λ mark on a displacement–**distance** graph — same picture, different quantity (time vs distance).
     - **λ** 是**波**相邻两个波峰之间的**距离**（Topic 3），单位米。注意：位移–**时间**图上“一个完整循环”的标注，和位移–**距离**图上的 λ 标注长得一模一样——图形相同，量不同（时间 vs 距离）。
+  - ⚠️ **教材勘误提醒 —— CUP《IGCSE Physics》第 3 版 p.261 图 14.4a：** 有些印次把电流–时间图上“一个完整周期”的横向长度标成了“**波长（wavelength）**”。**这个标注是错的。** 波长 λ 是位移–**距离**图上相邻波峰之间的**距离**，单位米；而 i–t（或 V–t）图的横轴是**时间**，所以一个完整循环的横向长度是**周期 `T`**（50 Hz 时为 0.02 s）。CAIE 自己对这类图的用词是“**peaks, troughs and zeros**”（4.5.2 第 2 条），对波才是“crest (peak), trough, amplitude, wavelength”（3.1 第 3 条）——CAIE 从不把“波长”用在 a.c. 电流图上。*（此条来自与纸质书逐页比对，请按你手上的印次自行核对。）*
   - **Reading the a.c. waveform** (the graph of current or e.m.f. against time):
   - **怎么读 a.c. 的波形图**（电流或电动势随时间变化的图）：
     - **amplitude `A`** (also written `I₀` or `V₀`): the maximum value measured from the zero line — the height of a peak. A symmetrical a.c. supply has the same amplitude in both directions;
