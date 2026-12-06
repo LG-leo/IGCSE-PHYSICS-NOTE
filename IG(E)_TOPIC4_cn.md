@@ -363,7 +363,7 @@ Sources:
   - **Why the grid uses a.c. and not d.c.:** a transformer works only when the current in the primary is **changing** — a steady d.c. gives a steady magnetic field and induces no e.m.f. at all. a.c. therefore makes transformers possible, transformers make high-voltage transmission possible, and **high-voltage transmission wastes less energy in the cables** (Core 4.5.6 items 4–5). *(The transformer principle and the `P = I²R` loss calculation are Supplement 4.5.6 items 6 and 8.)*
   - **为什么电网用 a.c. 不用 d.c.：** 变压器只在初级电流**变化**时才能工作——恒定直流产生恒定磁场，次级一点电动势都没有。所以有 a.c. 才有变压器，有变压器才能升压远距离输电，而**高压输电在电缆上浪费的能量少得多**（Core 4.5.6 第 4–5 条）。*（变压器原理与 `P = I²R` 损耗计算属 Supplement 4.5.6 第 6、8 条。）*
   - **Common misconception:** in a.c. the electrons do **not** travel from the power station to the house. At 50 Hz they only vibrate back and forth by a few micrometres; the **energy** is carried by the electromagnetic field, not by electrons making the journey.
-  - **常见误解：** a.c. 里电子**不会**从电厂“跑”到你家。50 Hz 下电子只有微米级的来回抖动；传递能量的是**电磁场**，不是电子本身的长途迁移。
+  - **常见误解：** a.c. 里电子**不会**从电厂“跑”到你家。50 Hz 下电子只有零点几微米（1 mm² 铜导线通 1 A 时约 0.2 µm）的来回抖动；传递能量的是**电磁场**，不是电子本身的长途迁移。
 
 ![交流电：电流方向每半个周期反转](images/topic4_ac_current.png)
 
