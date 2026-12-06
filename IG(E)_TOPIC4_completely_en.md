@@ -474,6 +474,17 @@ reversal at                 ↑               ↑               ↑
 - A diode conducts in one direction only.
 - A relay is an **electromagnetic switch** worked by an electromagnet from a **separate** small-current circuit, not an ordinary switch (details in **4.5.3**).
 
+    - **What a relay is for:** a relay is an **electromagnetic switch** — a small current in one circuit switches a large current in a **different** circuit, and the two circuits are **not joined by any wire**. Use it when the part that *decides* cannot carry the load: a 5 V sensor or a dashboard button cannot carry the ~100 A of a car starter motor, and a thermostat should not sit at 230 V.
+    - **How it is used — two separate circuits:**
+      - **Step 1 · control circuit:** a small current is switched on through the **coil**.
+      - **Step 2 · magnetise:** the **soft-iron core** becomes an **electromagnet**.
+      - **Step 3 · attract:** it pulls the **armature** — a hinged iron bar that carries the contacts.
+      - **Step 4 · switch the load:** as the armature moves, the **contacts close** (or open) → the **load circuit** is switched on (or off).
+      - **Step 5 · release:** switch off the small current → the core loses its magnetism → a **spring** pulls the armature back → the contacts open again.
+    - **Why not an ordinary switch:** **isolation** (the switch/sensor side stays at a safe low voltage), **current gain** (a few mA in the coil controls many A in the load), **automatic control** (a sensor, thermostat or timer does the switching), and **one signal can switch several contacts** at once.
+    - **Examples of application** (4.5.3 asks for these): car starter motor and headlights; a room thermostat switching the boiler and pump; washing-machine, oven and immersion-heater elements; industrial motor control panels; burglar- and car-alarm sirens; electric door locks.
+    - Contacts that are open when the coil is off are **normally open**, so if the control circuit fails the load stays off. *(understanding only)*
+
 #### 4.3.2 Series and Parallel Circuits
 
 > 🧠 **One-line idea:** **series = one path**: current is the same, p.d.s add and resistances add. **Parallel = many paths**: p.d. is the same, currents add and total resistance is less than any branch.

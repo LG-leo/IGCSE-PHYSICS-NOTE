@@ -599,15 +599,14 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 | fuse | 电流过大时熔断 |
 | relay coil | 电磁线圈（电磁开关） |
 
-> 📌 官方符号表在 **0625 考纲 p.49「Electrical symbols」** —— 以那一页的图形为准。各家教材在笔画细节上不同（例如保险丝中间的线、变压器线圈的画法）；考卷上出现的符号，按官方那页来认，不要以某一本教材为准。
+> 以书本上的图片为准。各家教材在笔画细节上不同（例如保险丝中间的线、变压器线圈的画法）
+
+> ⚠️ 生图工具出错，抱歉了。**只认考纲 p.49 列出的元件**，图形照那一页抄。
+
 - **Diode**: allows current in one direction only.
 - **二极管（diode）**：只允许电流单向通过；
 - **LED**: a diode that emits light when conducting.
 - **发光二极管（LED）**：导通时发光。
-
-![标准电路符号](images/topic4_circuit_symbols_cn.svg)
-
-> 图：标准电路符号（上）与补充符号（下）；电池长线为正极。
 
 **For understanding only — not examined: why an LDR's resistance falls in light / 理解参考（不考）：LDR 为什么见光电阻变小**
 - An LDR is a semiconductor device (e.g. cadmium sulfide). In darkness there are few free charge carriers, so the resistance is high. When light falls on it, photons give energy to bound electrons, exciting them into the conduction band; this increases the number of charge carriers, so the resistance decreases.
@@ -626,8 +625,29 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 - 热敏电阻是 **NTC**：温度升 → 电阻降；LDR：光强升 → 电阻降。
 - A diode conducts in one direction only.
 - 二极管单向导电；反向几乎不导电。
-- A relay is an **electromagnetic switch** worked by an electromagnet from a **separate** small-current circuit, not an ordinary switch (details in **4.5.3**).
-- 继电器是**电磁开关**——由**另一条**小电流电路通过电磁铁来操作，不是普通开关（详见 **4.5.3**）。
+- A relay is an **electromagnetic switch**, not an ordinary switch.
+- 继电器是**电磁开关**，不是普通开关。
+
+    - **What a relay is for:** a relay is an **electromagnetic switch** — a small current in one circuit switches a large current in a **different** circuit, and the two circuits are **not joined by any wire**. Use it when the part that *decides* cannot carry the load: a 5 V sensor or a dashboard button cannot carry the ~100 A of a car starter motor, and a thermostat should not sit at 230 V.
+    - **继电器的用途：** 继电器是一种**电磁开关**——一个电路里的小电流，去开关**另一个**电路里的大电流，两个电路之间**没有任何导线相连**。当“做决定的部分”背不动负载时就用它：5 V 的传感器或仪表盘按钮背不动汽车启动电机那上百安培的电流；温控器也不该整天带着 230 V 的市电。
+    - **How it is used — two separate circuits:**
+    - **怎么用——两个彼此独立的电路：**
+      - **Step 1 · control circuit:** a small current is switched on through the **coil**.
+      - **第 1 步 · 控制电路：** 让一个小电流通过**线圈**。
+      - **Step 2 · magnetise:** the **soft-iron core** becomes an **electromagnet**.
+      - **第 2 步 · 磁化：** **软铁芯**变成**电磁铁**。
+      - **Step 3 · attract:** it pulls the **armature** — a hinged iron bar that carries the contacts.
+      - **第 3 步 · 吸引：** 吸动**衔铁（armature）**——一根可以转动的铁片，上面装着触点（contacts）。
+      - **Step 4 · switch the load:** as the armature moves, the **contacts close** (or open) → the **load circuit** is switched on (or off).
+      - **第 4 步 · 开关负载：** 衔铁一动，**触点闭合**（或断开）→ **负载电路**接通（或断开）。
+      - **Step 5 · release:** switch off the small current → the core loses its magnetism → a **spring** pulls the armature back → the contacts open again.
+      - **第 5 步 · 复位：** 断开小电流 → 铁芯失去磁性 → **弹簧**把衔铁拉回 → 触点重新断开。
+    - **Why not an ordinary switch:** **isolation** (the switch/sensor side stays at a safe low voltage), **current gain** (a few mA in the coil controls many A in the load), **automatic control** (a sensor, thermostat or timer does the switching), and **one signal can switch several contacts** at once.
+    - **为什么不用普通开关：** **隔离**（开关/传感器一侧始终是安全低压）、**电流放大**（线圈里几毫安控制负载里几安培）、**自动控制**（传感器、温控器、定时器就能完成开关），以及**一个信号可同时切换几组触点**。
+    - **Examples of application** (4.5.3 asks for these): car starter motor and headlights; a room thermostat switching the boiler and pump; washing-machine, oven and immersion-heater elements; industrial motor control panels; burglar- and car-alarm sirens; electric door locks.
+    - **应用实例**（4.5.3 明确要求给出应用例子）：汽车启动电机与前灯；房间温控器控制锅炉与循环泵；洗衣机、烤箱、热水器的加热元件；工业电机控制柜；防盗报警器与汽车报警器的警笛；电子门锁。
+    - Contacts that are open when the coil is off are **normally open**, so if the control circuit fails the load stays off. *(understanding only)*
+    - 线圈断电时处于断开状态的触点叫**常开触点（normally open）**，所以控制电路一坏，负载默认是关的。*（仅帮助理解）*
 
 #### 4.3.2 串联与并联（Series and Parallel Circuits）
 
@@ -825,26 +845,6 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 - **Uses / 应用**: **relays** and **loudspeakers**.
   - Relay: an electromagnet attracts an armature to make or break another circuit.
   - 继电器：电磁铁吸引衔铁，接通/断开另一电路；
-    - **What a relay is for:** a relay is an **electromagnetic switch** — a small current in one circuit switches a large current in a **different** circuit, and the two circuits are **not joined by any wire**. Use it when the part that *decides* cannot carry the load: a 5 V sensor or a dashboard button cannot carry the ~100 A of a car starter motor, and a thermostat should not sit at 230 V.
-    - **继电器的用途：** 继电器是一种**电磁开关**——一个电路里的小电流，去开关**另一个**电路里的大电流，两个电路之间**没有任何导线相连**。当“做决定的部分”背不动负载时就用它：5 V 的传感器或仪表盘按钮背不动汽车启动电机那上百安培的电流；温控器也不该整天带着 230 V 的市电。
-    - **How it is used — two separate circuits:**
-    - **怎么用——两个彼此独立的电路：**
-      - **Step 1 · control circuit:** a small current is switched on through the **coil**.
-      - **第 1 步 · 控制电路：** 让一个小电流通过**线圈**。
-      - **Step 2 · magnetise:** the **soft-iron core** becomes an **electromagnet**.
-      - **第 2 步 · 磁化：** **软铁芯**变成**电磁铁**。
-      - **Step 3 · attract:** it pulls the **armature** — a hinged iron bar that carries the contacts.
-      - **第 3 步 · 吸引：** 吸动**衔铁（armature）**——一根可以转动的铁片，上面装着触点（contacts）。
-      - **Step 4 · switch the load:** as the armature moves, the **contacts close** (or open) → the **load circuit** is switched on (or off).
-      - **第 4 步 · 开关负载：** 衔铁一动，**触点闭合**（或断开）→ **负载电路**接通（或断开）。
-      - **Step 5 · release:** switch off the small current → the core loses its magnetism → a **spring** pulls the armature back → the contacts open again.
-      - **第 5 步 · 复位：** 断开小电流 → 铁芯失去磁性 → **弹簧**把衔铁拉回 → 触点重新断开。
-    - **Why not an ordinary switch:** **isolation** (the switch/sensor side stays at a safe low voltage), **current gain** (a few mA in the coil controls many A in the load), **automatic control** (a sensor, thermostat or timer does the switching), and **one signal can switch several contacts** at once.
-    - **为什么不用普通开关：** **隔离**（开关/传感器一侧始终是安全低压）、**电流放大**（线圈里几毫安控制负载里几安培）、**自动控制**（传感器、温控器、定时器就能完成开关），以及**一个信号可同时切换几组触点**。
-    - **Examples of application** (4.5.3 asks for these): car starter motor and headlights; a room thermostat switching the boiler and pump; washing-machine, oven and immersion-heater elements; industrial motor control panels; burglar- and car-alarm sirens; electric door locks.
-    - **应用实例**（4.5.3 明确要求给出应用例子）：汽车启动电机与前灯；房间温控器控制锅炉与循环泵；洗衣机、烤箱、热水器的加热元件；工业电机控制柜；防盗报警器与汽车报警器的警笛；电子门锁。
-    - Contacts that are open when the coil is off are **normally open**, so if the control circuit fails the load stays off. *(understanding only)*
-    - 线圈断电时处于断开状态的触点叫**常开触点（normally open）**，所以控制电路一坏，负载默认是关的。*（仅帮助理解）*
   - Loudspeaker: the current-carrying coil experiences a force in the permanent magnet's field, making the cone vibrate.
   - 扬声器：通电线圈在永磁体磁场中受力，带动纸盆振动发声。
   - **Why it makes sound:** the current is **alternating**, so it reverses every half cycle → the force on the coil reverses → the coil and the cone fixed to it are pushed in and out → the air vibrates → a sound wave of the same frequency as the a.c. is produced.
