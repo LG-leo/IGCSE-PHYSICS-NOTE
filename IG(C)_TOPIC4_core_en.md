@@ -250,6 +250,7 @@
 | voltage V and resistance R | `P = V²/R` — **Supplement** | not needed in the Core paper |
 | a series circuit | same I; V adds; R adds | finding total resistance first is often easiest |
 | a transformer | `Vp/Vs = Np/Ns` | a.c. only |
+> ⚠️ **Kept on purpose:** “p.d. adds in series” and “p.d. is the same across parallel branches” are formally **Supplement 4.3.2 8(b)(c)**, but they are needed to reason about circuits (e.g. why parallel lamps each get the full supply p.d., which is the expected answer to Core 4.3.2 7). Know them; just do not quote them as a Core statement.
 
 ### 3.2 Unit conversions
 

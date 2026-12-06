@@ -383,6 +383,7 @@
 | 电压 V 和电阻 R | `P = V²/R` —— **Supplement** | Core 卷不需要 |
 | 串联电路 | `I` 相同；`V` 相加；`R` 相加 | 先求总电阻通常最方便 |
 | 变压器 | `Vp/Vs = Np/Ns` | 只适用于交流 |
+> ⚠️ **有意保留**：“串联电压相加”“并联各支路电压相同”正式归属 **Supplement 4.3.2 8(b)(c)**，但串并联推理离不开它们（例如并联灯各自得到全部电源电压，这正是 Core 4.3.2 第 7 条“并联优点”的标准答案）。要会用，但别当成 Core 条目引用。
 
 > 🇬🇧 **Quick formula chooser (Core only):** given `V` and `I` → `R = V/I`; given `P` and `t` → `E = Pt`; series → same `I`, add `V` and `R`; parallel → same `V`, add `I`; transformer → `Vp/Vs = Np/Ns`.
 
