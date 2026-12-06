@@ -347,17 +347,19 @@ Sources:
   - **运动方向的差别（唯一真正的差别）：** d.c. 里漂移**方向恒定**，每个电子的净位移朝一个方向不断累积（每秒约 0.07 mm）；a.c. 里漂移**每半周期反向**（50 Hz 下每秒 100 次），电子只在约 0.2 µm 的范围内来回抖动，**净位移为零**。
 
 ```text
-d.c. —— 只看方向（不按比例）
+d.c. —— 只看方向（不按比例）；从左到右是「时间」，不是空间位置
 
 常规电流 conventional current  ────────────────►
 电子漂移 electron drift        ◄────────────────
-                               一直同向 / same direction all the time
+                              一直同向 / same direction all the time
 
-a.c.（50 Hz）—— 只看方向
+a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 
-常规电流 conventional current  ────►│◄────│────►│◄────
-电子漂移 electron drift        ◄────│───►│◄────│───►
-                               每 0.01 s 全部一起反向 / reverse together
+                       0–0.01 s        0.01–0.02 s     0.02–0.03 s
+常规电流 conventional current   ────►           ◄────           ────►
+电子漂移 electron drift         ◄────           ────►           ◄────
+反向发生在                     ↑               ↑               ↑
+                      （每次过零反向一次，即每 0.01 s）
 ```
 
   - **Why energy flows one way even though the electrons only shake:** across a resistor the p.d. and the current **reverse together**, so the instantaneous power `p = v i` is **always positive** — two minus signs make a plus. Energy therefore flows from the supply into the load during *both* halves of the cycle. *(Charges shaking ≠ energy shaking.)*

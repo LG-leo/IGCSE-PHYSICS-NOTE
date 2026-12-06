@@ -292,17 +292,19 @@ cause (because…) → mechanism (so…) → result (therefore…)
   - **Direction of motion — the only real difference:** in **d.c.** the drift keeps the **same direction**, so each electron's net displacement keeps growing one way (≈0.07 mm every second); in **a.c.** the drift **reverses every half-cycle** (100 times a second at 50 Hz), so an electron only shuffles back and forth through ≈0.2 µm and its **net displacement is zero**.
 
 ```text
-d.c. — direction only (not to scale)
+d.c. — direction only (not to scale); left → right is TIME, not position
 
 conventional current   ────────────────►
 electron drift         ◄────────────────
                        every electron drifts the same way all the time
 
-a.c. (50 Hz) — direction only
+a.c. (50 Hz) — direction only; left → right is TIME, not position
 
-conventional current   ────►│◄────│────►│◄────
-electron drift         ◄────│───►│◄────│───►
-                       all of them reverse together every 0.01 s
+                       0–0.01 s        0.01–0.02 s     0.02–0.03 s
+conventional current   ────►           ◄────           ────►
+electron drift         ◄────           ────►           ◄────
+reversal at                 ↑               ↑               ↑
+                       (at every zero crossing — every 0.01 s)
 ```
 
   - **Why energy flows one way even though the electrons only shake:** across a resistor the p.d. and the current **reverse together**, so the instantaneous power `p = v i` is **always positive** — two minus signs make a plus. Energy therefore flows from the supply into the load during *both* halves of the cycle. *(Charges shaking ≠ energy shaking.)*
