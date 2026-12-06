@@ -85,6 +85,9 @@
   - Insulators (plastic, glass, dry wood) have electrons that are not free to move.
   - 绝缘体（塑料、玻璃、干木头）：电子被束缚，电荷不易移动。
 
+  - **Electric field strength `E` is a *vector*** *(Supplement 4.2.1 items 8–10)*: a field is a region where a charge experiences a force, and the field direction is the direction of the force on a **positive** charge. The formula `E = F/Q` is **not in the 0625 syllabus** (A-Level only) — do not use it in your answers.
+  - **电场强度 `E` 是矢量** *（Supplement 4.2.1 第 8–10 条）*：电场是电荷受力的区域，电场方向 = **正电荷**受力的方向。计算公式 `E = F/Q` **不在 0625 考纲内**（属 A-Level），答题不要用。
+
 #### 4.2.2 电流（Electric Current）
 
 - Electric current is the **rate of flow of charge**.

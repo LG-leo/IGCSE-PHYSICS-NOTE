@@ -263,6 +263,8 @@ cause (because…) → mechanism (so…) → result (therefore…)
 - Electric field direction is defined by the force on a **positive** charge.
 - An uncharged light object can be attracted by a charged object because of induced polarisation; attraction alone does not prove it has the opposite charge.
 
+  - **Electric field strength `E` is a *vector* (1.1 S6) and is *not* calculated in 0625:** a field is a region where a charge experiences a force, and its direction is the direction of the force on a **positive** charge (4.2.1 item 9). The formula `E = F/Q` is **A-Level only** — it is not in the 0625 syllabus, so do not use it in an answer.
+
 #### 4.2.2 Electric Current
 
 > 🧠 **One-line idea:** current is **charge flowing per second** (`I = Q/t`); conventional current is + → −, while electrons drift − → + in a metal; an ammeter is connected **in series**.

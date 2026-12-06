@@ -77,6 +77,8 @@
   - Conductors (copper, aluminium, graphite) have **free electrons** that can move;
   - Insulators (plastic, glass, dry wood) have electrons that are not free to move.
 
+  - **Electric field strength `E` is a *vector*** *(Supplement 4.2.1 items 8–10)*: a field is a region where a charge experiences a force, and the field direction is the direction of the force on a **positive** charge. The formula `E = F/Q` is **not in the 0625 syllabus** (A-Level only) — do not use it in your answers.
+
 #### 4.2.2 Electric Current
 
 - Electric current is the **rate of flow** of charge.

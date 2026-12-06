@@ -305,6 +305,9 @@ Sources:
 - An uncharged light object is attracted by a charged object because of **polarisation**; attraction alone does not prove it has the opposite charge.
 - 不带电轻小物体因**极化**被吸引；仅凭吸引不能判断它带异种电荷。
 
+  - **Electric field strength `E` is a *vector* (1.1 S6) and is *not* calculated in 0625:** a field is a region where a charge experiences a force, and its direction is the direction of the force on a **positive** charge (4.2.1 item 9). The formula `E = F/Q` is **A-Level only** — it is not in the 0625 syllabus, so do not use it in an answer.
+  - **电场强度 `E` 是矢量（1.1 S6），但 0625 不要求计算：** 电场是电荷受力的区域，其方向 = **正电荷**受力的方向（4.2.1 第 9 条）。计算公式 `E = F/Q` **只属 A-Level**，不在 0625 考纲内，答题不要用。
+
 #### 4.2.2 电流（Electric Current）
 
 > 🧠 **一句话理解：** 电流 = **每秒通过多少电荷**（`I = Q/t`）；规定电流方向从 + 到 −，金属中电子实际从 − 到 +；电流表必须**串联**。
