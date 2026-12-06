@@ -147,7 +147,7 @@
 - Sketch, plot and interpret **load–extension graphs** for an elastic solid; describe the experimental procedure.
 - 会画、会解释**弹性固体的载荷–伸长（load–extension）图**，并描述实验步骤。
   - Procedure: record the **original length**; add masses one at a time and record the length after each, then `extension = new length − original length`.
-  - 步骤：先记下**原长**；逐个加砼码，每加一个读一次长度，`伸长量 = 现长 − 原长`。
+  - 步骤：先记下**原长**；逐个加砝码，每加一个读一次长度，`伸长量 = 现长 − 原长`。
   - A **straight line through the origin** means load is directly proportional to extension; after the line bends it is **no longer proportional**.
   - **过原点的直线**表示载荷与伸长量成正比；图线弯折之后**不再成正比**（伸长量增长得更快）。
   - **elastic** = returns to its original shape when the load is removed; **load** = the force hung on it (N); **extension** = the increase in length.

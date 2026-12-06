@@ -231,8 +231,8 @@
 | Electrical power | `P = I V` | W, A, V |
 | Electrical energy | `E = I V t` | J, A, V, s |
 | Energy from power | `E = P t` | J, W, s |
-| Power in a resistor (Derived from `P = IV` and `V = IR`) | `P = I² R` | W, A, Ω |
-| Power in a resistor (p.d. form) (Derived from `P = IV` and `I = V/R`) | `P = V² / R` | W, V, Ω |
+| Power in a resistor — **Supplement, not in the Core paper** | `P = I² R` | W, A, Ω |
+| Power in a resistor, p.d. form — **Supplement, not in the Core paper** | `P = V² / R` | W, V, Ω |
 | Kilowatt-hour | `1 kWh = 3.6 × 10⁶ J` | kWh, J |
 | Resistors in series | `R = R₁ + R₂ + …` | Ω |
 | Transformer voltage ratio | `V_p / V_s = N_p / N_s` | V, turns |
@@ -246,8 +246,8 @@
 | voltage V and current I | `R = V/I` | use the p.d. across that component |
 | V, I and t | `E = I V t` | or find `P = IV` first and multiply by t |
 | power P and time t | `E = P t` | use kW and h for kWh; W and s for J |
-| current I and resistance R | `P = I²R` | common in cable-heating questions |
-| voltage V and resistance R | `P = V²/R` | V must be the p.d. across that resistor |
+| current I and resistance R | `P = I²R` — **Supplement** | cable-heating questions only, not Core |
+| voltage V and resistance R | `P = V²/R` — **Supplement** | not needed in the Core paper |
 | a series circuit | same I; V adds; R adds | finding total resistance first is often easiest |
 | a transformer | `Vp/Vs = Np/Ns` | a.c. only |
 

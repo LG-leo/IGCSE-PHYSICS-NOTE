@@ -352,8 +352,8 @@
 | Electrical power | `P = I V` | W, A, V |
 | Electrical energy | `E = I V t` | J, A, V, s |
 | Energy from power | `E = P t` | J, W, s |
-| Power in a resistor (Derived from `P = IV` and `V = IR`) | `P = I² R` | W, A, Ω |
-| Power in a resistor (p.d. form) (Derived from `P = IV` and `I = V/R`) | `P = V² / R` | W, V, Ω |
+| Power in a resistor — **Supplement, not in the Core paper** | `P = I² R` | W, A, Ω |
+| Power in a resistor, p.d. form — **Supplement, not in the Core paper** | `P = V² / R` | W, V, Ω |
 | Kilowatt-hour | `1 kWh = 3.6 × 10⁶ J` | kWh, J |
 | Resistors in series | `R = R₁ + R₂ + …` | Ω |
 | Transformer voltage ratio | `V_p / V_s = N_p / N_s` | V, turns |
@@ -364,8 +364,8 @@
 | 电功率 | `P = I V` | W、A、V |
 | 电能 | `E = I V t` | J、A、V、s |
 | 由功率算电能 | `E = P t` | J、W、s |
-| 电阻功率 (由 `P=IV`、`V=IR` 推出) | `P = I² R` | W、A、Ω |
-| 电阻功率（电压形式） (由 `P=IV`、`I=V/R` 推出) | `P = V² / R` | W、V、Ω |
+| 电阻功率 —— **Supplement，Core 卷不考** | `P = I² R` | W、A、Ω |
+| 电阻功率（电压形式）—— **Supplement，Core 卷不考** | `P = V² / R` | W、V、Ω |
 | 千瓦时 | `1 kWh = 3.6 × 10⁶ J` | kWh、J |
 | 串联电阻 | `R = R₁ + R₂ + …` | Ω |
 | 变压器电压比 | `V_p / V_s = N_p / N_s` | V、匝 |
@@ -379,12 +379,12 @@
 | 电压 V 和电流 I | `R = V/I` | 只对题目给出的那个元件 |
 | 电压 V、电流 I、时间 t | `E = I V t` | 也可以先算 `P = IV` 再乘 t |
 | 功率 P 和时间 t | `E = P t` | kWh 用 kW 和 h；J 用 W 和 s |
-| 电流 I 和电阻 R | `P = I²R` | 常考“电缆发热损耗” |
-| 电压 V 和电阻 R | `P = V²/R` | V 必须是该电阻两端的电压 |
+| 电流 I 和电阻 R | `P = I²R` —— **Supplement** | 仅电缆发热题用，Core 不考 |
+| 电压 V 和电阻 R | `P = V²/R` —— **Supplement** | Core 卷不需要 |
 | 串联电路 | `I` 相同；`V` 相加；`R` 相加 | 先求总电阻通常最方便 |
 | 变压器 | `Vp/Vs = Np/Ns` | 只适用于交流 |
 
-> 🇬🇧 **Quick formula chooser (Core only):** given `V` and `I` → `R = V/I`; given `P` and `t` → `E = Pt`; cable heating → `P = I²R`; series → same `I`, add `V` and `R`; parallel → same `V`, add `I`; transformer → `Vp/Vs = Np/Ns`.
+> 🇬🇧 **Quick formula chooser (Core only):** given `V` and `I` → `R = V/I`; given `P` and `t` → `E = Pt`; series → same `I`, add `V` and `R`; parallel → same `V`, add `I`; transformer → `Vp/Vs = Np/Ns`.
 
 ### 3.2 单位换算速查
 
