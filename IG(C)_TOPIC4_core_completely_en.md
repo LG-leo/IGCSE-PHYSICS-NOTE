@@ -119,7 +119,6 @@ reversal at                 ↑               ↑               ↑
     - **period `T`**: the time for one complete cycle; **frequency `f = 1/T`**. At 50 Hz, `T = 1/50 = 0.02 s`: every 0.02 s there is **one peak, one trough and two zeros**, and the direction reverses at each zero.
     - *(Sketching/reading these graphs and linking peaks, troughs and zeros to the coil position is Supplement 4.5.2 item 2.)*
 
-
 ![a.c.: the current reverses every half cycle](images/topic4_ac_current.png)
 
 > Figure: the current reverses direction every half cycle; red and blue show the two opposite directions.
@@ -178,9 +177,16 @@ reversal at                 ↑               ↑               ↑
 | voltmeter | measures p.d.; connected **in parallel** |
 | magnetising coil | produces a magnetic field when current flows |
 | transformer | changes an alternating voltage |
+
 | fuse | melts when current is too large |
-> 📌 The official list of symbols is **0625 syllabus p.49 “Electrical symbols”** — compare drawings with that page. Publishers differ in stroke details (e.g. how the fuse line and the transformer coils are drawn); if a paper shows a symbol, recognise it from that page rather than from one textbook.
+
 | relay coil | electromagnetic switch |
+
+![transformer symbol: two coils on a common core](images/topic4_transformer_symbol.png)
+
+> 📌 The official list of symbols is **0625 syllabus p.49 “Electrical symbols”** — compare drawings with that page. Publishers differ in stroke details (e.g. how the fuse line and the transformer coils are drawn); if a paper shows a symbol, recognise it from that page rather than from one textbook.
+
+> ⚠️ **Beware of “circuit symbol” charts from the internet:** many of them are **AI-generated** — that is why they contain components 0625 never uses (pulse / square / sine / triangular wave generators, “signal ground”) and draw common ones slightly wrong (e.g. the line through the fuse, the shape of the transformer coils). **Use only the components listed on syllabus p.49**, and copy the drawings from that page.
 
 - **Draw and interpret circuit diagrams** containing the components listed above.
 
@@ -336,7 +342,6 @@ This section is arranged in cause-and-effect order: a current creates a magnetic
 ---
 
 ## Part 4: Common Traps
-
 
 | Wrong statement | Correct understanding |
 |---|---|
