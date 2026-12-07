@@ -671,6 +671,16 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 - 两个电阻并联：**总电阻小于任一支路电阻**。
 - For two resistors in parallel: `1/R = 1/R₁ + 1/R₂`.
 - 两个电阻并联：`1/R = 1/R₁ + 1/R₂`。
+- After adding the reciprocals you must **invert** to get `R`; the answer is in Ω, not Ω⁻¹.
+- 相加得到的是 `1/R`，必须**再取倒数**才是 `R`；答案单位是 Ω，不是 Ω⁻¹。
+- Example: two 6 Ω resistors in parallel → `1/R = 1/6 + 1/6 = 1/3` → `R = 3 Ω` (less than 6 Ω).
+- 例：两只 6 Ω 并联 → `1/R = 1/6 + 1/6 = 1/3` → `R = 3 Ω`（小于 6 Ω）。
+- Example: 4 Ω ∥ 6 Ω → `1/R = 1/4 + 1/6 = 5/12` → `R = 12/5 = 2.4 Ω` (less than 4 Ω).
+- 例：4 Ω ∥ 6 Ω → `1/R = 1/4 + 1/6 = 5/12` → `R = 12/5 = 2.4 Ω`（小于 4 Ω）。
+- Shortcut: two **equal** resistors in parallel give **half** the resistance; `R = R₁R₂/(R₁+R₂)` also gives the answer in one step.
+- 快捷：两个**相同**电阻并联，总电阻 = 一半；`R = R₁R₂/(R₁+R₂)` 也能一步算出。
+- Trap: stopping at `1/R = 1/3` and writing `R = 0.33 Ω` — the final inversion is missing.
+- 陷阱：算到 `1/R = 1/3` 就写 `R = 0.33 Ω` —— 少了一步取倒数。
 - **Advantages of connecting lamps in parallel**: each lamp receives the full supply p.d.; if one lamp fails, the others continue to work; lamps can be switched independently.
 - **灯泡并联的优点**：每个灯泡都得到电源的全部电压；一个坏了其他仍工作；可独立开关。
 - At a junction, the **sum of currents entering = sum of currents leaving**.

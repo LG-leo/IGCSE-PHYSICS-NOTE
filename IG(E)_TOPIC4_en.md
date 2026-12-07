@@ -492,6 +492,11 @@ reversal at                 ↑               ↑               ↑
 - In a parallel circuit, the **current from the source is larger than the current in each branch**.
 - The combined resistance of two resistors in parallel is **less than the resistance of either resistor**.
 - For two resistors in parallel: `1/R = 1/R₁ + 1/R₂`.
+- After adding the reciprocals you must **invert** to get `R`; the answer is in Ω, not Ω⁻¹.
+- Example: two 6 Ω resistors in parallel → `1/R = 1/6 + 1/6 = 1/3` → `R = 3 Ω` (less than 6 Ω).
+- Example: 4 Ω ∥ 6 Ω → `1/R = 1/4 + 1/6 = 5/12` → `R = 12/5 = 2.4 Ω` (less than 4 Ω).
+- Shortcut: two **equal** resistors in parallel give **half** the resistance; `R = R₁R₂/(R₁+R₂)` also gives the answer in one step.
+- Trap: stopping at `1/R = 1/3` and writing `R = 0.33 Ω` — the final inversion is missing.
 - **Advantages of connecting lamps in parallel**: each lamp receives the full supply p.d.; if one lamp fails, the others continue to work; lamps can be switched independently.
 - At a junction, the **sum of currents entering = sum of currents leaving**.
 - Construct and use series and parallel circuits.
