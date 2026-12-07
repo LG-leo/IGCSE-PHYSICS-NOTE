@@ -534,6 +534,15 @@ reversal at                 ↑               ↑               ↑
   - overheating cables;
   - damp conditions;
   - excess current from overloading plugs, extension leads, single and multiple sockets on a mains supply.
+
+**How to write each hazard on the exam paper** — every answer is **cause → consequence**, one or two sentences:
+
+- **Damaged insulation:** the **live wire is exposed**, so a person touching it receives an **electric shock**; two exposed wires may touch and cause a **short circuit** or a **fire**.
+- **Overheating cables:** the **insulation melts**, so the wires can touch (**short circuit**) or the cable **catches fire**.
+- **Damp conditions:** water **lowers the resistance of the body**, so at the same voltage a **larger current** flows through the person and the **shock is more dangerous**.
+- **Overloading** (extra plugs, extension leads, sockets): too many appliances draw an **excess current**, so the **cable overheats**, the insulation melts and may **start a fire**.
+- Marking: “it is dangerous” scores **nothing** — the mark is for the **consequence** (shock / short circuit / fire).
+
 - **Mains circuit**:
   - **live (line)** wire: at a high potential;
   - **neutral** wire: near earth potential;

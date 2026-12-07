@@ -734,6 +734,22 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
   - 潮湿环境（damp conditions）；
   - excess current from overloading plugs, extension leads, single and multiple sockets on a mains supply.
   - 插头、延长线、单/多插座**过载**导致过大电流。
+
+**How to write each hazard on the exam paper** — every answer is **cause → consequence**, one or two sentences:
+
+**考卷上怎么写这四条** —— 每条都是「条件 → 后果」，一到两句：
+
+- **Damaged insulation:** the **live wire is exposed**, so a person touching it receives an **electric shock**; two exposed wires may touch and cause a **short circuit** or a **fire**.
+- **绝缘损坏：** 火线裸露，人一碰就会**触电**；两根裸线相碰则造成**短路**或**起火**。
+- **Overheating cables:** the **insulation melts**, so the wires can touch (**short circuit**) or the cable **catches fire**.
+- **电缆过热：** 绝缘层熔化，导线相碰造成**短路**，或电缆**起火**。
+- **Damp conditions:** water **lowers the resistance of the body**, so at the same voltage a **larger current** flows through the person and the **shock is more dangerous**.
+- **潮湿环境：** 水使**人体电阻下降**，同样电压下通过人体的**电流更大**，触电更危险。
+- **Overloading** (extra plugs, extension leads, sockets): too many appliances draw an **excess current**, so the **cable overheats**, the insulation melts and may **start a fire**.
+- **过载**（多插头、延长线、多插座）：电器太多导致**电流过大**，电缆过热、绝缘熔化，可能**起火**。
+- Marking: “it is dangerous” scores **nothing** — the mark is for the **consequence** (shock / short circuit / fire).
+- 判分：只写 “it is dangerous” **不给分** —— 分数给的是**后果**（触电 / 短路 / 起火）。
+
 - **Mains circuit / 市电三线**:
   - **live (line)** wire: at a high potential;
   - **live 火线（line）**：高电势；
