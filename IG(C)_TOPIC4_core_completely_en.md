@@ -347,19 +347,17 @@ This section is arranged in cause-and-effect order: a current creates a magnetic
 
 ## Part 4: Common Traps
 
-| Wrong statement | Correct understanding |
-|---|---|
-| Protons are transferred during friction | Only **electrons** are transferred |
-| Ammeter in parallel, voltmeter in series | Ammeter in series, voltmeter in parallel |
-| e.m.f. and p.d. are identical | Both are defined in terms of work per unit charge, but e.m.f. is for the source/circuit and p.d. for a component |
-| Voltage is the same across series components | Current is the same; p.d. is shared |
-| Parallel resistance is larger than each branch | It is **smaller** than either resistor |
-| Thermistor resistance increases with temperature | NTC: temperature ↑ → resistance ↓ |
-| LDR resistance increases in bright light | Bright light → resistance ↓ |
-| Fuse/switch on the neutral wire | They must be on the **live** wire |
-| The earth wire carries current normally | It is a safety wire; it carries current only in a fault |
-| Transformers work with d.c. | They work only with a.c. |
-| A steady magnetic field induces an e.m.f. | The conductor must cut field lines or the flux must change |
+- Only **electrons** are transferred during friction; protons stay in the nucleus.
+- Ammeter in **series**; voltmeter in **parallel**.
+- e.m.f. and p.d. are both work per unit charge, but e.m.f. is the energy **given** to the charge by the source and p.d. is the energy **transferred from** the charge in a component.
+- In series the **current** is the same at every point; the **p.d. is shared** in proportion to resistance.
+- The combined resistance of two resistors in parallel is **less than either resistor** — more paths, smaller total resistance.
+- Thermistor (**NTC**): temperature ↑ → resistance ↓.
+- LDR: light intensity ↑ → resistance ↓.
+- The **fuse and the switch** must be on the **live** wire, never the neutral.
+- The **earth** wire is a safety wire: it carries current only when there is a fault.
+- A transformer works only with **alternating** current, because it needs a changing magnetic flux.
+- An e.m.f. is induced only when the conductor **cuts field lines** or the **flux through the circuit changes** — a steady field induces nothing.
 
 ---
 

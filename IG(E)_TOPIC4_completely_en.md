@@ -1298,25 +1298,23 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 
 ## Part 4: Common Traps
 
-| Wrong statement | Correct understanding |
-|---|---|
-| Protons are transferred during friction | Only **electrons** are transferred |
-| Current direction is the electron flow | Conventional current is + → −; electrons flow − → + |
-| Electrons travel from the power station at nearly light speed | Electrons drift at only about **0.1 mm/s or less**; the energy is carried by the electromagnetic field |
-| Ammeter in parallel, voltmeter in series | Ammeter in series, voltmeter in parallel |
-| e.m.f. and p.d. are identical | Both are W/Q, but e.m.f. is for the source/circuit and p.d. for a component |
-| Filament lamps and diodes obey I ∝ V | They are non-ohmic; their I–V graphs are not straight lines |
-| Voltage is the same across series components | Current is the same; p.d. is shared |
-| Parallel resistance is larger than each branch | It is **smaller** than either resistor |
-| Thermistor resistance increases with temperature | NTC: temperature ↑ → resistance ↓ |
-| LDR resistance increases in bright light | Bright light → resistance ↓ |
-| Fuse/switch on the neutral wire | They must be on the **live** wire |
-| The earth wire carries current normally | It is a safety wire; it carries current only in a fault |
-| Transformers work with d.c. | They work only with a.c. |
-| Step-up increases both voltage and current | Voltage ↑, current ↓ (ideal) |
-| Generators use a commutator | **a.c. generators** use **slip rings**; motors use a commutator |
-| Left-hand rule gives induced current | Left-hand rule is for force; induced current uses the **right-hand rule** |
-| A steady magnetic field induces an e.m.f. | The conductor must cut field lines or the flux must change |
+- Only **electrons** are transferred during friction; protons stay in the nucleus.
+- Conventional current runs from **+ to −**; electrons drift from **− to +**.
+- Electrons drift at only about **0.1 mm/s** — the energy is carried by the electromagnetic field, not by electrons racing along the wire.
+- Ammeter in **series**; voltmeter in **parallel**.
+- e.m.f. and p.d. are both work per unit charge, but e.m.f. is the energy **given** to the charge by the source and p.d. is the energy **transferred from** the charge in a component.
+- Filament lamps and diodes are **non-ohmic**: their I–V graphs are not straight lines through the origin.
+- In series the **current** is the same at every point; the **p.d. is shared** in proportion to resistance.
+- The combined resistance of two resistors in parallel is **less than either resistor** — more paths, smaller total resistance.
+- Thermistor (**NTC**): temperature ↑ → resistance ↓.
+- LDR: light intensity ↑ → resistance ↓.
+- The **fuse and the switch** must be on the **live** wire, never the neutral.
+- The **earth** wire is a safety wire: it carries current only when there is a fault.
+- A transformer works only with **alternating** current, because it needs a changing magnetic flux.
+- An ideal **step-up** transformer raises the voltage and **reduces** the current (`Vp Ip = Vs Is`).
+- **a.c. generators** use **slip rings**; a d.c. motor uses a **split-ring commutator**.
+- The **left-hand** rule gives the force on a current-carrying conductor; the **right-hand** rule gives the direction of an induced current.
+- An e.m.f. is induced only when the conductor **cuts field lines** or the **flux through the circuit changes** — a steady field induces nothing.
 
 ---
 

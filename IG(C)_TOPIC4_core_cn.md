@@ -504,19 +504,28 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 
 ## Part 4: 高频易错点速查（Common Traps）
 
-| Wrong statement / 错误说法 | Correct understanding / 正确理解 |
-|---|---|
-| Protons are transferred during friction<br>摩擦起电是质子转移 | Only **electrons** are transferred<br>只有**电子**转移 |
-| Ammeter in parallel, voltmeter in series<br>电流表并联、电压表串联 | Ammeter in series, voltmeter in parallel<br>电流表串联，电压表并联 |
-| e.m.f. and p.d. are identical<br>e.m.f. 和 p.d. 完全一样 | Both are defined in terms of work per unit charge, but e.m.f. is for the source/circuit and p.d. for a component<br>都用“每单位电荷做功”定义，但 e.m.f. 对应电源/整个回路，p.d. 对应元件 |
-| Voltage is the same across series components<br>串联电压处处相等 | Current is the same; p.d. is shared<br>串联电流相等，电压按电阻分配 |
-| Parallel resistance is larger than each branch<br>并联总电阻大于支路 | It is **smaller** than either resistor<br>并联总电阻**小于任一支路** |
-| Thermistor resistance increases with temperature<br>热敏电阻温度升电阻升 | NTC: temperature ↑ → resistance ↓<br>NTC：温度升 → 电阻降 |
-| LDR resistance increases in bright light<br>LDR 光照强电阻大 | Bright light → resistance ↓<br>光照强 → 电阻降 |
-| Fuse/switch on the neutral wire<br>保险丝/开关接中性线 | They must be on the **live** wire<br>必须接**火线** |
-| The earth wire carries current normally<br>地线平时有工作电流 | It is a safety wire; it carries current only in a fault<br>地线是保护线，正常无电流 |
-| Transformers work with d.c.<br>变压器可接直流 | They work only with a.c.<br>只能用于交流 |
-| A steady magnetic field induces an e.m.f.<br>磁场不变也能感应 | The conductor must cut field lines or the flux must change<br>必须切割磁感线或磁通量变化 |
+- Only **electrons** are transferred during friction; protons stay in the nucleus.
+- 摩擦起电只有**电子**转移，质子留在原子核里。
+- Ammeter in **series**; voltmeter in **parallel**.
+- 电流表**串联**；电压表**并联**。
+- e.m.f. and p.d. are both work per unit charge, but e.m.f. is the energy **given** to the charge by the source and p.d. is the energy **transferred from** the charge in a component.
+- e.m.f. 与 p.d. 都是“每单位电荷的功”，但 e.m.f. 是电源**给**电荷的能量，p.d. 是电荷在元件上**交出**的能量。
+- In series the **current** is the same at every point; the **p.d. is shared** in proportion to resistance.
+- 串联电路**电流处处相同**，**电压按电阻分配**。
+- The combined resistance of two resistors in parallel is **less than either resistor** — more paths, smaller total resistance.
+- 两个电阻并联，总电阻**小于任一支路**——通路更多，总电阻更小。
+- Thermistor (**NTC**): temperature ↑ → resistance ↓.
+- 热敏电阻（**NTC**）：温度升 → 电阻降。
+- LDR: light intensity ↑ → resistance ↓.
+- LDR：光强升 → 电阻降。
+- The **fuse and the switch** must be on the **live** wire, never the neutral.
+- **保险丝和开关**必须接在**火线**上，不能接中性线。
+- The **earth** wire is a safety wire: it carries current only when there is a fault.
+- **地线**是保护线：只有故障时才有电流。
+- A transformer works only with **alternating** current, because it needs a changing magnetic flux.
+- 变压器只对**交流电**工作，因为它需要变化的磁通量。
+- An e.m.f. is induced only when the conductor **cuts field lines** or the **flux through the circuit changes** — a steady field induces nothing.
+- 只有导体**切割磁感线**或**回路磁通量发生变化**时才产生感应电动势——稳恒磁场不产生。
 
 ---
 
