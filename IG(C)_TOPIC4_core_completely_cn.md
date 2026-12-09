@@ -14,9 +14,9 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 - 🇨🇳 国内镜像（GitCode）：https://gitcode.com/oiiioiiiooiiioio/IGCSE_physics_note
 
-> ⚠️ **A note on AI chat tools for this chapter.** **Short version: do not use GPT-style chat tools to study this chapter.** It is the part of the syllabus where general chat models most often give *confident but wrong* explanations: they silently fix a quantity you never fixed (for example, treating the power wasted in the cable as a constant and then “deducing” that the cable resistance must increase), and they cover the missing premise with hedging. If you ask one anyway, make it state **which quantity is fixed and which quantity changes** before it answers, and check every formula against this note or the syllabus — **a formula that cannot be derived from a syllabus statement or from two known equations does not exist.**
+> ⚠️ **A note on AI chat tools for this chapter.** **Do not use GPT to study this chapter.** In testing (Dec 2026) GPT was the only assistant that gave *confident but wrong* explanations here: it silently fixes a quantity you never fixed (for example, treating the power wasted in the cable as a constant and then “deducing” that the cable resistance must increase), and it covers the missing premise with hedging. Claude, DeepSeek, Qwen, GLM and MiniMax did **not** do this in the same tests. If you ask GPT anyway, make it state **which quantity is fixed and which quantity changes** before it answers, and check every formula against this note or the syllabus — **a formula that cannot be derived from a syllabus statement or from two known equations does not exist.**
 
-> ⚠️ **关于用 AI 聊天工具学这一章。** **先说结论：不建议用 GPT 这类聊天工具学习本章。** 本章是通用聊天模型最容易“自信地讲错”的地方：它会**替你固定一个你并没有固定的量**（例如把电缆损耗当成常量，再“推出”电缆电阻必须增大），然后用限定语把缺失的前提盖住。如果一定要问，先要求它写出**哪个量固定、哪个量变化**再作答，并把它给的每个公式对照本笔记或考纲核对——**凡不能由考纲条目或两个已知公式推出的公式，都视为不存在。**
+> ⚠️ **关于用 AI 聊天工具学这一章。** **不要用 GPT 学本章。** 实测（2026 年 12 月）中，GPT 是唯一在本章给出“自信但错误”解释的助手：它会**替你固定一个你并没有固定的量**（例如把电缆损耗当成常量，再“推出”电缆电阻必须增大），然后用限定语把缺失的前提盖住。同样的测试中，Claude、DeepSeek、Qwen、GLM、MiniMax **没有**出现这个问题。如果一定要问 GPT，先要求它写出**哪个量固定、哪个量变化**再作答，并把它给的每个公式对照本笔记或考纲核对——**凡不能由考纲条目或两个已知公式推出的公式，都视为不存在。**
 
 
 ---
