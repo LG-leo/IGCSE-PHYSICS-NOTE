@@ -152,8 +152,8 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
                       （每次过零反向一次，即每 0.01 s）
 ```
 
-  - **Why energy flows one way even though the electrons only shake:** across a resistor the p.d. and the current **reverse together**, so the instantaneous power `p = v i` is **always positive** — two minus signs make a plus. Energy therefore flows from the supply into the load during *both* halves of the cycle. *(Charges shaking ≠ energy shaking.)*
-  - **为什么电子只在抖，能量却单向流：** 在电阻上，电压与电流**同时反向**，所以瞬时功率 `p = v i` **始终为正**——两个负号相乘得正。因此在**两个半周期里**能量都是从电源流向负载。*（电荷在抖 ≠ 能量在抖。）*
+  - **Why energy flows one way even though the electrons only shake:** across a resistor the p.d. and the current **reverse together**, so the instantaneous power `P = VI` is **always positive** — two minus signs make a plus. Energy therefore flows from the supply into the load during *both* halves of the cycle. *(Charges shaking ≠ energy shaking.)*
+  - **为什么电子只在抖，能量却单向流：** 在电阻上，电压与电流**同时反向**，所以瞬时功率 `P = VI` **始终为正**——两个负号相乘得正。因此在**两个半周期里**能量都是从电源流向负载。*（电荷在抖 ≠ 能量在抖。）*
   - **Two consequences that only make sense at this level:** (i) a transformer responds only to a **changing** current — a steady d.c. gives a steady field, so the flux linking the secondary never changes and no e.m.f. is induced; (ii) a filament lamp does **not** appear to flicker at 50 Hz, because the filament cannot cool down within the 10 ms of one half-cycle.
   - **两个只有在这个层面才说得通的后果：** (i) 变压器只对**变化的**电流有反应——恒定直流产生恒定磁场，穿过次级线圈的磁通量从不变化，因此没有感应电动势；(ii) 50 Hz 下灯丝**看不出闪烁**，因为灯丝在半个周期（10 ms）内来不及冷却。
   - *(These are reasoning aids. The examined statement is 4.2.2 Core 4 — know the difference between a.c. and d.c.)*
