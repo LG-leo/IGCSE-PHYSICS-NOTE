@@ -463,14 +463,14 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 - 用途：**高压输电**。
 - **Advantage of high-voltage transmission**: for the same power, a higher voltage means a smaller current, so less energy is wasted as heat in the cables.
 - **高压输电的优点**：在输送功率一定时，电压越高电流越小，电缆发热损耗越小。
-- **Two different powers — do not mix them up:**
-- **两个不同的“功率”，别混：**
-  - `V_line × I` is the power **delivered to the load**; the line voltage is **not** the p.d. across the cable.
-  - `V_线 × I` 是**送到负载**的功率；线电压**不是**电缆两端的 p.d.。
+- **Two different powers — do not mix them up.** Only two things need names: the **cable** that carries the current, and the **device** that uses the energy.
+- **两个不同的“功率”，别混。** 只需记住两个东西：传输电流的**电缆 cable**、使用电能的**设备 device**。
+  - `V_line × I` is the power **reaching the device**; the line voltage is **not** the p.d. across the cable.
+  - `V_线 × I` 是**送到设备**的功率；线电压**不是**电缆两端的 p.d.。
   - The power **wasted as heat in the cable** depends on the **current** and on the **cable's own resistance**, so a smaller current (higher transmission voltage, same power) wastes far less energy.
   - **电缆发热浪费**的功率取决于**电流**和**电缆自身的电阻**——所以同功率下升高电压、减小电流，浪费的能量少得多。
-  - The cable's resistance is **not** the load's resistance; the two must never be put into one equation.
-  - 电缆的电阻**不是**负载的电阻，两者不能塞进同一个式子。
+  - The cable's resistance is **not** the device's resistance; the two must never be put into one equation.
+  - 电缆的电阻**不是**设备的电阻，两者不能塞进同一个式子。
 
 ---
 

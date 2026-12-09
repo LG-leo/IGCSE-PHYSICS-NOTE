@@ -736,9 +736,9 @@ This section is arranged in cause-and-effect order: a current creates a magnetic
 - `V_p / V_s = N_p / N_s`.
 - Ideal transformer (100% efficiency): `I_p V_p = I_s V_s`.
 - Power loss: `P = I²R`, so a higher transmission voltage (smaller current) gives smaller cable losses.
-- **Two different powers — do not mix them up** (this is the trap that makes `P = I²R` look contradictory):
-  - `P_transmitted = V_line × I` is the power **delivered to the load**; `V_line` is the voltage between the supply lines (e.g. 25 000 V) and is **not** the p.d. across the cable.
-  - `P_loss = I² × R_cable` is the power **wasted as heat in the cable**; this `R` is the cable's own resistance (e.g. 0.05 Ω), **not** the load's.
+- **Two different powers — do not mix them up.** Only two things need names: the **cable** that carries the current, and the **device** that uses the energy. (This is the trap that makes `P = I²R` look contradictory.)
+  - `P_transmitted = V_line × I` is the power **reaching the device**; `V_line` is the voltage between the supply lines (e.g. 25 000 V) and is **not** the p.d. across the cable.
+  - `P_loss = I² × R_cable` is the power **wasted as heat in the cable**; this `R` is the cable's own resistance (e.g. 0.05 Ω), **not** the device's.
   - `P = VI = I²R` is only valid for **one component at a time**: the cable's own p.d. is `V_cable = I × R_cable` (4 A × 0.05 Ω = 0.2 V), so `P_loss = V_cable × I = I²R_cable = 0.8 W`. Putting the line voltage together with the cable resistance is what produces the absurd answer.
   - Numbers check (100 kW sent at 25 kV through a 0.05 Ω cable): `I = P/V = 4 A`; `P_loss = 4² × 0.05 = 0.8 W`; the cable's own p.d. is only `0.2 V`, and `0.2 × 4 = 0.8 W` — same result. Using `V_line² / R_cable` would give 1.25 × 10⁹ W, which is impossible.
 - Used in **high-voltage transmission** of electricity.
@@ -1281,7 +1281,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | Potential divider | `R₁ / R₂ = V₁ / V₂` | — |
 | Transformer voltage ratio | `V_p / V_s = N_p / N_s` | V, turns |
 | Ideal transformer | `I_p V_p = I_s V_s` | A, V |
-| Cable power loss | `P_loss = I² R_cable` (R_cable = the **cable's** resistance, not the load's) | W, A, Ω |
+| Cable power loss | `P_loss = I² R_cable` (R_cable = the **cable's** resistance, not the device's) | W, A, Ω |
 
 > ⚠️ **Symbol alert:** `E` = e.m.f. (`E = W/Q`), electrical energy (`E = IVt`) or electric field strength (`E = F/Q`, not examined).
 
