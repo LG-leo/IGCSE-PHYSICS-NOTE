@@ -968,13 +968,13 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 - The **brushes** press against the commutator and make sliding contact, so the rotating coil is connected to the external circuit.
 - **电刷（brushes）** 压在换向器上滑动接触，把旋转线圈接到外电路。
 
+![线圈两侧受力大小相等、方向相反，形成力偶使线圈转动（图中未画换向器）](images/topic4_motor_couple.png)
+
 **Common traps / 易错点**
 - The commutator reverses the **current in the coil**, not the magnetic field.
 - 换向器的作用是改变线圈中电流方向，不是改变磁场方向。
 - Without a commutator, the coil would oscillate about its equilibrium position.
 - 没有换向器，线圈会在平衡位置附近来回摆动。
-
-![线圈两侧受力大小相等、方向相反，形成力偶使线圈转动（图中未画换向器）](images/topic4_motor_couple.png)
 
 #### 4.5.6 变压器（The Transformer）
 

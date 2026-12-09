@@ -440,6 +440,8 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 - The turning effect is increased by: **more turns on the coil, a larger current, a stronger magnetic field**.
 - 增强转动效果：**增加线圈匝数、增大电流、增强磁场**。
 
+![线圈两侧受力大小相等、方向相反，形成力偶使线圈转动（图中未画换向器）](images/topic4_motor_couple.png)
+
 #### 4.5.1 电磁感应（Electromagnetic Induction）
 
 - An e.m.f. is induced in a conductor when it **moves across a magnetic field** (cuts field lines) or when the **magnetic field linking it changes**.
@@ -448,8 +450,6 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 - 实验：磁铁插入/拔出线圈，电流计偏转。
 - **Factors affecting the magnitude of the induced e.m.f.**: speed of movement, strength of the magnetic field, number of turns on the coil.
 - **影响感应 e.m.f. 大小的因素**：运动速度、磁场强弱、线圈匝数。
-
-![线圈两侧受力大小相等、方向相反，形成力偶使线圈转动（图中未画换向器）](images/topic4_motor_couple.png)
 
 #### 4.5.6 变压器（The Transformer）
 
