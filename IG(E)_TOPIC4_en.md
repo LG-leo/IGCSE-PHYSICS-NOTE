@@ -676,6 +676,8 @@ reversal at                 ↑               ↑               ↑
 - The commutator reverses the current in the coil every half-turn, so the coil continues to rotate in the same direction.
 - The **brushes** press against the commutator and make sliding contact, so the rotating coil is connected to the external circuit.
 
+![Equal and opposite forces on the two sides of the coil form a couple, so the coil turns (split-ring commutator not shown)](images/topic4_motor_couple.png)
+
 **Common traps**
 - The commutator reverses the **current in the coil**, not the magnetic field.
 - Without a commutator, the coil would oscillate about its equilibrium position.

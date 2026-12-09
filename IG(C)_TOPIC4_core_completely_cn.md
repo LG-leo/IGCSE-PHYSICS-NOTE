@@ -449,6 +449,8 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 - **Factors affecting the magnitude of the induced e.m.f.**: speed of movement, strength of the magnetic field, number of turns on the coil.
 - **影响感应 e.m.f. 大小的因素**：运动速度、磁场强弱、线圈匝数。
 
+![线圈两侧受力大小相等、方向相反，形成力偶使线圈转动（图中未画换向器）](images/topic4_motor_couple.png)
+
 #### 4.5.6 变压器（The Transformer）
 
 - Construction: **soft-iron core** + primary coil + secondary coil.

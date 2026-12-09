@@ -437,6 +437,8 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 - The turning effect is increased by: **more turns on the coil, a larger current, a stronger magnetic field**.
 - 增强转动效果：**增加线圈匝数、增大电流、增强磁场**。
 
+![线圈两侧受力大小相等、方向相反，形成力偶使线圈转动（图中未画换向器）](images/topic4_motor_couple.png)
+
 #### 4.5.6 变压器（The Transformer）
 
 - Construction: **soft-iron core** + primary coil + secondary coil.

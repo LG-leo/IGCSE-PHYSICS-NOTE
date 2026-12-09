@@ -290,6 +290,8 @@ This section is arranged in cause-and-effect order: a current creates a magnetic
 - Experiment: moving a magnet into or out of a coil causes a galvanometer to deflect.
 - **Factors affecting the magnitude of the induced e.m.f.**: speed of movement, strength of the magnetic field, number of turns on the coil.
 
+![Equal and opposite forces on the two sides of the coil form a couple, so the coil turns (split-ring commutator not shown)](images/topic4_motor_couple.png)
+
 #### 4.5.6 The Transformer
 
 - Construction: **soft-iron core** + primary coil + secondary coil.

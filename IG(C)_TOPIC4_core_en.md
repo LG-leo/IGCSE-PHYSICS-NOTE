@@ -278,6 +278,8 @@ reversal at                 ↑               ↑               ↑
 - The current in the two sides of the coil flows in **opposite directions**, so the forces on those two sides act in **opposite directions**; the pair of forces forms a **couple** that turns the coil.
 - The turning effect is increased by: **more turns on the coil, a larger current, a stronger magnetic field**.
 
+![Equal and opposite forces on the two sides of the coil form a couple, so the coil turns (split-ring commutator not shown)](images/topic4_motor_couple.png)
+
 #### 4.5.6 The Transformer
 
 - Construction: **soft-iron core** + primary coil + secondary coil.

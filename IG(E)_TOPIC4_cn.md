@@ -974,6 +974,8 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 - Without a commutator, the coil would oscillate about its equilibrium position.
 - 没有换向器，线圈会在平衡位置附近来回摆动。
 
+![线圈两侧受力大小相等、方向相反，形成力偶使线圈转动（图中未画换向器）](images/topic4_motor_couple.png)
+
 #### 4.5.6 变压器（The Transformer）
 
 > 🧠 **一句话理解：** 变压器只对**交流电**工作；`Vp/Vs = Np/Ns`；升压会降流，所以高压输电能用更小电流减少 `I²R` 电缆损耗。
