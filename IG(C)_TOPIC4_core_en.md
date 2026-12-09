@@ -9,6 +9,9 @@
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 - 🇨🇳 国内镜像（GitCode）：https://gitcode.com/oiiioiiiooiiioio/IGCSE_physics_note
 
+> ⚠️ **A note on AI chat tools for this chapter.** **Short version: do not use GPT-style chat tools to study this chapter.** It is the part of the syllabus where general chat models most often give *confident but wrong* explanations: they silently fix a quantity you never fixed (for example, treating the power wasted in the cable as a constant and then “deducing” that the cable resistance must increase), and they cover the missing premise with hedging. If you ask one anyway, make it state **which quantity is fixed and which quantity changes** before it answers, and check every formula against this note or the syllabus — **a formula that cannot be derived from a syllabus statement or from two known equations does not exist.**
+
+
 ---
 
 ## Part 1: Syllabus Structure
