@@ -299,6 +299,10 @@ This section is arranged in cause-and-effect order: a current creates a magnetic
 - `V_p / V_s = N_p / N_s`.
 - Used in **high-voltage transmission** of electricity.
 - **Advantage of high-voltage transmission**: for the same power, a higher voltage means a smaller current, so less energy is wasted as heat in the cables.
+- **Two different powers — do not mix them up:**
+  - `V_line × I` is the power **delivered to the load**; the line voltage is **not** the p.d. across the cable.
+  - The power **wasted as heat in the cable** depends on the **current** and on the **cable's own resistance**, so a smaller current (higher transmission voltage, same power) wastes far less energy.
+  - The cable's resistance is **not** the load's resistance; the two must never be put into one equation.
 
 ---
 

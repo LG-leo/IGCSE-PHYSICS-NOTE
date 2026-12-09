@@ -1024,6 +1024,16 @@ a.c.（50 Hz）—— 只看方向；从左到右是「时间」
 - 理想变压器（100% 效率）：`I_p V_p = I_s V_s`。
 - Power loss: `P = I²R`, so a higher transmission voltage (smaller current) gives smaller cable losses.
 - 损耗：`P = I² R`，所以电压越高、电流越小，线路损耗越小。
+- **Two different powers — do not mix them up** (this is the trap that makes `P = I²R` look contradictory):
+- **两个不同的“功率”，别混**（这正是 `P = I²R` 看起来矛盾的原因）：
+  - `P_transmitted = V_line × I` is the power **delivered to the load**; `V_line` is the voltage between the supply lines (e.g. 25 000 V) and is **not** the p.d. across the cable.
+  - `P_输送 = V_线 × I` 是**送到负载**的功率；`V_线` 是两根供电线之间的电压（如 25 000 V），**不是**电缆两端的 p.d.。
+  - `P_loss = I² × R_cable` is the power **wasted as heat in the cable**; this `R` is the cable's own resistance (e.g. 0.05 Ω), **not** the load's.
+  - `P_损耗 = I² × R_电缆` 是**电缆发热浪费**的功率；这里的 `R` 是电缆自己的电阻（如 0.05 Ω），**不是**负载的电阻。
+  - `P = VI = I²R` is only valid for **one component at a time**: the cable's own p.d. is `V_cable = I × R_cable` (4 A × 0.05 Ω = 0.2 V), so `P_loss = V_cable × I = I²R_cable = 0.8 W`. Putting the line voltage together with the cable resistance is what produces the absurd answer.
+  - `P = VI = I²R` 只在**同一个元件**上成立：电缆两端 p.d. `V_电缆 = I × R_电缆`（4 A × 0.05 Ω = 0.2 V），所以 `P_损耗 = V_电缆 × I = I²R_电缆 = 0.8 W`。把线电压和电缆电阻塞进同一个式子，才会算出荒谬值。
+  - Numbers check (100 kW sent at 25 kV through a 0.05 Ω cable): `I = P/V = 4 A`; `P_loss = 4² × 0.05 = 0.8 W`; the cable's own p.d. is only `0.2 V`, and `0.2 × 4 = 0.8 W` — same result. Using `V_line² / R_cable` would give 1.25 × 10⁹ W, which is impossible.
+  - 数字核对（100 kW 用 25 kV 送、电缆 0.05 Ω）：`I = P/V = 4 A`；`P_损耗 = 4² × 0.05 = 0.8 W`；电缆两端只有 `0.2 V`，`0.2 × 4 = 0.8 W`，结果一致。若用 `V_线² / R_电缆` 会得到 1.25 × 10⁹ W，物理上不可能。
 - Used in **high-voltage transmission** of electricity.
 - 用途：**高压输电**。
 - **Advantage of high-voltage transmission**: for the same power, a higher voltage means a smaller current, so less energy is wasted as heat in the cables.
@@ -1648,7 +1658,7 @@ As the magnet moves, the **magnetic field through the coil changes** (the coil c
 | Potential divider | `R₁ / R₂ = V₁ / V₂` | — |
 | Transformer voltage ratio | `V_p / V_s = N_p / N_s` | V, turns |
 | Ideal transformer | `I_p V_p = I_s V_s` | A, V |
-| Cable power loss | `P = I² R` | W, A, Ω |
+| Cable power loss | `P_loss = I² R_cable` (R_cable = the **cable's** resistance, not the load's) | W, A, Ω |
 
 | 名称（说明） | 公式 | 单位 |
 |---|---|---|
